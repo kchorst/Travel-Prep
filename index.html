@@ -53,7 +53,7 @@
     <div class="site-brand">
       <img width="38" height="38" src="./icon-192.png" alt="">
       <h1>TravelPrep</h1>
-      <span id="app-version" aria-label="App version 1.2.9">v1.2.9</span>
+      <span id="app-version" aria-label="App version 1.2.10">v1.2.10</span>
       <button id="download-all-profiles" type="button" title="Save all profiles offline">Save offline</button>
     </div>
   </header>
@@ -1220,7 +1220,7 @@
     firstScanSelect.add(new Option("Global aviation", "GLOBAL-AVIATION"));
     firstScanSelect.addEventListener("change", () => {
       document.getElementById("first-scan-results").innerHTML = firstScanSelect.value
-        ? renderFirstScanAlerts(firstScanSelect.value) : "";
+        ? renderTravelRestrictions(firstScanSelect.value) + renderFirstScanAlerts(firstScanSelect.value) : "";
     });
 
     function renderDestination() {

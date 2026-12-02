@@ -13,6 +13,7 @@ const capitalCoordinatesText = readFileSync(path.join(dataDirectory, "capital-co
 const capitalCoordinates = JSON.parse(capitalCoordinatesText);
 const worldMapText = readFileSync(path.join(dataDirectory, "world-countries.geojson"), "utf8");
 const worldMap = JSON.parse(worldMapText);
+const restrictionText = readFileSync(path.join(root, "travel-restrictions.js"), "utf8");
 const index = JSON.parse(readFileSync(path.join(dataDirectory, "index.json"), "utf8"));
 const stages = ["preArrival", "arrival24h", "mobility", "dailyLiving", "socialCode"];
 const requiredDailySections = [
@@ -79,8 +80,8 @@ for (const destination of destinations) {
 }
 
 if (index.destinations.length !== destinations.length) throw new Error("Index and canonical record counts differ");
-if (index.dataVersion !== createHash("sha256").update(`${destinationText}\n${electricalText}\n${capitalCoordinatesText}\n${worldMapText}`).digest("hex")) {
-  throw new Error("Index data version does not match canonical profile, electrical, coordinate, and map data");
+if (index.dataVersion !== createHash("sha256").update(`${destinationText}\n${electricalText}\n${capitalCoordinatesText}\n${worldMapText}\n${restrictionText}`).digest("hex")) {
+  throw new Error("Index data version does not match canonical profile, electrical, coordinate, map, and restriction data");
 }
 const indexedIds = new Set(index.destinations.map((destination) => destination.id));
 if (indexedIds.size !== destinations.length) throw new Error("Destination index contains duplicate IDs");
