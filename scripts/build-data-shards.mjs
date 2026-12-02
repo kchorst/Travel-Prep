@@ -53,6 +53,7 @@ const capitalCoordinatesText = readFileSync(capitalCoordinatesPath, "utf8");
 const capitalCoordinates = JSON.parse(capitalCoordinatesText);
 const worldMapText = readFileSync(worldMapPath, "utf8");
 const worldMap = JSON.parse(worldMapText);
+const restrictionText = readFileSync(path.join(root, "travel-restrictions.js"), "utf8");
 if (!Array.isArray(destinations) || destinations.length === 0) {
   throw new Error("destinations.json must contain a non-empty array");
 }
@@ -131,7 +132,7 @@ for (const [name, records] of grouped) {
 
 const index = {
   schemaVersion: 4,
-  dataVersion: hash(`${sourceText}\n${electricalText}\n${capitalCoordinatesText}\n${worldMapText}`),
+  dataVersion: hash(`${sourceText}\n${electricalText}\n${capitalCoordinatesText}\n${worldMapText}\n${restrictionText}`),
   coordinateAttribution: capitalCoordinates.attribution,
   mapAttribution: "Natural Earth 1:50m Admin-0 boundaries, public domain; country codes normalized from ISO_A2_EH.",
   defaultShards: firstInstallShards,
