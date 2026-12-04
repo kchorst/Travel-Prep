@@ -1,4 +1,9 @@
 # TravelPrep
+Problem: Route planning, visa checks, and trip prep fail or stall when connectivity drops in transit or remote areas.
+
+Architecture: Offline-first tools combining local LLM + offline wiki/map lookups (TravelAgent), passport-specific entry rules (VisaBrowser), and sourced destination itineraries (Travel-Prep).
+
+Metric: 100% core lookup and planning capability with zero live network dependency.
 
 TravelPrep is an offline-capable travel reference and trip-planning app for 196 destinations. Browse sourced country profiles, compare travel-preparation guidance by stage, build a country itinerary, and save profile data for offline use.
 
