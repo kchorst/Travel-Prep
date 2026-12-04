@@ -17137,6 +17137,17 @@ globalThis.travelRestrictions = {
       "authority": "UNESCO Policy Monitoring Platform, Belarus national reporting",
       "url": "https://www.unesco.org/creativity/en/policy-monitoring-platform/code-republic-belarus-culture",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-by-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Plant quarantine at the Belarus border",
+      "text": "When entering Belarus across the Eurasian Economic Union external border, obtain a phytosanitary certificate for seed and planting material and for potatoes, including food potatoes. A limited baggage exemption applies to some other plant products. Check the specific item with Belarus Customs before packing.",
+      "scope": "Belarus arrivals across the Eurasian Economic Union external border, accompanied or unaccompanied passenger baggage",
+      "type": "Legal requirement",
+      "authority": "Eurasian Economic Commission",
+      "url": "https://eec.eaeunion.org/upload/medialibrary/be2/ton9hifq5plsupsttkk8vct5sz8ll47f/EKFT-v-red.-Resh.-_101.pdf#page=2",
+      "checked": "2026-12-04"
     }
   ],
   "CM": [
@@ -18108,6 +18119,17 @@ globalThis.travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/kiribati/safety-and-security",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-ki-before_go-currency",
+      "phase": "before_go",
+      "title": "Declare cash over AUD 5,000",
+      "text": "When entering or leaving Kiribati, declare cash in any currency worth more than AUD 5,000 to an authorized officer. Ask Customs for the prescribed declaration form before crossing.",
+      "scope": "Kiribati, inbound and outbound cross-border cash",
+      "type": "Legal requirement",
+      "authority": "Kiribati Proceeds of Crime (Amendment) Act, section 115A",
+      "url": "https://www.paclii.org/ki/legis/num_act/poca20055267.pdf#page=2",
+      "checked": "2026-12-04"
     }
   ],
   "KN": [
@@ -18912,6 +18934,17 @@ globalThis.travelRestrictions = {
       "authority": "Republic of Nauru, RONLAW",
       "url": "https://ronlaw.gov.nr/assets/docs/acts/2014/Motor%20Traffic%20Act%202014_serv6.pdf",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-nr-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Prescribed controlled medicines in Nauru",
+      "text": "Nauru allows possession of the quantity of a controlled medicine lawfully prescribed or provided to treat the person possessing it or someone in their care. Check current declaration and carriage rules separately if crossing the border.",
+      "scope": "Nauru, possession for lawful medical treatment under section 14(3)",
+      "type": "Legal requirement",
+      "authority": "Nauru Illicit Drugs Control Act 2004",
+      "url": "https://nauru.tradeportal.org/media/Illicit%20Drugs%20Control%20Act%202004.pdf#page=8",
+      "checked": "2026-12-04"
     }
   ],
   "ME": [
@@ -19089,6 +19122,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Government of Montenegro, waste management plan",
       "url": "https://wapi.gov.me/download/a8f2ed44-21af-4039-a344-e4d77afabf4d?version=1.0#page=18",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-me-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Possessing controlled medication in Montenegro",
+      "text": "Montenegro permits possession of a drug-containing medicine for personal treatment in the quantity determined by a doctor. Separate border rules limit carriage to 30 days of treatment and require a qualifying medical certificate issued within 90 days.",
+      "scope": "Montenegro, in-country personal treatment and associated border documentation",
+      "type": "Legal requirement",
+      "authority": "Montenegro Law on Prevention of Drug Abuse, Articles 42a and 43",
+      "url": "https://wapi.gov.me/download/7f457ac5-a201-4375-b28d-e5dfea3d2325?version=1.0#page=9",
       "checked": "2026-12-04"
     }
   ],
@@ -20585,6 +20629,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "High Court of Eswatini, published by EswatiniLII",
       "url": "https://eswatinilii.org/akn/sz/judgment/szhc/2022/440/eng%402022-03-25/source.pdf#page=13",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-sz-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Departing through an Eswatini border post",
+      "text": "Use an authorized border crossing during its operating hours and present your passport for border processing. Check the Eswatini Revenue Service’s hours for the specific crossing before departure.",
+      "scope": "Eswatini, ordinary land-border departure",
+      "type": "Official guidance",
+      "authority": "Eswatini Revenue Service and Ministry of Home Affairs",
+      "url": "https://www.ers.org.sz/CustomExcise/OfficeandOperating",
       "checked": "2026-12-04"
     }
   ],
@@ -23253,6 +23308,17 @@ globalThis.travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/cuba/safety-and-security",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-cu-before_go-pets",
+      "phase": "before_go",
+      "title": "Veterinary documents for accompanied pets",
+      "text": "Obtain an official veterinary health certificate from the origin country identifying the animal. Present the pet and certificate at the agricultural health inspection office at the Cuban international airport or seaport. Confirm current origin- and species-specific requirements with Cuba’s animal health authority before travel.",
+      "scope": "Cuba, accompanied pet arrivals through international airports or seaports",
+      "type": "Official guidance",
+      "authority": "Consulate General of Spain in Havana, section 7",
+      "url": "https://www.exteriores.gob.es/Consulados/lahabana/es/ViajarA/Paginas/Establecerse.aspx",
+      "checked": "2026-12-04"
     }
   ],
   "FM": [
@@ -25159,6 +25225,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Timor-Leste Tourism",
       "url": "https://timorleste.tl/plan-your-trip/arrival-card",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-tl-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Export of cultural objects",
+      "text": "Timor-Leste restricts taking movable cultural heritage out of the country, including items that have not been registered. A narrow temporary exception requires ministerial authorization for exhibitions or other cultural purposes. Ask Customs before attempting to take art or archaeological objects abroad.",
+      "scope": "Timor-Leste, exports of movable cultural heritage, art and archaeological objects",
+      "type": "Legal requirement",
+      "authority": "Timor-Leste Trade Information Portal",
+      "url": "https://tip.mci.gov.tl/en-gb/site/display/1157",
       "checked": "2026-12-04"
     }
   ],
@@ -28497,6 +28574,17 @@ globalThis.travelRestrictions = {
       "authority": "Bonaire International Airport",
       "url": "https://staging.bonaireinternationalairport.com/flight-information/information-before-departure/",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-bq-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Exporting CITES specimens and products",
+      "text": "Obtain the applicable CITES documents before taking listed animals or plants, or covered parts or products, out of Bonaire, Saba or Sint Eustatius. Apply through the Netherlands Enterprise Agency and check the island’s rules, which may provide stricter protection.",
+      "scope": "Bonaire, Saba and Sint Eustatius, outbound CITES specimens and covered products",
+      "type": "Legal requirement",
+      "authority": "Netherlands Enterprise Agency",
+      "url": "https://english.rvo.nl/topics/cites/cites-caribbean-netherlands",
+      "checked": "2026-12-04"
     }
   ],
   "GP": [
@@ -30200,6 +30288,17 @@ globalThis.travelRestrictions = {
       "authority": "Aruba Airport Authority",
       "url": "https://www.airportaruba.com/index.php/frequently-asked-questions",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-aw-before_go-medicine",
+      "phase": "before_go",
+      "title": "Bringing narcotic medication into Aruba",
+      "text": "For personal medication containing narcotics, apply to Aruba’s Inspectorate of Public Health for a Declaration of No Objection at least 10 working days before arrival. Take the declaration and your passport. The supporting declaration differs for travelers coming from Schengen and non-Schengen countries.",
+      "scope": "Aruba, arriving travelers carrying personal medication containing narcotics",
+      "type": "Legal requirement",
+      "authority": "Aruba Inspectorate of Public Health",
+      "url": "https://www.iva.aw/traveling-with-narcotic-medication",
+      "checked": "2026-12-04"
     }
   ],
   "SX": [
@@ -30289,6 +30388,28 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Sint Maarten Department of Economic Licenses",
       "url": "https://www.sintmaartengov.org/Ministries/Departments/Pages/Department-of-Economic-Licenses.aspx",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-sx-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Exporting or re-exporting CITES specimens",
+      "text": "Before taking a CITES-listed animal, plant or covered product out of Dutch Sint Maarten, confirm the document required for export or re-export. The nature conservation ordinance applies different rules and exceptions according to the CITES appendix.",
+      "scope": "Dutch Sint Maarten, CITES exports and re-exports",
+      "type": "Legal requirement",
+      "authority": "Sint Maarten Nature Conservation Ordinance, Articles 5 and 7–7B",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR142263",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-sx-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Personal medical-use exception in Sint Maarten",
+      "text": "Dutch Sint Maarten provides an exception from specified possession and carriage prohibitions when the person can show the amount is needed for their own medical use and was lawfully obtained. Ask the Inspectorate which prescription documents it accepts and what applies at the border.",
+      "scope": "Dutch Sint Maarten, personal possession and carriage under Article 7(3)",
+      "type": "Legal requirement",
+      "authority": "Sint Maarten Opium Ordinance, Article 7(3)",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR142115",
       "checked": "2026-12-04"
     }
   ],
