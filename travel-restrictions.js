@@ -463,6 +463,28 @@ globalThis.travelRestrictions = {
       "authority": "Binter",
       "url": "https://www.bintercanarias.com/assets/documents/info/Info_lithium_batteries.pdf#page=1",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-es-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "For a tourist or private visit to Spain, immigration may ask for proof of accommodation or a confirmed organized-trip reservation. If relying on Spain’s official private invitation letter, ask your host to apply at the police station serving their residence and allow time for processing and delivery.",
+      "scope": "Spain, short-stay visitors subject to Schengen border entry-document checks. The police procedure applies to the official private invitation letter.",
+      "type": "Sourced travel guidance",
+      "authority": "Spain Ministry of Foreign Affairs and Ministry of the Interior",
+      "url": "https://www.exteriores.gob.es/Consulados/chicago/en/ServiciosConsulares/Paginas/Consular/Condiciones-de-entrada-en-Espana.aspx",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-es-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Spain requires covered lodging operators, including paid holiday rentals, to report guest information through the Interior Ministry system. The ministry says to report events within 24 hours, including the start of the stay. Expect the accommodation provider to request guest details during booking or check-in.",
+      "scope": "Spain, paid accommodation under Royal Decree 933/2021, including professional and nonprofessional providers as applicable.",
+      "type": "Sourced travel guidance",
+      "authority": "Spain Ministry of the Interior",
+      "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/hospedajes-y-alquiler-de-vehiculos/",
+      "checked": "2026-12-05"
     }
   ],
   "US": [
@@ -607,6 +629,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "U.S. Customs and Border Protection",
       "url": "https://www.help.cbp.gov/s/article/Article-1278",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-accommodation-us-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "The U.S. Department of State says a host invitation letter or affidavit of support is not required to apply for a visitor visa. Follow the embassy’s checklist and be ready to document the purpose, funding and temporary nature of your trip if requested.",
+      "scope": "United States B visitor visa applications. This is application guidance, not a statement about a border interview or other entry route.",
+      "type": "Sourced travel guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html",
       "checked": "2026-12-05"
     }
   ],
@@ -931,6 +964,28 @@ globalThis.travelRestrictions = {
       "authority": "Cinque Terre National Park Authority",
       "url": "https://www.parconazionale5terre.it/page.php?id=339",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "level2-20261205-accommodation-it-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "Italy’s Foreign Ministry lists a hotel reservation and a declaration of hospitality as examples of proof of suitable accommodation. Keep the evidence appropriate to your arrangements ready if you are subject to Italian entry-document checks.",
+      "scope": "Italy, foreign arrivals subject to the suitable-accommodation entry requirement.",
+      "type": "Sourced travel guidance",
+      "authority": "Italy Ministry of Foreign Affairs and International Cooperation",
+      "url": "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/mezzi_finanziari/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-it-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Italy, accommodation operators submit guest identity details to police through Alloggiati Web. State Police instructions say to submit within 24 hours of arrival, or at arrival for a stay shorter than 24 hours. Have an identity document ready when you check in.",
+      "scope": "Italy, operator registration through Alloggiati Web; State Police operational instructions.",
+      "type": "Sourced travel guidance",
+      "authority": "Italian State Police",
+      "url": "https://alloggiatiweb.poliziadistato.it/PortaleAlloggiati/",
+      "checked": "2026-12-05"
     }
   ],
   "TR": [
@@ -1465,6 +1520,28 @@ globalThis.travelRestrictions = {
       "authority": "UK Home Office",
       "url": "https://www.gov.uk/check-eta",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-accommodation-gb-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "The UK Home Office lists hotel bookings among the documents you should generally avoid using as supporting evidence for an ordinary visit application. Follow the application instructions for your route and provide evidence relevant to your visit and any sponsor.",
+      "scope": "United Kingdom, application-stage guidance for standard visit routes. Different checklists can apply for specialized routes.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Home Office",
+      "url": "https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-gb-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "Be ready to show that you plan to leave the UK at the end of your visit and can pay for your return or onward journey. The Home Office allows a sponsor to cover the cost. This requirement applies even if you can visit without a visa.",
+      "scope": "UK Standard Visitor route, including visa-exempt visitors.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Home Office",
+      "url": "https://www.gov.uk/standard-visitor/overview",
+      "checked": "2026-12-05"
     }
   ],
   "JP": [
@@ -1741,6 +1818,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Japan Customs, FAQ 7305",
       "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7305_e.htm",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-accommodation-jp-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If someone in Japan is inviting you for an unpaid short-term visit, such as visiting friends or relatives, the Foreign Ministry tells the inviter to prepare a Letter of Reason for Invitation and a Schedule of Stay. Check visa-office instructions if the host also guarantees expenses.",
+      "scope": "Japan short-term visa applications with an inviter in Japan, including visits to friends and relatives.",
+      "type": "Sourced travel guidance",
+      "authority": "Japan Ministry of Foreign Affairs",
+      "url": "https://www.mofa.go.jp/j_info/visit/visa/faq.html",
       "checked": "2026-12-05"
     }
   ],
@@ -2254,6 +2342,17 @@ globalThis.travelRestrictions = {
       "authority": "Immigration, Refugees and Citizenship Canada",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/minor-children-travelling-canada.html",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-ca-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If Immigration, Refugees and Citizenship Canada asks for a visitor-visa invitation letter, ask your host to say where you will stay, how you will pay for your stay, how long you plan to visit and when you plan to leave.",
+      "scope": "Canada, visitors asked for a host invitation as part of a visitor visa application.",
+      "type": "Sourced travel guidance",
+      "authority": "Immigration, Refugees and Citizenship Canada",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/letter-invitation.html",
+      "checked": "2026-12-05"
     }
   ],
   "MY": [
@@ -2376,6 +2475,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Immigration Department of Malaysia",
       "url": "https://www.imi.gov.my/index.php/en/main-services/visa/types-of-visas/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-my-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "Malaysia Immigration’s foreign visitor entry guidance calls for a fixed return ticket to your home country or a confirmed ticket to another country. If continuing to a third country, check that you can enter it and carry the required visa if applicable.",
+      "scope": "Malaysia foreign visitor entry. Separate documents may apply when seeking an extension.",
+      "type": "Sourced travel guidance",
+      "authority": "Immigration Department of Malaysia",
+      "url": "https://www.imi.gov.my/wp-content/uploads/2023/02/2023-CR-Portal-JIM-24022023-BI.pdf#page=1",
       "checked": "2026-12-05"
     }
   ],
@@ -2656,6 +2766,17 @@ globalThis.travelRestrictions = {
       "authority": "Portuguese Tax and Customs Authority and Portugal Film Commission",
       "url": "https://www2.gov.pt/en-GB/servicos/pedir-regime-de-importacao-temporaria",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-pt-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If relying on a Portuguese host’s formal Termo de Responsabilidade, ask them to use AIMA’s Model 4. AIMA says the host’s signature must be authenticated by a notary, lawyer or solicitor unless signed in the presence of an AIMA representative. The border authority can ask visitors for evidence of the purpose and conditions of their stay.",
+      "scope": "Portugal, third-country visitors using the formal host undertaking; other proof can apply depending on the visit.",
+      "type": "Sourced travel guidance",
+      "authority": "Portugal Agency for Integration, Migration and Asylum and Diário da República",
+      "url": "https://aima.gov.pt/pt/impressos-e-minutas",
+      "checked": "2026-12-05"
     }
   ],
   "PL": [
@@ -2746,6 +2867,17 @@ globalThis.travelRestrictions = {
       "authority": "Polish Ministry of Finance",
       "url": "https://podatki.gov.pl/informacje-o-cle/podstawowe-informacje-o-cle/informacje-dla-osob-fizycznych/zgloszenie-celne-informacje-dla-podroznych",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-pl-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If your Polish Schengen visa checklist accepts a hotel reservation, gather the property’s full address, phone and booking reference. If using an official invitation to show a host provides your lodging, check whether your mission requires one issued by the Polish voivodeship office with the address and host’s details.",
+      "scope": "Poland, Type C visa applicants using accommodation evidence under the cited government checklist.",
+      "type": "Sourced travel guidance",
+      "authority": "Poland Ministry of Foreign Affairs and Office for Foreigners",
+      "url": "https://www.gov.pl/attachment/6bea2746-7921-486c-80ea-7dc7c11e054d#page=1",
+      "checked": "2026-12-05"
     }
   ],
   "NL": [
@@ -2858,6 +2990,17 @@ globalThis.travelRestrictions = {
       "authority": "Dutch Customs",
       "url": "https://www.douane.nl/en/themes/travel-and-holiday/restricted-prohibited-to-import-or-export/counterfeit-products/",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-nl-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If the Netherlands requires proof of private accommodation, ask your host for the original IND form. For visa applicants the host has it legalized at a Dutch municipality, sends you the original, and you apply within six months of legalization. Visa-exempt travelers who need the form bring the signed original to the border without municipal legalization.",
+      "scope": "Netherlands short visits of up to 90 days where private accommodation proof is needed. Each traveler, including children, needs their own form.",
+      "type": "Sourced travel guidance",
+      "authority": "Netherlands Ministry of Foreign Affairs, NetherlandsWorldwide",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/arrange-proof-private-accommodation",
+      "checked": "2026-12-05"
     }
   ],
   "HU": [
@@ -3093,6 +3236,28 @@ globalThis.travelRestrictions = {
       "authority": "Irish Statute Book",
       "url": "https://www.irishstatutebook.ie/eli/2004/act/1/section/10",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "level2-20261205-accommodation-ie-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "Irish Immigration lists details of your accommodation and, where relevant, an invitation as useful evidence to explain your visit at border control. Keep your accommodation details accessible when arriving by air or sea if you are subject to Irish immigration checks.",
+      "scope": "Ireland air or sea arrivals from outside the State who are nationals of countries outside the EU/EEA, Switzerland and the UK.",
+      "type": "Sourced travel guidance",
+      "authority": "Ireland Immigration Service Delivery",
+      "url": "https://www.irishimmigration.ie/at-the-border/entry-for-non-eu-non-eea-non-swiss-and-non-uk-nationals/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-ie-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If entering Ireland on a passport from outside the EU, EEA, Switzerland and UK, have documents explaining your visit and be prepared to explain when you plan to leave. If traveling on a one-way itinerary, ask Irish Immigration what departure evidence is appropriate for your route.",
+      "scope": "Irish border entry for non-EU, non-EEA, non-Swiss and non-UK nationals.",
+      "type": "Check before travel",
+      "authority": "Ireland Immigration Service Delivery",
+      "url": "https://www.irishimmigration.ie/at-the-border/entry-for-non-eu-non-eea-non-swiss-and-non-uk-nationals/",
+      "checked": "2026-12-05"
     }
   ],
   "CZ": [
@@ -3205,6 +3370,17 @@ globalThis.travelRestrictions = {
       "authority": "Czech Government annual drug report, discussion of Act No. 270/2025",
       "url": "https://vlada.gov.cz/assets/ppov/zavislosti/vyrocni-zpravy/Zprava-o-nelegalnich-drogach-v-CR-2025_web.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "level2-20261205-accommodation-cz-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If applying for a Czech Schengen visa, submit proof of your accommodation arrangements. The Foreign Ministry lists hotel bookings or vouchers, a private invitation giving the host’s name, address and visit dates, and an official invitation certified by the Foreign Police among accepted examples.",
+      "scope": "Czechia, Schengen visa applicants showing accommodation in Czechia or the relevant Schengen itinerary.",
+      "type": "Sourced travel guidance",
+      "authority": "Czech Ministry of Foreign Affairs",
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/supporting_documents_overview/accommodation.html",
+      "checked": "2026-12-05"
     }
   ],
   "BE": [
@@ -3328,6 +3504,17 @@ globalThis.travelRestrictions = {
       "authority": "Belgian Local Police",
       "url": "https://www.police.be/shape/sites/shape/files/media/file/2025-09/RGP%20MONS.pdf#page=10",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-be-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "For a Belgian short-stay family visit visa through the embassy in Lebanon, a private host’s invitation should name the traveler and host, give the host’s address and describe the reason and duration of the visit. The checklist also requests a copy of the host’s passport or residence permit as applicable.",
+      "scope": "Belgium visa C family-visit applicants using the Belgian mission in Lebanon and staying with a private individual.",
+      "type": "Sourced travel guidance",
+      "authority": "Embassy of Belgium in Lebanon",
+      "url": "https://liban.diplomatie.belgium.be/sites/default/files/2026-01/Checklist%20-%20Short%20Stay%20Family%20travel%20Visa%2024.01.2025.pdf#page=4",
+      "checked": "2026-12-05"
     }
   ],
   "SE": [
@@ -3664,6 +3851,17 @@ globalThis.travelRestrictions = {
       "authority": "Finland Ministry of Justice / Finlex",
       "url": "https://www.finlex.fi/api/media/statute-foreign-language-translation/688046/mainPdf/main.pdf#page=62",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-fi-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If your Finnish short-stay visa file includes a private invitation, have your host identify you, explain the relationship and specify the purpose and duration of the stay. Finland’s Foreign Ministry says to attach its separate proof-of-sponsorship form if the host is responsible for travel expenses and accommodation.",
+      "scope": "Finland short-stay visa applicants with a private host or sponsorship.",
+      "type": "Sourced travel guidance",
+      "authority": "Finland Ministry for Foreign Affairs",
+      "url": "https://um.fi/faq-visas-and-residence-permits",
+      "checked": "2026-12-05"
     }
   ],
   "VN": [
@@ -3973,6 +4171,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Vietnam Ministry of Foreign Affairs, Embassy in Algeria",
       "url": "https://vnembassy-algiers.mofa.gov.vn/en/tin-chi-tiet/chi-tiet/viet-nam-extends-visa-exemption-policy-61153-1377.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-vn-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If entering Vietnam without a visa, have proof that you plan to leave within your permitted stay. Vietnam’s embassy in Malaysia says immigration may ask to see a return ticket or a ticket to a third country.",
+      "scope": "Visa-exempt entry only. The guidance addresses documents an officer may request.",
+      "type": "Sourced travel guidance",
+      "authority": "Embassy of Vietnam in Malaysia",
+      "url": "https://vnembassy-kualalumpur.mofa.gov.vn/en-us/Consular%20Services/Consular%20Procedure/PublishingImages/Pages/Information-on-Viet-Nam-visa-%28update%29/INFORMATION%20ON%20VIET%20NAM%20VISA%20-%20as%20of%2015.08.2023.pdf#page=1",
       "checked": "2026-12-05"
     }
   ],
@@ -4761,6 +4970,28 @@ globalThis.travelRestrictions = {
       "authority": "Republic of Korea Ministry of Justice",
       "url": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-kr-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "For South Korea’s B-2 visa-free transit program, have a confirmed onward flight departing within 30 days of entry. Check the consular list of eligible connecting countries, required visas or residence documents, and exclusions for your passport and itinerary.",
+      "scope": "South Korea’s B-2 Visa Free Entry for Third Country Transit/Transfer Passengers only.",
+      "type": "Sourced travel guidance",
+      "authority": "Consulate General of the Republic of Korea in San Francisco",
+      "url": "https://overseas.mofa.go.kr/us-sanfrancisco-en/brd/m_24317/view.do?page=1&seq=24",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-kr-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "South Korea’s short-stay accommodation reporting system applies when the Justice Minister announces its activation under the alert procedure. During activation, covered hotels and registered tourism stays report new covered foreign guests within 12 hours of check-in and existing guests within 12 hours of the alert.",
+      "scope": "South Korea, conditionally activated system for B-1, B-2, C-1, C-3 and C-4 short-stay categories.",
+      "type": "Sourced travel guidance",
+      "authority": "Korea Immigration Service, Ministry of Justice",
+      "url": "https://www.immigration.go.kr/bbs/moj_eng/49/486311/download.do",
+      "checked": "2026-12-05"
     }
   ],
   "AU": [
@@ -5026,6 +5257,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Australian Department of Agriculture, Fisheries and Forestry",
       "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/bringing-mailing-goods/passenger-and-mail-enquiry",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-au-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If applying outside Australia for a subclass 600 Tourist visa, provide evidence that you can cover your stay and departure. Home Affairs lists evidence of funds among the documents demonstrating that your visit is temporary.",
+      "scope": "Subclass 600 Tourist stream applicants outside Australia. This is visa-application guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "Australian Department of Home Affairs",
+      "url": "https://immi.homeaffairs.gov.au/Visa-subsite/Pages/visit/600-tourist-apply-overseas.aspx",
       "checked": "2026-12-05"
     }
   ],
@@ -5559,6 +5801,17 @@ globalThis.travelRestrictions = {
       "authority": "Singapore Immigration & Checkpoints Authority",
       "url": "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/ica-to-issue-no-boarding-directives-from-30-january-2026",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-sg-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If using Singapore’s 96-hour Visa Free Transit Facility, carry a ticket departing within 96 hours. Eligible Indian nationals and qualifying PRC, Hong Kong or Macau document holders may depart by air, ferry or cruise. The listed CIS nationals and nationals of Georgia, Turkmenistan and Ukraine must depart by air. Check the Immigration & Checkpoints Authority’s document rules, including the qualifying visa or long-term pass for Indian nationals and the exception for certain return trips on a single-journey visa.",
+      "scope": "Singapore’s 96-hour Visa Free Transit Facility for the nationalities and document holders listed by the Immigration & Checkpoints Authority; transport conditions differ by group.",
+      "type": "Sourced travel guidance",
+      "authority": "Singapore Immigration & Checkpoints Authority",
+      "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility",
+      "checked": "2026-12-05"
     }
   ],
   "NZ": [
@@ -5890,6 +6143,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "New Zealand Customs Service",
       "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/border-cash-report-and-stored-value-instruments-report",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-nz-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "For New Zealand’s Visa Waiver Visitor Visa, pay for your onward tickets before travel. Immigration New Zealand also accepts a cruise itinerary or a letter from the private craft owner if leaving by those means. Have proof ready at check-in and at the border.",
+      "scope": "Visa Waiver Visitor Visa on arrival, including the eligible Australian-visa route. Departure proof must fit the permitted stay.",
+      "type": "Sourced travel guidance",
+      "authority": "Immigration New Zealand",
+      "url": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
       "checked": "2026-12-05"
     }
   ],
@@ -8241,6 +8505,17 @@ globalThis.travelRestrictions = {
       "authority": "Morocco official Access Maroc e-visa portal",
       "url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf#page=1",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-ma-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Morocco, tourist lodging operators electronically report guest arrivals on the day of arrival under the tourism accommodation law. Expect to show identification when you arrive at a covered lodging establishment.",
+      "scope": "Morocco, regulated tourist accommodation and other tourist lodging forms in Chapter IV.",
+      "type": "Sourced travel guidance",
+      "authority": "Morocco Ministry of Justice",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/15/Etablissements%20touristiques%20et%20autres%20formes%20d%27h%C3%A9bergement%20touristiquehebergement%20touristique-1710511032714.pdf#page=16",
+      "checked": "2026-12-05"
     }
   ],
   "QA": [
@@ -8729,6 +9004,17 @@ globalThis.travelRestrictions = {
       "authority": "Swiss Federal Office of Civil Aviation",
       "url": "https://www.bazl.admin.ch/en/faq-drones-en",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "level2-20261205-accommodation-ch-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If visiting friends or family in Switzerland, your host can prepare a signed invitation listing both parties’ details and the stay’s length. Swiss migration guidance says the letter should be in German, French or Italian, or a translation may be requested. The letter requires no official certification and may be asked for during a visa application or at entry.",
+      "scope": "Switzerland, third-country visitors for family, friends or business using a host invitation.",
+      "type": "Sourced travel guidance",
+      "authority": "Swiss State Secretariat for Migration",
+      "url": "https://www.sem.admin.ch/dam/en/sd-web/bNpiWiGOdMNh/mb-einladungsschreiben.pdf#page=1",
+      "checked": "2026-12-05"
     }
   ],
   "ZA": [
@@ -8962,6 +9248,28 @@ globalThis.travelRestrictions = {
       "authority": "Airlink Conditions of Carriage",
       "url": "https://www.flyairlink.com/sites/default/files/files/4Z-CONDITIONS_of_CARRIAGE.pdf#page=56",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-za-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "For a South African visitor visa through its embassy in Copenhagen, the checklist accepts a hotel reservation. For private accommodation, including a private rental or Airbnb booking, it lists a host invitation confirming the address, a utilities bill and a certified copy of the host’s South African ID or foreign passport with a valid visa.",
+      "scope": "South Africa visitor visa applicants using its embassy in Copenhagen. This is the mission’s application checklist.",
+      "type": "Sourced travel guidance",
+      "authority": "Embassy of South Africa in Denmark",
+      "url": "https://dirco.gov.za/copenhagen/wp-content/uploads/sites/10/2025/11/Visitors-Visa.pdf#page=2",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-za-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If applying through South Africa’s embassy in Washington for a port-of-entry tourist visa for up to 90 days, submit a tentative round-trip flight itinerary. The embassy says to wait until the visa is issued before buying the tickets.",
+      "scope": "Applicants using the Washington embassy’s section 11(1) tourist visa checklist, up to 90 days.",
+      "type": "Sourced travel guidance",
+      "authority": "South African Embassy in Washington, Department of International Relations and Cooperation",
+      "url": "https://dirco.gov.za/washingtondc/wp-content/uploads/sites/76/2025/04/PORT-OF-ENTRY-VISA-TOURIST-VISA-SECTION-111-90-DAYS-OR-LESS.pdf#page=1",
+      "checked": "2026-12-05"
     }
   ],
   "NO": [
@@ -9206,6 +9514,17 @@ globalThis.travelRestrictions = {
       "authority": "Norwegian Medical Products Agency",
       "url": "https://www.dmp.no/en/manufacturing-import-and-retailing-of-medicines/importing-medicines-for-personal-use/bringing-medicines-into-norway-by-travel",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "level2-20261205-accommodation-no-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If applying for a Norwegian visitor visa to visit family or friends, ask the person you are visiting to provide a written invitation. Some Norwegian missions offer a checklist-specific invitation form that the host can use instead.",
+      "scope": "Norway visitor visa applications for visits to family or friends.",
+      "type": "Sourced travel guidance",
+      "authority": "Norwegian Directorate of Immigration",
+      "url": "https://www.udi.no/en/word-definitions/invitation-for-a-visitors-visa-/",
+      "checked": "2026-12-05"
     }
   ],
   "KE": [
@@ -10026,6 +10345,17 @@ globalThis.travelRestrictions = {
       "authority": "Government of Andorra phytosanitary regulation presentation",
       "url": "https://www.govern.ad/documents/1898932/3090167/0205_Presentacio_reglament_fitosanitaris.pdf/ce70dff4-c763-3a76-18e5-986d7a1f84fc?t=1732247333545#page=5",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-ad-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Andorra, tourist accommodation businesses and tourist-use homes submit their guest details to the ROAT system for Police checks. Have the identification requested by your host available when you arrive.",
+      "scope": "Andorra, regulated tourist accommodation and tourist-use homes.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Andorra",
+      "url": "https://www.e-tramits.ad/tramits/ca/registre-docupacio-dallotjaments-turistics-roat/p/GV100025",
+      "checked": "2026-12-05"
     }
   ],
   "AL": [
@@ -10325,6 +10655,17 @@ globalThis.travelRestrictions = {
       "authority": "Albania Ministry of Tourism and Environment",
       "url": "https://turizmi.gov.al/wp-content/uploads/2022/12/REGJISTRI-I-K%C3%8BRKESAVE-2022.pdf#page=28",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-al-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Hotels and resorts in Albania must notify the regional or local authority about their foreign guests’ arrival and departure. At check-in, be ready to show proof that your stay in Albania is lawful.",
+      "scope": "Albania, foreign guests at hotels and resorts under Law 79/2021.",
+      "type": "Sourced travel guidance",
+      "authority": "Albania Ministry of the Interior",
+      "url": "https://mb.gov.al/wp-content/uploads/2024/10/Ligj-per-te-Huajt-%E2%80%93-nr.-79.2021_English.pdf#page=65",
+      "checked": "2026-12-05"
     }
   ],
   "MC": [
@@ -10549,6 +10890,17 @@ globalThis.travelRestrictions = {
       "authority": "Employment Agency of North Macedonia",
       "url": "https://av.gov.mk/employment-of-foreign-citizens.nspx",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-registration-mk-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In North Macedonia, a paid accommodation provider must register a short-stay foreign guest within 12 hours. Other hosts have 48 hours. A visitor with neither type of host must register their temporary address with the Interior Ministry within 48 hours of crossing the border or changing their temporary address.",
+      "scope": "North Macedonia, short-term foreign visitors under the Law on Foreigners as amended through 2025.",
+      "type": "Sourced travel guidance",
+      "authority": "North Macedonia Law on Foreigners, reproduced by UNHCR Refworld",
+      "url": "https://www.refworld.org/sites/default/files/2026-07/north_macedonia_law_on_foreigners_amended_as_of_2025.pdf#page=99",
+      "checked": "2026-12-05"
     }
   ],
   "RS": [
@@ -10792,6 +11144,28 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Serbia Ministry of Foreign Affairs",
       "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-accommodation-rs-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "When applying for a Serbian short-stay visa, submit proof of funds for accommodation or other proof relating to lodging. For a private visit, Serbia’s Foreign Ministry calls for an invitation letter certified by the relevant Serbian authority.",
+      "scope": "Serbia short-stay visa applicants, with certification scoped to private visits.",
+      "type": "Sourced travel guidance",
+      "authority": "Serbia Ministry of Foreign Affairs",
+      "url": "https://mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-rs-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Paid lodging providers and private hosts must register a foreign guest in Serbia within 24 hours of arrival. Accommodation businesses file through eTourist. The foreign ministry also lists a 24-hour duty for foreign nationals to register their stay or a change of address. Ask the host to confirm the filing or contact the local police.",
+      "scope": "Serbia, foreign visitors, paid lodging and private visits.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Serbia and Ministry of Foreign Affairs",
+      "url": "https://welcometoserbia.gov.rs/registration-upon-arrival",
       "checked": "2026-12-05"
     }
   ],
@@ -12030,6 +12404,17 @@ globalThis.travelRestrictions = {
       "authority": "Airlink",
       "url": "https://www.flyairlink.com/sites/default/files/files/4Z-CONDITIONS_of_CARRIAGE.pdf#page=56",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-mg-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Plan on cash for many purchases in Madagascar. Canada identifies limited ATM access in Antananarivo, with some card acceptance at major hotels, restaurants and shops. Obtain ariary before heading to smaller communities.",
+      "scope": "Madagascar, with specifically documented ATM access in Antananarivo.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/madagascar",
+      "checked": "2026-12-05"
     }
   ],
   "MR": [
@@ -12207,6 +12592,28 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Mauritania National Agency for the Population Register and Secure Titles",
       "url": "https://anrpts.gov.mr/visa/requestvisa",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-mr-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid photographing government and military sites or members of the security forces in Mauritania. Ask people before taking their pictures.",
+      "scope": "Mauritania, photography of sensitive sites, officers and members of the public.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-mr-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress modestly away from beaches in Mauritania. UK consular advice recommends covered shoulders and longer skirts for women and avoiding sleeveless tops and shorts for men.",
+      "scope": "Mauritania, visitor customs away from beaches and at religious sites.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security",
       "checked": "2026-12-05"
     }
   ],
@@ -12965,6 +13372,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Iraq Ministry of Justice Official Gazette",
       "url": "https://moj.gov.iq/upload/pdf/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A.pdf#page=11",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-iq-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Iraq’s Foreigner Residence Law requires managers of hotels and guesthouses to report a foreign guest’s arrival and departure to the residence officer within two days of each event. If staying at a private address, ask your host about the separate notification duty.",
+      "scope": "Iraq, federal Foreigner Residence Law, Article 18. Verify separate procedures for the Kurdistan Region.",
+      "type": "Sourced travel guidance",
+      "authority": "Iraq Ministry of Justice Official Gazette, with UN ESCWA translation",
+      "url": "https://www.moj.gov.iq/upload/pdf/dd.pdf",
       "checked": "2026-12-05"
     }
   ],
@@ -13885,6 +14303,17 @@ globalThis.travelRestrictions = {
       "authority": "World Health Organization and UK Foreign, Commonwealth & Development Office",
       "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf#page=25",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-kz-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask security staff before taking photos near a Kazakhstan airport, border post, military site or official building. UK consular guidance warns that restrictions can apply even without a sign.",
+      "scope": "Kazakhstan, photography around sensitive sites. Exact restricted boundaries vary.",
+      "type": "Check before travel",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security",
+      "checked": "2026-12-05"
     }
   ],
   "PK": [
@@ -14095,6 +14524,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Drug Regulatory Authority of Pakistan",
       "url": "https://www.dra.gov.pk/wp-content/uploads/2022/10/Drugs-Import-Export-Rules-1976.pdf#page=6",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-pk-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid photographing military establishments, airports, and sensitive infrastructure such as bridges and dams in Pakistan. UK consular guidance also says to avoid taking photos from aircraft.",
+      "scope": "Pakistan, military sites, airports, infrastructure and aircraft photography.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/safety-and-security",
       "checked": "2026-12-05"
     }
   ],
@@ -15935,6 +16375,17 @@ globalThis.travelRestrictions = {
       "authority": "Uruguay Official Publications Office",
       "url": "https://www.impo.com.uy/bases/leyes/19655-2018",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-uy-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At check-in in Uruguay, show the lodging staff your ID, passport or other qualifying identity document from your country. The establishment uses those details for the computerized guest register administered by the Interior Ministry.",
+      "scope": "Uruguay, establishments covered by Decree 390/013.",
+      "type": "Sourced travel guidance",
+      "authority": "Uruguay official legislation portal and Presidency",
+      "url": "https://www.impo.com.uy/bases/decretos/390-2013/2",
+      "checked": "2026-12-05"
     }
   ],
   "VE": [
@@ -16191,6 +16642,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Tuvalu legislation, Exchange Control Regulations",
       "url": "https://tuvalu-legislation.tv/cms/images/LEGISLATION/SUBORDINATE/1983/1983-0003/1983-0003_2.pdf#page=13",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-tv-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Bring enough Australian-dollar cash for your planned expenses in Tuvalu. The IMF reports that Tuvalu launched ATMs and card terminals, but confirm whether the National Bank of Tuvalu and your lodging can accept your overseas card before relying on it.",
+      "scope": "Tuvalu; new domestic bank infrastructure and separately unverified visitor-card acceptance.",
+      "type": "Check before travel",
+      "authority": "International Monetary Fund",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1tuvea2025001-source-pdf.pdf#page=11",
       "checked": "2026-12-05"
     }
   ],
@@ -16805,6 +17267,17 @@ globalThis.travelRestrictions = {
       "authority": "São Tomé and Príncipe Customs, via the Community of Portuguese Language Countries customs portal",
       "url": "https://alfandegas.cplp.org/viajantes/bagagem-pessoal/Paginas/Bagagem-STPr%C3%ADncipe.aspx",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-st-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "São Tomé and Príncipe’s central bank reports that the Dobra24 network introduced acceptance of international Visa credit cards. Confirm which ATM or hotel accepts your specific card and plan a cash backup.",
+      "scope": "São Tomé and Príncipe, Dobra24 network documented by the central bank; overseas ATM transaction coverage is unresolved.",
+      "type": "Check before travel",
+      "authority": "Banco Central de São Tomé e Príncipe",
+      "url": "https://bcstp.st/Upload/New_DOC/SP/RELATORIO_SISTEMA_PAGAMENTOS_2022.pdf#page=14",
+      "checked": "2026-12-05"
     }
   ],
   "TD": [
@@ -17175,6 +17648,17 @@ globalThis.travelRestrictions = {
       "type": "Check before travel",
       "authority": "Tajikistan Committee for Food Security",
       "url": "https://www.ippc.int/en/countries/tajikistan/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-tj-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Tajikistan is largely cash-based. Larger city hotels and restaurants sometimes accept cards. Some Dushanbe cash machines may reject overseas cards or run out of cash, and ATMs are less common on rural routes. Arrange somoni before leaving the city.",
+      "scope": "Tajikistan, major city merchants and urban versus rural ATM access.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/tajikistan",
       "checked": "2026-12-05"
     }
   ],
@@ -17677,6 +18161,17 @@ globalThis.travelRestrictions = {
       "authority": "Antigua and Barbuda Customs declaration",
       "url": "https://ondcp.gov.ag/files/forms/customs-decleration-form.pdf#page=1",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-onward-ag-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "Visitors to Antigua and Barbuda must carry a paid return ticket or a ticket for themselves and any accompanying dependants to travel to their next destination outside Antigua and Barbuda.",
+      "scope": "Visitors arriving in Antigua and Barbuda. Scope includes accompanying dependants.",
+      "type": "Sourced travel guidance",
+      "authority": "Antigua and Barbuda Immigration Department",
+      "url": "https://immigration.gov.ag/general-services/entry-requirements/",
+      "checked": "2026-12-05"
     }
   ],
   "AM": [
@@ -17909,6 +18404,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Armenia Ministry of Environment",
       "url": "https://environment.gov.am/en/articles/%D5%B6%D5%B8%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%D5%B6%D5%A5%D6%80/%D5%A1%D5%B4%D5%A2%D5%B8%D5%B2%D5%BB%D5%B8%D6%82%D5%A9%D5%B5%D5%A1%D5%B4%D5%A2-%D5%A8%D5%B6%D5%A4%D5%B8%D6%82%D5%B6%D5%BE%D5%A5%D6%81-%D5%BA%D5%B8%D5%AC%D5%AB%D5%A7%D5%A9%D5%AB%D5%AC%D5%A5%D5%B6%D5%A1%D5%B5%D5%AB%D5%B6-%D5%BA%D5%A1%D6%80%D5%AF%D5%A5%D6%80%D5%AB-%D6%87-%D5%B4%D5%A5%D5%AF%D5%A1%D5%B6%D5%A3%D5%A1%D5%B4%D5%B5%D5%A1-%D5%BA%D5%AC%D5%A1%D5%BD%D5%BF%D5%AB%D5%AF%D5%AB-%D5%A1%D6%80%D5%A3%D5%A5%D5%AC%D6%84%D5%AB-%D5%B6%D5%A1%D5%AD%D5%A1%D5%A3%D5%AB%D5%AE%D5%A8",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-accommodation-am-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "For Indian ordinary-passport applicants filing for an Armenian visa at the embassy in New Delhi, the published list includes a hotel reservation as supporting evidence. The same list marks other items, including the qualifying invitation, as mandatory. Check which application route applies before preparing the file.",
+      "scope": "Armenia, Indian ordinary-passport visa applicants filing with the Armenian Embassy in India. The e-visa and border routes use separate lists.",
+      "type": "Sourced travel guidance",
+      "authority": "Embassy of Armenia in India",
+      "url": "https://india.mfa.am/en/visaforindians/",
       "checked": "2026-12-05"
     }
   ],
@@ -18675,6 +19181,17 @@ globalThis.travelRestrictions = {
       "authority": "Airlink",
       "url": "https://www.flyairlink.com/sites/default/files/files/4Z-CONDITIONS_of_CARRIAGE.pdf#page=56",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-bw-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If you need a Botswana tourism visa, include your flight itinerary in the application. Botswana’s application guidance lists the itinerary as documentation of your trip and asks for intent to depart after it.",
+      "scope": "Botswana tourism visa application. Does not determine accepted evidence at land entry.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Botswana",
+      "url": "https://www.gov.bw/visa-applications/visa-application-tourism-visa",
+      "checked": "2026-12-05"
     }
   ],
   "BY": [
@@ -19187,6 +19704,17 @@ globalThis.travelRestrictions = {
       "authority": "Algeria Customs",
       "url": "https://douane.gov.dz/IMG/pdf/depliant_se_monnaie_2026_ang.pdf#page=2",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-registration-dz-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Algeria, the host must declare a foreign guest within 24 hours. This applies to professional and private hosts. Confirm that your host will file with the local police, gendarmerie or, where applicable, the municipality.",
+      "scope": "Algeria, Article 29 of Law 08-11 on foreign nationals.",
+      "type": "Sourced travel guidance",
+      "authority": "Algeria Official Gazette",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2008/F2008036.pdf#page=7",
+      "checked": "2026-12-05"
     }
   ],
   "GA": [
@@ -20512,6 +21040,17 @@ globalThis.travelRestrictions = {
       "authority": "Saint Lucia Attorney General’s Chambers",
       "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/styrofoam-and-plastic-food-service-containers-prohibition-act/section-5",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-onward-lc-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "Saint Lucia’s External Affairs Department says visitors must have a return ticket. If applying for a non-immigrant visa, its government checklist asks for a return ticket to your port of origin.",
+      "scope": "Ordinary visitors to Saint Lucia. The port-of-origin wording comes from the visa application checklist.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Lucia Department of External Affairs",
+      "url": "https://www.fire.govt.lc/visiting-saint-lucia",
+      "checked": "2026-12-05"
     }
   ],
   "LS": [
@@ -20945,6 +21484,17 @@ globalThis.travelRestrictions = {
       "authority": "Australian Department of Foreign Affairs and Trade",
       "url": "https://www.smartraveller.gov.au/destinations/pacific/marshall-islands",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-mh-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Carry U.S. dollars for purchases in the Marshall Islands. Many businesses in Majuro and Ebeye take cards, but some do not and there are relatively few ATMs.",
+      "scope": "Marshall Islands, specifically Majuro and Ebeye card acceptance.",
+      "type": "Sourced travel guidance",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/pacific/marshall-islands",
+      "checked": "2026-12-05"
     }
   ],
   "NR": [
@@ -21090,6 +21640,17 @@ globalThis.travelRestrictions = {
       "authority": "Nauru Government Gazette",
       "url": "https://www.nauru.gov.nr/media/145414/gazette_53-21.pdf#page=2",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-payment-nr-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Nauru’s government says cash and cards are accepted, but exchanging foreign banknotes is difficult. Canada’s travel advice reports only a few ATMs. Bring Australian dollars and check your accommodation’s card policy before arrival.",
+      "scope": "Nauru, local payments and limited ATM availability.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Nauru and Global Affairs Canada",
+      "url": "https://www.nauru.gov.nr/about-naoero/visiting-naoero/currency.aspx",
+      "checked": "2026-12-05"
     }
   ],
   "ME": [
@@ -21311,6 +21872,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Government of Montenegro",
       "url": "https://wapi.gov.me/download-preview/ba8354e8-ab4f-4f2e-8b98-14296b221c3d?version=1.0#page=1",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-me-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Montenegro, a covered accommodation provider must register a foreign guest within 12 hours of arrival. If staying without an accommodation provider, official guidance instructs the foreign visitor to file independently. The Foreign Nationals Law describes the 24-hour deadline for applicable independent registration.",
+      "scope": "Montenegro, foreign visitors staying up to 90 days, provider and independent arrangements.",
+      "type": "Sourced travel guidance",
+      "authority": "Montenegro Ministry of the Interior and Foreign Nationals Law",
+      "url": "https://www.gov.me/en/article/application-of-foreign-nationals-who-use-the-services-of-the-accommodation-provider",
       "checked": "2026-12-05"
     }
   ],
@@ -21766,6 +22338,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Government of Mongolia, Resolution 189",
       "url": "https://legalinfo.mn/mn/detail/13515",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-mn-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Some hotels and restaurants in Ulaanbaatar accept cards. Carry Mongolian tögrög for purchases on rural routes and check whether your ger camp or driver can take a card.",
+      "scope": "Mongolia, Ulaanbaatar merchant cards and cash planning elsewhere.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/mongolia",
       "checked": "2026-12-05"
     }
   ],
@@ -22446,6 +23029,17 @@ globalThis.travelRestrictions = {
       "authority": "Copa Airlines",
       "url": "https://help.copaair.com/hc/en-us/articles/36313181600791-Portable-External-Batteries-Power-Banks",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-pa-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Panama requires tourist accommodation establishments to maintain a guest register. Expect the provider at check-in to request your identity document, nationality, home address and stay dates.",
+      "scope": "Panama, regulated tourist lodging under Article 111 of Executive Decree 82/2008, reproduced in the August 2026 Official Gazette.",
+      "type": "Sourced travel guidance",
+      "authority": "Panama Official Gazette and Autoridad de Turismo de Panamá",
+      "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/08/30591/GacetaNo_30591_20260817.pdf#page=7",
+      "checked": "2026-12-05"
     }
   ],
   "PG": [
@@ -22656,6 +23250,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Papua New Guinea Customs Service",
       "url": "https://customs.gov.pg/border/drugs",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-pg-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Most hotels in Papua New Guinea accept international credit cards. ATMs in Port Moresby and other large cities may be out of service. Use an ATM in a hotel or other secure location and plan cash before traveling onward.",
+      "scope": "Papua New Guinea, hotels and major urban centers.",
+      "type": "Sourced travel guidance",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/pacific/papua-new-guinea",
       "checked": "2026-12-05"
     }
   ],
@@ -23228,6 +23833,17 @@ globalThis.travelRestrictions = {
       "authority": "Zambia Department of Immigration",
       "url": "https://www.zambiaimmigration.gov.zm/for-visitors/",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-onward-zm-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If traveling to Zambia by air as a noncitizen and nonresident, have a valid return air ticket. If arriving by land or water, Zambia Immigration says to have adequate funds for your stay and departure.",
+      "scope": "Zambia, noncitizen and nonresident visitors. Proof varies by arrival mode.",
+      "type": "Sourced travel guidance",
+      "authority": "Zambia Department of Immigration",
+      "url": "https://www.zambiaimmigration.gov.zm/nationals-who-dont-require-visa/",
+      "checked": "2026-12-05"
     }
   ],
   "AZ": [
@@ -23383,6 +23999,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Azerbaijan ASAN Visa",
       "url": "https://evisa.gov.az/en/conditions",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-accommodation-az-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If applying for an Azerbaijani tourist visa at the embassy in Bucharest, obtain the hotel reservation document or voucher signed and sealed by the accommodation provider. The embassy lists it among tourist-visa documents.",
+      "scope": "Azerbaijan tourist visas processed by the Azerbaijani Embassy in Romania, distinct from ASAN e-visas.",
+      "type": "Sourced travel guidance",
+      "authority": "Embassy of Azerbaijan in Romania",
+      "url": "https://bucharest.mfa.gov.az/en/content/38/visa-section-at-the-embassy",
       "checked": "2026-12-05"
     }
   ],
@@ -24069,6 +24696,17 @@ globalThis.travelRestrictions = {
       "authority": "Lao PDR official e-visa service",
       "url": "https://laoevisa.gov.la/term",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-la-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Laos, give the lodging manager the travel document you used to enter or your stay permit for registration. The foreigners-management law directs the person responsible for a hotel, guesthouse, rented house or other covered overnight lodging to record the documents and notify the relevant authorities within 24 hours.",
+      "scope": "Laos, foreign and stateless guests in accommodation covered by Articles 29–31.",
+      "type": "Sourced travel guidance",
+      "authority": "Lao PDR Law on Immigration and Foreigner Management, published English text",
+      "url": "https://d37kux4uant8b6.cloudfront.net/1a5d11e3-6aa3-4f9a-8f6c-90a579a90e0b-LAW-ON-IMMIGRATION-AND-FOREIGNER-MANAGEMENT-OF-THE-LAO-PDR.pdf#page=21",
+      "checked": "2026-12-05"
     }
   ],
   "MD": [
@@ -24645,6 +25283,39 @@ globalThis.travelRestrictions = {
       "authority": "Nepal Health Emergency Operation Center, Ministry of Health and Population",
       "url": "https://heoc.mohp.gov.np/guidelines-publications/joint-external-evaluation-of-ihr-core-capacities-of-nepal-mission-report-28-november-2-december-2022/download#page=100",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-np-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Nepal’s Department of Immigration announced electronic registration of foreign guests at Kathmandu Valley star-rated hotels from January 1, 2026 and at star-rated hotels nationwide from March 1, 2026. Ask your hotel whether it uses Nepal Immigration’s QR check-in and check-out process.",
+      "scope": "Nepal, star-rated hotels under the Foreign Nationals Management Information System rollout.",
+      "type": "Sourced travel guidance",
+      "authority": "Nepal Department of Immigration",
+      "url": "https://immigration.gov.np/index.php/doi-notice-file/Notices-202605082101154324.pdf",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-np-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask the site attendant before taking pictures inside a Nepalese temple or photographing a religious ceremony. Ask people before taking their picture.",
+      "scope": "Nepal, temple interiors, religious ceremonies and photographing people.",
+      "type": "Sourced travel guidance",
+      "authority": "Nepal Tourism Board",
+      "url": "https://trade.ntb.gov.np/faq/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-np-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Take off your shoes before entering a place of worship in Nepal. Check signs before entering a Hindu temple, as some limit entry to Hindus or prohibit leather articles.",
+      "scope": "Nepal, places of worship and site-specific visitor restrictions.",
+      "type": "Sourced travel guidance",
+      "authority": "Nepal Tourism Board",
+      "url": "https://trade.ntb.gov.np/travel-essentials/cultural-etiquette/",
+      "checked": "2026-12-05"
     }
   ],
   "SB": [
@@ -24855,6 +25526,17 @@ globalThis.travelRestrictions = {
       "type": "Check before travel",
       "authority": "Solomon Airlines",
       "url": "https://www.flysolomons.com/experience/dangerous-goods",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-sb-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Hotels and tourist resorts in the Solomon Islands generally accept major credit cards. ATMs are available in Honiara. Carry Solomon Islands dollars for expenses away from the capital and confirm payment methods with your lodge.",
+      "scope": "Solomon Islands, hotel and resort cards and cash access in Honiara.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/solomon-islands",
       "checked": "2026-12-05"
     }
   ],
@@ -25122,6 +25804,28 @@ globalThis.travelRestrictions = {
       "authority": "Tonga Ministry of Revenue and Customs",
       "url": "https://www.revenue.gov.to/index.php/immigration-and-general-services",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-payment-to-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "ATMs are available on Tonga’s main island, Tongatapu, especially in Nuku‘alofa. Many large hotels accept cards, while exchanging money on other islands can be harder. Get pa‘anga before leaving the main island.",
+      "scope": "Tonga, Tongatapu cash access and selected merchants elsewhere.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/tonga",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-to-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "If sightseeing on a Sunday in Tonga, ask your host what activities are appropriate off resort grounds. Many communities observe the Sabbath and may consider Sunday recreation disrespectful.",
+      "scope": "Tonga, Sunday customs outside island resorts.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security",
+      "checked": "2026-12-05"
     }
   ],
   "TT": [
@@ -25755,6 +26459,28 @@ globalThis.travelRestrictions = {
       "authority": "Airlink",
       "url": "https://www.flyairlink.com/sites/default/files/files/4Z-CONDITIONS_of_CARRIAGE.pdf#page=56",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-zw-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Confirm the currency and payment method with your hotel and tour operator in Zimbabwe. U.S. dollars are commonly used, while overseas cards may be declined and cash withdrawals using them can be difficult.",
+      "scope": "Zimbabwe, guidance for visitor payments and overseas-card cash access.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/zimbabwe",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-zw-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Keep cameras put away at government offices, airports, military establishments, political party offices, official residences and embassies. UK consular advice warns that taking photos of these and other sensitive locations is unlawful without special permission.",
+      "scope": "Zimbabwe, listed sensitive sites.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security",
+      "checked": "2026-12-05"
     }
   ],
   "BJ": [
@@ -26132,6 +26858,39 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Bhutan Food and Drug Authority, Seed Rules and Regulations 2025",
       "url": "https://bfda.gov.bt/wp-content/uploads/2025/09/Seed-Rules-and-Regulations-2025.pdf#page=28",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-bt-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Bhutan Tourism says ATMs and banks accept Visa and Mastercard, and that international credit cards are widely used in towns. Obtain ngultrum before going to places without card service. Bhutan Tourism also identifies a visitor option through goBoB with a local SIM.",
+      "scope": "Bhutan, urban card acceptance and tourist wallet option subject to onboarding.",
+      "type": "Sourced travel guidance",
+      "authority": "Bhutan Department of Tourism",
+      "url": "https://bhutan.travel/faqs",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-bt-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Keep your camera put away inside sacred sites in Bhutan. Ask permission before photographing people and give worshippers room during ceremonies or festivals.",
+      "scope": "Bhutan, visitor etiquette for sacred-site interiors and portraits.",
+      "type": "Sourced travel guidance",
+      "authority": "Bhutan Department of Tourism",
+      "url": "https://bhutan.travel/visit",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-bt-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Wear long sleeves and cover your legs for a temple visit in Bhutan. Remove your shoes before entering and your hat at sacred sites.",
+      "scope": "Bhutan, temple and sacred-site visitor etiquette.",
+      "type": "Sourced travel guidance",
+      "authority": "Bhutan Department of Tourism",
+      "url": "https://bhutan.travel/visit",
       "checked": "2026-12-05"
     }
   ],
@@ -26588,6 +27347,17 @@ globalThis.travelRestrictions = {
       "authority": "Federated States of Micronesia Embassy",
       "url": "https://fsmembassy.fm/for-guests-visitors/",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-payment-fm-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Most hotels and tourist facilities in the Federated States of Micronesia take major credit cards. ATMs are limited. Bring U.S. dollars and ask your accommodation about cash access on the island you will visit.",
+      "scope": "Federated States of Micronesia; hotel and tourist-facility cards with limited cash machines.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/micronesia-fsm",
+      "checked": "2026-12-05"
     }
   ],
   "GM": [
@@ -27399,6 +28169,17 @@ globalThis.travelRestrictions = {
       "authority": "Council for the Development of Cambodia, Law on Foreign Exchange, Article 13",
       "url": "https://www.cdc.gov.kh/wp-content/uploads/2022/04/LAW-ON-FOREIGN-EXCHANGE_970822-.pdf#page=4",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-kh-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Keep voices low at Angkor’s sacred sites. Angkor Enterprise describes Angkor as smoke-free and asks visitors to avoid littering and follow restriction signs.",
+      "scope": "Cambodia, Angkor archaeological sites covered by Angkor’s visitor code.",
+      "type": "Sourced travel guidance",
+      "authority": "Angkor Enterprise",
+      "url": "https://www.angkorenterprise.gov.kh/en/visitor-code-of-conduct",
+      "checked": "2026-12-05"
     }
   ],
   "KW": [
@@ -27555,6 +28336,17 @@ globalThis.travelRestrictions = {
       "authority": "Government of Canada, referring travelers to Kuwaiti Customs",
       "url": "https://travel.gc.ca/destinations/kuwait",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-kw-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask people before recording them in Kuwait. UK consular advice also identifies photography restrictions at government and military buildings, borders, and oil or industrial sites.",
+      "scope": "Kuwait, filming people and photographing government, military, industrial or restricted sites.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/safety-and-security",
+      "checked": "2026-12-05"
     }
   ],
   "LR": [
@@ -27666,6 +28458,17 @@ globalThis.travelRestrictions = {
       "type": "Check before travel",
       "authority": "Liberia Revenue Authority and Liberia Medicines and Health Products Regulatory Authority",
       "url": "https://revenue.lra.gov.lr/wp-content/uploads/2022/09/FXDeclarationFormFillable.pdf#page=1",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-lr-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Liberia is predominantly cash-based. Many businesses accept U.S. dollars. Some larger hotels accept Visa and Mastercard, while Canada reports limited ATM access in Monrovia and advises using Visa for ATM withdrawals. Arrange cash with your itinerary in mind.",
+      "scope": "Liberia, larger hotels and reported cash-machine access in Monrovia.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/liberia",
       "checked": "2026-12-05"
     }
   ],
@@ -27834,6 +28637,17 @@ globalThis.travelRestrictions = {
       "authority": "Mauritius High Commission in Canberra",
       "url": "https://mauritius-canberra.govmu.org/Documents/2026/Consular%20Handbook%20Final.pdf#page=8",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-mu-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "Mauritius’s Passport and Immigration Office lists a valid return passage ticket to your country of origin or residence in its visitor travel requirements. Check with the office before booking if you intend to continue to a different country.",
+      "scope": "Visitors entering Mauritius under the official travel requirements.",
+      "type": "Sourced travel guidance",
+      "authority": "Mauritius Passport and Immigration Office",
+      "url": "https://passport.govmu.org/passport/?page_id=587",
+      "checked": "2026-12-05"
     }
   ],
   "NA": [
@@ -28000,6 +28814,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Airlink",
       "url": "https://www.flyairlink.com/sites/default/files/files/4Z-CONDITIONS_of_CARRIAGE.pdf#page=56",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-na-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "Namibia’s visa-on-arrival implementation guidance lists a return ticket as proof of onward travel when required. Check the visa route operating at your border post and have confirmation of your intended departure available.",
+      "scope": "Namibia’s visa-on-arrival procedure, based on the ministry’s implementation fact sheet. Individual entry requirements vary by route.",
+      "type": "Check before travel",
+      "authority": "Namibia Ministry of Home Affairs, Immigration, Safety and Security",
+      "url": "https://mha.gov.na/documents/292728/5902034/Fact%2BSheet%2B-%2BVisa%2BRequirements_version%2B3%2B-%2Bdated%2B31%2BMarch%2B2025%2B%281%29.pdf/990e4e96-3641-e719-488d-a738080a1f87?download=true&t=1745925479946&version=1.0#page=4",
       "checked": "2026-12-05"
     }
   ],
@@ -28702,6 +29527,28 @@ globalThis.travelRestrictions = {
       "authority": "Qantas",
       "url": "https://www.qantas.com/en-us/baggage/dangerous-goods/spare-batteries-and-powerbanks",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-tl-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Timor-Leste Tourism identifies ATMs in Dili and major towns, and Visa and Mastercard at larger businesses. Bring U.S. dollar cash for payments outside Dili and check denominations with your accommodation.",
+      "scope": "Timor-Leste, ATM access in Dili and major towns and card use at larger businesses.",
+      "type": "Sourced travel guidance",
+      "authority": "Timor-Leste Tourism",
+      "url": "https://timorleste.tl/plan-your-trip",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-tl-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Before taking photographs or video inside a church or during a ceremony in Timor-Leste, ask the church caretaker or event organizer what is allowed at that site or service.",
+      "scope": "Timor-Leste, church and ceremony photography. No generally applicable permission rule located.",
+      "type": "Check before travel",
+      "authority": "Timor-Leste Ministry of Tourism and Environment",
+      "url": "https://timorleste.tl/pledge",
+      "checked": "2026-12-05"
     }
   ],
   "VC": [
@@ -29135,6 +29982,17 @@ globalThis.travelRestrictions = {
       "authority": "Biosecurity Vanuatu",
       "url": "https://biosecurity.gov.vu/index.php/travellers",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-payment-vu-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Major credit cards are generally accepted in Port Vila and Luganville, and less commonly elsewhere. Get Vanuatu vatu in town before traveling to smaller communities and check payment options with your accommodation.",
+      "scope": "Vanuatu, the distinction between Port Vila and Luganville and other destinations.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/vanuatu",
+      "checked": "2026-12-05"
     }
   ],
   "WS": [
@@ -29422,6 +30280,39 @@ globalThis.travelRestrictions = {
       "type": "Check before travel",
       "authority": "Government of Samoa Customs and U.S. Department of State",
       "url": "https://mygov.gov.ws/service/duty-free-goods/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-payment-ws-commerce",
+      "phase": "during_visit",
+      "title": "Payments and cash access",
+      "text": "Samoa’s ATMs are concentrated around Apia, with limited options on Savai‘i. Major hotels and some restaurants and shops accept credit cards. Withdraw Samoan tala before traveling beyond the main centers.",
+      "scope": "Samoa, Apia and Savai‘i cash access and selected merchants.",
+      "type": "Sourced travel guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/samoa",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-ws-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Change out of swimwear before walking through a Samoan village. Choose modest clothing for villages and church services, such as covered shoulders and a skirt or trousers.",
+      "scope": "Samoa, village and church etiquette.",
+      "type": "Sourced travel guidance",
+      "authority": "Samoa Tourism Authority",
+      "url": "https://www.samoa.travel/samoa-travel-advice/cultural-protocols/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-ws-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Ask your host when the local evening prayer period, Sa, begins and ends. Avoid walking or driving through the village during it. The Samoa Tourism Authority says it commonly lasts 10 to 20 minutes around 6 to 7 p.m.",
+      "scope": "Samoa, village custom; timing is local and may be signaled by bells or a conch.",
+      "type": "Sourced travel guidance",
+      "authority": "Samoa Tourism Authority",
+      "url": "https://www.samoa.travel/samoa-travel-advice/cultural-protocols/",
       "checked": "2026-12-05"
     }
   ],
@@ -30036,6 +30927,17 @@ globalThis.travelRestrictions = {
       "authority": "Rwanda Directorate General of Immigration and Emigration",
       "url": "https://www.migration.gov.rw/index.php?L=1&id=11",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-registration-rw-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Rwanda’s immigration law requires hotels and other temporary lodging operators to retain visitor identification details and a copy of the travel document and make them available to immigration on request. Have your travel document available when checking in.",
+      "scope": "Rwanda, hotels and other temporary accommodation under Law 57/2018 Article 35.",
+      "type": "Sourced travel guidance",
+      "authority": "Rwanda Directorate General of Immigration and Emigration",
+      "url": "https://migration.gov.rw/fileadmin/user_upload/pdf_files/law_immigration_and_emigration.pdf#page=34",
+      "checked": "2026-12-05"
     }
   ],
   "UG": [
@@ -30636,6 +31538,17 @@ globalThis.travelRestrictions = {
       "authority": "Tunisia Ministry of Environment",
       "url": "https://www.environnement.gov.tn/mediatheque/bibliotheque-du-telechargement?cHash=dc7fd57ad84a5ae52a5d6bf5659cb051&tx_ameosfilemanager%5Baction%5D=download&tx_ameosfilemanager%5Bcontroller%5D=Explorer%5CFile&tx_ameosfilemanager%5Bfile%5D=1091#page=56",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-tn-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "If staying at someone’s home in Tunisia, the host must notify the local police or National Guard within 48 hours, including when the stay is free. Hotels and other professional accommodation providers follow a separate statutory deadline.",
+      "scope": "Tunisia, private accommodation and distinction from professional accommodation, Law 1968-7 Article 21.",
+      "type": "Sourced travel guidance",
+      "authority": "Tunisian Official Journal law reproduced by UNHCR Refworld",
+      "url": "https://www.refworld.org/sites/default/files/legacy-pdf/en/1968-3/54c25b2b4.pdf#page=3",
+      "checked": "2026-12-05"
     }
   ],
   "BH": [
@@ -30747,6 +31660,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Bahrain Ministry of Industry and Commerce",
       "url": "https://www.moic.gov.bh/sites/default/files/2024-02/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%20%D9%84%D9%82%D8%B1%D8%A7%D8%B1%20%D9%85%D9%86%D8%B9%20%D8%A7%D9%84%D8%A3%D9%83%D9%8A%D8%A7%D8%B3%20%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D9%8A%20%D9%8A%D9%82%D9%84%20%D8%B3%D9%85%D9%83%D9%87%D8%A7%20%D8%B9%D9%86%2035%20%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%86.pdf#page=7",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-bh-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Keep alcohol consumption to appropriate venues and avoid becoming intoxicated in public. UK consular advice says that drunken behavior in public is against the law in Bahrain.",
+      "scope": "Bahrain, public behavior, including airports.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security",
       "checked": "2026-12-05"
     }
   ],
@@ -31071,6 +31995,17 @@ globalThis.travelRestrictions = {
       "authority": "Maldives Food and Drug Authority, Health Clearance of Pharmaceuticals at Entry Ports",
       "url": "https://mfda.gov.mv/storage/uploads/xRwXeNYW/pjkxl2iy.pdf#page=16",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-mv-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "On inhabited local islands in the Maldives, wear swimwear only at a designated bikini beach. Resort islands generally allow swimwear on their beaches.",
+      "scope": "Maldives, tourism guidance distinguishing local islands and resorts.",
+      "type": "Sourced travel guidance",
+      "authority": "Visit Maldives",
+      "url": "https://visitmaldives.com/en/experience/maldives-for-the-first-timers",
+      "checked": "2026-12-05"
     }
   ],
   "GH": [
@@ -31227,6 +32162,17 @@ globalThis.travelRestrictions = {
       "authority": "Bank of Ghana Notice 2025/27",
       "url": "https://www.bog.gov.gh/wp-content/uploads/2025/08/NOTICE-NO.-BG-GOV-SEC-2025-27-AMENDMENT-TO-THE-GUIDELINES-ON-THE-IMPORTATION-AND-EXPORTATION-OF-FOREIGN-CURRENCY-AS-PART-OF-ANTI-MONEY-LAUNDERING-MEASURES-2.pdf#page=1",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-accommodation-gh-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of accommodation",
+      "text": "If applying for a Ghanaian visa through the embassy in Cairo, include your accommodation reservation in the visa packet after completing the online application. The embassy asks you to lodge the supporting documents with its consular section.",
+      "scope": "Ghana visa applicants filing at the Ghanaian Embassy in Cairo.",
+      "type": "Sourced travel guidance",
+      "authority": "Embassy of Ghana in Egypt",
+      "url": "https://cairo.mfa.gov.gh/visa-application/",
+      "checked": "2026-12-05"
     }
   ],
   "NG": [
@@ -31417,6 +32363,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "UAE Federal Authority for Identity, Citizenship, Customs and Port Security",
       "url": "https://icp.gov.ae/en/media-center/icp-expands-eligibility-for-uae-entry-visa-for-nationals-of-certain-countries/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-ae-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At a licensed Dubai holiday home, the operator verifies guest documents and records check-in in the Holiday Homes 2.0 system within three hours of entry. Have the passport or ID requested by the operator available on arrival.",
+      "scope": "United Arab Emirates, Dubai emirate only, licensed holiday homes covered by the DET guide.",
+      "type": "Sourced travel guidance",
+      "authority": "Dubai Department of Economy and Tourism",
+      "url": "https://www.dubaidet.gov.ae/en/legislative-news/-/media/DET%20SME%20CR%20Release%201%20new%20media%20files/pdfs/guest-accommodation/leasing-out-holiday-homes-user-guide-en.pdf#page=21",
       "checked": "2026-12-05"
     }
   ],
@@ -31864,6 +32821,17 @@ globalThis.travelRestrictions = {
       "authority": "Turks and Caicos Islands Airports Authority",
       "url": "https://tciairports.com/assets/downloads/TCI-AIP-4th-Edition-FEB-2023.pdf#page=23",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-tc-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "For a one-way journey to Turks and Caicos, ask Border Force what proof of onward passage it accepts for your arrival mode. Local travel guidance advises carrying a valid onward or return ticket.",
+      "scope": "Turks and Caicos visitor entry. The territorial government’s Border Force entry page does not specify ticket formats.",
+      "type": "Check before travel",
+      "authority": "Turks and Caicos Border Force",
+      "url": "https://borderforce.gov.tc/entry-requirements",
+      "checked": "2026-12-05"
     }
   ],
   "TW": [
@@ -32218,6 +33186,28 @@ globalThis.travelRestrictions = {
       "authority": "Taiwan Bureau of Consular Affairs",
       "url": "https://www.boca.gov.tw/cp-149-4486-7785a-1.html",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-tw-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If using visa-exempt entry to Taiwan, carry a confirmed return air or sea ticket, or an onward air or sea ticket and the visa for your next destination where required. The authority also lists a confirmed seat reservation for departure flights.",
+      "scope": "Taiwan visa-exempt visitors. The landing-visa authority lists similar but separate conditions.",
+      "type": "Sourced travel guidance",
+      "authority": "Taiwan Bureau of Consular Affairs",
+      "url": "https://www.boca.gov.tw/fp-149-4486-7785a-2.html",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-tw-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Take personal photos or video only where allowed at the National Palace Museum’s Southern Branch. Switch off the flash and put away tripods and selfie sticks. Follow signs on exhibits that cannot be photographed.",
+      "scope": "Taiwan, exhibitions at the Southern Branch in Chiayi County.",
+      "type": "Sourced travel guidance",
+      "authority": "National Palace Museum Southern Branch",
+      "url": "https://south.npm.gov.tw/english/VisitEn/VisitInforEn.htm",
+      "checked": "2026-12-05"
     }
   ],
   "UA": [
@@ -32496,6 +33486,17 @@ globalThis.travelRestrictions = {
       "type": "Check before travel",
       "authority": "Cabo Verde Ministry of Agriculture and Environment",
       "url": "https://maa.gov.cv/index.php/noticias/391-regime-juridico-de-comercializacao-importacao-distribuicao-e-producao-de-plasticos-de-utilizacao-unica",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-cv-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Cabo Verde, covered hotels, guesthouses and other lodging providers send an individual lodging form for foreign guests to the police within 48 hours and report departure within 48 hours. The law assigns the filing to nonresident foreigners who stay in their own home.",
+      "scope": "Cabo Verde, foreign-guest lodging form under the foreigners law as republished in 2023 and subject to the updated 2025 electronic procedure.",
+      "type": "Sourced travel guidance",
+      "authority": "Cabo Verde Official Bulletin",
+      "url": "https://www.rssn.cv/index.php/doc/institucionais/send/14-boletins-oficiais/129-lei-n-26-x-2023-estabelece-estatuto-da-pessoa-idosa#page=15",
       "checked": "2026-12-05"
     }
   ],
@@ -33311,6 +34312,17 @@ globalThis.travelRestrictions = {
       "type": "Check before travel",
       "authority": "Kosovo Food and Veterinary Agency",
       "url": "https://auvk.rks-gov.net/en/border-control/phytosanitary/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-xk-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Kosovo Border Police instructs foreign visitors to report their address to the nearest police station within three days of entering Kosovo or changing the address. If staying at a hotel or with a host, ask whether their procedure records your address and confirm that your police reporting obligation is fulfilled.",
+      "scope": "Kosovo, reporting an address or address change by a foreign visitor. Residence-permit holders have separate procedures.",
+      "type": "Sourced travel guidance",
+      "authority": "Kosovo Border Police",
+      "url": "https://www.kosovopolice.com/wp-content/uploads/2025/09/Border-Police-Brochure-ENG.pdf#page=15",
       "checked": "2026-12-05"
     }
   ],
@@ -34506,6 +35518,17 @@ globalThis.travelRestrictions = {
       "authority": "Cayman Islands Government",
       "url": "https://gov.ky/documents/35692/1656668/Meaningful%2BMomentum%2BUpdate%2BFA%2BWeb%2BVersion.pdf/985a48e1-42fb-81fd-3823-b2ca97caf5ef?t=1779229946283#page=24",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-ky-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "If using the discretionary Cayman Islands provision for British, Canadian or US tourists, have a return, round-trip or through ticket showing you can travel within six months to a place you can enter by citizenship or residence. Separate short-stay rules for qualifying US, Canadian and UK residents specify matching route and return-ticket conditions.",
+      "scope": "Cayman Islands Customs and Border Control (Visas, Entry and Landing) Regulations, 2025 Revision, regulation 8. Officer approval is discretionary.",
+      "type": "Sourced travel guidance",
+      "authority": "Cayman Islands Government, Customs and Border Control",
+      "url": "https://www.gov.ky/content/published/api/v1.1/assets/CONT6EE9757C823043EE906A32B3B6B9D563/native?cb=_cache_82d7&channelToken=c915417e96ad49e2bcda2e4d22158c40&download=true#page=10",
+      "checked": "2026-12-05"
     }
   ],
   "BM": [
@@ -34563,6 +35586,17 @@ globalThis.travelRestrictions = {
       "authority": "Bermuda Customs Department",
       "url": "https://www.gov.bm/news/new-customs-traveller-declaration-now-in-effect",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "level2-20261205-onward-bm-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "Bermuda Immigration’s visitor guidance calls for proof of a return ticket for both business and tourist visits. If leaving on a different route or by private vessel, confirm which documents Immigration will accept before travel.",
+      "scope": "Business and tourist visitor entry under Bermuda Department of Immigration guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "Bermuda Department of Immigration",
+      "url": "https://www3.gov.bm/articles/update-services-department-immigration",
+      "checked": "2026-12-05"
     }
   ],
   "SH": [
@@ -35231,6 +36265,17 @@ globalThis.travelRestrictions = {
       "authority": "Hong Kong Environmental Protection Department",
       "url": "https://www.epd.gov.hk/epd/english/environmentinhk/waste/pro_responsibility/psb_retailers_non_foodstuff.html",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-hk-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Hong Kong, anyone over 15 staying in paid lodging overnight must give the keeper their full name and nationality on arrival. A guest covered by the ordinance’s definition of an alien must also give arrival, carrier and occupation details and produce the specified travel document for inspection.",
+      "scope": "Hong Kong SAR, Immigration Ordinance section 38, paid overnight accommodation.",
+      "type": "Sourced travel guidance",
+      "authority": "Hong Kong Immigration Department",
+      "url": "https://www.immd.gov.hk/eng/useful_information/rules-of-persons-residing.html",
+      "checked": "2026-12-05"
     }
   ],
   "GI": [
@@ -35712,6 +36757,17 @@ globalThis.travelRestrictions = {
       "authority": "Ethiopian Agricultural Authority",
       "url": "https://eaa.gov.et/wp-content/uploads/2025/01/plant-protection-decree-561971.pdf#page=4",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-et-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Do not take photos near military zones, of military personnel, near the Presidential Palace in Addis Ababa, or where signs prohibit photography. Ask site staff before photographing a sensitive building.",
+      "scope": "Ethiopia, sensitive and posted places named in UK consular guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security",
+      "checked": "2026-12-05"
     }
   ],
   "AQ": [
@@ -36177,6 +37233,17 @@ globalThis.travelRestrictions = {
       "type": "Check before travel",
       "authority": "Brunei Information Department",
       "url": "https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/2018/Disember/Pelitabrunei_311218.pdf#page=21",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-bn-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Remove your shoes and keep quiet when visiting mosques in Brunei. Brunei Tourism says women must cover their heads, shoulders and knees. Some mosques provide robes or shawls.",
+      "scope": "Brunei, mosque entry etiquette; availability of loan clothing depends on the mosque.",
+      "type": "Sourced travel guidance",
+      "authority": "Brunei Tourism Development Department",
+      "url": "https://www.bruneitourism.com/useful-tips/",
       "checked": "2026-12-05"
     }
   ],
@@ -37622,6 +38689,17 @@ globalThis.travelRestrictions = {
       "authority": "Croatia Law on Combating Drug Abuse and Croatian Customs Administration",
       "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2001_12_107_1756.html",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-registration-hr-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Croatia, covered paid lodging operators register guests in eVisitor within 24 hours of arrival and deregister them within 24 hours of departure. Owners of holiday homes, suites or apartments must also register occupants within 24 hours and deregister them on the last day. Have your identity document ready for the host.",
+      "scope": "Croatia, the national eVisitor tourist registration system, including the separately described nautical accommodation pathways.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Croatia",
+      "url": "https://gov.hr/?id=1433&lang=en&url=print",
+      "checked": "2026-12-05"
     }
   ],
   "CY": [
@@ -37645,6 +38723,39 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Republic of Cyprus consular information",
       "url": "https://www.gov.cy/media/sites/145/2025/12/Information-on-visas.pdf#page=2",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-onward-cy-arrival_forms",
+      "phase": "before_go",
+      "title": "Proof of onward or return travel",
+      "text": "Cyprus’s visa guidance lists a round-trip flight prebooking among application documents and advises waiting until visa issuance to buy actual tickets. Use the consulate’s checklist for your country of application if you will travel by another mode.",
+      "scope": "Republic of Cyprus short-stay applicants. This is consular evidence before entry.",
+      "type": "Sourced travel guidance",
+      "authority": "Republic of Cyprus Ministry of Foreign Affairs",
+      "url": "https://www.gov.cy/en/information/visas/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-registration-cy-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At a hotel establishment in the Republic of Cyprus, complete and sign the guest registration card. Tourism Ministry guidance says the hotel keeps the card and may refuse entry if the guest declines to complete it.",
+      "scope": "Republic of Cyprus, hotel establishments covered by the Deputy Ministry guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "Cyprus Deputy Ministry of Tourism",
+      "url": "https://www.gov.cy/media/sites/26/2024/05/Obligations_and_Responsibilities_of_Entrepreneurs_Managers_of_Hotel_and_Other_Tourist_Establishments.pdf#page=3",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-cy-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Put cameras away at Stavrovouni Monastery. The Cyprus tourism authority says the monastery prohibits photography and video.",
+      "scope": "Stavrovouni Monastery, Larnaka district, Republic of Cyprus.",
+      "type": "Sourced travel guidance",
+      "authority": "Cyprus Deputy Ministry of Tourism",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/stavrovouni-monastery/",
       "checked": "2026-12-05"
     }
   ],
@@ -37722,6 +38833,28 @@ globalThis.travelRestrictions = {
       "authority": "Malta Tax and Customs Administration",
       "url": "https://mtca.gov.mt/customs/individual/Informationtotravellersoncashdeclaration",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-conduct-mt-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "At St John’s Co-Cathedral in Valletta, still photography is generally allowed without flash. Get written permission from the organiser before filming or making audio recordings.",
+      "scope": "St John’s Co-Cathedral, Valletta. The organiser can restrict recording at any time.",
+      "type": "Sourced travel guidance",
+      "authority": "St John’s Co-Cathedral Foundation",
+      "url": "https://www.stjohnscocathedral.com/visit/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-mt-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Bring a shawl and choose shoes without narrow heels if you plan to visit St John’s Co-Cathedral. The cathedral asks for church-appropriate clothing and prohibits stilettos and narrow heels.",
+      "scope": "St John’s Co-Cathedral, Valletta.",
+      "type": "Sourced travel guidance",
+      "authority": "St John’s Co-Cathedral Foundation",
+      "url": "https://www.stjohnscocathedral.com/visit/",
+      "checked": "2026-12-05"
     }
   ],
   "LU": [
@@ -37785,6 +38918,17 @@ globalThis.travelRestrictions = {
       "authority": "Bulgaria Customs",
       "url": "https://customs.bg/wps/portal/agency-en/home/info-citizens/Carrying%2520of%2520cash%2C%2520precious%2520metals%2C%2520gems%2520and%2520items%2520containing%2520them%2520or%2520made%2520of%2520them",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-registration-bg-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Bulgaria, a person or business providing lodging to a foreign national must notify the local foreigner-control authority or police in writing within three days of providing lodging. Hotels register identity particulars in a guest register under a separate hotel procedure. Ask your host which procedure they will use.",
+      "scope": "Bulgaria, host notification under Article 28(3) and hotel register under its implementing rules.",
+      "type": "Sourced travel guidance",
+      "authority": "Bulgaria Ministry of the Interior",
+      "url": "https://www.mvr.bg/upload/24813/rules-on-application-of-the-foreigners-in-the-repu_8.pdf",
+      "checked": "2026-12-05"
     }
   ],
   "RO": [
@@ -37833,6 +38977,28 @@ globalThis.travelRestrictions = {
       "authority": "Slovakia Ministry of Foreign and European Affairs",
       "url": "https://www.mzv.sk/en/services/information-for-foreigners/accompanying-documents",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-registration-sk-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "In Slovakia, a hotel, hostel or other accommodation facility reports a foreign guest’s stay. If staying outside an accommodation facility, notify the Foreign Police covering your address. Published guidance gives three business days from entry for non-EU travelers and ten business days for EU citizens and covered family members.",
+      "scope": "Slovakia, residence notification for visa and visa-free arrivals; facility or traveler depending on lodging type.",
+      "type": "Sourced travel guidance",
+      "authority": "Slovak Ministry of the Interior and IOM Migration Information Centre",
+      "url": "https://www.minv.sk/?reporting-residence-1=",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "level2-20261205-conduct-sk-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "For ordinary photos and video at the Museum of History inside Bratislava Castle, switch off the flash and leave the tripod behind. Commercial use needs the museum management’s prior written consent.",
+      "scope": "Slovak National Museum’s Museum of History at Bratislava Castle. Organised shoots follow separate conditions.",
+      "type": "Sourced travel guidance",
+      "authority": "Slovak National Museum, Museum of History",
+      "url": "https://www.snm.sk/swift_data/source/historicke_muzeum/N%C3%A1v%C5%A1tevn%C3%BD%20poriadok/navstevny%20poriadok_HM_2024.pdf",
+      "checked": "2026-12-05"
     }
   ],
   "X-AKD": [
@@ -37898,6 +39064,17 @@ globalThis.travelRestrictions = {
       "authority": "Estonian government crisis portal and Ministry of Foreign Affairs",
       "url": "https://www.kriis.ee/en/suspension-border-crossings",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "level2-20261205-conduct-ee-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Visitors to branches of the Art Museum of Estonia may take photos and video without flash or a tripod, provided they do not disturb other visitors.",
+      "scope": "Branches of the Art Museum of Estonia, ordinary visits during opening hours.",
+      "type": "Sourced travel guidance",
+      "authority": "Art Museum of Estonia",
+      "url": "https://kunstimuuseum.ekm.ee/en/photography-and-filming/",
+      "checked": "2026-12-05"
     }
   ],
   "GL": [
@@ -37910,6 +39087,19 @@ globalThis.travelRestrictions = {
       "type": "Check before travel",
       "authority": "Inatsisartut and Greenland Tax Agency",
       "url": "https://www.inatsisartut.gl/media/qxqg40ci/pkt7_em2023_ffl2024_aefl_3beh_rettblad_bilag2_da.pdf#page=1",
+      "checked": "2026-12-05"
+    }
+  ],
+  "LT": [
+    {
+      "id": "level2-20261205-conduct-lt-photos",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "The National Museum of Lithuania allows personal photos and video without a photography fee. Leave the flash off and do not use a stand.",
+      "scope": "National Museum of Lithuania, general visitor regulations.",
+      "type": "Sourced travel guidance",
+      "authority": "National Museum of Lithuania",
+      "url": "https://lnm.lt/wp-content/uploads/2021/05/LNM-lankytoju-taisykles_ENG_patikrintas-1.pdf#page=1",
       "checked": "2026-12-05"
     }
   ]
