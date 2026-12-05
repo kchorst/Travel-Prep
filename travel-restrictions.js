@@ -441,6 +441,17 @@ globalThis.travelRestrictions = {
       "authority": "Àrea Metropolitana de Barcelona",
       "url": "https://www.amb.cat/es/web/mobilitat/mobilitat-sostenible/zbe/zones-baixes-emissions/vehicles-afectats",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "next-20261204-b14-es-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Binter flights, keep power banks in cabin baggage under the seat or in the seatback pocket, away from overhead bins and under your supervision. Binter prohibits use and charging onboard.",
+      "scope": "Binter-operated flights, including Canary Islands routes.",
+      "type": "Sourced travel guidance",
+      "authority": "Binter",
+      "url": "https://www.bintercanarias.com/assets/documents/info/Info_lithium_batteries.pdf#page=1",
+      "checked": "2026-12-04"
     }
   ],
   "US": [
@@ -2110,6 +2121,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Canada Border Services Agency",
       "url": "https://cbsa-asfc.gc.ca/travel-voyage/bring-apporter-eng.html",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-ca-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Canada’s immigration department says children under 18 traveling with an adult who is not their parent or legal guardian need proof of the parent’s or guardian’s permission. Check its separate document guidance for children traveling alone or with one parent.",
+      "scope": "Canada, minor visitors traveling with an adult who is not a parent or legal guardian.",
+      "type": "Sourced travel guidance",
+      "authority": "Immigration, Refugees and Citizenship Canada",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/minor-children-travelling-canada.html",
       "checked": "2026-12-04"
     }
   ],
@@ -3798,6 +3820,17 @@ globalThis.travelRestrictions = {
       "authority": "Embassy of Vietnam and Vietnam Immigration Department",
       "url": "https://vnembassy-dhaka.mofa.gov.vn/en/tin-chi-tiet/chi-tiet/ung-dung-khai-bao-thong-tin-truoc-khi-nhap-canh-pre-arrival-information-pai--62529-1440.html",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-vn-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Vietnam Airlines prohibits power banks recalled for fire risk in both checked and carry-on bags. Check your model against the manufacturer’s current recall notices before packing it.",
+      "scope": "Vietnam Airlines-operated flights, recalled power banks.",
+      "type": "Sourced travel guidance",
+      "authority": "Vietnam Airlines",
+      "url": "https://www.vietnamairlines.com/us/en/vietnam-airlines/press-room/press-release/2026/Recalled-Power-Banks-Prohibited-on-Flights",
+      "checked": "2026-12-04"
     }
   ],
   "ID": [
@@ -4274,6 +4307,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "India Bureau of Immigration",
       "url": "https://indianvisaonline.gov.in/earrival/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-in-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Air India permits power banks in hand baggage and prohibits them in checked baggage. Confirm current capacity, quantity and onboard use rules with the operating airline.",
+      "scope": "Air India-operated flights, baggage placement.",
+      "type": "Sourced travel guidance",
+      "authority": "Air India",
+      "url": "https://www.airindia.com/content/dam/air-india/pdfs/security-regulations-dangerous-goods-restricted-items.pdf#page=5",
       "checked": "2026-12-04"
     }
   ],
@@ -5892,6 +5936,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Sri Lanka Department of Government Printing",
       "url": "https://www.documents.gov.lk/view/extra-gazettes/2022/7/2288-22_E.pdf#page=1",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b15-lk-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Sri Lanka’s ETA portal instructs ETA holders to have a passport valid at least six months from arrival, a confirmed return ticket and evidence of sufficient funds when entering.",
+      "scope": "Sri Lanka, travelers using an ETA.",
+      "type": "Sourced travel guidance",
+      "authority": "Sri Lanka Department of Immigration and Emigration",
+      "url": "https://eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US",
       "checked": "2026-12-04"
     }
   ],
@@ -9619,6 +9674,17 @@ globalThis.travelRestrictions = {
       "authority": "French Centre for European and International Social Security Liaison",
       "url": "https://www.cleiss.fr/particuliers/partir/vacances/andorre.html?lang=en",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b15-ad-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "U.S. consular guidance says travelers bringing medicines into Andorra should have a prescription or medical report establishing the need and use original packaging labeled with their name. It separately advises against bringing medicinal cannabis or CBD, even with a prescription.",
+      "scope": "Andorra, prescription documentation and consular advice on cannabis and CBD.",
+      "type": "Sourced travel guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.and.html",
+      "checked": "2026-12-04"
     }
   ],
   "AL": [
@@ -10847,6 +10913,17 @@ globalThis.travelRestrictions = {
       "authority": "DRC National Institute of Public Health and Belgian Foreign Affairs",
       "url": "https://pnhf.anicns.cd/voyageur",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-cd-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "The U.S. travel advisory says imports of dipyrone, also called metamizole, are prohibited. For other prescriptions, check the active ingredient with Congolese authorities and bring permitted medicines in original packaging with a prescription.",
+      "scope": "Democratic Republic of the Congo, dipyrone alert and prescription guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/democratic-republic-of-the-congo.html",
+      "checked": "2026-12-04"
     }
   ],
   "CG": [
@@ -11170,6 +11247,17 @@ globalThis.travelRestrictions = {
       "authority": "UK FCDO",
       "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/entry-requirements",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "next-20261204-b14-gq-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Equatorial Guinea’s medicines law excludes medicines accompanying travelers for their own treatment from its requirements while preserving controls if the quantity or intended destination suggests diversion. Check separately whether your ingredient is controlled.",
+      "scope": "Equatorial Guinea, personal-treatment exception under Law 3/2003.",
+      "type": "Sourced travel guidance",
+      "authority": "Equatorial Guinea Law 3/2003, reproduced by FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/eqg199517.pdf#page=21",
+      "checked": "2026-12-04"
     }
   ],
   "MG": [
@@ -11715,6 +11803,28 @@ globalThis.travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/sudan/safety-and-security",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-sd-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Conflict has severely disrupted medical care in Sudan. Evacuation may be necessary and difficult to arrange. Confirm insurance covers Sudan, medical evacuation and repatriation.",
+      "scope": "Sudan, medical access and evacuation advice.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/health",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-sd-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Sudan’s medicines regulator requires a licence to import or export products listed in Part One of the poisons list. Confirm whether your active ingredient and personal quantity require approval before travel.",
+      "scope": "Sudan, licensing framework for medicines listed under Part One.",
+      "type": "Sourced travel guidance",
+      "authority": "Sudan National Medicines and Poisons Board",
+      "url": "https://www.nmpb.gov.sd/law/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%B2%D8%A9%20%D9%84%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%AAr.pdf#page=3",
+      "checked": "2026-12-04"
     }
   ],
   "SS": [
@@ -11816,6 +11926,17 @@ globalThis.travelRestrictions = {
       "authority": "FAOLEX, published Wild Life Conservation and National Parks Act",
       "url": "https://faolex.fao.org/docs/pdf/ssd152460.pdf#page=5",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "next-20261204-b11-ss-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "U.S. travel guidance advises keeping prescriptions in their original packaging, carrying the prescription and checking the exact medicine with South Sudan Customs.",
+      "scope": "South Sudan, practical prescription-medicine guidance.",
+      "type": "Check before travel",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/south-sudan.html",
+      "checked": "2026-12-04"
     }
   ],
   "AF": [
@@ -11993,6 +12114,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "CITES Secretariat",
       "url": "https://cites.org/eng/resources/ref/suspend.php",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b14-af-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "U.S. consular guidance advises arranging your medicine supply before travel and carrying permitted prescriptions in original packaging with your doctor’s prescription. Check the exact ingredient and required authorization with the responsible authority.",
+      "scope": "Afghanistan, practical prescription-travel guidance.",
+      "type": "Check before travel",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/afghanistan.html",
       "checked": "2026-12-04"
     }
   ],
@@ -13864,6 +13996,17 @@ globalThis.travelRestrictions = {
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/eritrea",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "next-20261204-b13-er-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "U.S. consular guidance advises keeping prescribed medicines in their original packaging, carrying the prescription and checking with Eritrea’s embassy that the exact medicine is permitted.",
+      "scope": "Eritrea, practical prescription medicine guidance.",
+      "type": "Check before travel",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/eritrea.html",
+      "checked": "2026-12-04"
     }
   ],
   "ML": [
@@ -15125,6 +15268,17 @@ globalThis.travelRestrictions = {
       "authority": "Tuvalu Importation of Animals Regulations and Tuvalu Trade Portal",
       "url": "https://tuvalu.tradeportal.org/media/ImportationofAnimalsRegulations_1.pdf#page=10",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-tv-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Tuvalu restricts imports of listed single-use plastics, including covered shopping bags and disposable plastic straws and cutlery. Pack reusable alternatives and check any exception for your item.",
+      "scope": "Tuvalu, products listed in the single-use plastics regulations.",
+      "type": "Sourced travel guidance",
+      "authority": "Tuvalu single-use plastics regulations",
+      "url": "https://faolex.fao.org/docs/pdf/tuv216036.pdf#page=6",
+      "checked": "2026-12-04"
     }
   ],
   "KM": [
@@ -15269,6 +15423,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "U.S. Department of State and UK Foreign, Commonwealth & Development Office",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/comoros.html",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-km-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Comoros Customs says some medicines are subject to special controls. Check the active ingredient and required authorization with Customs and declare restricted items. Carry medicines in labeled original packaging with your prescription.",
+      "scope": "Comoros, traveler medicine guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "Comoros Customs and French consular travel guidance",
+      "url": "https://douane.gov.km/douane-comorienne/pages/voyageurs.php",
       "checked": "2026-12-04"
     }
   ],
@@ -16444,6 +16609,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Antigua and Barbuda Misuse of Drugs Act, Cap. 283",
       "url": "https://laws.gov.ag/wp-content/uploads/2018/08/cap-283.pdf#page=7",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b12-ag-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Antigua and Barbuda’s Customs declaration lists carrying controlled prescription medicines without a prescription under unlawful imports. Carry the prescription and original packaging, and check whether your specific medicine needs additional authorization.",
+      "scope": "Antigua and Barbuda, controlled prescription medicine at the border.",
+      "type": "Sourced travel guidance",
+      "authority": "Antigua and Barbuda Customs declaration",
+      "url": "https://ondcp.gov.ag/files/forms/customs-decleration-form.pdf#page=1",
       "checked": "2026-12-04"
     }
   ],
@@ -17979,6 +18155,17 @@ globalThis.travelRestrictions = {
       "authority": "Gabon Law No. 2/94, reproduced in UNODC SHERLOC",
       "url": "https://sherloc.unodc.org/cld/fr/legislation/gab/loi_no._294_du_23_decembre_1994_portant_protection_des_biens_culturels/articles_39_41_48/loi_2_.html",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "next-20261204-b12-ga-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Gabon’s medicines regulator advises carrying a prescription and proof of dispensing for prescribed medicines. Ask the regulator about current quantity limits and whether your medicine is classified as a narcotic before packing.",
+      "scope": "Gabon, practical traveler medication guidance.",
+      "type": "Check before travel",
+      "authority": "Gabon Agence du Médicament, regulator guide reproduced by Leem Afrique",
+      "url": "https://www.leemafrique.org/fr/pdf/gabon/guide_importateur.pdf#page=10",
+      "checked": "2026-12-04"
     }
   ],
   "GD": [
@@ -18101,6 +18288,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Grenada Tourism Authority",
       "url": "https://expert.puregrenada.com/grenadas-online-ed-card-is-now-live/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-gd-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Grenada controls the import and export of scheduled drugs. Confirm whether your specific medicine needs authorization and carry permitted medicines in their original packaging with your prescription.",
+      "scope": "Grenada, statutory controls and prescription-medicine guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "Grenada Parliament and U.S. Department of State",
+      "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap84A-DRUG-ABUSE-PREVENTION-AND-CONTROL-ACT.pdf",
       "checked": "2026-12-04"
     }
   ],
@@ -19528,6 +19726,17 @@ globalThis.travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/naoero/health",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-nr-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Nauru prohibits importing covered single-use retail plastic shopping bags. Pack a reusable bag and check the statutory definitions and exclusions for your item.",
+      "scope": "Nauru, covered single-use retail plastic shopping bags.",
+      "type": "Sourced travel guidance",
+      "authority": "Nauru Government Gazette",
+      "url": "https://www.nauru.gov.nr/media/145414/gazette_53-21.pdf#page=2",
+      "checked": "2026-12-04"
     }
   ],
   "ME": [
@@ -20138,6 +20347,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Chinggis Khaan International Airport",
       "url": "https://en.ulaanbaatar-airport.mn/faq",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b15-mn-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Mongolia lists a temporary visa exemption for tourist stays up to 30 days in 2026 for 34 specified passport nationalities. Check the official list and the rules for your travel year.",
+      "scope": "Mongolia, temporary 2026 tourist visa exemption for listed nationalities only.",
+      "type": "Sourced travel guidance",
+      "authority": "Mongolia Immigration Agency",
+      "url": "https://immigration.gov.mn/en/articles/537/",
       "checked": "2026-12-04"
     }
   ],
@@ -22006,6 +22226,17 @@ globalThis.travelRestrictions = {
       "authority": "Dominica Passport and Immigration Department",
       "url": "https://dominica.gov.dm/services/passports-and-travel-documents-non-nationals/what-are-the-entry-requirements-for-the-commonwealth-of-dominica",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-dm-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Dominica’s law restricts importing or exporting controlled medicines unless an exception or ministerial licence applies. Check your active ingredient and the applicable documents with Customs before packing.",
+      "scope": "Dominica, statutory controls on controlled drugs.",
+      "type": "Sourced travel guidance",
+      "authority": "Dominica Drugs (Prevention of Misuse) Act",
+      "url": "https://dominica.gov.dm/laws/chapters/chap40-07.pdf#page=9",
+      "checked": "2026-12-04"
     }
   ],
   "EC": [
@@ -22177,6 +22408,17 @@ globalThis.travelRestrictions = {
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/laos.html",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "next-20261204-b14-la-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Lao Immigration directs foreign travelers to file its online immigration card within three days before arrival and departure. Confirm digital form coverage for your crossing.",
+      "scope": "Laos, foreign travelers using the digital immigration card procedure.",
+      "type": "Sourced travel guidance",
+      "authority": "Lao Immigration",
+      "url": "https://www.immigration.gov.la/en/home",
+      "checked": "2026-12-04"
     }
   ],
   "MD": [
@@ -22687,6 +22929,17 @@ globalThis.travelRestrictions = {
       "authority": "Nepal Telecommunications Authority",
       "url": "https://nta.gov.np/v1/uploads/contents/Radio_Act_2014.pdf#page=3",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b14-np-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If eligible for Nepal’s tourist visa on arrival at Kathmandu’s Tribhuvan International Airport, complete the arrival card and visa application online in advance or at the airport kiosk as applicable. Present the application and payment at immigration.",
+      "scope": "Nepal, eligible tourist visa-on-arrival travelers at Kathmandu airport.",
+      "type": "Sourced travel guidance",
+      "authority": "Nepal Department of Immigration",
+      "url": "https://gaddachauki.immigration.gov.np/visa-information",
+      "checked": "2026-12-04"
     }
   ],
   "SB": [
@@ -22875,6 +23128,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Solomon Islands Immigration Division",
       "url": "https://immigration.gov.sb/entertainer-visa-film-maker-non-commercial/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b12-sb-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The Solomon Islands restrict import of listed single-use plastics, including covered shopping bags, straws, disposable cups, plates and cutlery, and PET water bottles under 1.5 litres. Check the listed products before packing.",
+      "scope": "Solomon Islands, listed single-use plastics.",
+      "type": "Sourced travel guidance",
+      "authority": "Solomon Islands Government",
+      "url": "https://solomons.gov.sb/wp-content/uploads/2023/09/Gaz-No.-102-Sup-No.-42-Friday-1st-September-2023.pdf#page=3",
       "checked": "2026-12-04"
     }
   ],
@@ -23253,6 +23517,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Trinidad and Tobago Ministry of Foreign and CARICOM Affairs",
       "url": "https://foreign.gov.tt/documents/1854/Public_Advisory-_New_Online_Arrival_Departure_Card_Platform.pdf#page=1",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b13-tt-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Tobago’s tourism agency describes yellow-fever certificate requirements for certain arrivals and airport transits from risk countries. Other official guidance differs, so confirm whether your origin, transit and age trigger a requirement with Port Health or the consulate.",
+      "scope": "Trinidad and Tobago, route-specific yellow-fever documentation.",
+      "type": "Check before travel",
+      "authority": "Tobago Tourism Agency",
+      "url": "https://visittobago.gov.tt/faqs",
       "checked": "2026-12-04"
     }
   ],
@@ -25188,6 +25463,28 @@ globalThis.travelRestrictions = {
       "authority": "Australian Embassy in Cambodia",
       "url": "https://cambodia.embassy.gov.au/penh/international_driver.html",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "next-20261204-b15-kh-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Australian consular guidance advises carrying a valid prescription and clearly labeled medicines. UK guidance says drugs containing narcotic or psychotropic substances require a permit. Confirm the exact ingredient and paperwork with Cambodian authorities.",
+      "scope": "Cambodia, carriage of prescriptions and controlled substances.",
+      "type": "Sourced travel guidance",
+      "authority": "Australian Embassy and UK Foreign, Commonwealth & Development Office",
+      "url": "https://cambodia.embassy.gov.au/penh/information-for-australians.html",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b15-kh-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Cambodia Customs lists duty-free passenger allowances of up to 2 litres of alcohol, either 200 cigarettes, 50 cigars or 250 grams of tobacco for passengers aged at least 18, and up to 350 millilitres of perfume or cosmetics. Declare excess goods as instructed.",
+      "scope": "Cambodia, specified allowances for passenger baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Cambodia General Department of Customs and Excise",
+      "url": "https://tools.customs.gov.kh/documents/reader/17709/17373560374410226/Manual%20on%20Customs%20Procedures%20in%20Cambodia%20%28English%29#page=67",
+      "checked": "2026-12-04"
     }
   ],
   "KW": [
@@ -25299,6 +25596,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Kuwait General Administration of Customs",
       "url": "https://www.customs.gov.kw/Currency",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-kw-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Kuwait’s Ministry of Interior lists a confirmed travel ticket and hotel reservation among documents for its tourist visa application.",
+      "scope": "Kuwait, tourist visa application documents.",
+      "type": "Sourced travel guidance",
+      "authority": "Kuwait Ministry of Interior",
+      "url": "https://kuwaitvisa.moi.gov.kw/tourist-visa-instructions",
       "checked": "2026-12-04"
     }
   ],
@@ -26704,6 +27012,17 @@ globalThis.travelRestrictions = {
       "authority": "Vanuatu Customs",
       "url": "https://vanuatucustoms.gov.vu/images/Laws_Regulations/Customs_Regulations/CustomsProhibited_Import_Regulations_Order_No.115_of_2014.pdf#page=6",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-vu-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "On arrival in Vanuatu, declare food, plants, animals and their products, as well as covered used outdoor equipment such as camping gear. Keep items ready for inspection.",
+      "scope": "Vanuatu, traveler biosecurity declarations and inspections.",
+      "type": "Sourced travel guidance",
+      "authority": "Biosecurity Vanuatu",
+      "url": "https://biosecurity.gov.vu/index.php/travellers",
+      "checked": "2026-12-04"
     }
   ],
   "WS": [
@@ -27572,6 +27891,17 @@ globalThis.travelRestrictions = {
       "authority": "Rwanda Ministry of Environment and Rwanda Environment Management Authority",
       "url": "https://www.environment.gov.rw/fileadmin/user_upload/Moe/Publications/Laws_and_Regulations/Law_relating_to_the_prohibition_of_manufacturing__importation__use_and_sale_of_plastic_carry_bags-.pdf#page=5",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b13-rw-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Rwanda’s immigration authority requires tourist visa applicants to have funds for their stay. Officials can request evidence online, at a Rwandan mission or at entry.",
+      "scope": "Rwanda, evidence of funds for tourist visa applicants.",
+      "type": "Sourced travel guidance",
+      "authority": "Rwanda Directorate General of Immigration and Emigration",
+      "url": "https://www.migration.gov.rw/index.php?L=1&id=11",
+      "checked": "2026-12-04"
     }
   ],
   "UG": [
@@ -27717,6 +28047,17 @@ globalThis.travelRestrictions = {
       "authority": "Uganda Wildlife Authority",
       "url": "https://ugandawildlife.org/wp-content/uploads/2024/07/Guidelines-for-the-management-of-gorilla-and-chimpanzee-tracking-JULY-2024.pdf#page=6",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "next-20261204-b13-ug-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Uganda’s single-entry tourist visa checklist asks for a tour plan, travel itinerary or booking, and a hotel booking or other address.",
+      "scope": "Uganda, single-entry tourist visa application.",
+      "type": "Sourced travel guidance",
+      "authority": "Uganda Directorate of Citizenship and Immigration Control",
+      "url": "https://www.immigration.go.ug/services/tourist-visa",
+      "checked": "2026-12-04"
     }
   ],
   "SC": [
@@ -27927,6 +28268,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Air Seychelles",
       "url": "https://fly.airseychelles.com/en/before-you-fly/baggage-information",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b12-sc-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Seychelles prohibits importing plastic bags outside the exemptions listed in its regulations. Pack a reusable alternative and check whether an exemption applies to the specific bag.",
+      "scope": "Seychelles, regulated plastic bag imports.",
+      "type": "Sourced travel guidance",
+      "authority": "Seychelles Landscape and Waste Management Agency",
+      "url": "https://lwma.gov.sc/wp-content/uploads/2024/01/REGULATIONS_ENVIRONMENT-PROTECTION-RESTRICTION-ON-MANUFACTURING-IMPORTATION-DISTRIBUTION-AND-SALE-OF-PLASTIC-BAGS-2017.pdf#page=2",
       "checked": "2026-12-04"
     }
   ],
@@ -28141,20 +28493,20 @@ globalThis.travelRestrictions = {
       "authority": "Bahrain Supreme Council for Environment, Decision 3 of 2017, Article 4 and Annex 3",
       "url": "https://www.lloc.gov.bh/PDF/RSCE0317.pdf#page=2",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "next-20261204-b12-bh-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Bahrain’s visit-visa conditions list a valid passport, a return ticket, sufficient support for the traveler and dependants, and a local address.",
+      "scope": "Bahrain, visit-visa conditions.",
+      "type": "Sourced travel guidance",
+      "authority": "Bahrain Nationality, Passports and Residence Affairs",
+      "url": "https://www.npra.gov.bh/en/terms-and-conditions/",
+      "checked": "2026-12-04"
     }
   ],
   "FJ": [
-    {
-      "id": "s2-20261128-c65-fj-before_go-biosecurity",
-      "phase": "before_go",
-      "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Fresh food can be seized under Fiji’s quarantine rules. UK guidance notes luggage screening at Nadi Airport and possible allowances under country-specific quarantine agreements.",
-      "scope": "Fiji border food imports, Nadi Airport screening.",
-      "type": "Official guidance",
-      "authority": "UK Foreign, Commonwealth & Development Office",
-      "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements",
-      "checked": "2026-11-28"
-    },
     {
       "id": "s2-20261128-c65-fj-before_go-customs",
       "phase": "before_go",
@@ -28297,6 +28649,28 @@ globalThis.travelRestrictions = {
       "authority": "Fiji Ministry of Immigration",
       "url": "https://www.immigration.gov.fj/visit-transit-in-fiji",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-fj-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Fiji regulates imports of covered plastic bags. Certain otherwise permitted non-biodegradable bags and covered plastic sheets or rolls require an Environment import permit. Pack a reusable bag and check the scope if bringing regulated products.",
+      "scope": "Fiji, specified plastic imports under the trade portal guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "Fiji Trade Portal",
+      "url": "https://fijitradeportal.gov.fj/en-gb/site/display/211",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b13-fj-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "On arrival in Fiji, declare biosecurity-risk items, including food, animal and plant products, soil and used camping or sports gear. Keep these items available for inspection or use a biosecurity amnesty bin before clearance.",
+      "scope": "Fiji, passenger arrival biosecurity declarations.",
+      "type": "Sourced travel guidance",
+      "authority": "Fiji Revenue and Customs Service",
+      "url": "https://frcs.org.fj/our-services/customs/travellers/visiting-fiji/arriving-in-fiji/",
+      "checked": "2026-12-04"
     }
   ],
   "MV": [
@@ -28398,6 +28772,17 @@ globalThis.travelRestrictions = {
       "authority": "Maldives Government oneGov",
       "url": "https://one.gov.mv/support/guidelines/cms-guideline-41-main",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "next-20261204-b12-mv-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Submit the Maldives’ free IMUGA Traveller Declaration within 96 hours before your arrival flight. Use the official government portal.",
+      "scope": "Maldives, inbound air traveler declaration.",
+      "type": "Sourced travel guidance",
+      "authority": "Maldives Immigration",
+      "url": "https://imuga.immigration.gov.mv/traveller",
+      "checked": "2026-12-04"
     }
   ],
   "GH": [
@@ -30454,6 +30839,17 @@ globalThis.travelRestrictions = {
       "authority": "Niue Immigration Department",
       "url": "https://gov.nu/notice-board/niue-immigration-department",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-nu-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Niue lists a customs import prohibition for covered plastic shopping bags and its tourism authority describes the single-use shopping bag phaseout. Pack a reusable bag and check any exception with Customs.",
+      "scope": "Niue, plastic shopping bags.",
+      "type": "Sourced travel guidance",
+      "authority": "Niue Government and Niue Tourism",
+      "url": "https://www.gov.nu/media/pages/information/51f88605f2-1779840449/niue-legislation-supplement-2021-2024-part-1.pdf#page=43",
+      "checked": "2026-12-04"
     }
   ],
   "TK": [
@@ -30690,6 +31086,28 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Cook Islands Ministry of Finance and Economic Management",
       "url": "https://www.mfem.gov.ck/customs-airport",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-ck-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The Cook Islands National Environment Service says import of non-biodegradable plastic shopping bags is prohibited and covered biodegradable plastic shopping bags require an import licence. Pack reusable alternatives.",
+      "scope": "Cook Islands, regulated plastic shopping bag imports.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands National Environment Service",
+      "url": "https://environment.gov.ck/applications-permits/other-permits/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-ck-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare food, animal and plant products and other potentially regulated items on your arrival card. Clean used footwear and camping or hiking equipment before travel and declare it if unsure.",
+      "scope": "Cook Islands, passenger biosecurity declaration and inspection.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands Ministry of Agriculture and Airport Authority",
+      "url": "https://agriculture.gov.ck/biosecurity/arrival-passengers/",
       "checked": "2026-12-04"
     }
   ],
@@ -32377,6 +32795,17 @@ globalThis.travelRestrictions = {
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/fiche/obligation-declarative-dargent-liquide",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b14-mq-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "French Customs lists general value relief for qualifying purchases and gifts carried into Martinique of up to EUR 1,000 from mainland France or elsewhere in the EU. On non-EU routes the limits are EUR 430 for travelers aged 15 or older and EUR 150 for younger travelers. Declare goods above applicable allowances.",
+      "scope": "Martinique, inbound personal purchases and gifts by origin.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-aux-antilles",
+      "checked": "2026-12-04"
     }
   ],
   "ET": [
@@ -32943,6 +33372,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Brunei Attorney General’s Chambers",
       "url": "https://www.agc.gov.bn/AGC%20Images/LAWS/ACT_PDF/P/CHAPTER%20148.pdf#page=21",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-bn-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Royal Brunei prohibits using power banks and charging devices with them during flights. Keep a power bank switched off and follow the airline’s current cabin storage instructions.",
+      "scope": "Royal Brunei Airlines-operated flights.",
+      "type": "Sourced travel guidance",
+      "authority": "Royal Brunei Airlines",
+      "url": "https://www.flyroyalbrunei.com/south-korea/en/travel-update-power-banks-27-march-2025/",
       "checked": "2026-12-04"
     }
   ],
@@ -33682,6 +34122,28 @@ globalThis.travelRestrictions = {
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/fiche/obligation-declarative-dargent-liquide",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-re-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On French bee flights, keep power banks on your person or under the seat in front of you, away from overhead bins. Do not use or recharge them onboard.",
+      "scope": "French bee-operated flights, including its Réunion services.",
+      "type": "Sourced travel guidance",
+      "authority": "French bee",
+      "url": "https://support.frenchbee.com/hc/fr/articles/360037046592-Puis-je-transporter-un-appareil-qui-contient-une-batterie-au-lithium",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b14-re-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "For qualifying purchases and gifts carried into Réunion from mainland France or another EU country, French Customs lists general value relief up to EUR 1,000. Check separate product and quantity limits, including for tobacco and alcohol.",
+      "scope": "Réunion, inbound passenger baggage from mainland France or another EU country.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-la-reunion",
+      "checked": "2026-12-04"
     }
   ],
   "NF": [
@@ -33925,6 +34387,28 @@ globalThis.travelRestrictions = {
       "authority": "French Polynesia Customs",
       "url": "https://www.service-public.pf/douane/particuliers/je-voyage/les-franchises/",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-pf-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On French bee flights, keep power banks on your person or under the seat in front of you, away from overhead bins. Do not use or recharge them onboard.",
+      "scope": "French bee-operated flights, including its French Polynesia services.",
+      "type": "Sourced travel guidance",
+      "authority": "French bee",
+      "url": "https://support.frenchbee.com/hc/fr/articles/360037046592-Puis-je-transporter-un-appareil-qui-contient-une-batterie-au-lithium",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b15-pf-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before carrying regulated plants or plant products between French Polynesian islands, arrange the required inspection and inter-island transport authorization. Keep the authorization with the items.",
+      "scope": "French Polynesia, inter-island movement of covered plants and produce.",
+      "type": "Sourced travel guidance",
+      "authority": "French Polynesia Biosecurity Directorate",
+      "url": "https://www.service-public.pf/biosecurite/accueil/particuliers/transport-entre-les-iles/conditions-generales-pour-le-transport-entre-les-iles/",
+      "checked": "2026-12-04"
     }
   ],
   "IO": [
@@ -34117,6 +34601,28 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Isle of Man legislation register",
       "url": "https://www.legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1936/1936-0001/EmergencyPowersAct1936_1.pdf",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b11-im-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "The Isle of Man says a Schengen visa does not cover a visit. Holders of valid UK or Channel Islands visas may travel within the Common Travel Area without a separate Isle of Man visa. Visitors arriving via Dublin should present themselves and their passport to Isle of Man Immigration.",
+      "scope": "Isle of Man, visa recognition within the Common Travel Area and Dublin arrivals.",
+      "type": "Sourced travel guidance",
+      "authority": "Isle of Man Immigration",
+      "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/visit/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b13-im-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "The Isle of Man’s current foot-and-mouth safeguards bar personal imports of covered meat and dairy from the EU single-market area and listed associated territories, including commercially packaged and duty-free products.",
+      "scope": "Isle of Man, current personal import safeguards against foot-and-mouth disease.",
+      "type": "Sourced travel guidance",
+      "authority": "Isle of Man Department of Environment, Food and Agriculture",
+      "url": "https://www.gov.im/categories/business-and-industries/agriculture/types-of-notifiable-diseases/foot-and-mouth-disease-fmd/",
       "checked": "2026-12-04"
     }
   ],
@@ -34327,6 +34833,17 @@ globalThis.travelRestrictions = {
       "authority": "Latvia State Revenue Service",
       "url": "https://www.vid.gov.lv/en/cash",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-lv-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Covered third-country nationals without a Latvian-issued visa or residence permit must file the electronic travel declaration no later than 48 hours before entering Latvia. Check the foreign ministry’s nationality and status exemptions, then use the official portal if required.",
+      "scope": "Latvia, electronic travel declaration for covered third-country nationals.",
+      "type": "Sourced travel guidance",
+      "authority": "Latvia Ministry of Foreign Affairs",
+      "url": "https://www.mfa.gov.lv/en/electronic-travel-declaration",
+      "checked": "2026-12-04"
     }
   ],
   "FO": [
@@ -34366,6 +34883,17 @@ globalThis.travelRestrictions = {
       "authority": "Romanian Customs",
       "url": "https://www.customs.ro/calatori/intrarea-in-romania-dintr-un-stat-neunional",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-ro-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Romanian immigration law sets a means-of-support amount of EUR 50 per day with a EUR 500 minimum or equivalent for holders of the specified uniform or limited-territorial-validity visas.",
+      "scope": "Romania, specified visa holders under Article 6(1)(c).",
+      "type": "Sourced travel guidance",
+      "authority": "Romanian General Inspectorate for Immigration",
+      "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/04/ORDONANTA-DE-URGENTA-nr.-194-din-12-decembrie-2002.pdf#page=11",
+      "checked": "2026-12-04"
     }
   ],
   "SK": [
@@ -34378,6 +34906,17 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Slovak Financial Administration",
       "url": "https://www.financnasprava.sk/sk/aktualne-dan-clo/faq/clo-spd/clo/_1",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "next-20261204-b10-sk-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Slovakia’s foreign ministry lists EUR 56 per person per day for covered third-country nationals at border control. Officials account for partially covered expenses, and a certified invitation may substitute where applicable.",
+      "scope": "Slovakia, proof of funds for covered third-country entrants.",
+      "type": "Sourced travel guidance",
+      "authority": "Slovakia Ministry of Foreign and European Affairs",
+      "url": "https://www.mzv.sk/en/services/information-for-foreigners/accompanying-documents",
       "checked": "2026-12-04"
     }
   ],
@@ -34430,6 +34969,19 @@ globalThis.travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Republic of Cyprus Customs",
       "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-04"
+    }
+  ],
+  "EE": [
+    {
+      "id": "next-20261204-b10-ee-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Estonia’s crisis portal says the named Estonian–Russian road border crossings are closed to vehicles and pedestrians from December 1, 2026. Check the current official notice before planning overland travel on this route.",
+      "scope": "Estonia–Russia road crossings named in the closure notice.",
+      "type": "Sourced travel guidance",
+      "authority": "Estonian government crisis portal and Ministry of Foreign Affairs",
+      "url": "https://www.kriis.ee/en/suspension-border-crossings",
       "checked": "2026-12-04"
     }
   ]

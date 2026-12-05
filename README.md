@@ -7,6 +7,12 @@ TravelPrep is an offline-capable travel reference and trip-planning app for 196 
 
 Travel information can change. Verify current entry, health, safety, transportation, and other time-sensitive details with official sources before travel. A profile marked complete means it meets this project's data-coverage checks; it is not a guarantee that every fact or external link is current.
 
+## What's new in v1.2.17
+
+Adds or updates 51 sourced travel advisories across 44 destinations from the December 4 before-you-go follow-up. Guidance with unresolved details is marked Check before travel.
+
+See the [release notes](docs/Release-Notes-v1.2.17.md).
+
 ## What's new in v1.2.16
 
 Adds or updates 118 sourced travel advisories across 94 destinations from the December 4 before-you-go review. Guidance with unresolved details is marked Check before travel.
