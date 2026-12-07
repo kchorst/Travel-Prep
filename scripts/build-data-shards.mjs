@@ -53,7 +53,8 @@ const capitalCoordinatesText = readFileSync(capitalCoordinatesPath, "utf8");
 const capitalCoordinates = JSON.parse(capitalCoordinatesText);
 const worldMapText = readFileSync(worldMapPath, "utf8");
 const worldMap = JSON.parse(worldMapText);
-const restrictionText = readFileSync(path.join(root, "travel-restrictions.js"), "utf8");
+const restrictionText = ["travel-restrictions.js", "travel-restrictions-update.js"]
+  .map(asset => readFileSync(path.join(root, asset), "utf8")).join("\n");
 if (!Array.isArray(destinations) || destinations.length === 0) {
   throw new Error("destinations.json must contain a non-empty array");
 }
