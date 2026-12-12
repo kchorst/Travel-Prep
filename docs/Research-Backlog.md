@@ -1,16 +1,16 @@
 # Travel restrictions research backlog
 
-Updated December 7, 2026 after four 50-check rounds.
+Updated December 11, 2026 after seven rounds covering 350 destination and category checks.
 
 | Measure | Checks |
 | --- | ---: |
-| Destination-category checks | 9,625 |
-| Scoped evidence or conditional finding recorded | 6,433 |
-| Open checks | 3,192 |
-| Open checks with a dated review | 69 |
-| Open checks awaiting a first recorded review | 3,123 |
-| Destinations with open checks | 237 of 275 |
+| Destination and category checks | 9,625 |
+| Scoped evidence or conditional finding recorded | 6,800 |
+| Open checks | 2,825 |
+| Open checks with a dated finding or research note | 221 |
+| Open checks awaiting a dated finding or research note | 2,604 |
+| Destinations with open checks | 232 of 275 |
 
-The four rounds reviewed 200 checks. 131 gained scoped evidence, 4 had a reported rule without official confirmation, 56 were conflicting or unclear, and 9 yielded no applicable finding. A checked category can still contain unresolved traveler, route or product exceptions.
+The seven rounds added scoped evidence to 218 checks. Travel-Prep publishes all 218, including the 63 that also appear in VisaBrowser. The remaining 132 checks retain research notes, including 18 with conflicting or unclear guidance. The preliminary first-scan panel preserves its original coverage snapshot. The table above reflects the current cumulative register.
 
-The next research batch allocates 60% to the least-covered destinations and 40% to those closest to complete. Prioritize checks awaiting a first recorded review and use the dated open entries for targeted follow-up. The cumulative research matrix and findings register carry the individual check keys; the [200 research records](../research/first-scan/published-evidence-2026-12-07.csv) show this release's disposition.
+The [350 research records](../research/first-scan/reviewed-evidence-2026-12-11.csv) show the evidence status and release disposition for each check.
