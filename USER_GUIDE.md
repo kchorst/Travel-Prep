@@ -1,4 +1,4 @@
-# TravelPrep v1.2.22 User Guide
+# TravelPrep v1.2.23 User Guide
 
 Open **Travel restrictions** to see sourced guidance under **Before you go** and **During your visit**. For a destination without a full profile, select it in **Preliminary travel alerts** to see any available advisories.
 
