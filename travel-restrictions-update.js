@@ -799,6 +799,50 @@
       "authority": "International Civil Aviation Organization (ICAO)",
       "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r6-hn-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "The tobacco-control law identifies categories of public and private places where tobacco use is prohibited.",
+      "scope": "Tobacco consumption in covered Honduran premises",
+      "type": "Sourced travel guidance",
+      "authority": "Honduras Judiciary legal library",
+      "url": "https://www.poderjudicial.gob.hn/Cedij/Leyes/Leyes%202010/Ley%20Especial%20para%20el%20Control%20del%20Tabaco.pdf?csf=1&e=66YKEW#page=7",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-hn-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Honduras’s aviation agency publishes a drone registration process and separate requirements for commercial or institutional operators.",
+      "scope": "Civil drone operations in Honduras",
+      "type": "Sourced travel guidance",
+      "authority": "Honduran Civil Aviation Agency",
+      "url": "https://ahac.gob.hn/Registro_Drone",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-hn-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "U.S. travel advice warns that possession of marijuana or CBD products can expose travelers to prosecution even where they obtained a foreign prescription.",
+      "scope": "Possession of cannabis or CBD products in Honduras",
+      "type": "Government travel advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/honduras.html?os=win",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-hn-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Honduras Customs circulates an executive decree that prohibits import of certain covered products that incite violence or pornography.",
+      "scope": "Import of specific covered material in Honduras",
+      "type": "Sourced travel guidance",
+      "authority": "Honduras Customs",
+      "url": "https://www.aduanas.gob.hn/wp-content/uploads/2019/03/DARA-DTA-108-2019-vigente.pdf#page=1",
+      "checked": "2026-12-13"
     }
   ],
   "HU": [
@@ -1022,6 +1066,17 @@
       "authority": "UNESCO World Heritage advisory-body evaluation, citing Comoros Law 20-033/AU",
       "url": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=41",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-km-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Comoros law prohibits import and certain other dealings in nonbiodegradable plastic bags and packaging.",
+      "scope": "Import of nonbiodegradable plastic packaging and bags in the Comoros",
+      "type": "Sourced travel guidance",
+      "authority": "Union of the Comoros Ministry of Justice",
+      "url": "https://justice.gouv.km/wp-content/uploads/2025/03/loi-n-17-011au-du-6-juin-2017-portant-interdiction-de-la-production-de-limportation-de-la-commercialisation-et-de-la-distribution-des-emballages-et-sachets-plastiques-non-biodegradables.pdf#page=2",
+      "checked": "2026-12-13"
     }
   ],
   "KZ": [
@@ -1180,6 +1235,28 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/liechtenstein.html",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r6-li-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Smoking is generally prohibited in public buildings and public transport under Liechtenstein’s tobacco prevention rules. Check venue-specific exceptions.",
+      "scope": "Liechtenstein public smoking",
+      "type": "Sourced travel guidance",
+      "authority": "Liechtenstein National Administration",
+      "url": "https://www.llv.li/en/business/safety-protection/food-consumer-protection/tobacco-prevention",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-li-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Liechtenstein is within the Swiss customs territory. Swiss federal customs handles export clearance under the customs treaty, so verify controls and documentation if departing that common customs territory with a restricted item.",
+      "scope": "Liechtenstein departures across the Swiss customs territory’s external border",
+      "type": "Sourced travel guidance",
+      "authority": "Liechtenstein National Administration",
+      "url": "https://www.llv.li/en/individuals/mobility-travel-and-abroad/border-crossing-and-goods-traffic",
+      "checked": "2026-12-13"
     }
   ],
   "LK": [
@@ -1749,6 +1826,39 @@
       "authority": "Paraguay National Directorate of Tax Revenue",
       "url": "https://www.dnit.gov.py/en/web/portal-institucional/declaraci%C3%B3n-electr%C3%B3nica-aduanera-de-viajeros",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r6-py-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "The health ministry describes a decree prohibiting smoking or vaping in covered enclosed spaces.",
+      "scope": "Smoking and vaping in covered enclosed public and work spaces in Paraguay",
+      "type": "Sourced travel guidance",
+      "authority": "Paraguay Ministry of Public Health and Social Welfare",
+      "url": "https://dgvs.mspbs.gov.py/decreto-inhabilita-fumar-o-vapear-en-espacios-cerrados/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-py-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Resolution 1049/2026 establishes prohibited and restricted airspace zones for remotely piloted aircraft and systems.",
+      "scope": "Drone flights in Paraguayan airspace",
+      "type": "Sourced travel guidance",
+      "authority": "Paraguay National Directorate of Civil Aviation",
+      "url": "https://www.dinac.gov.py/v3/index.php/dinac/direcciones/direccion-de-aeronautica/item/3666-resolucion-n-1049-2026-drone",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-py-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Canadian consular guidance recommends retaining medication in its original container and carrying a copy of the prescription.",
+      "scope": "Personal prescribed medicine during a visit to Paraguay",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/paraguay",
+      "checked": "2026-12-13"
     }
   ],
   "SA": [
@@ -1876,6 +1986,28 @@
       "authority": "US Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/somalia.html",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r6-so-during_visit-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "UK travel advice recommends following local dress codes in Somalia.",
+      "scope": "Visitor clothing and local customs in Somalia",
+      "type": "Government travel advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-so-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Canada advises travelers in Somalia to keep medication in the original labeled container and warns that most prescription medicines are unavailable locally.",
+      "scope": "Personal prescription medicines while visiting Somalia",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/somalia",
+      "checked": "2026-12-13"
     }
   ],
   "SS": [
@@ -2135,6 +2267,28 @@
       "authority": "Turks and Caicos Islands Airports Authority",
       "url": "https://tciairports.com/rates-and-charges",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r6-tc-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "The ordinance restricts smoking or holding lit tobacco in covered public places. Follow venue signs and use authorized smoking areas where provided.",
+      "scope": "Turks and Caicos Islands public places under the ordinance",
+      "type": "Sourced travel guidance",
+      "authority": "Turks and Caicos Tobacco Control Ordinance, published copy",
+      "url": "https://assets.tobaccocontrollaws.org/uploads/legislation/Turks%20and%20Caicos/Turks-and-Caicos-TC-Ord-2015-native.pdf#page=14",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-tc-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The authority requires permission in specified circumstances for small drones used for aerial work or equipped for data acquisition or surveillance, such as flights in congested areas or near people or property.",
+      "scope": "Turks and Caicos drone operations under the listed categories",
+      "type": "Sourced travel guidance",
+      "authority": "Turks and Caicos Islands Civil Aviation Authority",
+      "url": "https://tcicaa.org/operations-safety/aircrafts/unmanned-aircraft",
+      "checked": "2026-12-13"
     }
   ],
   "TJ": [
@@ -2787,6 +2941,72 @@
       "authority": "Uzbekistan Ministry of Justice legal advice portal",
       "url": "https://advice.adliya.uz/ru/document/2507",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r5-uz-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Uzbekistan Tourism publishes instructions for cash leaving the country, including documentary treatment when carrying foreign currency brought in earlier.",
+      "scope": "Cash departing Uzbekistan",
+      "type": "Sourced travel guidance",
+      "authority": "Uzbekistan Tourism Committee",
+      "url": "https://gov.uz/en/uzbektourism/news/view/240965",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-uz-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Canadian travel guidance describes local alcohol and conduct rules and tells visitors to follow local laws. Check posted venue and public-place restrictions.",
+      "scope": "Public conduct in Uzbekistan",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/uzbekistan",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-uz-during_visit-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "U.S. business-travel guidance describes local dress norms in Uzbekistan. Consider the setting and local custom when choosing clothing for meetings and visits.",
+      "scope": "Business and visitor etiquette in Uzbekistan",
+      "type": "Government travel advisory",
+      "authority": "U.S. International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/uzbekistan-business-travel",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-uz-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Uzbekistan’s aviation agency describes restrictions on operating unmanned aircraft and the authorization framework under Cabinet Resolution No. 658.",
+      "scope": "Civil drone operation in Uzbekistan",
+      "type": "Sourced travel guidance",
+      "authority": "Uzbekistan Civil Aviation Agency",
+      "url": "https://gov.uz/en/uzcaa/pages/dronlar-uua",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-uz-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Uzbekistan publishes separate authorization guidance for importing and exporting wild animals and their parts and products. Verify the CITES procedure for a listed specimen before travel.",
+      "scope": "Regulated wildlife items crossing Uzbekistan’s border",
+      "type": "Sourced travel guidance",
+      "authority": "Uzbekistan Ministry of Justice information service",
+      "url": "https://advice.adliya.uz/ru/document/409",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-uz-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "UK travel advice tells travelers to verify controlled prescription medicines before traveling and keep prescription or other supporting documents available for customs.",
+      "scope": "Personal medicines while visiting Uzbekistan",
+      "type": "Government travel advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/entry-requirements",
+      "checked": "2026-12-13"
     }
   ],
   "VN": [
@@ -3255,6 +3475,17 @@
       "authority": "Bratislava Tourist Board",
       "url": "https://www.visitbratislava.com/sights-attractions/franciscan-church-of-lords-annunciation-bratislava/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r8-sk-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Canadian travel guidance recommends keeping prescriptions and verifying medicine legality before visiting Slovakia. It does not confirm a blanket approval for controlled ingredients.",
+      "scope": "Prescription medication used during a visit to Slovakia",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/slovakia",
+      "checked": "2026-12-13"
     }
   ],
   "SN": [
@@ -3459,6 +3690,39 @@
       "authority": "US Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/serbia.html",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r5-rs-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Serbia Customs requires travelers to declare EUR 10,000 or more or its equivalent. Nonresidents taking out covered amounts may need an entry declaration or other evidence identified by Customs.",
+      "scope": "Serbia departure, cash declaration and nonresident supporting evidence",
+      "type": "Sourced travel guidance",
+      "authority": "Serbia Customs Administration",
+      "url": "https://carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-rs-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "WHO lists smoke-free coverage in Serbian settings including government facilities. Check posted smoking rules at each venue.",
+      "scope": "Serbia, settings identified in WHO’s tobacco profile",
+      "type": "Sourced travel guidance",
+      "authority": "World Health Organization country profile for Serbia",
+      "url": "https://cdn.who.int/media/docs/default-source/country-profiles/tobacco/gtrc-2025/tobacco-2025-srb.pdf",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-rs-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The civil aviation authority says foreign unmanned aircraft need its flight authorization. Check any additional approval before flying.",
+      "scope": "Foreign drone operations in Serbia",
+      "type": "Sourced travel guidance",
+      "authority": "Serbian Civil Aviation Directorate",
+      "url": "https://cad.gov.rs/strana/36291/Frequently-Asked-Questions-FAQ-Regarding-Foreign-Drone-Operations-in-the-Republic-of-Serbia?lang=en",
+      "checked": "2026-12-13"
     }
   ],
   "JM": [
@@ -3553,6 +3817,17 @@
       "authority": "DAAF Réunion",
       "url": "https://daaf.reunion.agriculture.gouv.fr/envoi-et-transport-de-vegetaux-depuis-la-reunion-campagne-2024-2025-a2027.html",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r8-re-during_visit-heritage",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "The ministry describes prior authorization for works affecting classified historical buildings.",
+      "scope": "Works on buildings classified as historical monuments in Réunion under French heritage law",
+      "type": "Sourced travel guidance",
+      "authority": "French Ministry of Culture",
+      "url": "https://www.culture.gouv.fr/thematiques/monuments-sites/interventions-demarches/travaux-sur-un-objet-un-immeuble-un-espace/intervenir-sur-un-immeuble-classe?switchTo=fre-FR",
+      "checked": "2026-12-13"
     }
   ],
   "SZ": [
@@ -3722,6 +3997,61 @@
       "authority": "Avianca",
       "url": "https://ayuda.avianca.com/hc/en-us/articles/13522878045467-What-items-should-I-carry-in-my-carry-on-baggage",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-ni-during_visit-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Nicaragua’s published law requires hotels, boarding houses and similar businesses to keep an official register of foreign guests.",
+      "scope": "Foreign guest registers in Nicaraguan accommodation",
+      "type": "Sourced travel guidance",
+      "authority": "Nicaragua Official Gazette",
+      "url": "https://www.pgr.gob.ni/PDF/2024/GACETA/GACETA_18_01_2024.pdf#page=302",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r5-ni-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The protected-area management plan sets site-specific limits on tourist visits and activities.",
+      "scope": "Cumaica-Cerro Alegre protected area, Nicaragua",
+      "type": "Sourced travel guidance",
+      "authority": "Nicaragua Ministry of Environment and Natural Resources",
+      "url": "https://www.marena.gob.ni/docstext/prodep3/Plan-de-Manejo-Cumaica-Cerro-Alegre.pdf#page=124",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-ni-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Article 6 of Nicaragua’s tobacco control law prohibits smoking in specified public and private premises, subject to conditions for designated smoking areas.",
+      "scope": "Smoking in specified settings in Nicaragua",
+      "type": "Sourced travel guidance",
+      "authority": "Nicaragua National Assembly, Tobacco Control Law",
+      "url": "https://digesto.asamblea.gob.ni/consultas/util/pdf.php?rdd=UGnSbRVce34%3D&type=rdd#page=181",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-ni-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The law prohibits entry and use of unmanned systems by natural and legal persons, except in the cases expressly defined by the law.",
+      "scope": "Drone use in Nicaragua under the law on unmanned systems",
+      "type": "Sourced travel guidance",
+      "authority": "Nicaragua Official Gazette",
+      "url": "https://www.pgr.gob.ni/PDF/2024/GACETA/GACETA_13_12_2024.pdf#page=4",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-ni-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Nicaragua’s submission says individuals traveling with internationally controlled medicines must carry a valid prescription and comply with the stated quantity conditions.",
+      "scope": "Personal possession and travel documentation for controlled medicines in Nicaragua",
+      "type": "Sourced travel guidance",
+      "authority": "International Narcotics Control Board, Nicaragua national submission",
+      "url": "https://incb.org/documents/Travellers/files/NIC_ENG_2016.pdf#page=1",
+      "checked": "2026-12-13"
     }
   ],
   "VA": [
@@ -4020,6 +4350,28 @@
       "authority": "Gorongosa National Park",
       "url": "https://gorongosa.org/park-fees-and-rules/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-mz-during_visit-driving",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Canada's government travel advice provides road precautions and describes traffic enforcement in Mozambique.",
+      "scope": "Mozambique public-road driving",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/mozambique",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-mz-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Mozambique's conservation administration describes CITES permits for import, export or re-export of listed specimens.",
+      "scope": "Mozambique protected-specimen border documentation",
+      "type": "Sourced travel guidance",
+      "authority": "Mozambique National Administration of Conservation Areas",
+      "url": "https://www.anac.gov.mz/turismo/turismo-cinegetico/",
+      "checked": "2026-12-13"
     }
   ],
   "MT": [
@@ -4283,6 +4635,28 @@
       "authority": "Macao Government Tourism Office",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson/14262",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-mo-during_visit-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Macao Administrative Regulation 48/2022 sets out how hotel operators submit lodging information on nonresident guests to the Public Security Police Force.",
+      "scope": "Macao licensed hotel operator reporting for nonresident guests",
+      "type": "Sourced travel guidance",
+      "authority": "Macao Official Gazette",
+      "url": "https://bo.dsaj.gov.mo/bo/i/2022/44/regadm48.asp",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-mo-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Macao Customs states that outgoing travelers must submit a cash or bearer-instrument declaration form if requested by the customs officer.",
+      "scope": "Macao departure cash and bearer negotiable instrument declarations",
+      "type": "Sourced travel guidance",
+      "authority": "Macao Customs Service",
+      "url": "https://www.customs.gov.mo/download/form/en_SA213.pdf#page=2",
+      "checked": "2026-12-13"
     }
   ],
   "RW": [
@@ -4547,6 +4921,17 @@
       "type": "Sourced travel guidance",
       "authority": "Malawi Tourism and Hotels Act via MalawiLII",
       "url": "https://malawilii.org/akn/mw/act/1965/51/eng%402014-12-31",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r5-mw-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Malawi lists a permit form to enter a national park under the National Parks and Wildlife framework.",
+      "scope": "Malawi national parks covered by the wildlife regulations",
+      "type": "Sourced travel guidance",
+      "authority": "Malawi Government Trade Portal",
+      "url": "https://portal.trade.gov.mw/en-gb/site/display/150",
       "checked": "2026-12-13"
     }
   ],
@@ -4843,6 +5228,39 @@
       "authority": "Taiwan Ministry of Finance",
       "url": "https://www.mof.gov.tw/eng/singlehtml/f48d641f159a4866b1d31c0916fbcc71?cntId=a842154d9f5840bcb0623dcb8a4c767e",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-tw-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Taroko’s official FAQ explains separate park-entry and police mountain-entry permits for routes where both apply.",
+      "scope": "Applicable Taiwanese national park and mountain routes",
+      "type": "Sourced travel guidance",
+      "authority": "Taroko National Park",
+      "url": "https://www.taroko.gov.tw/en/listicle/faq/519",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-tw-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Taipei publishes designated smoke-free areas and applicable penalties.",
+      "scope": "Taipei designated smoke-free areas",
+      "type": "Sourced travel guidance",
+      "authority": "Taipei City Department of Health",
+      "url": "https://english.doh.gov.taipei/News_Content.aspx?n=5B2B003FFFBB3586&s=881B49EEE90AF6E3",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-tw-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Taipei Customs says protected wildlife and its products may not be imported or exported by passengers without a CITES permit.",
+      "scope": "Travelers moving protected wildlife or its products into or out of Taiwan",
+      "type": "Sourced travel guidance",
+      "authority": "Taipei Customs",
+      "url": "https://web.customs.gov.tw/etaipei/singlehtml/1367?cntId=cus12_86127_1367",
+      "checked": "2026-12-13"
     }
   ],
   "BY": [
@@ -5038,6 +5456,17 @@
       "authority": "Saint-Pierre-et-Miquelon Customs",
       "url": "https://www.douane975.fr/navigation-maritime/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r8-pm-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Saint-Pierre-et-Miquelon Customs requires vessel operators to contact Customs and provide a departure manifest for covered maritime departures.",
+      "scope": "Departing vessels from Saint-Pierre-et-Miquelon",
+      "type": "Sourced travel guidance",
+      "authority": "Saint-Pierre-et-Miquelon Customs",
+      "url": "https://www.douane975.fr/navigation-maritime/",
+      "checked": "2026-12-13"
     }
   ],
   "AI": [
@@ -5200,6 +5629,39 @@
       "authority": "Ethiopian Federal Negarit Gazeta, reproduced by the Chinese embassy",
       "url": "https://et.china-embassy.gov.cn/chn/asgk/flfg/202408/P020240801802900065982.pdf#page=9",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r5-et-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The ministry publishes a directive for permits for wildlife and habitat research.",
+      "scope": "Scientific study and research on wildlife and habitats in Ethiopia",
+      "type": "Sourced travel guidance",
+      "authority": "Ethiopian Ministry of Justice",
+      "url": "https://justice.gov.et/en/directives/guidelines-for-the-issuance-of-permits-for-the-study-and-research-of-wild-animals-and-their-habitats-directive-no-851-2014/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-et-during_visit-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "The advisory recommends conservative clothing and observing local traditions, with specific attention to Ethiopian Orthodox sites, rural areas and Ramadan.",
+      "scope": "Visitor conduct at Ethiopian religious sites and venues with conservative customs",
+      "type": "Government travel advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-et-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The proclamation makes importing electronic nicotine delivery systems and related cigarette-like technology punishable. The cited clause provides no explicit traveller exemption.",
+      "scope": "Import of electronic nicotine delivery systems and related cigarette-like products into Ethiopia",
+      "type": "Sourced travel guidance",
+      "authority": "Ethiopian Food and Drug Authority, Federal Negarit Gazette",
+      "url": "https://www.efda.gov.et/wp-content/uploads/2020/06/Food-and-Medicine-Administration-Proclamation-1112.pdf#page=70",
+      "checked": "2026-12-13"
     }
   ],
   "MR": [
@@ -5224,6 +5686,28 @@
       "authority": "UK Foreign, Commonwealth and Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-mr-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The park law requires advance authorization for scientific research and provides for authorization for qualifying motorized transport within the marine section.",
+      "scope": "Prior approval for research and motorized transport in Banc d’Arguin National Park",
+      "type": "Sourced travel guidance",
+      "authority": "Mauritanian Official Gazette",
+      "url": "https://www.msgg.gov.mr/sites/default/files/2020-09/Loi%20N__%202000-024%20du%2019-01-00.pdf#page=6",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-mr-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "UK consular guidance says consuming alcohol is illegal for both Muslims and non-Muslims and advises respect for local customs, particularly during Ramadan and at religious sites.",
+      "scope": "Alcohol consumption and religious customs in Mauritania",
+      "type": "Government travel advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security",
+      "checked": "2026-12-13"
     }
   ],
   "SH": [
@@ -5379,6 +5863,50 @@
       "authority": "US Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.lby.html",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r6-ly-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "U.S. consular guidance describes penalties connected to possessing or consuming alcohol in Libya.",
+      "scope": "Alcohol and local conduct in Libya",
+      "type": "Government travel advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/libya.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-ly-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The authority’s public guidance calls for drone registration under local law.",
+      "scope": "Libyan civil drone regulation",
+      "type": "Sourced travel guidance",
+      "authority": "Libya Electronic Aviation Authority",
+      "url": "https://eaa.gov.ly/en/regulations/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-ly-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Libya’s decision restricts hunting, possession, trade and certain cross-border movements for covered wild animals and birds.",
+      "scope": "Trade in covered wild animals and birds in Libya",
+      "type": "Sourced travel guidance",
+      "authority": "Libyan Ministry of Environment decision, via FAOLEX",
+      "url": "https://www.fao.org/faolex/ar/documents/LEX-FAOC242843/minister-of-environment-decision-no-1046-of-2024-establishin-lby-2024",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-ly-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "U.S. travel guidance reports severe penalties for possession and use of illegal drugs in Libya.",
+      "scope": "Possession of illegal drugs in Libya",
+      "type": "Government travel advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/libya.html",
+      "checked": "2026-12-13"
     }
   ],
   "KH": [
@@ -5413,6 +5941,17 @@
       "type": "Sourced travel guidance",
       "authority": "Angkor Enterprise",
       "url": "https://www.angkorenterprise.gov.kh/en/group-help-center/6837c62019ea3a8905440140/help-center?id=682d4cc694e04eb3eb8fc946",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-kh-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Cambodia’s restricted-goods schedule says toy drones classified under subheading 9503.00.99 require authorization from the Ministries of National Defense and Post and Telecommunications.",
+      "scope": "Cambodia import of toy drones in the named tariff classification",
+      "type": "Sourced travel guidance",
+      "authority": "Cambodia General Department of Customs and Excise, restricted-goods schedule",
+      "url": "https://tools.customs.gov.kh/documents/reader/16357/17170663763358226/THE%20ENFORCEMENT%20OF%20THE%20LIST%20OF%20PROHIBETED%20AND%20RESTRICTED%20GOODS#page=108",
       "checked": "2026-12-13"
     }
   ],
@@ -5607,6 +6146,28 @@
       "authority": "Brunei Department of Civil Aviation",
       "url": "https://www.dca.gov.bn/Forms/Registration%20Operation%20Guidelines%20for%20UA%20Drone.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r5-bn-during_visit-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Section 3 requires lodging keepers to keep a guest register and covered guests to provide particulars and sign. It requires passport details when the guest has no identity card.",
+      "scope": "Covered paid lodging and guests aged 12 or above in Brunei",
+      "type": "Sourced travel guidance",
+      "authority": "Brunei Attorney General’s Chambers",
+      "url": "https://www.agc.gov.bn/AGC%20Images/LOB/pdf/Chp.122.pdf#page=4",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r5-bn-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The government portal lists a park entry-pass application and a separate travel-agent permit application.",
+      "scope": "Visits to Ulu Temburong National Park",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Brunei Darussalam",
+      "url": "https://www.gov.bn/services/Home.aspx/?lang=en",
+      "checked": "2026-12-13"
     }
   ],
   "NR": [
@@ -5688,6 +6249,17 @@
       "authority": "International Civil Aviation Organization (ICAO)",
       "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r5-vu-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "The Currency Declaration Act requires a declaration for VT 1,000,000 or more, or equivalent in other currencies, including instruments covered by its definition.",
+      "scope": "Individuals leaving Vanuatu carrying currency or covered monetary instruments",
+      "type": "Sourced travel guidance",
+      "authority": "Vanuatu Department of Customs and Inland Revenue",
+      "url": "https://customsinlandrevenue.gov.vu/images/legislations/Customs/Others/Currency_Declaration_Act_No_7_of_2009.pdf#page=3",
+      "checked": "2026-12-13"
     }
   ],
   "LU": [
@@ -5780,6 +6352,28 @@
       "authority": "Australian Antarctic Division",
       "url": "https://www.antarctica.gov.au/antarctic-operations/expeditioner-hub/biosecurity/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-aq-during_visit-driving",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "The Australian Antarctic Program restricts vehicle use to essential work and calls for use of snow or ice cover or designated ice-free routes, as applicable.",
+      "scope": "Australian Antarctic Program environmental code for expedition vehicle travel",
+      "type": "Sourced travel guidance",
+      "authority": "Australian Antarctic Division",
+      "url": "https://www.antarctica.gov.au/about-antarctica/environment/environment-policy-and-management/code-of-conduct/travel/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-aq-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The Environmental Protocol prohibits taking or harmful interference with Antarctic native wildlife except as permitted. National permit and cross-border CITES paperwork are distinct checks.",
+      "scope": "Antarctica Protocol Annex II wildlife taking and interference",
+      "type": "Sourced travel guidance",
+      "authority": "Antarctic Treaty Secretariat",
+      "url": "https://www.ats.aq/e/faflo.html",
+      "checked": "2026-12-13"
     }
   ],
   "BW": [
@@ -5817,6 +6411,28 @@
       "authority": "Maldives Civil Aviation Authority",
       "url": "https://www.caa.gov.mv/operations/flying-remotely-piloted-aircraft-%28drones%29-in-the-maldives",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r5-mv-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The guidelines say a special environmental permit is required to enter Hanifaru Island.",
+      "scope": "Hanifaru Island specifically, Baa Atoll",
+      "type": "Sourced travel guidance",
+      "authority": "Maldives Environmental Protection Agency",
+      "url": "https://broffice.gov.mv/en/files/2_Hanifaru_Island_Use_Guideline-_Eng.pdf#page=1",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-mv-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "UK travel advice says possession or drinking of alcohol outside holiday resorts can lead to arrest or deportation. It also advises against eating, drinking or smoking in public in daytime during Ramadan outside resorts.",
+      "scope": "Maldives non-resort public conduct",
+      "type": "Government travel advisory",
+      "authority": "UK FCDO",
+      "url": "https://www.gov.uk/foreign-travel-advice/maldives/safety-and-security",
+      "checked": "2026-12-13"
     }
   ],
   "MU": [
@@ -5959,6 +6575,28 @@
       "authority": "Civil Aviation Authority of Israel",
       "url": "https://www.gov.il/en/pages/flying-drone",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-il-during_visit-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "The advisory recommends clothing covering shoulders, upper arms and legs above the knee in Jerusalem and advises conservative dress in ultra-Orthodox neighbourhoods.",
+      "scope": "Visitor attire in Jerusalem and specified ultra-Orthodox areas covered by the advisory",
+      "type": "Government travel advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/israel/safety-and-security",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-il-during_visit-protected_areas",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "The parks authority offers dated and timed advance bookings, including at Hermon Stream’s Springs area, with options varying by site.",
+      "scope": "National parks and nature reserves participating in the official booking service",
+      "type": "Sourced travel guidance",
+      "authority": "Israel Nature and Parks Authority",
+      "url": "https://en.parks.org.il/%D7%94%D7%96%D7%9E%D7%A0%D7%95%D7%AA-%D7%9C%D7%90%D7%AA%D7%A8%D7%99%D7%9D",
+      "checked": "2026-12-13"
     }
   ],
   "PK": [
@@ -5972,6 +6610,17 @@
       "authority": "Australian Department of Foreign Affairs and Trade",
       "url": "https://www.smartraveller.gov.au/destinations/asia/pakistan",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r5-pk-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Pakistan's polio programme publishes departure vaccination guidance, expressly covering Pakistani nationals and long-term visitors staying four weeks or longer.",
+      "scope": "Pakistan departure polio vaccination guidance",
+      "type": "Sourced travel guidance",
+      "authority": "Pakistan Polio Eradication Programme",
+      "url": "https://www.poliofreepakistan.gov.pk/certificate/vaccination-certificate",
+      "checked": "2026-12-13"
     }
   ],
   "CM": [
@@ -6018,6 +6667,17 @@
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/cameroon",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r5-cm-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "A national parks order sets conditions on admission, visitation and movement in Cameroon’s national parks.",
+      "scope": "National park access in Cameroon",
+      "type": "Sourced travel guidance",
+      "authority": "Cameroon Ministry of Forestry and Wildlife",
+      "url": "https://minfof.gov.cm/admin/files/textes-juridiques.pdf#page=688",
+      "checked": "2026-12-13"
     }
   ],
   "PW": [
@@ -6053,6 +6713,17 @@
       "authority": "Nauru Airlines",
       "url": "https://www.nauruair.com/travel-info/dangerous-goods",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r5-pw-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Palau’s border authority requires reporting USD 10,000 or more in currency or bearer negotiable instruments on the departure form.",
+      "scope": "Travellers and accompanying baggage leaving Palau",
+      "type": "Sourced travel guidance",
+      "authority": "Palau Bureau of Customs and Border Protection",
+      "url": "https://bcbp.pw/?page_id=159",
+      "checked": "2026-12-13"
     }
   ],
   "BS": [
@@ -6145,6 +6816,17 @@
       "authority": "Antigua and Barbuda official legislation",
       "url": "https://laws.gov.ag/wp-content/uploads/2025/03/No.-10-of-2019-Environmental-Protection-and-Management-2019.pdf#page=57",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-ag-during_visit-protected_areas",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Antigua National Parks publishes the legal framework and managed boundaries for Nelson’s Dockyard National Park, including terrestrial and marine areas. Check activity-specific rules before filming or conducting a production.",
+      "scope": "Nelson’s Dockyard National Park",
+      "type": "Sourced travel guidance",
+      "authority": "Antigua National Parks Authority",
+      "url": "https://www.nationalparksantigua.com/acts-and-regulations/",
+      "checked": "2026-12-13"
     }
   ],
   "BQ": [
@@ -6190,6 +6872,28 @@
       "type": "Sourced travel guidance",
       "authority": "Belastingdienst Caribisch Nederland",
       "url": "https://english.belastingdienst-cn.nl/topics/customs-individuals/traveller-luggage/traveller-exemption",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-bq-during_visit-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "The Dutch government says its partial ban on face coverings does not extend to Bonaire, Sint Eustatius and Saba.",
+      "scope": "Specific Dutch national face-covering law only",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Netherlands",
+      "url": "https://www.government.nl/themes/justice-security-and-defence/ban-on-face-coverings/question-and-answer/ban-on-face-coverings/does-the-ban-on-face-coverings-apply-in-bonaire-st-eustatius-and-saba-as-special-municipalities-of-the-netherlands",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-bq-during_visit-protected_areas",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Bonaire’s park manager says a nature fee covers access to Bonaire National Marine Park and Washington Slagbaai National Park, subject to exemptions.",
+      "scope": "Bonaire protected areas only",
+      "type": "Sourced travel guidance",
+      "authority": "STINAPA Bonaire, protected-area manager",
+      "url": "https://stinapabonaire.org/contact/frequently-asked-questions/",
       "checked": "2026-12-13"
     }
   ],
@@ -6434,6 +7138,39 @@
       "authority": "Government of the Pitcairn Islands",
       "url": "https://www.government.pn/immigration",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-pn-during_visit-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Eligible short-stay visitors applying on arrival complete the combined immigration and biosecurity declaration with an officer.",
+      "scope": "Pitcairn short visitor visas on arrival",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Pitcairn Islands",
+      "url": "https://www.government.pn/immigration",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r5-pn-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Pitcairn's government requires applicants seeking a media visit to submit a request letter to the Mayor and Island Council first.",
+      "scope": "Pitcairn Islands media visits",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Pitcairn Islands",
+      "url": "https://www.government.pn/home",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-pn-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Pitcairn's Biosecurity Ordinance establishes prohibited and controlled import classes and allows the Chief Biosecurity Officer to specify licensing and clearance conditions for regulated articles.",
+      "scope": "Pitcairn Islands import clearance for regulated animals",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Pitcairn Islands",
+      "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/65e7ca6ff9453c3a0135d826/1709689480959/2024-03-03_Biosecurity_Ordinance_signed_and_dated_with_legal_report.pdf#page=10",
+      "checked": "2026-12-13"
     }
   ],
   "NF": [
@@ -6471,6 +7208,17 @@
       "authority": "French aviation information service",
       "url": "https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/PAC-N/AIRAC-2026-10-29/pdf/FR-GEN-1.3-fr-FR.pdf#page=3",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r6-wf-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "The territorial environmental report describes the customary tapu practice, under which certain sites can be treated as sacred or prohibited.",
+      "scope": "Wallis and Futuna site-specific customary restrictions",
+      "type": "Sourced travel guidance",
+      "authority": "Wallis and Futuna territorial administration",
+      "url": "https://www.wallis-et-futuna.gouv.fr/content/download/4132/29875/file/EIE_PPE2016-2023_WF_Rapport_20170511_Complet.pdf#page=44",
+      "checked": "2026-12-13"
     }
   ],
   "HK": [
@@ -6586,6 +7334,17 @@
       "type": "Sourced travel guidance",
       "authority": "Barbados Telecommunications Unit",
       "url": "https://www.telecoms.gov.bb/indexe9ba.html?catid=8%3Apages&id=95%3Adrones-how-to-apply-for-a-temporary-exemption&option=com_content&view=article",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-bb-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The published regulations set requirements for covered UAS operations and include controls on activity near aerodromes.",
+      "scope": "Unmanned aircraft operations in Barbados",
+      "type": "Sourced travel guidance",
+      "authority": "Barbados Official Gazette",
+      "url": "https://www.barbadosparliament.com/uploads/gazette/Gazette_January_20_2026_Part_A_VOL_CLXI_No_10_w_SIs_42_%26_43.pdf#page=27",
       "checked": "2026-12-13"
     }
   ],
@@ -6751,6 +7510,17 @@
       "authority": "Republic of the Marshall Islands Parliament",
       "url": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2006/2006-0068/2006-0068_1.pdf#page=11",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r7-mh-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "USDA publishes health certificate guidance for pets traveling from the United States to the Marshall Islands. Obtain the applicable permit and certificate before travel.",
+      "scope": "Dogs and cats traveling from the United States to the Marshall Islands",
+      "type": "Government travel advisory",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-marshall-islands",
+      "checked": "2026-12-13"
     }
   ],
   "SX": [
@@ -6786,6 +7556,17 @@
       "authority": "Sint Maarten Ministry of Justice, Customs",
       "url": "https://www.sintmaartengov.org/services/Pages/Money-and-Valuable-Declaration.aspx",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r8-sx-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "U.S. consular guidance recommends keeping medication in its original packaging and carrying the doctor’s prescription.",
+      "scope": "Visitors with personal prescription medicine in Dutch Sint Maarten",
+      "type": "Government travel advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/sint-maarten.html",
+      "checked": "2026-12-13"
     }
   ],
   "DM": [
@@ -6869,6 +7650,28 @@
       "authority": "Légifrance",
       "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042803230/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r6-yt-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Mamoudzou prohibits throwing cigarette butts on public streets in the commune.",
+      "scope": "Mamoudzou commune only, Mayotte",
+      "type": "Sourced travel guidance",
+      "authority": "Commune of Mamoudzou, police order 770",
+      "url": "https://www.mamoudzou.yt/app/uploads/2025/05/Arrete-de-police-n%C2%B0770-du-12-decembre-2024-Interdiction-de-jeter-des-megots-de-cigarette-dans-lespace-public.pdf#page=1",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-yt-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The prefecture states that drone operations are regulated and points operators to the applicable rules. Check geographic zones and required permission before any flight.",
+      "scope": "Mayotte drone operations",
+      "type": "Sourced travel guidance",
+      "authority": "Prefecture of Mayotte",
+      "url": "https://www.mayotte.gouv.fr/Actions-de-l-Etat/Prevention-des-risques/Prevention-des-risques2/Utilisation-de-drones",
+      "checked": "2026-12-13"
     }
   ],
   "MK": [
@@ -6985,6 +7788,17 @@
       "authority": "Myanmar Department of Civil Aviation",
       "url": "https://dcamyanmar.com/dcadca/images/ADV/DCA-AC-AIR-01-R1.pdf#page=2",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-mm-during_visit-protected_areas",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "UK travel guidance reports restrictions and security warnings for specified parts of Myanmar. Check your itinerary before visiting a controlled area.",
+      "scope": "Specified regions of Myanmar",
+      "type": "Government travel advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/regional-risks",
+      "checked": "2026-12-13"
     }
   ],
   "FM": [
@@ -7033,6 +7847,39 @@
       "authority": "Guinean Civil Aviation Authority and Guinean ministries responsible for Defence and Transport",
       "url": "https://agac.gov.gn/agac-web/public/documentation/communique",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r6-gn-during_visit-clothing_conduct",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "The Peace Corps gives clothing and cultural guidance for its volunteers working and living in Guinea. Check local expectations at religious sites and formal settings.",
+      "scope": "Republic of Guinea, cultural guidance for volunteers",
+      "type": "Government travel advisory",
+      "authority": "U.S. Peace Corps Guinea",
+      "url": "https://www.peacecorps.gov/guinea/living-conditions/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-gn-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The ministry’s veterinary services guide specifies vaccination booklets for animals entering or leaving and describes an application through the national veterinary authority.",
+      "scope": "Republic of Guinea animal border paperwork",
+      "type": "Sourced travel guidance",
+      "authority": "Guinea Ministry of Agriculture and Livestock",
+      "url": "https://magel.gov.gn/wp-content/uploads/2023/02/Identification-des-services-offert-par-le-MAGEL-aux-citoyens.pdf#page=6",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-gn-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "CITES maintains a recommendation to suspend commercial trade with Guinea in specimens of all listed species. Travelers should check the item’s listing, noncommercial treatment and authorizations before buying or carrying it across borders.",
+      "scope": "Republic of Guinea, CITES commercial trade recommendation",
+      "type": "Sourced travel guidance",
+      "authority": "CITES Secretariat, notification 2023/128",
+      "url": "https://cites.org/sites/default/files/notifications/E-Notif-2023-128.pdf#page=1",
+      "checked": "2026-12-13"
     }
   ],
   "MD": [
@@ -7112,6 +7959,28 @@
       "authority": "Moldovan Border Police",
       "url": "https://www.border.gov.md/en/en/border-zone-access",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-md-during_visit-protected_areas",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Moldova’s regulation establishes a protection zone and related controls for this specific reserve.",
+      "scope": "Pădurea Domnească State Nature Reserve protection zone",
+      "type": "Sourced travel guidance",
+      "authority": "Moldova State Register of Legal Acts",
+      "url": "https://www.legis.md/cautare/downloadpdf/83740#page=6",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-md-during_visit-driving",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "U.S. guidance tells drivers involved in a crash to avoid moving the vehicle or leaving until instructed by responding authorities.",
+      "scope": "Traffic incident response in Moldova",
+      "type": "Government travel advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/moldova.html",
+      "checked": "2026-12-13"
     }
   ],
   "IQ": [
@@ -7125,6 +7994,61 @@
       "authority": "Qatar Airways",
       "url": "https://www.qatarairways.com/tradeportal/en-us/news-updates/2023/Restrictions-on-the-carriage-of-power-banks.html",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r5-iq-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The Kurdistan Region portal publishes entry document and visa requirements for its territory.",
+      "scope": "Kurdistan Region of Iraq only",
+      "type": "Sourced travel guidance",
+      "authority": "Kurdistan Regional Government",
+      "url": "https://visit.gov.krd/travel-to-kri",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-iq-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "The US State Department says travelers may not enter Iraq with drones through an airport.",
+      "scope": "Iraq airport passenger entry with drones",
+      "type": "Government travel advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-iq-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The US State Department says drone use in Iraq is prohibited without authorization from local security offices.",
+      "scope": "Iraq local security authorization for drone use",
+      "type": "Government travel advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-iq-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "USDA APHIS posts pet travel instructions from the US to Iraq, including a health certificate and no USDA endorsement requirement under the published procedure.",
+      "scope": "Covered pet movements from the United States to Iraq",
+      "type": "Sourced travel guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-iraq",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-iq-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "US consular advice says Iraq prohibits import of cannabis and its derivatives, including CBD, even with a prescription. It is an import warning relevant to medicines that travelers may try to carry.",
+      "scope": "Iraq cannabis-derived medicines at entry",
+      "type": "Government travel advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html",
+      "checked": "2026-12-13"
     }
   ],
   "ME": [
@@ -7274,6 +8198,39 @@
       "authority": "UK FCDO",
       "url": "https://www.gov.uk/foreign-travel-advice/djibouti/entry-requirements",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-dj-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Article 27 restricts activities capable of damaging protected ecosystems and provides for prior authorization by the competent authority, subject to other provisions of the law.",
+      "scope": "Activities in legally designated protected areas of Djibouti",
+      "type": "Sourced travel guidance",
+      "authority": "Djibouti Official Gazette",
+      "url": "https://www.journalofficiel.dj/texte-juridique/loi-n16-an-23-9eme-l-relative-aux-aires-protegees/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-dj-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Article 8 prohibits the capture, trade and export of coral and the collection of shells, with the decree addressing scientific activity separately.",
+      "scope": "Protected wildlife products and souvenirs in Djibouti",
+      "type": "Sourced travel guidance",
+      "authority": "Djibouti Official Gazette",
+      "url": "https://www.journalofficiel.dj/texte-juridique/decret-n2004-0065-pr-mhueat-portant-protection-de-la-biodiversite/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-dj-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "U.S. consular guidance reports no maximum currency amount on exit and notes authorities can take large amounts for investigation.",
+      "scope": "Currency carried when leaving Djibouti",
+      "type": "Government travel advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/djibouti.html",
+      "checked": "2026-12-13"
     }
   ],
   "CD": [
@@ -7331,6 +8288,28 @@
       "authority": "Virunga National Park",
       "url": "https://visit.virunga.org/faqs/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r7-cd-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The Democratic Republic of the Congo publishes an international sanitary certificate service for domestic animals. Confirm the certificate the veterinary authorities require for the pet’s itinerary.",
+      "scope": "Domestic animals traveling to or from the Democratic Republic of the Congo",
+      "type": "Sourced travel guidance",
+      "authority": "Democratic Republic of the Congo public services catalogue",
+      "url": "https://servicepublic.gouv.cd/service/4129",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-cd-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The Democratic Republic of the Congo customs authority publishes border requirements for protected plant and animal species and specimens. Check permits before bringing protected wildlife products across the border.",
+      "scope": "Protected species, specimens and derived goods crossing Democratic Republic of the Congo borders",
+      "type": "Sourced travel guidance",
+      "authority": "Democratic Republic of the Congo Directorate General of Customs and Excise",
+      "url": "https://douane.gouv.cd/particulier/vous-voyagez/especes-protegees-de-faune-et-de-flore-et-vegetaux/",
+      "checked": "2026-12-13"
     }
   ],
   "PA": [
@@ -7390,6 +8369,17 @@
       "authority": "Official Gazette of Kosovo",
       "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=8665&langid=2",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-xk-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The published law generally requires using official crossing points during opening hours and identifies limited exceptions outside those points or hours.",
+      "scope": "Kosovo border crossings, including remote mountain itineraries",
+      "type": "Sourced travel guidance",
+      "authority": "Kosovo Police, State Border Control and Surveillance Law",
+      "url": "https://www.kosovopolice.com/wp-content/uploads/2019/10/Ligji_Nr.04-L-72_per_kontrollin_dhe_mbikeqyrjen_kufirit_shtetror_31.Dhjetor_2011_Anglisht.pdf#page=4",
+      "checked": "2026-12-13"
     }
   ],
   "ML": [
@@ -7644,6 +8634,17 @@
       "authority": "Government of Monaco",
       "url": "https://monentreprise.gouv.mc/content/download/13448/file/Formulaire%20demande%20d%27autorisation%20Tournage%20FR%20220119.pdf?inLanguage=fre-FR&version=3#page=1",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-mc-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "French Customs includes Monaco in the EU customs territory. Outbound baggage procedures depend on when the traveler crosses the customs territory's external border.",
+      "scope": "Monaco EU customs territorial scope",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/lexique/territoire-douanier-de-la-communaute",
+      "checked": "2026-12-13"
     }
   ],
   "PG": [
@@ -7657,6 +8658,17 @@
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/papua-new-guinea",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-pg-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Papua New Guinea Customs provides departure directions for taking high-value equipment abroad temporarily. Check its procedure and retain evidence for items intended to return.",
+      "scope": "Temporary export of valuable personal goods from Papua New Guinea",
+      "type": "Sourced travel guidance",
+      "authority": "Papua New Guinea Customs Service",
+      "url": "https://customs.gov.pg/border/departures",
+      "checked": "2026-12-13"
     }
   ],
   "KY": [
@@ -7727,6 +8739,28 @@
       "authority": "Government of Saint Vincent and the Grenadines",
       "url": "https://www.gov.vc/index.php/media-center/2814-tobago-cays-marine-park-launches-electronic-payment-system",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-vc-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Canada's government travel advice reports that Saint Vincent and the Grenadines criminalizes same-sex sexual activity.",
+      "scope": "Saint Vincent and the Grenadines laws and culture advisory",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/saint-vincent-the-grenadines",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r6-vc-during_visit-protected_areas",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "The ministry's Tobago Cays guidance prohibits fishing and use of jet skis and explains where larger vessels should anchor.",
+      "scope": "Saint Vincent and the Grenadines Tobago Cays wildlife reserve",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Vincent and the Grenadines Ministry of Tourism",
+      "url": "https://tourism.gov.vc/tourism/index.php/national-sites-of-svg/tobago-cays",
+      "checked": "2026-12-13"
     }
   ],
   "NC": [
@@ -7775,6 +8809,17 @@
       "authority": "Saint Lucia Attorney General’s Chambers",
       "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/civil-aviation-act/section-72",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-lc-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "The tourism authority says air departure tax is included in tickets for passengers over 12 leaving Saint Lucia.",
+      "scope": "Saint Lucia air departures only",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Lucia Tourism Authority",
+      "url": "https://stlucia.org/en_uk/plan-your-saint-lucia-trip/getting-to-saint-lucia-air-cruise/",
+      "checked": "2026-12-13"
     }
   ],
   "GI": [
@@ -7877,6 +8922,17 @@
       "type": "Government travel advisory",
       "authority": "UK Foreign, Commonwealth and Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-to-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The traveler page lists adult alcohol alternatives of 2.25 L spirits, 4.5 L wine or 4.5 L beer, and 250 g for tobacco products. Verify the separate cigar and cigarette counts before packing.",
+      "scope": "Tonga arrivals, adult tobacco and alcohol allowances",
+      "type": "Sourced travel guidance",
+      "authority": "Tonga Ministry of Revenue and Customs",
+      "url": "https://www.revenue.gov.to/duty-%20free-allowances",
       "checked": "2026-12-13"
     }
   ],
@@ -7985,6 +9041,17 @@
       "authority": "Civil Aviation Authority of Fiji",
       "url": "https://www.caaf.org.fj/wp-content/uploads/2026/07/Aviation-Safety-Bulletin-Qtr-2-2026.pdf#page=17",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r7-ws-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "The regulator says imported radio-frequency equipment requires type approval for use in Samoa. A government communication explicitly includes drones among such equipment.",
+      "scope": "Imported radio-frequency equipment intended for use in Samoa, including drones",
+      "type": "Sourced travel guidance",
+      "authority": "Samoa Office of the Regulator",
+      "url": "https://www.regulator.gov.ws/images/Notices/Type-Approval-_FAQ.pdf#page=1",
+      "checked": "2026-12-13"
     }
   ],
   "YE": [
@@ -7998,6 +9065,17 @@
       "authority": "International Civil Aviation Organization",
       "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-ye-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Australian guidance tells departing travelers to verify current exit requirements with local immigration authorities before booking.",
+      "scope": "Yemen departure, route and authority dependent",
+      "type": "Government travel advisory",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/middle-east/yemen",
+      "checked": "2026-12-13"
     }
   ],
   "FK": [
@@ -8034,6 +9112,39 @@
       "type": "Sourced travel guidance",
       "authority": "Lao Trade Portal and Department of Civil Aviation",
       "url": "https://www.laotradeportal.gov.la/en-gb/site/display/1861",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-la-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The aviation department sets out registration and permit procedures for unmanned aircraft operations.",
+      "scope": "Civil drone operation in Lao PDR",
+      "type": "Sourced travel guidance",
+      "authority": "Lao Department of Civil Aviation",
+      "url": "https://www.dcal.gov.la/en/operation-safety/uavs",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-la-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Laos publishes an animal health certificate specifically for importing dogs and cats.",
+      "scope": "Dogs and cats imported into Laos",
+      "type": "Sourced travel guidance",
+      "authority": "Lao Trade Portal",
+      "url": "https://www.laotradeportal.gov.la/en-gb/search-form/view/45",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-la-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The government’s trade portal lists an import prohibition for the covered wild fauna in its CITES Type I measure.",
+      "scope": "Covered wildlife imports into Laos",
+      "type": "Sourced travel guidance",
+      "authority": "Lao Trade Portal",
+      "url": "https://laotradeportal.gov.la/en-gb/search-measure/view/894",
       "checked": "2026-12-13"
     }
   ],
@@ -8146,6 +9257,17 @@
       "authority": "BIOT Administration",
       "url": "https://www.biot.gov.io/environment/terrestrial-protected-areas/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-io-during_visit-registration",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "The territory administration instructs visiting yacht fishing permit holders to follow the arrival reporting procedure in its guidance.",
+      "scope": "Outer Islands visiting yacht fishing permit process",
+      "type": "Sourced travel guidance",
+      "authority": "British Indian Ocean Territory Administration",
+      "url": "https://www.biot.gov.io/visiting/permits/",
+      "checked": "2026-12-13"
     }
   ],
   "EC": [
@@ -8170,6 +9292,17 @@
       "authority": "Ecuador road traffic legislation published by Cuenca mobility authority",
       "url": "https://www.emov.gob.ec/wp-content/uploads/2026/juridico/LOTTTSV.pdf#page=97",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r8-ec-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Ecuador Customs lists one drone, new or used, valued up to USD 1,000 as a personal effect in the covered air passenger process.",
+      "scope": "Passenger air baggage entering Ecuador",
+      "type": "Sourced travel guidance",
+      "authority": "Ecuador National Customs Service",
+      "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
+      "checked": "2026-12-13"
     }
   ],
   "SB": [
@@ -8183,6 +9316,17 @@
       "authority": "Solomon Islands Attorney-General’s Chambers",
       "url": "https://attorneygenerals.gov.sb/wp-content/uploads/dlm_uploads/2024/09/Immigration-Act-2012-No.-3-of-2012v2_as-at-050224.pdf#page=12",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r6-sb-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "The Tobacco Control Act sets smoke-free rules for schools, health facilities and public transport, and limits smoking in indoor workplaces with designated exceptions.",
+      "scope": "Covered smoke-free venues and transport in Solomon Islands",
+      "type": "Sourced travel guidance",
+      "authority": "Solomon Islands Tobacco Control Act 2010",
+      "url": "https://solomon-islands.tradeportal.org/media/tca2010163.pdf",
+      "checked": "2026-12-13"
     }
   ],
   "LB": [
@@ -8422,6 +9566,91 @@
       "type": "Sourced travel guidance",
       "authority": "Government of Montserrat",
       "url": "https://www.gov.ms/wp-content/uploads/2026/02/12.01-Trade-in-Endangered-Species-Act.pdf",
+      "checked": "2026-12-13"
+    }
+  ],
+  "KN": [
+    {
+      "id": "review-20261213-r6-kn-during_visit-public_behavior",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Canadian consular guidance reports that wearing military or camouflage clothing and carrying items made from camouflage material are illegal, including for children.",
+      "scope": "Public wearing and carrying of camouflage material in Saint Kitts and Nevis",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/saint-kitts-and-nevis",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-kn-during_visit-drone_operation",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "The division requires prior permission from the Saint Christopher or Nevis Air and Sea Ports Authority, as appropriate.",
+      "scope": "Owners and operators intending to fly drones in the federation",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Civil Aviation Division",
+      "url": "https://www.sknis.gov.kn/2019/10/17/general-public-must-declare-to-and-register-all-drone-importation-with-the-customs-and-excise-department/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-kn-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Section 34 provides a conditional exemption for legally acquired noncommercial personal effects consisting of dead specimens, parts or derivatives already exempt under CITES and compliant with regulations.",
+      "scope": "CITES-listed wildlife souvenirs and personal effects imported or exported by travellers",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Law Commission",
+      "url": "https://lawcommission.gov.kn/wp-content/documents/Revised-Acts-of-St-Kitts-and-Nevis/Revised-Acts-of-St-Kitts-and-Nevis-2020/Ch-11_08-International-trade-in-wild-Fauna-and-Flora-Act.pdf",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r8-kn-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "The Customs policy says nonresident visitors importing controlled medicines in baggage are limited to a quantity covering their stay.",
+      "scope": "Visitors bringing controlled medicines as accompanied baggage",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Customs and Excise Department",
+      "url": "https://skncustoms.com/Customs%20Policies/IMPORTATION%20OF%20CONTROLLED%20DRUGS.pdf#page=1",
+      "checked": "2026-12-13"
+    }
+  ],
+  "X-ASH": [
+    {
+      "id": "review-20261213-r8-x-ash-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Australia's marine park authority says recreational drone operation over Australian Marine Parks requires a permit. It is an activity rule, with separate clearance for carrying electronics.",
+      "scope": "Australian Marine Parks activity controls as relevant to Ashmore Reef and Cartier Island",
+      "type": "Sourced travel guidance",
+      "authority": "Australian National Environmental Protection Agency",
+      "url": "https://onlineservices.environment.gov.au/parks/australian-marine-parks/permits",
+      "checked": "2026-12-13"
+    }
+  ],
+  "CI": [
+    {
+      "id": "review-20261213-r8-ci-during_visit-medicine_possession",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Côte d’Ivoire’s submission to INCB lists prescription documentation for travelers carrying covered narcotic or psychotropic medicines. Keep the current prescription and check the precise product.",
+      "scope": "Covered controlled medicines in travelers’ possession in Côte d’Ivoire",
+      "type": "Sourced travel guidance",
+      "authority": "Côte d’Ivoire national authority submission to INCB",
+      "url": "https://www.incb.org/documents/Travellers/files/CVI_2025_ENG.pdf#page=1",
+      "checked": "2026-12-13"
+    }
+  ],
+  "VE": [
+    {
+      "id": "review-20261213-r8-ve-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "The published tariff decree prohibits the import and transit of pornographic material.",
+      "scope": "Venezuela import and transit of covered pornographic material",
+      "type": "Sourced travel guidance",
+      "authority": "Venezuelan Official Gazette, issue 6.804",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2024-04-24_Gaceta_Oficial_de_Venezuela_%28Extraordinaria%29.pdf#page=4",
       "checked": "2026-12-13"
     }
   ]
