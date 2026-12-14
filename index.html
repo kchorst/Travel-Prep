@@ -23,6 +23,11 @@
       gap: .45rem .75rem;
       padding-block: .5rem;
     }
+    @media (max-width: 480px) {
+      .site-brand { gap: .4rem; }
+      .site-brand #download-all-profiles { font-size: .85rem; padding-inline: .5rem; }
+      .site-brand img { width: 30px; height: 30px; }
+    }
     .site-brand img { border-radius: 10px; }
     .site-brand h1 { color: #6ee7b7; font-size: 1.25rem; font-weight: 750; letter-spacing: .015em; }
     #profile-stages[hidden] { display: none; }
@@ -54,7 +59,7 @@
     <div class="site-brand">
       <img width="38" height="38" src="./icon-192.png" alt="">
       <h1>TravelPrep</h1>
-      <span id="app-version" aria-label="App version 1.2.26">v1.2.26</span>
+      <span id="app-version" aria-label="S06 preview based on v1.2.26">Preview</span>
       <button id="download-all-profiles" type="button" title="Save all profiles offline">Save offline</button>
     </div>
   </header>
@@ -86,27 +91,25 @@
     </p>
     <p id="reconnect-reminder" role="status" aria-live="polite" hidden class="rounded border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-slate-300"></p>
 
-    <details id="first-scan-panel" class="rounded-xl border border-amber-700 bg-slate-800 p-4 text-sm">
-      <summary class="cursor-pointer font-semibold text-amber-300">Preliminary travel alerts · 275 destinations</summary>
-      <p class="mt-2 text-slate-300">Choose a destination, including places without a full TravelPrep profile. These are first-scan checks, not confirmed rules or a complete list.</p>
-      <label for="first-scan-destination" class="mt-3 block text-xs font-semibold text-slate-300">Destination</label>
-      <select id="first-scan-destination" class="mt-1 w-full rounded border border-slate-600 bg-slate-900 px-3 py-2 text-slate-100">
-        <option value="">Choose a destination</option>
-      </select>
-      <div id="first-scan-results" aria-live="polite"></div>
-    </details>
-
     <!-- Destination Selector Bar -->
     <div
       class="bg-slate-800 p-4 rounded-xl border border-slate-700 shadow-lg flex flex-col gap-3">
       <div class="flex w-full flex-col gap-2 sm:flex-row sm:items-end">
+        <div class="flex min-w-0 w-full flex-col items-stretch gap-2 sm:flex-1 sm:flex-row sm:items-end">
+          <div class="min-w-0 flex-1">
+            <label for="destination-select"
+              class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Destination</label>
+            <select id="destination-select"
+              class="w-full max-w-full min-w-0 bg-slate-900 border border-slate-700 text-slate-100 rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-emerald-500"></select>
+          </div>
+        </div>
         <div class="w-full sm:w-auto">
-          <span class="mb-1 block text-xs font-semibold uppercase tracking-wider text-slate-400">Country browse order</span>
+          <span class="mb-1 block text-xs font-semibold uppercase tracking-wider text-slate-400">Browse order</span>
           <div class="flex flex-wrap items-center gap-2">
-            <div class="inline-flex rounded border border-slate-600 bg-slate-900 p-0.5" role="group" aria-label="Country browse order">
-              <button id="browse-mode-az" type="button" aria-pressed="false"
+            <div class="inline-flex rounded border border-slate-600 bg-slate-900 p-0.5" role="group" aria-label="Browse order">
+              <button id="browse-mode-az" type="button" aria-pressed="true"
                 class="rounded px-3 py-2 text-xs whitespace-nowrap font-semibold text-slate-300 hover:bg-slate-700">A–Z</button>
-              <button id="browse-mode-nearest" type="button" aria-pressed="true" title="Browse nearby capitals east or west"
+              <button id="browse-mode-nearest" type="button" aria-pressed="false" title="Browse nearby capitals east or west"
                 class="rounded px-3 py-2 text-xs whitespace-nowrap font-semibold text-white bg-emerald-700">Nearest</button>
               <button id="browse-mode-trip" type="button" aria-pressed="false" disabled
                 class="rounded px-3 py-2 text-xs whitespace-nowrap font-semibold text-slate-500 disabled:cursor-not-allowed">Trip</button>
@@ -115,21 +118,13 @@
               class="px-1 py-1 text-xs text-slate-500 hover:text-slate-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-400">Reload</button>
           </div>
           <div class="mt-2 flex items-center gap-2">
-            <button id="open-country-search" type="button" title="Find a country" aria-label="Find a country" disabled
+            <button id="open-country-search" type="button" title="Find a destination" aria-label="Find a destination" disabled
               class="h-10 w-10 shrink-0 rounded border border-slate-600 bg-slate-900 text-lg text-slate-200 hover:bg-slate-700 disabled:opacity-50">&#128269;</button>
             <button id="browse-previous" type="button" title="Previous country (left arrow)" aria-label="Previous country"
               class="h-10 w-10 shrink-0 rounded border border-slate-600 bg-slate-900 text-lg font-bold text-slate-200 hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">←</button>
             <button id="browse-next" type="button" title="Next country (right arrow)" aria-label="Next country"
               class="h-10 w-10 shrink-0 rounded border border-slate-600 bg-slate-900 text-lg font-bold text-slate-200 hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">→</button>
             <span id="browse-position" class="min-w-14 text-center text-xs tabular-nums text-slate-400" aria-live="polite"></span>
-          </div>
-        </div>
-        <div class="flex w-full flex-col items-stretch gap-2 sm:flex-1 sm:flex-row sm:items-end">
-          <div class="min-w-0 flex-1">
-            <label for="destination-select"
-              class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Country</label>
-            <select id="destination-select"
-              class="w-full max-w-full min-w-0 bg-slate-900 border border-slate-700 text-slate-100 rounded-lg px-3 py-2 font-medium focus:outline-none focus:border-emerald-500"></select>
           </div>
         </div>
       </div>
@@ -171,13 +166,17 @@
 
     <!-- Operational Intelligence Container -->
     <div id="destination-view" class="space-y-4"></div>
+    <details class="rounded border border-slate-700 p-4">
+      <summary class="cursor-pointer font-semibold text-slate-100">Global aviation guidance</summary>
+      <div id="aviation-guidance"></div>
+    </details>
   </main>
 
   <dialog id="country-search-dialog" aria-labelledby="country-search-title"
     class="fixed inset-x-0 bottom-0 top-auto m-0 max-h-[85dvh] w-full max-w-2xl overflow-hidden rounded-t-lg border border-slate-700 bg-slate-900 p-0 text-slate-100 backdrop:bg-black/70 sm:inset-0 sm:m-auto sm:rounded-lg">
     <div class="flex max-h-[85dvh] flex-col">
       <div class="flex items-center justify-between border-b border-slate-700 p-4">
-        <h2 id="country-search-title" class="text-base font-semibold">Find countries</h2>
+        <h2 id="country-search-title" class="text-base font-semibold">Find destinations</h2>
         <button id="close-country-search" type="button" aria-label="Close country search"
           class="h-9 w-9 rounded text-lg text-slate-300 hover:bg-slate-800">×</button>
       </div>
@@ -195,7 +194,7 @@
           </select>
         </label>
         <label class="col-span-2 text-xs font-medium text-slate-300">Country, capital, or code
-          <input id="country-search-query" type="search" autocomplete="off" placeholder="Search countries"
+          <input id="country-search-query" type="search" autocomplete="off" placeholder="Search destinations"
             class="mt-1 w-full rounded border border-slate-600 bg-slate-950 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500">
         </label>
       </div>
@@ -231,7 +230,7 @@
     let selectedSearchIds = new Set();
     let selectingSearchForTrip = false;
     let tripStorageReady = false;
-    let browseMode = "nearest";
+    let browseMode = "alphabetical";
     let currentDestination = null;
     let currentDestId = "al-al";
     let activeStageFilter = "all";
@@ -242,18 +241,18 @@
     let countryMapRenderRequest = 0;
     let worldMapDataRequest = null;
     let storageDatabasePromise = null;
-    const DATA_VERSION_STORAGE_KEY = "travelprep-data-version";
-    const OFFLINE_UPDATE_PENDING_STORAGE_KEY = "travelprep-offline-update-pending";
-    const CURRENT_DESTINATION_STORAGE_KEY = "travelprep-current-destination";
-    const UPDATE_CHECKED_AT_STORAGE_KEY = "travelprep-update-checked-at";
-    const UPDATE_REMINDER_INTERVAL_STORAGE_KEY = "travelprep-update-reminder-interval";
+    const DATA_VERSION_STORAGE_KEY = "travelprep-s06-data-version";
+    const OFFLINE_UPDATE_PENDING_STORAGE_KEY = "travelprep-s06-offline-update-pending";
+    const CURRENT_DESTINATION_STORAGE_KEY = "travelprep-s06-current-destination";
+    const UPDATE_CHECKED_AT_STORAGE_KEY = "travelprep-s06-update-checked-at";
+    const UPDATE_REMINDER_INTERVAL_STORAGE_KEY = "travelprep-s06-update-reminder-interval";
     const UPDATE_REMINDER_DEFAULT_DAYS = 30;
     let updateCheckFailed = false;
-    const TRIP_DATABASE_NAME = "travelprep-storage";
+    const TRIP_DATABASE_NAME = "travelprep-s06-storage";
     const TRIP_DATABASE_VERSION = 1;
     const TRIP_DATABASE_STORE = "itineraries";
     const TRIP_DATABASE_KEY = "active-trip";
-    const LEGACY_TRIP_STORAGE_KEY = "travelprep-itinerary-v1";
+    const LEGACY_TRIP_STORAGE_KEY = "travelprep-s06-itinerary-v1";
 
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("./sw.js")
@@ -432,9 +431,15 @@
         if (!navigator.serviceWorker?.controller) recordSuccessfulUpdateCheck();
         return response.json();
       })
-      .then(index => {
+      .then(async index => {
         checkForDataUpdate(index);
-        destinationIndex = index.destinations;
+        const { buildDestinationIndex } = await import("./destination-index.mjs");
+        const unified = buildDestinationIndex(index.destinations, globalThis.firstScanTravelAlerts, globalThis.travelRestrictions);
+        destinationIndex = unified.destinations.map(({ code, name, aliases, profile }) => ({
+          ...(profile ?? { id: "limited:" + code, iso: code }),
+          country: name, aliases, limited: !profile
+        }));
+        document.getElementById("aviation-guidance").innerHTML = renderFirstScanAlerts("GLOBAL-AVIATION");
         try {
           const savedDestinationId = localStorage.getItem(CURRENT_DESTINATION_STORAGE_KEY);
           if (destinationIndex.some(destination => destination.id === savedDestinationId)) {
@@ -450,20 +455,15 @@
           function followLink() {
             const code = new URLSearchParams(location.hash.slice(1)).get("country");
             const iso = code == null ? initial.iso : code.trim().toUpperCase();
-            const profile = destinationIndex.find(item => item.iso === iso);
-            const alerts = Object.hasOwn(globalThis.firstScanTravelAlerts.destinations, iso);
-            showAlerts(alerts && !profile ? iso : "");
-            if (alerts && !profile) document.getElementById("first-scan-panel").open = true;
-            if (profile) return loadDestination(profile.id, { resetNearestRoute: true, fromLink: true });
-            showPartialDestination(alerts ? iso : "", true);
+            const match = destinationIndex.find(item => item.iso === iso);
+            if (match) return loadDestination(match.id, { resetNearestRoute: true, fromLink: true });
+            showUnknownDestination();
           }
           window.addEventListener("hashchange", followLink);
-          firstScanSelect.disabled = false;
           return followLink();
         });
       })
       .catch(() => {
-        firstScanSelect.disabled = false;
         document.getElementById("destination-view").textContent =
           "Destination index is unavailable. Connect to the internet and reload.";
       });
@@ -514,17 +514,20 @@
       const order = activeDestinationOrder();
       select.replaceChildren();
       if (!currentDestId) {
-        const placeholder = new Option("Choose a full profile", "");
+        const placeholder = new Option("Choose a destination", "");
         placeholder.disabled = true;
         select.add(placeholder);
       }
       order.forEach(destination => {
         const option = document.createElement("option");
         option.value = destination.id;
-        option.textContent = `${destination.country} (${destination.region})`;
+        option.textContent = destination.limited ? destination.country + " · Limited" :
+          `${destination.country} (${destination.region})`;
         select.append(option);
       });
       select.value = currentDestId;
+      document.querySelector('label[for="destination-select"]').textContent =
+        "Destination · " + order.length + (browseMode === "nearest" ? " full profiles" : "");
     }
 
     function activeDestinationOrder() {
@@ -539,7 +542,8 @@
       for (const [mode, buttonId] of [["alphabetical", "browse-mode-az"], ["nearest", "browse-mode-nearest"], ["trip", "browse-mode-trip"]]) {
         const button = document.getElementById(buttonId);
         const selected = browseMode === mode;
-        button.disabled = mode === "trip" && tripDestinationIds.length === 0;
+        button.disabled = (mode === "trip" && tripDestinationIds.length === 0) ||
+          (mode === "nearest" && !hasFullProfile(currentDestId));
         button.setAttribute("aria-pressed", String(selected));
         button.className = selected
           ? "rounded px-3 py-2 text-xs whitespace-nowrap font-semibold text-white bg-emerald-700"
@@ -554,10 +558,19 @@
           }
     }
 
+    function hasFullProfile(id) {
+      return destinationIndex.some(d => d.id === id && !d.limited);
+    }
+
     function setBrowseMode(mode) {
       if (mode === browseMode) return;
       if (mode === "trip" && tripDestinationIds.length === 0) return;
       browseMode = mode;
+      if (mode === "trip" && !tripDestinationIds.includes(currentDestId)) {
+        renderDestinationOptions();
+        loadDestination(tripDestinationIds[0]);
+        return;
+      }
       if (browseMode === "nearest") nearestDestinations = buildNearestRoute(currentDestId);
       renderDestinationOptions();
       updateBrowseModeButtons();
@@ -589,7 +602,7 @@
 
     function filterKnownTripIds(savedIds) {
       if (!Array.isArray(savedIds)) return [];
-      const knownIds = new Set(destinationIndex.map(destination => destination.id));
+      const knownIds = new Set(destinationIndex.filter(d => !d.limited).map(destination => destination.id));
       return [...new Set(savedIds.filter(id => typeof id === "string" && knownIds.has(id)))];
     }
 
@@ -722,7 +735,7 @@
     }
 
     async function addCurrentToTrip() {
-      if (!tripStorageReady || !currentDestId || tripDestinationIds.includes(currentDestId)) return;
+      if (!tripStorageReady || !hasFullProfile(currentDestId) || tripDestinationIds.includes(currentDestId)) return;
       tripDestinationIds.push(currentDestId);
       const saved = await saveTrip();
       renderTripPlanner(saved ? "" : "Trip could not be saved in this browser.");
@@ -790,7 +803,7 @@
       summary.textContent = message || (stops.length === 0
         ? "No stops"
         : `${stops.length} ${stops.length === 1 ? "stop" : "stops"}`);
-      addButton.disabled = !tripStorageReady || !currentDestId || tripDestinationIds.includes(currentDestId);
+      addButton.disabled = !tripStorageReady || !hasFullProfile(currentDestId) || tripDestinationIds.includes(currentDestId);
       addButton.textContent = addButton.disabled && currentDestId && tripDestinationIds.includes(currentDestId)
         ? "Country in trip"
         : "Add country to trip";
@@ -840,7 +853,7 @@
 
     function populateSearchRegions() {
       const select = document.getElementById("country-search-region");
-      const regions = [...new Set(destinationIndex.map(destination => destination.region))]
+      const regions = [...new Set(destinationIndex.map(destination => destination.region).filter(Boolean))]
         .sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
       regions.forEach(region => {
         const option = document.createElement("option");
@@ -867,14 +880,19 @@
       renderCountrySearch();
     }
 
+    function searchKey(value) {
+      return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/[’‘]/g, "'");
+    }
+
     function getCountrySearchMatches() {
-      const query = document.getElementById("country-search-query").value.trim().toLocaleLowerCase();
+      const query = searchKey(document.getElementById("country-search-query").value.trim());
       const region = document.getElementById("country-search-region").value;
       const tripFilter = document.getElementById("country-search-trip-filter").value;
       const inTrip = new Set(tripDestinationIds);
       return alphabeticalDestinations.filter(destination => {
-        const fields = [destination.country, destination.capital, destination.iso, destination.region]
-          .filter(Boolean).join(" ").toLocaleLowerCase();
+        if (selectingSearchForTrip && destination.limited) return false;
+        const fields = searchKey([destination.country, ...destination.aliases, destination.capital, destination.iso, destination.region]
+          .filter(Boolean).join(" "));
         return (!query || fields.includes(query)) &&
           (!region || destination.region === region) &&
           (tripFilter === "all" || (tripFilter === "in-trip") === inTrip.has(destination.id));
@@ -914,7 +932,7 @@
         name.textContent = destination.country;
         const detail = document.createElement("span");
         detail.className = "text-xs text-slate-500";
-        detail.textContent = `${destination.capital ? `${destination.capital} · ` : ""}${destination.region}${inTrip.has(destination.id) ? " · In trip" : ""}`;
+        detail.textContent = destination.limited ? "Limited coverage" : `${destination.capital ? `${destination.capital} · ` : ""}${destination.region}${inTrip.has(destination.id) ? " · In trip" : ""}`;
         result.append(name, detail);
         item.append(result);
         list.append(item);
@@ -977,7 +995,7 @@
     }
 
     function buildNearestRoute(startId) {
-      const sorted = [...destinationIndex].sort((a, b) =>
+      const sorted = destinationIndex.filter(d => !d.limited).sort((a, b) =>
         a.country.localeCompare(b.country, undefined, { sensitivity: "base" })
       );
       const start = sorted.find(destination => destination.id === startId &&
@@ -1040,7 +1058,7 @@
       document.getElementById("destination-view").replaceChildren();
     }
 
-    function showPartialDestination(iso, fromLink = false) {
+    function showUnknownDestination() {
       // Invalidate any outstanding region request before it can restore an old profile.
       destinationLoadRequest++;
       clearProfile();
@@ -1052,12 +1070,8 @@
       updateBrowsePosition();
       renderTripPlanner();
       const notice = document.getElementById("linked-destination-notice");
-      notice.textContent = iso
-        ? globalThis.firstScanTravelAlerts.destinations[iso].name +
-          " has limited coverage. See the available guidance below. A full profile is not available yet."
-        : "Destination unavailable. Choose a destination below.";
+      notice.textContent = "Destination unavailable. Choose another destination.";
       notice.hidden = false;
-      if (!fromLink && iso) recordSelection(iso);
     }
 
     async function loadDestination(id, { resetNearestRoute = false, fromLink = false } = {}) {
@@ -1066,28 +1080,37 @@
       const container = document.getElementById("destination-view");
       if (!metadata) return;
 
-      const wasPartial = !currentDestId;
+      const wasUnknown = !currentDestId;
       clearProfile();
       currentDestId = id;
-      document.getElementById("profile-stages").hidden = false;
+      document.getElementById("profile-stages").hidden = metadata.limited;
       document.getElementById("linked-destination-notice").hidden = true;
-      if (firstScanSelect.value && firstScanSelect.value !== metadata.iso &&
-          firstScanSelect.value !== "GLOBAL-AVIATION") showAlerts("");
-      if (browseMode === "trip" && !tripDestinationIds.includes(id)) setBrowseMode("alphabetical");
-      if (wasPartial && browseMode !== "nearest") renderDestinationOptions();
+      if ((browseMode === "trip" && !tripDestinationIds.includes(id)) ||
+          (browseMode === "nearest" && metadata.limited)) setBrowseMode("alphabetical");
+      if (wasUnknown) renderDestinationOptions();
+      updateBrowseModeButtons();
       if (!fromLink) recordSelection(metadata.iso);
       try {
         localStorage.setItem(CURRENT_DESTINATION_STORAGE_KEY, id);
       } catch {
         // Keep the selected destination for this session when storage is unavailable.
       }
-      if ((resetNearestRoute || wasPartial) && browseMode === "nearest") {
+      if (resetNearestRoute && browseMode === "nearest") {
         nearestDestinations = buildNearestRoute(id);
         renderDestinationOptions();
       }
       document.getElementById("destination-select").value = id;
       updateBrowsePosition();
       renderTripPlanner();
+      if (metadata.limited) {
+        container.innerHTML = `
+          <section class="bg-slate-800 p-5 rounded-xl border border-slate-700">
+            <h2 class="text-2xl font-black text-emerald-400">${escapeHTML(metadata.country)}</h2>
+            <p class="mt-2 mb-4 text-sm text-amber-300">Limited coverage. A full profile and trip planning are unavailable for this destination.</p>
+            ${renderGuidance(metadata.iso)}
+          </section>`;
+        return;
+      }
       container.textContent = `Loading ${metadata.country}...`;
 
       try {
@@ -1264,36 +1287,13 @@
       </div>`;
     }
 
-    const firstScanSelect = document.getElementById("first-scan-destination");
-    for (const [id, destination] of Object.entries(globalThis.firstScanTravelAlerts.destinations)
-      .sort((a, b) => a[1].name.localeCompare(b[1].name))) {
-      const label = id === "SH" ? `${destination.name} (ISO SH)` :
-        id === "X-SHT" ? `${destination.name} (combined research entry)` : destination.name;
-      firstScanSelect.add(new Option(label, id));
+    function renderGuidance(iso) {
+      return `${renderTravelRestrictions(iso)}
+        <details class="mb-4 rounded border border-amber-700 bg-slate-900 p-4">
+          <summary class="cursor-pointer font-semibold text-amber-300">Preliminary travel alerts</summary>
+          ${renderFirstScanAlerts(iso)}
+        </details>`;
     }
-    firstScanSelect.add(new Option("Global aviation", "GLOBAL-AVIATION"));
-    firstScanSelect.disabled = true;
-    function showAlerts(code) {
-      firstScanSelect.value = code;
-      document.getElementById("first-scan-results").innerHTML = code
-        ? renderTravelRestrictions(code) + renderFirstScanAlerts(code) : "";
-    }
-
-    firstScanSelect.addEventListener("change", () => {
-      const iso = firstScanSelect.value;
-      showAlerts(iso);
-      if (!destinationIndex.length) return;
-      if (!iso || iso === "GLOBAL-AVIATION") {
-        if (!currentDestId) {
-          document.getElementById("linked-destination-notice").textContent =
-            "Choose a destination for local guidance.";
-        }
-        return;
-      }
-      const profile = destinationIndex.find(item => item.iso === iso);
-      if (profile) loadDestination(profile.id, { resetNearestRoute: true });
-      else showPartialDestination(iso);
-    });
 
     function renderDestination() {
       const dest = currentDestination;
@@ -1325,7 +1325,7 @@
           <div class="flex justify-between items-center mb-4 pb-3 border-b border-slate-700">
             <div>
                 <div class="flex flex-wrap items-center gap-2">
-                <h2 class="text-2xl font-black text-emerald-400">${escapeHTML(dest.country)}</h2>
+                <h2 class="text-2xl font-black text-emerald-400">${escapeHTML(metadata.country)}</h2>
                 ${profileStatus}
               </div>
               <p class="text-xs text-slate-400">Region: ${dest.region} | ISO: ${dest.iso}</p>
@@ -1342,11 +1342,7 @@
                 <div id="country-map" class="h-64 w-full overflow-hidden rounded border border-slate-600 bg-sky-50 sm:h-72" role="application" aria-label="Country boundaries centered on ${escapeHTML(dest.country)}"></div>
               </figure>
             </details>
-          ${renderTravelRestrictions(dest.iso)}
-          <details class="mb-4 rounded border border-amber-700 bg-slate-900 p-4">
-            <summary class="cursor-pointer text-sm font-semibold text-amber-300">Preliminary first-scan alerts</summary>
-            ${renderFirstScanAlerts(dest.iso)}
-          </details>
+          ${renderGuidance(dest.iso)}
           <div class="space-y-4">
             ${stagesMeta.filter(s => activeStageFilter === "all" || activeStageFilter === s.key).map(s => {
         const stageData = dest.stages[s.key] || {};

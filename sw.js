@@ -1,8 +1,9 @@
-const SHELL_CACHE = "travel-engine-shell-v79";
-const DATA_CACHE = "travel-engine-data-v1";
+const SHELL_CACHE = "travelprep-s06-shell-v79";
+const DATA_CACHE = "travelprep-s06-data-v1";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
+  "./destination-index.mjs",
   "./travel-restrictions.js",
   "./travel-restrictions-update.js",
   "./first-scan-alerts.js",
@@ -38,7 +39,7 @@ const SHELL_ASSETS = [
 const INDEX_URL = new URL("./data/index.json", self.registration.scope).href;
 
 async function loadCachedIndex() {
-  const response = await caches.match(INDEX_URL);
+  const response = await caches.match(INDEX_URL, { cacheName: SHELL_CACHE });
   return response ? response.json() : null;
 }
 
@@ -94,7 +95,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((key) =>
-        (key.startsWith("travel-engine-shell-") && key !== SHELL_CACHE) || key === "travel-engine-v7"
+        (key.startsWith("travelprep-s06-shell-") && key !== SHELL_CACHE)
       ).map((key) => caches.delete(key)))
     )
   );
@@ -146,7 +147,7 @@ self.addEventListener("fetch", (event) => {
         return response;
       } catch {
         await notifyUpdateCheck("UPDATE_CHECK_FAILED");
-        return await caches.match(INDEX_URL) || Response.error();
+        return await caches.match(INDEX_URL, { cacheName: SHELL_CACHE }) || Response.error();
       }
     })());
     return;
@@ -183,7 +184,7 @@ self.addEventListener("fetch", (event) => {
   }
 
   event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
+    caches.match(event.request, { cacheName: SHELL_CACHE }).then((cachedResponse) => {
       return cachedResponse || fetch(event.request);
     })
   );
