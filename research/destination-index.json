@@ -1,0 +1,2253 @@
+{
+  "destinations": [
+    {
+      "code": "X-ABK",
+      "name": "Abkhazia",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 0
+    },
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "aliases": [],
+      "profileId": "af-af",
+      "alerts": 2,
+      "restrictions": 26
+    },
+    {
+      "code": "X-AKD",
+      "name": "Akrotiri and Dhekelia",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 1
+    },
+    {
+      "code": "AX",
+      "name": "Åland Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 5
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "aliases": [],
+      "profileId": "al-al",
+      "alerts": 3,
+      "restrictions": 35
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "aliases": [],
+      "profileId": "dz-dz",
+      "alerts": 6,
+      "restrictions": 20
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 12
+    },
+    {
+      "code": "AD",
+      "name": "Andorra",
+      "aliases": [],
+      "profileId": "ad-ad",
+      "alerts": 1,
+      "restrictions": 35
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "aliases": [],
+      "profileId": "ao-ao",
+      "alerts": 3,
+      "restrictions": 20
+    },
+    {
+      "code": "AI",
+      "name": "Anguilla",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 27
+    },
+    {
+      "code": "AQ",
+      "name": "Antarctica",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 28
+    },
+    {
+      "code": "AG",
+      "name": "Antigua and Barbuda",
+      "aliases": [],
+      "profileId": "ag-ag",
+      "alerts": 3,
+      "restrictions": 36
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "aliases": [],
+      "profileId": "ar-ar",
+      "alerts": 6,
+      "restrictions": 25
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "aliases": [],
+      "profileId": "am-am",
+      "alerts": 4,
+      "restrictions": 34
+    },
+    {
+      "code": "AW",
+      "name": "Aruba",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 30
+    },
+    {
+      "code": "X-ASC",
+      "name": "Ascension Island",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 4,
+      "restrictions": 5
+    },
+    {
+      "code": "X-ASH",
+      "name": "Ashmore and Cartier Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 1
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "aliases": [],
+      "profileId": "au-au",
+      "alerts": 28,
+      "restrictions": 26
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "aliases": [],
+      "profileId": "at-at",
+      "alerts": 40,
+      "restrictions": 11
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "aliases": [],
+      "profileId": "az-az",
+      "alerts": 6,
+      "restrictions": 22
+    },
+    {
+      "code": "BS",
+      "name": "Bahamas",
+      "aliases": [],
+      "profileId": "bs-bs",
+      "alerts": 4,
+      "restrictions": 15
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "aliases": [],
+      "profileId": "bh-bh",
+      "alerts": 12,
+      "restrictions": 19
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "aliases": [],
+      "profileId": "bd-bd",
+      "alerts": 4,
+      "restrictions": 7
+    },
+    {
+      "code": "BB",
+      "name": "Barbados",
+      "aliases": [],
+      "profileId": "bb-bb",
+      "alerts": 6,
+      "restrictions": 32
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "aliases": [],
+      "profileId": "by-by",
+      "alerts": 3,
+      "restrictions": 26
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "aliases": [],
+      "profileId": "be-be",
+      "alerts": 37,
+      "restrictions": 14
+    },
+    {
+      "code": "BZ",
+      "name": "Belize",
+      "aliases": [],
+      "profileId": "bz-bz",
+      "alerts": 2,
+      "restrictions": 8
+    },
+    {
+      "code": "BJ",
+      "name": "Benin",
+      "aliases": [],
+      "profileId": "bj-bj",
+      "alerts": 4,
+      "restrictions": 19
+    },
+    {
+      "code": "BM",
+      "name": "Bermuda",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 10,
+      "restrictions": 11
+    },
+    {
+      "code": "BT",
+      "name": "Bhutan",
+      "aliases": [],
+      "profileId": "bt-bt",
+      "alerts": 4,
+      "restrictions": 29
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia",
+      "aliases": [
+        "Bolivia, Plurinational State of"
+      ],
+      "profileId": "bo-bo",
+      "alerts": 3,
+      "restrictions": 8
+    },
+    {
+      "code": "BQ",
+      "name": "Bonaire, Sint Eustatius and Saba",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 22
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia and Herzegovina",
+      "aliases": [],
+      "profileId": "ba-ba",
+      "alerts": 3,
+      "restrictions": 40
+    },
+    {
+      "code": "BW",
+      "name": "Botswana",
+      "aliases": [],
+      "profileId": "bw-bw",
+      "alerts": 4,
+      "restrictions": 34
+    },
+    {
+      "code": "BV",
+      "name": "Bouvet Island",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 3
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "aliases": [],
+      "profileId": "br-br",
+      "alerts": 17,
+      "restrictions": 23
+    },
+    {
+      "code": "X-BRG",
+      "name": "Brest and Grodno",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 2
+    },
+    {
+      "code": "IO",
+      "name": "British Indian Ocean Territory",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 14
+    },
+    {
+      "code": "BN",
+      "name": "Brunei",
+      "aliases": [
+        "Brunei Darussalam"
+      ],
+      "profileId": "bn-bn",
+      "alerts": 4,
+      "restrictions": 33
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "aliases": [],
+      "profileId": "bg-bg",
+      "alerts": 38,
+      "restrictions": 9
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso",
+      "aliases": [],
+      "profileId": "bf-bf",
+      "alerts": 2,
+      "restrictions": 7
+    },
+    {
+      "code": "BI",
+      "name": "Burundi",
+      "aliases": [],
+      "profileId": "bi-bi",
+      "alerts": 1,
+      "restrictions": 9
+    },
+    {
+      "code": "CV",
+      "name": "Cabo Verde",
+      "aliases": [],
+      "profileId": "cv-cv",
+      "alerts": 5,
+      "restrictions": 18
+    },
+    {
+      "code": "KH",
+      "name": "Cambodia",
+      "aliases": [],
+      "profileId": "kh-kh",
+      "alerts": 6,
+      "restrictions": 38
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "aliases": [],
+      "profileId": "cm-cm",
+      "alerts": 4,
+      "restrictions": 20
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "aliases": [],
+      "profileId": "ca-ca",
+      "alerts": 33,
+      "restrictions": 14
+    },
+    {
+      "code": "KY",
+      "name": "Cayman Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 10,
+      "restrictions": 18
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "aliases": [],
+      "profileId": "cf-cf",
+      "alerts": 3,
+      "restrictions": 13
+    },
+    {
+      "code": "TD",
+      "name": "Chad",
+      "aliases": [],
+      "profileId": "td-td",
+      "alerts": 2,
+      "restrictions": 11
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "aliases": [],
+      "profileId": "cl-cl",
+      "alerts": 9,
+      "restrictions": 17
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "aliases": [],
+      "profileId": "cn-cn",
+      "alerts": 40,
+      "restrictions": 10
+    },
+    {
+      "code": "CX",
+      "name": "Christmas Island",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 6,
+      "restrictions": 0
+    },
+    {
+      "code": "X-CLP",
+      "name": "Clipperton Island",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 1
+    },
+    {
+      "code": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 4,
+      "restrictions": 0
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "aliases": [],
+      "profileId": "co-co",
+      "alerts": 12,
+      "restrictions": 24
+    },
+    {
+      "code": "KM",
+      "name": "Comoros",
+      "aliases": [],
+      "profileId": "km-km",
+      "alerts": 2,
+      "restrictions": 26
+    },
+    {
+      "code": "CD",
+      "name": "Congo (Democratic Republic of the)",
+      "aliases": [
+        "Democratic Republic of the Congo",
+        "Congo, The Democratic Republic of the"
+      ],
+      "profileId": "cd-cd",
+      "alerts": 3,
+      "restrictions": 33
+    },
+    {
+      "code": "CG",
+      "name": "Congo (Republic of the)",
+      "aliases": [
+        "Congo"
+      ],
+      "profileId": "cg-cg",
+      "alerts": 2,
+      "restrictions": 17
+    },
+    {
+      "code": "CK",
+      "name": "Cook Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 12
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "aliases": [],
+      "profileId": "cr-cr",
+      "alerts": 9,
+      "restrictions": 25
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "aliases": [],
+      "profileId": "hr-hr",
+      "alerts": 43,
+      "restrictions": 9
+    },
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "aliases": [],
+      "profileId": "cu-cu",
+      "alerts": 9,
+      "restrictions": 20
+    },
+    {
+      "code": "CW",
+      "name": "Curaçao",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 5
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "aliases": [],
+      "profileId": "cy-cy",
+      "alerts": 33,
+      "restrictions": 13
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "aliases": [],
+      "profileId": "cz-cz",
+      "alerts": 34,
+      "restrictions": 11
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "aliases": [],
+      "profileId": "dk-dk",
+      "alerts": 38,
+      "restrictions": 9
+    },
+    {
+      "code": "DJ",
+      "name": "Djibouti",
+      "aliases": [],
+      "profileId": "dj-dj",
+      "alerts": 3,
+      "restrictions": 23
+    },
+    {
+      "code": "DM",
+      "name": "Dominica",
+      "aliases": [],
+      "profileId": "dm-dm",
+      "alerts": 5,
+      "restrictions": 28
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "aliases": [],
+      "profileId": "do-do",
+      "alerts": 3,
+      "restrictions": 9
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "aliases": [],
+      "profileId": "ec-ec",
+      "alerts": 5,
+      "restrictions": 9
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "aliases": [],
+      "profileId": "eg-eg",
+      "alerts": 14,
+      "restrictions": 21
+    },
+    {
+      "code": "SV",
+      "name": "El Salvador",
+      "aliases": [],
+      "profileId": "sv-sv",
+      "alerts": 4,
+      "restrictions": 11
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "aliases": [],
+      "profileId": "gq-gq",
+      "alerts": 2,
+      "restrictions": 24
+    },
+    {
+      "code": "ER",
+      "name": "Eritrea",
+      "aliases": [],
+      "profileId": "er-er",
+      "alerts": 4,
+      "restrictions": 25
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "aliases": [],
+      "profileId": "ee-ee",
+      "alerts": 37,
+      "restrictions": 8
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "aliases": [],
+      "profileId": "sz-sz",
+      "alerts": 1,
+      "restrictions": 33
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "aliases": [],
+      "profileId": "et-et",
+      "alerts": 9,
+      "restrictions": 28
+    },
+    {
+      "code": "FK",
+      "name": "Falkland Islands (Malvinas)",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 6,
+      "restrictions": 13
+    },
+    {
+      "code": "FO",
+      "name": "Faroe Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 1
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji",
+      "aliases": [],
+      "profileId": "fj-fj",
+      "alerts": 8,
+      "restrictions": 17
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "aliases": [],
+      "profileId": "fi-fi",
+      "alerts": 37,
+      "restrictions": 13
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "aliases": [],
+      "profileId": "fr-fr",
+      "alerts": 63,
+      "restrictions": 19
+    },
+    {
+      "code": "GF",
+      "name": "French Guiana",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 4,
+      "restrictions": 11
+    },
+    {
+      "code": "PF",
+      "name": "French Polynesia",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 5,
+      "restrictions": 8
+    },
+    {
+      "code": "TF",
+      "name": "French Southern Territories",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 1
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "aliases": [],
+      "profileId": "ga-ga",
+      "alerts": 3,
+      "restrictions": 21
+    },
+    {
+      "code": "X-GAL",
+      "name": "Galápagos",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 5
+    },
+    {
+      "code": "GM",
+      "name": "Gambia",
+      "aliases": [],
+      "profileId": "gm-gm",
+      "alerts": 4,
+      "restrictions": 26
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "aliases": [],
+      "profileId": "ge-ge",
+      "alerts": 8,
+      "restrictions": 27
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "aliases": [],
+      "profileId": "de-de",
+      "alerts": 56,
+      "restrictions": 15
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "aliases": [],
+      "profileId": "gh-gh",
+      "alerts": 9,
+      "restrictions": 23
+    },
+    {
+      "code": "GI",
+      "name": "Gibraltar",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 14
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "aliases": [],
+      "profileId": "gr-gr",
+      "alerts": 43,
+      "restrictions": 16
+    },
+    {
+      "code": "GL",
+      "name": "Greenland",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 1
+    },
+    {
+      "code": "GD",
+      "name": "Grenada",
+      "aliases": [],
+      "profileId": "gd-gd",
+      "alerts": 3,
+      "restrictions": 23
+    },
+    {
+      "code": "GP",
+      "name": "Guadeloupe",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 4,
+      "restrictions": 20
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 5
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "aliases": [],
+      "profileId": "gt-gt",
+      "alerts": 3,
+      "restrictions": 5
+    },
+    {
+      "code": "GG",
+      "name": "Guernsey",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 1
+    },
+    {
+      "code": "GN",
+      "name": "Guinea",
+      "aliases": [],
+      "profileId": "gn-gn",
+      "alerts": 5,
+      "restrictions": 33
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
+      "aliases": [],
+      "profileId": "gw-gw",
+      "alerts": 4,
+      "restrictions": 6
+    },
+    {
+      "code": "GY",
+      "name": "Guyana",
+      "aliases": [],
+      "profileId": "gy-gy",
+      "alerts": 2,
+      "restrictions": 6
+    },
+    {
+      "code": "X-HAINAN",
+      "name": "Hainan (China)",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 2
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "aliases": [],
+      "profileId": "ht-ht",
+      "alerts": 2,
+      "restrictions": 20
+    },
+    {
+      "code": "HM",
+      "name": "Heard Island and McDonald Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 1
+    },
+    {
+      "code": "HN",
+      "name": "Honduras",
+      "aliases": [],
+      "profileId": "hn-hn",
+      "alerts": 2,
+      "restrictions": 21
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 19,
+      "restrictions": 26
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "aliases": [],
+      "profileId": "hu-hu",
+      "alerts": 36,
+      "restrictions": 11
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "aliases": [],
+      "profileId": "is-is",
+      "alerts": 18,
+      "restrictions": 26
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "aliases": [],
+      "profileId": "in-in",
+      "alerts": 21,
+      "restrictions": 19
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "aliases": [],
+      "profileId": "id-id",
+      "alerts": 16,
+      "restrictions": 27
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "aliases": [
+        "Iran, Islamic Republic of"
+      ],
+      "profileId": "ir-ir",
+      "alerts": 3,
+      "restrictions": 31
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "aliases": [],
+      "profileId": "iq-iq",
+      "alerts": 3,
+      "restrictions": 26
+    },
+    {
+      "code": "X-KUR",
+      "name": "Iraqi Kurdistan",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 1
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "aliases": [],
+      "profileId": "ie-ie",
+      "alerts": 36,
+      "restrictions": 13
+    },
+    {
+      "code": "IM",
+      "name": "Isle of Man",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 7,
+      "restrictions": 5
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "aliases": [],
+      "profileId": "il-il",
+      "alerts": 4,
+      "restrictions": 18
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "aliases": [],
+      "profileId": "it-it",
+      "alerts": 58,
+      "restrictions": 21
+    },
+    {
+      "code": "CI",
+      "name": "Ivory Coast",
+      "aliases": [
+        "Côte d'Ivoire"
+      ],
+      "profileId": "ci-ci",
+      "alerts": 7,
+      "restrictions": 2
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "aliases": [],
+      "profileId": "jm-jm",
+      "alerts": 5,
+      "restrictions": 11
+    },
+    {
+      "code": "X-JAN",
+      "name": "Jan Mayen",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 0
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "aliases": [],
+      "profileId": "jp-jp",
+      "alerts": 41,
+      "restrictions": 26
+    },
+    {
+      "code": "X-JEJ",
+      "name": "Jeju Island",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 0
+    },
+    {
+      "code": "JE",
+      "name": "Jersey",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 5,
+      "restrictions": 5
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "aliases": [],
+      "profileId": "jo-jo",
+      "alerts": 7,
+      "restrictions": 33
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "aliases": [],
+      "profileId": "kz-kz",
+      "alerts": 5,
+      "restrictions": 34
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "aliases": [],
+      "profileId": "ke-ke",
+      "alerts": 15,
+      "restrictions": 23
+    },
+    {
+      "code": "KI",
+      "name": "Kiribati",
+      "aliases": [],
+      "profileId": "ki-ki",
+      "alerts": 4,
+      "restrictions": 29
+    },
+    {
+      "code": "X-DMZ",
+      "name": "Korean Demilitarized Zone",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 0
+    },
+    {
+      "code": "XK",
+      "name": "Kosovo",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 23
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "aliases": [],
+      "profileId": "kw-kw",
+      "alerts": 7,
+      "restrictions": 21
+    },
+    {
+      "code": "KG",
+      "name": "Kyrgyzstan",
+      "aliases": [],
+      "profileId": "kg-kg",
+      "alerts": 5,
+      "restrictions": 41
+    },
+    {
+      "code": "LA",
+      "name": "Laos",
+      "aliases": [
+        "Lao People's Democratic Republic"
+      ],
+      "profileId": "la-la",
+      "alerts": 5,
+      "restrictions": 18
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "aliases": [],
+      "profileId": "lv-lv",
+      "alerts": 40,
+      "restrictions": 6
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "aliases": [],
+      "profileId": "lb-lb",
+      "alerts": 5,
+      "restrictions": 16
+    },
+    {
+      "code": "LS",
+      "name": "Lesotho",
+      "aliases": [],
+      "profileId": "ls-ls",
+      "alerts": 2,
+      "restrictions": 21
+    },
+    {
+      "code": "LR",
+      "name": "Liberia",
+      "aliases": [],
+      "profileId": "lr-lr",
+      "alerts": 4,
+      "restrictions": 23
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "aliases": [],
+      "profileId": "ly-ly",
+      "alerts": 3,
+      "restrictions": 20
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "aliases": [],
+      "profileId": "li-li",
+      "alerts": 10,
+      "restrictions": 24
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "aliases": [],
+      "profileId": "lt-lt",
+      "alerts": 37,
+      "restrictions": 5
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "aliases": [],
+      "profileId": "lu-lu",
+      "alerts": 37,
+      "restrictions": 6
+    },
+    {
+      "code": "MO",
+      "name": "Macao",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 14,
+      "restrictions": 16
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "aliases": [],
+      "profileId": "mg-mg",
+      "alerts": 3,
+      "restrictions": 32
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "aliases": [],
+      "profileId": "mw-mw",
+      "alerts": 2,
+      "restrictions": 26
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "aliases": [],
+      "profileId": "my-my",
+      "alerts": 25,
+      "restrictions": 12
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "aliases": [],
+      "profileId": "mv-mv",
+      "alerts": 12,
+      "restrictions": 20
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "aliases": [],
+      "profileId": "ml-ml",
+      "alerts": 2,
+      "restrictions": 21
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "aliases": [],
+      "profileId": "mt-mt",
+      "alerts": 40,
+      "restrictions": 8
+    },
+    {
+      "code": "MH",
+      "name": "Marshall Islands",
+      "aliases": [],
+      "profileId": "mh-mh",
+      "alerts": 4,
+      "restrictions": 31
+    },
+    {
+      "code": "MQ",
+      "name": "Martinique",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 4,
+      "restrictions": 16
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania",
+      "aliases": [],
+      "profileId": "mr-mr",
+      "alerts": 2,
+      "restrictions": 23
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "aliases": [],
+      "profileId": "mu-mu",
+      "alerts": 5,
+      "restrictions": 21
+    },
+    {
+      "code": "YT",
+      "name": "Mayotte",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 4,
+      "restrictions": 20
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "aliases": [],
+      "profileId": "mx-mx",
+      "alerts": 46,
+      "restrictions": 21
+    },
+    {
+      "code": "FM",
+      "name": "Micronesia",
+      "aliases": [
+        "Micronesia, Federated States of"
+      ],
+      "profileId": "fm-fm",
+      "alerts": 3,
+      "restrictions": 31
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "aliases": [
+        "Moldova, Republic of"
+      ],
+      "profileId": "md-md",
+      "alerts": 6,
+      "restrictions": 30
+    },
+    {
+      "code": "MC",
+      "name": "Monaco",
+      "aliases": [],
+      "profileId": "mc-mc",
+      "alerts": 4,
+      "restrictions": 21
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "aliases": [],
+      "profileId": "mn-mn",
+      "alerts": 3,
+      "restrictions": 41
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "aliases": [],
+      "profileId": "me-me",
+      "alerts": 5,
+      "restrictions": 29
+    },
+    {
+      "code": "MS",
+      "name": "Montserrat",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 7
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "aliases": [],
+      "profileId": "ma-ma",
+      "alerts": 15,
+      "restrictions": 21
+    },
+    {
+      "code": "X-ATH",
+      "name": "Mount Athos",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 0
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "aliases": [],
+      "profileId": "mz-mz",
+      "alerts": 6,
+      "restrictions": 31
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar",
+      "aliases": [],
+      "profileId": "mm-mm",
+      "alerts": 6,
+      "restrictions": 21
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "aliases": [],
+      "profileId": "na-na",
+      "alerts": 4,
+      "restrictions": 27
+    },
+    {
+      "code": "NR",
+      "name": "Nauru",
+      "aliases": [],
+      "profileId": "nr-nr",
+      "alerts": 0,
+      "restrictions": 20
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "aliases": [],
+      "profileId": "np-np",
+      "alerts": 9,
+      "restrictions": 44
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "aliases": [],
+      "profileId": "nl-nl",
+      "alerts": 41,
+      "restrictions": 12
+    },
+    {
+      "code": "NC",
+      "name": "New Caledonia",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 6
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "aliases": [],
+      "profileId": "nz-nz",
+      "alerts": 27,
+      "restrictions": 32
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "aliases": [],
+      "profileId": "ni-ni",
+      "alerts": 3,
+      "restrictions": 20
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "aliases": [],
+      "profileId": "ne-ne",
+      "alerts": 3,
+      "restrictions": 27
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "aliases": [],
+      "profileId": "ng-ng",
+      "alerts": 7,
+      "restrictions": 17
+    },
+    {
+      "code": "NU",
+      "name": "Niue",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 6,
+      "restrictions": 13
+    },
+    {
+      "code": "NF",
+      "name": "Norfolk Island",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 6,
+      "restrictions": 8
+    },
+    {
+      "code": "KP",
+      "name": "North Korea",
+      "aliases": [
+        "Korea, Democratic People's Republic of"
+      ],
+      "profileId": "kp-kp",
+      "alerts": 2,
+      "restrictions": 8
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "aliases": [],
+      "profileId": "mk-mk",
+      "alerts": 4,
+      "restrictions": 8
+    },
+    {
+      "code": "X-NCY",
+      "name": "Northern Cyprus",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 3
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 8
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "aliases": [],
+      "profileId": "no-no",
+      "alerts": 18,
+      "restrictions": 24
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "aliases": [],
+      "profileId": "om-om",
+      "alerts": 16,
+      "restrictions": 7
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "aliases": [],
+      "profileId": "pk-pk",
+      "alerts": 1,
+      "restrictions": 29
+    },
+    {
+      "code": "PW",
+      "name": "Palau",
+      "aliases": [],
+      "profileId": "pw-pw",
+      "alerts": 8,
+      "restrictions": 27
+    },
+    {
+      "code": "PS",
+      "name": "Palestine",
+      "aliases": [
+        "Palestine, State of"
+      ],
+      "profileId": "ps-ps",
+      "alerts": 2,
+      "restrictions": 9
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "aliases": [],
+      "profileId": "pa-pa",
+      "alerts": 4,
+      "restrictions": 19
+    },
+    {
+      "code": "PG",
+      "name": "Papua New Guinea",
+      "aliases": [],
+      "profileId": "pg-pg",
+      "alerts": 3,
+      "restrictions": 23
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay",
+      "aliases": [],
+      "profileId": "py-py",
+      "alerts": 3,
+      "restrictions": 33
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "aliases": [],
+      "profileId": "pe-pe",
+      "alerts": 11,
+      "restrictions": 25
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "aliases": [],
+      "profileId": "ph-ph",
+      "alerts": 18,
+      "restrictions": 24
+    },
+    {
+      "code": "PN",
+      "name": "Pitcairn",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 6,
+      "restrictions": 19
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "aliases": [],
+      "profileId": "pl-pl",
+      "alerts": 44,
+      "restrictions": 10
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "aliases": [],
+      "profileId": "pt-pt",
+      "alerts": 43,
+      "restrictions": 18
+    },
+    {
+      "code": "X-PAP",
+      "name": "Protected and restricted areas of India",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 0
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 4
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "aliases": [],
+      "profileId": "qa-qa",
+      "alerts": 17,
+      "restrictions": 22
+    },
+    {
+      "code": "RE",
+      "name": "Réunion",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 18
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "aliases": [],
+      "profileId": "ro-ro",
+      "alerts": 38,
+      "restrictions": 4
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "aliases": [
+        "Russian Federation"
+      ],
+      "profileId": "ru-ru",
+      "alerts": 6,
+      "restrictions": 18
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "aliases": [],
+      "profileId": "rw-rw",
+      "alerts": 10,
+      "restrictions": 13
+    },
+    {
+      "code": "X-SAB",
+      "name": "Sabah and Sarawak",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 3
+    },
+    {
+      "code": "BL",
+      "name": "Saint Barthélemy",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 2
+    },
+    {
+      "code": "X-SHT",
+      "name": "Saint Helena, Ascension and Tristan da Cunha (combined research entry)",
+      "aliases": [
+        "Saint Helena, Ascension and Tristan da Cunha"
+      ],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 2
+    },
+    {
+      "code": "SH",
+      "name": "Saint Helena, Ascension and Tristan da Cunha (ISO SH)",
+      "aliases": [
+        "Saint Helena, Ascension and Tristan da Cunha"
+      ],
+      "profileId": null,
+      "alerts": 7,
+      "restrictions": 22
+    },
+    {
+      "code": "KN",
+      "name": "Saint Kitts and Nevis",
+      "aliases": [],
+      "profileId": "kn-kn",
+      "alerts": 2,
+      "restrictions": 19
+    },
+    {
+      "code": "LC",
+      "name": "Saint Lucia",
+      "aliases": [],
+      "profileId": "lc-lc",
+      "alerts": 5,
+      "restrictions": 16
+    },
+    {
+      "code": "MF",
+      "name": "Saint Martin (French part)",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 0
+    },
+    {
+      "code": "PM",
+      "name": "Saint Pierre and Miquelon",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 23
+    },
+    {
+      "code": "VC",
+      "name": "Saint Vincent and the Grenadines",
+      "aliases": [],
+      "profileId": "vc-vc",
+      "alerts": 5,
+      "restrictions": 24
+    },
+    {
+      "code": "WS",
+      "name": "Samoa",
+      "aliases": [],
+      "profileId": "ws-ws",
+      "alerts": 9,
+      "restrictions": 32
+    },
+    {
+      "code": "X-SAL",
+      "name": "San Andrés and Leticia",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 3
+    },
+    {
+      "code": "SM",
+      "name": "San Marino",
+      "aliases": [],
+      "profileId": "sm-sm",
+      "alerts": 1,
+      "restrictions": 5
+    },
+    {
+      "code": "ST",
+      "name": "Sao Tome and Principe",
+      "aliases": [],
+      "profileId": "st-st",
+      "alerts": 2,
+      "restrictions": 32
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "aliases": [],
+      "profileId": "sa-sa",
+      "alerts": 21,
+      "restrictions": 20
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "aliases": [],
+      "profileId": "sn-sn",
+      "alerts": 5,
+      "restrictions": 31
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "aliases": [],
+      "profileId": "rs-rs",
+      "alerts": 4,
+      "restrictions": 30
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles",
+      "aliases": [],
+      "profileId": "sc-sc",
+      "alerts": 8,
+      "restrictions": 27
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "aliases": [],
+      "profileId": "sl-sl",
+      "alerts": 5,
+      "restrictions": 4
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "aliases": [],
+      "profileId": "sg-sg",
+      "alerts": 36,
+      "restrictions": 25
+    },
+    {
+      "code": "SX",
+      "name": "Sint Maarten (Dutch part)",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 23
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "aliases": [],
+      "profileId": "sk-sk",
+      "alerts": 37,
+      "restrictions": 9
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "aliases": [],
+      "profileId": "si-si",
+      "alerts": 37,
+      "restrictions": 9
+    },
+    {
+      "code": "SB",
+      "name": "Solomon Islands",
+      "aliases": [],
+      "profileId": "sb-sb",
+      "alerts": 3,
+      "restrictions": 24
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "aliases": [],
+      "profileId": "so-so",
+      "alerts": 1,
+      "restrictions": 22
+    },
+    {
+      "code": "X-SOM",
+      "name": "Somaliland",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 0
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "aliases": [],
+      "profileId": "za-za",
+      "alerts": 13,
+      "restrictions": 24
+    },
+    {
+      "code": "GS",
+      "name": "South Georgia and the South Sandwich Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 7,
+      "restrictions": 19
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "aliases": [
+        "Korea, Republic of"
+      ],
+      "profileId": "kr-kr",
+      "alerts": 16,
+      "restrictions": 28
+    },
+    {
+      "code": "X-SOS",
+      "name": "South Ossetia",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 0
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "aliases": [],
+      "profileId": "ss-ss",
+      "alerts": 3,
+      "restrictions": 22
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "aliases": [],
+      "profileId": "es-es",
+      "alerts": 60,
+      "restrictions": 25
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "aliases": [],
+      "profileId": "lk-lk",
+      "alerts": 10,
+      "restrictions": 27
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "aliases": [],
+      "profileId": "sd-sd",
+      "alerts": 2,
+      "restrictions": 26
+    },
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "aliases": [],
+      "profileId": "sr-sr",
+      "alerts": 2,
+      "restrictions": 5
+    },
+    {
+      "code": "SJ",
+      "name": "Svalbard and Jan Mayen",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 3
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "aliases": [],
+      "profileId": "se-se",
+      "alerts": 37,
+      "restrictions": 10
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "aliases": [],
+      "profileId": "ch-ch",
+      "alerts": 14,
+      "restrictions": 23
+    },
+    {
+      "code": "SY",
+      "name": "Syria",
+      "aliases": [
+        "Syrian Arab Republic"
+      ],
+      "profileId": "sy-sy",
+      "alerts": 2,
+      "restrictions": 13
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "aliases": [
+        "Taiwan, Province of China"
+      ],
+      "profileId": "tw-tw",
+      "alerts": 13,
+      "restrictions": 41
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan",
+      "aliases": [],
+      "profileId": "tj-tj",
+      "alerts": 4,
+      "restrictions": 27
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "aliases": [
+        "Tanzania, United Republic of"
+      ],
+      "profileId": "tz-tz",
+      "alerts": 18,
+      "restrictions": 2
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "aliases": [],
+      "profileId": "th-th",
+      "alerts": 34,
+      "restrictions": 12
+    },
+    {
+      "code": "X-TIB",
+      "name": "Tibet Autonomous Region",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 2
+    },
+    {
+      "code": "TL",
+      "name": "Timor-Leste",
+      "aliases": [],
+      "profileId": "tl-tl",
+      "alerts": 4,
+      "restrictions": 31
+    },
+    {
+      "code": "TG",
+      "name": "Togo",
+      "aliases": [],
+      "profileId": "tg-tg",
+      "alerts": 7,
+      "restrictions": 24
+    },
+    {
+      "code": "TK",
+      "name": "Tokelau",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 4,
+      "restrictions": 6
+    },
+    {
+      "code": "TO",
+      "name": "Tonga",
+      "aliases": [],
+      "profileId": "to-to",
+      "alerts": 6,
+      "restrictions": 33
+    },
+    {
+      "code": "X-TRN",
+      "name": "Transnistria",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 0
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad and Tobago",
+      "aliases": [],
+      "profileId": "tt-tt",
+      "alerts": 5,
+      "restrictions": 19
+    },
+    {
+      "code": "X-TDC",
+      "name": "Tristan da Cunha",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 7,
+      "restrictions": 2
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "aliases": [],
+      "profileId": "tn-tn",
+      "alerts": 12,
+      "restrictions": 22
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "aliases": [
+        "Türkiye"
+      ],
+      "profileId": "tr-tr",
+      "alerts": 38,
+      "restrictions": 13
+    },
+    {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "aliases": [],
+      "profileId": "tm-tm",
+      "alerts": 3,
+      "restrictions": 7
+    },
+    {
+      "code": "TC",
+      "name": "Turks and Caicos Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 8,
+      "restrictions": 26
+    },
+    {
+      "code": "TV",
+      "name": "Tuvalu",
+      "aliases": [],
+      "profileId": "tv-tv",
+      "alerts": 1,
+      "restrictions": 34
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "aliases": [],
+      "profileId": "ug-ug",
+      "alerts": 4,
+      "restrictions": 26
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "aliases": [],
+      "profileId": "ua-ua",
+      "alerts": 8,
+      "restrictions": 32
+    },
+    {
+      "code": "X-CBZ",
+      "name": "UN Buffer Zone in Cyprus",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 0
+    },
+    {
+      "code": "X-UND",
+      "name": "UNDOF Zone and Ghajar",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 0
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "aliases": [],
+      "profileId": "ae-ae",
+      "alerts": 19,
+      "restrictions": 10
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "aliases": [],
+      "profileId": "gb-gb",
+      "alerts": 52,
+      "restrictions": 16
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "aliases": [],
+      "profileId": "us-us",
+      "alerts": 49,
+      "restrictions": 14
+    },
+    {
+      "code": "UM",
+      "name": "United States Minor Outlying Islands",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 5
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "aliases": [],
+      "profileId": "uy-uy",
+      "alerts": 2,
+      "restrictions": 40
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "aliases": [],
+      "profileId": "uz-uz",
+      "alerts": 10,
+      "restrictions": 43
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu",
+      "aliases": [],
+      "profileId": "vu-vu",
+      "alerts": 5,
+      "restrictions": 30
+    },
+    {
+      "code": "VA",
+      "name": "Vatican City",
+      "aliases": [
+        "Holy See (Vatican City State)"
+      ],
+      "profileId": "va-va",
+      "alerts": 5,
+      "restrictions": 1
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "aliases": [
+        "Venezuela, Bolivarian Republic of"
+      ],
+      "profileId": "ve-ve",
+      "alerts": 6,
+      "restrictions": 4
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "aliases": [
+        "Viet Nam"
+      ],
+      "profileId": "vn-vn",
+      "alerts": 17,
+      "restrictions": 30
+    },
+    {
+      "code": "VG",
+      "name": "Virgin Islands, British",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 4,
+      "restrictions": 4
+    },
+    {
+      "code": "VI",
+      "name": "Virgin Islands, U.S.",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 2,
+      "restrictions": 6
+    },
+    {
+      "code": "WF",
+      "name": "Wallis and Futuna",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 3,
+      "restrictions": 18
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara",
+      "aliases": [],
+      "profileId": null,
+      "alerts": 1,
+      "restrictions": 14
+    },
+    {
+      "code": "YE",
+      "name": "Yemen",
+      "aliases": [],
+      "profileId": "ye-ye",
+      "alerts": 1,
+      "restrictions": 15
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "aliases": [],
+      "profileId": "zm-zm",
+      "alerts": 3,
+      "restrictions": 11
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "aliases": [],
+      "profileId": "zw-zw",
+      "alerts": 4,
+      "restrictions": 24
+    }
+  ],
+  "globalAviation": {
+    "alerts": 2,
+    "restrictions": 0
+  }
+}
