@@ -25,6 +25,7 @@
     }
     .site-brand img { border-radius: 10px; }
     .site-brand h1 { color: #6ee7b7; font-size: 1.25rem; font-weight: 750; letter-spacing: .015em; }
+    #profile-stages[hidden] { display: none; }
     #app-version { color: #b8c6d9; font-size: .77rem; }
     #download-all-profiles {
       margin-inline-start: auto;
@@ -132,7 +133,7 @@
           </div>
         </div>
       </div>
-      <div class="grid w-full grid-cols-3 gap-1 sm:grid-cols-6">
+      <div id="profile-stages" class="grid w-full grid-cols-3 gap-1 sm:grid-cols-6">
         <button onclick="filterStage(event,'preArrival')"
           class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600">Plan</button>
         <button onclick="filterStage(event,'arrival24h')"
@@ -442,31 +443,27 @@
         } catch {
           // Use the default destination when browser storage is unavailable.
         }
-        const linkedCountry = new URLSearchParams(location.hash.slice(1)).get("country")?.trim().toUpperCase();
-        if (linkedCountry) {
-          const linkedDestination = destinationIndex.find(destination => destination.iso === linkedCountry);
-          if (linkedDestination) {
-            currentDestId = linkedDestination.id;
-          } else if (globalThis.firstScanTravelAlerts.destinations[linkedCountry]) {
-            const alertSelector = document.getElementById("first-scan-destination");
-            alertSelector.value = linkedCountry;
-            alertSelector.dispatchEvent(new Event("change"));
-            document.getElementById("first-scan-panel").open = true;
-            const notice = document.getElementById("linked-destination-notice");
-            notice.textContent = "There is no full profile for the linked destination. Its preliminary alerts appear above; the profile below is a different destination.";
-            notice.hidden = false;
-          } else {
-            document.getElementById("linked-destination-notice").hidden = false;
-          }
-        }
         window.destinationShardIndex = index.shards;
         return initSelector().then(() => {
           updateOnlineStatus();
-          nearestDestinations = buildNearestRoute(currentDestId);
-          return loadDestination(currentDestId, { resetNearestRoute: true });
+          const initial = destinationIndex.find(item => item.id === currentDestId);
+          function followLink() {
+            const code = new URLSearchParams(location.hash.slice(1)).get("country");
+            const iso = code == null ? initial.iso : code.trim().toUpperCase();
+            const profile = destinationIndex.find(item => item.iso === iso);
+            const alerts = Object.hasOwn(globalThis.firstScanTravelAlerts.destinations, iso);
+            showAlerts(alerts && !profile ? iso : "");
+            if (alerts && !profile) document.getElementById("first-scan-panel").open = true;
+            if (profile) return loadDestination(profile.id, { resetNearestRoute: true, fromLink: true });
+            showPartialDestination(alerts ? iso : "", true);
+          }
+          window.addEventListener("hashchange", followLink);
+          firstScanSelect.disabled = false;
+          return followLink();
         });
       })
       .catch(() => {
+        firstScanSelect.disabled = false;
         document.getElementById("destination-view").textContent =
           "Destination index is unavailable. Connect to the internet and reload.";
       });
@@ -516,6 +513,11 @@
       const select = document.getElementById("destination-select");
       const order = activeDestinationOrder();
       select.replaceChildren();
+      if (!currentDestId) {
+        const placeholder = new Option("Choose a full profile", "");
+        placeholder.disabled = true;
+        select.add(placeholder);
+      }
       order.forEach(destination => {
         const option = document.createElement("option");
         option.value = destination.id;
@@ -720,7 +722,7 @@
     }
 
     async function addCurrentToTrip() {
-      if (!tripStorageReady || tripDestinationIds.includes(currentDestId)) return;
+      if (!tripStorageReady || !currentDestId || tripDestinationIds.includes(currentDestId)) return;
       tripDestinationIds.push(currentDestId);
       const saved = await saveTrip();
       renderTripPlanner(saved ? "" : "Trip could not be saved in this browser.");
@@ -991,6 +993,9 @@
     function updateBrowsePosition() {
       const order = activeDestinationOrder();
       const position = order.findIndex(destination => destination.id === currentDestId);
+      for (const id of ["browse-previous", "browse-next"]) {
+        document.getElementById(id).disabled = position < 0 || order.length < 2;
+      }
       document.getElementById("browse-position").textContent = position < 0
         ? ""
         : browseMode === "nearest" ? "Nearby" : `${position + 1} / ${order.length}`;
@@ -1015,26 +1020,74 @@
       loadDestination(order[nextPosition].id);
     }
 
-    async function loadDestination(id, { resetNearestRoute = false } = {}) {
+    function recordSelection(iso) {
+      const params = new URLSearchParams(location.hash.slice(1));
+      if (params.get("country") === iso) return;
+      params.set("country", iso);
+      try {
+        history.pushState(null, "", "#" + params);
+      } catch {
+        // A restricted history API must not block the selected profile.
+        location.hash = params.toString();
+      }
+    }
+
+    function clearProfile() {
+      currentDestination = null;
+      countryMapRenderRequest++;
+      activeCountryMap?.remove();
+      activeCountryMap = null;
+      document.getElementById("destination-view").replaceChildren();
+    }
+
+    function showPartialDestination(iso, fromLink = false) {
+      // Invalidate any outstanding region request before it can restore an old profile.
+      destinationLoadRequest++;
+      clearProfile();
+      currentDestId = "";
+      document.getElementById("profile-stages").hidden = true;
+      browseMode = "alphabetical";
+      renderDestinationOptions();
+      updateBrowseModeButtons();
+      updateBrowsePosition();
+      renderTripPlanner();
+      const notice = document.getElementById("linked-destination-notice");
+      notice.textContent = iso
+        ? globalThis.firstScanTravelAlerts.destinations[iso].name +
+          " has limited coverage. See the available guidance below. A full profile is not available yet."
+        : "Destination unavailable. Choose a destination below.";
+      notice.hidden = false;
+      if (!fromLink && iso) recordSelection(iso);
+    }
+
+    async function loadDestination(id, { resetNearestRoute = false, fromLink = false } = {}) {
       const requestId = ++destinationLoadRequest;
       const metadata = destinationIndex.find(destination => destination.id === id);
       const container = document.getElementById("destination-view");
       if (!metadata) return;
 
+      const wasPartial = !currentDestId;
+      clearProfile();
       currentDestId = id;
+      document.getElementById("profile-stages").hidden = false;
+      document.getElementById("linked-destination-notice").hidden = true;
+      if (firstScanSelect.value && firstScanSelect.value !== metadata.iso &&
+          firstScanSelect.value !== "GLOBAL-AVIATION") showAlerts("");
+      if (browseMode === "trip" && !tripDestinationIds.includes(id)) setBrowseMode("alphabetical");
+      if (wasPartial && browseMode !== "nearest") renderDestinationOptions();
+      if (!fromLink) recordSelection(metadata.iso);
       try {
         localStorage.setItem(CURRENT_DESTINATION_STORAGE_KEY, id);
       } catch {
         // Keep the selected destination for this session when storage is unavailable.
       }
-      if (resetNearestRoute && browseMode === "nearest") {
+      if ((resetNearestRoute || wasPartial) && browseMode === "nearest") {
         nearestDestinations = buildNearestRoute(id);
         renderDestinationOptions();
       }
       document.getElementById("destination-select").value = id;
       updateBrowsePosition();
       renderTripPlanner();
-      currentDestination = null;
       container.textContent = `Loading ${metadata.country}...`;
 
       try {
@@ -1219,9 +1272,27 @@
       firstScanSelect.add(new Option(label, id));
     }
     firstScanSelect.add(new Option("Global aviation", "GLOBAL-AVIATION"));
+    firstScanSelect.disabled = true;
+    function showAlerts(code) {
+      firstScanSelect.value = code;
+      document.getElementById("first-scan-results").innerHTML = code
+        ? renderTravelRestrictions(code) + renderFirstScanAlerts(code) : "";
+    }
+
     firstScanSelect.addEventListener("change", () => {
-      document.getElementById("first-scan-results").innerHTML = firstScanSelect.value
-        ? renderTravelRestrictions(firstScanSelect.value) + renderFirstScanAlerts(firstScanSelect.value) : "";
+      const iso = firstScanSelect.value;
+      showAlerts(iso);
+      if (!destinationIndex.length) return;
+      if (!iso || iso === "GLOBAL-AVIATION") {
+        if (!currentDestId) {
+          document.getElementById("linked-destination-notice").textContent =
+            "Choose a destination for local guidance.";
+        }
+        return;
+      }
+      const profile = destinationIndex.find(item => item.iso === iso);
+      if (profile) loadDestination(profile.id, { resetNearestRoute: true });
+      else showPartialDestination(iso);
     });
 
     function renderDestination() {
