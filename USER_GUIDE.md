@@ -1,10 +1,14 @@
-# TravelPrep v1.2.25 User Guide
+# TravelPrep v1.2.26 User Guide
 
 Open **Travel restrictions** to see sourced guidance under **Before you go** and **During your visit**. For a destination without a full profile, select it in **Preliminary travel alerts** to see any available advisories.
 
 TravelPrep is a travel-planning reference, not an official source of travel authorization or live conditions. Check official government and provider sources for current requirements and conditions before departure.
 
 ## Choose a Destination
+
+**Preliminary travel alerts** covers 275 destinations. Selecting one also opens its full profile when available. For the 79 destinations with limited coverage, the previous profile disappears and you can read the available guidance. Profile filters and adding the current country to a trip become available again when you choose a full profile. Existing stops stay in your itinerary.
+
+Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.2.26 before going offline.
 
 Use the **Country** selector to choose a destination. The search button under **Country browse order** finds countries by name, capital, region, or ISO code; select a result to view its profile. **Country browse order** changes which countries appear in the selector and in what order:
 

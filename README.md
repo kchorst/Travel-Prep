@@ -7,6 +7,12 @@ TravelPrep is an offline-capable travel reference and trip-planning app for 196 
 
 Travel information can change. Verify current entry, health, safety, transportation, and other time-sensitive details with official sources before travel. A profile marked complete means it meets this project's data-coverage checks; it is not a guarantee that every fact or external link is current.
 
+## What's new in v1.2.26
+
+Choosing a destination in **Preliminary travel alerts** now shows its matching profile or a limited coverage notice. Switching to American Samoa, Guam or another destination without a full profile clears the previous country's details. Saved trips remain available.
+
+See the [release notes](docs/Release-Notes-v1.2.26.md).
+
 ## What's new in v1.2.25
 
 Adds 377 sourced advisories from four research rounds. They cover departure procedures, protected areas, local conduct and baggage rules. Open **Travel restrictions** for the destination to see the source, scope and check date.
