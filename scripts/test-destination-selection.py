@@ -24,7 +24,7 @@ def check_partial(page, iso):
     expect(page.locator("#destination-select")).to_have_value("limited:" + iso)
     expect(page.locator("#destination-view h2")).to_have_text(ROWS[iso]["name"])
     expect(page.locator("#destination-view")).to_contain_text("Limited coverage")
-    expect(page.locator("#destination-view")).to_contain_text("Preliminary travel alerts")
+    expect(page.locator("#destination-view .coverage")).to_have_count(1)
     expect(page.locator("#profile-stages")).to_be_hidden()
     expect(page.locator("#trip-add-current")).to_be_disabled()
     expect(page.locator("#browse-mode-nearest")).to_be_disabled()
@@ -38,6 +38,31 @@ def check_full(page, iso):
     expect(page.locator("#profile-stages")).to_be_visible()
 
 
+def verify_sources(page, iso):
+    # Compare every original ID with the evidence rendered for this destination.
+    assert page.evaluate("""code => {
+      const global = code === "GLOBAL-AVIATION";
+      const root = document.querySelector(global ? "#aviation-guidance" : "#destination-view");
+      const expected = [
+        ...(firstScanTravelAlerts.notes[code] || []).map(n => ["alerts",n]),
+        ...(travelRestrictions[code] || []).map(n => ["restrictions",n])
+      ];
+      const nodes = [...root.querySelectorAll("[data-evidence]")];
+      if (nodes.length !== expected.length) return false;
+      return expected.every(([source,n]) => {
+        const el = nodes.find(e => e.dataset.source === source && e.dataset.evidence === n.id);
+        if (!el || !el.closest("article").textContent.includes(n.text.trim()) ||
+            !el.closest("article").textContent.includes(n.scope) ||
+            !el.textContent.includes(n.checked || "Check date unavailable") ||
+            el.querySelector("a")?.getAttribute("href") !== n.url) return false;
+        if (n.status === "conflicting_authority_guidance" &&
+            !el.closest("article").textContent.includes("Conflicting guidance")) return false;
+        return true;
+      }) && [...root.querySelectorAll("[data-related]")].every(b =>
+        document.getElementById("topic-" + b.dataset.related));
+    }""", iso), iso
+
+
 def exercise(browser, base, width):
     page = browser.new_page(viewport={"width": width, "height": 820}, service_workers="block")
     errors = []
@@ -48,6 +73,17 @@ def exercise(browser, base, width):
     check_partial(page, "AS")
     picker.select_option(PROFILES["HR"]["id"])
     check_full(page, "HR")
+    page.get_by_role("button", name="Arrive", exact=True).click()
+    expect(page.locator("#stage-arrival24h img").first).to_be_visible()
+    link = page.locator("#stage-arrival24h [data-related]").first
+    target = link.get_attribute("data-related")
+    link.click()
+    expect(page.locator("#topic-" + target + " article").first).to_be_visible()
+    page.locator("#topic-" + target + " article summary").first.click()
+    expect(page.locator("#topic-" + target + " [data-evidence]").first).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.get_by_role("button", name="Overview", exact=True).click()
+    expect(page.locator(".guide-section[open]")).to_have_count(0)
     page.click("#trip-summary")
     page.click("#trip-add-current")
     expect(page.locator("#trip-stops")).to_contain_text("Croatia")
@@ -97,15 +133,18 @@ def exercise(browser, base, width):
     if width == 375:
         expect(picker.locator("option")).to_have_count(275)
         expect(page.locator("#first-scan-destination")).to_have_count(0)
+        verify_sources(page, "GLOBAL-AVIATION")
         partials = ROWS.keys() - PROFILES.keys()
         assert {"AS", "GU"} <= partials
         for iso in sorted(partials):
             picker.select_option("limited:" + iso)
             check_partial(page, iso)
+            verify_sources(page, iso)
         print(len(partials), "partial selections passed")
         for iso in sorted(PROFILES):
             picker.select_option(PROFILES[iso]["id"])
             check_full(page, iso)
+            verify_sources(page, iso)
         print(len(PROFILES), "full selections passed")
     page.goto(base + "#country=UNKNOWN")
     expect(page.locator("#destination-view")).to_be_empty()
@@ -134,6 +173,20 @@ def delayed(browser, base):
     print("Delayed Croatia response passed")
 
 
+def missing_region(browser, base):
+    page = browser.new_page(service_workers="block")
+    page.route("**/data/regions/*.json", lambda route: route.abort())
+    page.goto(base + "#country=HR")
+    expect(page.locator("#destination-view")).to_contain_text("full profile could not load")
+    verify_sources(page, "HR")
+    expect(page.locator("#profile-stages")).to_be_hidden()
+    page.unroute("**/data/regions/*.json")
+    page.reload()
+    check_full(page, "HR")
+    page.close()
+    print("Missing region and retry passed")
+
+
 def offline(browser, base):
     page = browser.new_page(viewport={"width": 375, "height": 820})
     page.goto(base + "#country=HR")
@@ -147,6 +200,7 @@ def offline(browser, base):
     check_partial(page, "AS")
     page.select_option("#destination-select", PROFILES["HR"]["id"])
     check_full(page, "HR")
+    verify_sources(page, "HR")
     page.close()
     print("Offline switch passed")
 
@@ -160,6 +214,7 @@ if __name__ == "__main__":
             for size in (375, 768, 1280):
                 exercise(browser, url, size)
             delayed(browser, url)
+            missing_region(browser, url)
             offline(browser, url)
             browser.close()
         server.shutdown()

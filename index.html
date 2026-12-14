@@ -51,6 +51,26 @@
     .travel-tools { display: flex; flex-direction: column; align-items: flex-end; gap: .2rem; font-size: .86rem; }
     .travel-tools a { color: #a7f3d0; text-decoration: underline; text-underline-offset: .18em; }
     .travel-tools span { color: #b8c6d9; }
+    .guide, .finding, .stage-copy { overflow-wrap: anywhere; font-size: .94rem; line-height: 1.55; }
+    #country-map-details { margin:0; padding:0; border:0; }
+    #country-map-details summary { min-height:44px; padding:.6rem 0; }
+    .guide-section { border-top: 1px solid #405166; }
+    .guide summary, .finding summary { cursor: pointer; padding: .72rem .15rem; min-height: 44px; scroll-margin-top: 5rem; }
+    .guide-section > summary { color: #72ecd1; font-weight: 650; }
+    .guide-section > summary span { float:right; color:#b9c8db; font-size:.8rem; font-weight:400; }
+    .topic { margin: 0 0 .4rem; border-radius:.5rem; padding:0 .7rem; background:#101c30; }
+    .topic > summary { color:#e2e8f0; font-weight:550; }
+    .topic[open] > summary { color:#9cddfc; }
+    .finding, .stage-copy { border-top:1px solid #324257; padding:.65rem 0; }
+    .finding strong { color:#fbd48a; font-size:.82rem; }
+    .finding p, .stage-copy > *, .coverage p { margin:.4rem 0; }
+    .finding li { padding:.4rem 0; }
+    .scope, .finding ul, .coverage { color:#bfccde; font-size:.83rem; }
+    .finding summary, .stage-copy summary { color:#9cddfc; font-size:.85rem; }
+    .guide button, .finding a, .visa-link { color:#94e0ff; text-decoration:underline; text-underline-offset:.2rem; }
+    .guide button, .visa-link { display:inline-block; padding:.6rem 0; min-height:44px; text-align:left; font-size:.88rem; }
+    .local-links button { display:block; }
+    .guide :focus-visible { outline:2px solid #7dd3fc; outline-offset:2px; }
   </style>
 </head>
 
@@ -59,7 +79,7 @@
     <div class="site-brand">
       <img width="38" height="38" src="./icon-192.png" alt="">
       <h1>TravelPrep</h1>
-      <span id="app-version" aria-label="S06 preview based on v1.2.26">Preview</span>
+      <span id="app-version" aria-label="S08 preview based on v1.2.26">Preview</span>
       <button id="download-all-profiles" type="button" title="Save all profiles offline">Save offline</button>
     </div>
   </header>
@@ -134,13 +154,13 @@
         <button onclick="filterStage(event,'arrival24h')"
           class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600">Arrive</button>
         <button onclick="filterStage(event,'mobility')"
-          class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600">Move</button>
+          class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600">Transport</button>
         <button onclick="filterStage(event,'dailyLiving')"
-          class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600">Live</button>
+          class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600">Daily life</button>
         <button onclick="filterStage(event,'socialCode')"
-          class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600">Connect</button>
+          class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600">Etiquette</button>
         <button onclick="filterStage(event,'all')"
-          class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-emerald-600 text-white font-semibold transition hover:bg-emerald-500">All</button>
+          class="stage-btn w-full whitespace-nowrap px-3 py-1.5 text-center text-xs rounded-lg bg-emerald-600 text-white font-semibold transition hover:bg-emerald-500">Overview</button>
       </div>
     </div>
 
@@ -233,7 +253,7 @@
     let browseMode = "alphabetical";
     let currentDestination = null;
     let currentDestId = "al-al";
-    let activeStageFilter = "all";
+    let renderGuidance;
     const loadedShards = new Map();
     const shardLoads = new Map();
     let destinationLoadRequest = 0;
@@ -241,18 +261,18 @@
     let countryMapRenderRequest = 0;
     let worldMapDataRequest = null;
     let storageDatabasePromise = null;
-    const DATA_VERSION_STORAGE_KEY = "travelprep-s06-data-version";
-    const OFFLINE_UPDATE_PENDING_STORAGE_KEY = "travelprep-s06-offline-update-pending";
-    const CURRENT_DESTINATION_STORAGE_KEY = "travelprep-s06-current-destination";
-    const UPDATE_CHECKED_AT_STORAGE_KEY = "travelprep-s06-update-checked-at";
-    const UPDATE_REMINDER_INTERVAL_STORAGE_KEY = "travelprep-s06-update-reminder-interval";
+    const DATA_VERSION_STORAGE_KEY = "travelprep-s08-data-version";
+    const OFFLINE_UPDATE_PENDING_STORAGE_KEY = "travelprep-s08-offline-update-pending";
+    const CURRENT_DESTINATION_STORAGE_KEY = "travelprep-s08-current-destination";
+    const UPDATE_CHECKED_AT_STORAGE_KEY = "travelprep-s08-update-checked-at";
+    const UPDATE_REMINDER_INTERVAL_STORAGE_KEY = "travelprep-s08-update-reminder-interval";
     const UPDATE_REMINDER_DEFAULT_DAYS = 30;
     let updateCheckFailed = false;
-    const TRIP_DATABASE_NAME = "travelprep-s06-storage";
+    const TRIP_DATABASE_NAME = "travelprep-s08-storage";
     const TRIP_DATABASE_VERSION = 1;
     const TRIP_DATABASE_STORE = "itineraries";
     const TRIP_DATABASE_KEY = "active-trip";
-    const LEGACY_TRIP_STORAGE_KEY = "travelprep-s06-itinerary-v1";
+    const LEGACY_TRIP_STORAGE_KEY = "travelprep-s08-itinerary-v1";
 
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("./sw.js")
@@ -434,12 +454,13 @@
       .then(async index => {
         checkForDataUpdate(index);
         const { buildDestinationIndex } = await import("./destination-index.mjs");
+        ({renderGuidance} = await import("./guidance-view.mjs"));
         const unified = buildDestinationIndex(index.destinations, globalThis.firstScanTravelAlerts, globalThis.travelRestrictions);
-        destinationIndex = unified.destinations.map(({ code, name, aliases, profile }) => ({
-          ...(profile ?? { id: "limited:" + code, iso: code }),
-          country: name, aliases, limited: !profile
+        destinationIndex = unified.destinations.map(row => ({
+          ...(row.profile ?? { id: "limited:" + row.code, iso: row.code }),
+          country: row.name, aliases: row.aliases, limited: !row.profile, guidance: row
         }));
-        document.getElementById("aviation-guidance").innerHTML = renderFirstScanAlerts("GLOBAL-AVIATION");
+        document.getElementById("aviation-guidance").innerHTML = renderGuidance(unified.globalAviation, {}, true);
         try {
           const savedDestinationId = localStorage.getItem(CURRENT_DESTINATION_STORAGE_KEY);
           if (destinationIndex.some(destination => destination.id === savedDestinationId)) {
@@ -1102,13 +1123,17 @@
       document.getElementById("destination-select").value = id;
       updateBrowsePosition();
       renderTripPlanner();
-      if (metadata.limited) {
+      function guidanceOnly(message) {
+        document.getElementById("profile-stages").hidden = true;
         container.innerHTML = `
           <section class="bg-slate-800 p-5 rounded-xl border border-slate-700">
             <h2 class="text-2xl font-black text-emerald-400">${escapeHTML(metadata.country)}</h2>
-            <p class="mt-2 mb-4 text-sm text-amber-300">Limited coverage. A full profile and trip planning are unavailable for this destination.</p>
-            ${renderGuidance(metadata.iso)}
+            <p role="status" class="mt-2 mb-4 text-sm text-amber-300">${escapeHTML(message)}</p>
+            ${renderGuidance(metadata.guidance)}
           </section>`;
+      }
+      if (metadata.limited) {
+        guidanceOnly("Limited coverage. A full profile and trip planning are unavailable for this destination.");
         return;
       }
       container.textContent = `Loading ${metadata.country}...`;
@@ -1135,22 +1160,35 @@
         if (requestId !== destinationLoadRequest) return;
         currentDestination = records.find(destination => destination.id === id);
         if (!currentDestination) throw new Error("Destination is missing from its shard");
-        renderDestination();
       } catch {
         if (requestId !== destinationLoadRequest) return;
-        container.textContent = navigator.onLine
-          ? "This destination could not be loaded. Check your connection and try again."
-          : "This destination is not cached for offline use. Connect to download it, then try again.";
+        guidanceOnly(navigator.onLine
+          ? "The full profile could not load. Available guidance is shown below. Reload to try again."
+          : "The full profile is unavailable offline. Reconnect to download it.");
+        return;
       }
+      renderDestination();
     }
 
-    function filterStage(e, stage) {
-      activeStageFilter = stage;
-      document.querySelectorAll(".stage-btn").forEach(btn => {
-        btn.className = "stage-btn px-3 py-1.5 text-xs rounded-lg bg-slate-700 text-slate-300 font-semibold transition hover:bg-slate-600";
-      });
-      e.target.className = "stage-btn px-3 py-1.5 text-xs rounded-lg bg-emerald-600 text-white font-semibold transition hover:bg-emerald-500";
-      renderDestination();
+    function revealEntry(entry) {
+      if (!entry) return;
+      entry.closest(".guide-section").open = true;
+      entry.open = true;
+      const summary = entry.querySelector("summary");
+      summary.focus({preventScroll: true});
+      summary.scrollIntoView({block: "start"});
+    }
+
+    document.getElementById("destination-view").addEventListener("click", event => {
+      const button = event.target.closest("[data-related]");
+      if (button) revealEntry(document.getElementById("topic-" + button.dataset.related));
+    });
+
+    function filterStage(event, stage) {
+      if (stage === "all") {
+        document.querySelectorAll(".guide details").forEach(entry => entry.open = false);
+        document.getElementById("destination-view").scrollIntoView();
+      } else revealEntry(document.getElementById("stage-" + stage));
     }
 
     function escapeHTML(value) {
@@ -1232,69 +1270,6 @@
       }
     }
 
-    function renderTravelRestrictions(iso) {
-      const notes = globalThis.travelRestrictions?.[iso];
-      if (!notes?.length) return "";
-      const phases = [["before_go", "Before you go"], ["during_visit", "During your visit"]];
-      const sections = phases.map(([key, title]) => {
-        const entries = notes.filter(note => note.phase === key);
-        if (!entries.length) return "";
-        return `<h3 class="mt-3 text-sm font-semibold text-slate-100">${title}</h3>
-          <ul class="mt-2 space-y-2">${entries.map(note => `
-            <li class="rounded border border-slate-700 p-2.5">
-              <strong class="text-slate-100">${escapeHTML(note.title)}</strong>
-              <p>${escapeHTML(note.text)}</p>
-              <p class="mt-1 text-xs text-slate-400">${escapeHTML(note.type)} · ${escapeHTML(note.scope)}</p>
-              <p class="text-xs"><a class="text-cyan-300 underline" href="${escapeHTML(note.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(note.authority)}</a> · Checked ${escapeHTML(note.checked)}</p>
-            </li>`).join("")}</ul>`;
-      }).join("");
-      return `<details class="mb-4 rounded border border-slate-700 bg-slate-900 p-4 text-sm text-slate-300">
-        <summary class="cursor-pointer font-semibold text-emerald-300">Travel restrictions</summary>
-        <p class="mt-2">Check how these selected rules apply to your route and activities.</p>
-        ${sections}
-      </details>`;
-    }
-
-    function renderFirstScanAlerts(iso) {
-      const data = globalThis.firstScanTravelAlerts;
-      const destination = data?.destinations[iso];
-      if (!destination && iso !== "GLOBAL-AVIATION") return "";
-      const notes = data.notes[iso] || [];
-      const status = destination?.scanStatus.includes("partial")
-        ? "Partial first scan"
-        : "First scan; research remains incomplete";
-      const checks = destination ? `<p>${destination.openChecks} research checks have no finding yet; this does not mean there are no issues.</p>` : "";
-      const sections = [["before_go", "Before you go"], ["during_visit", "During your visit"]].map(([phase, title]) => {
-        const entries = notes.filter(note => note.phase === phase);
-        if (!entries.length) return "";
-        return `<h4 class="mt-3 text-sm font-semibold text-slate-100">${title}</h4>
-          <ul class="mt-2 space-y-2">${entries.map(note => {
-            const label = note.format === "generic_research_prompt" ? "Research prompt only" :
-              note.status === "conflicting_authority_guidance" ? "Conflicting guidance" : "Preliminary check";
-            const date = note.checked ? `Checked ${escapeHTML(note.checked)}` : "Check date not recorded";
-            return `<li class="rounded border border-slate-700 p-2.5">
-              <strong class="text-slate-100">${escapeHTML(note.category)}</strong>
-              <p>${escapeHTML(note.text)}</p>
-              <p class="mt-1 text-xs text-amber-300">${label} · ${escapeHTML(note.scope)}</p>
-              <p class="text-xs"><a class="text-cyan-300 underline" href="${escapeHTML(note.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(note.authority)}</a> · ${date}</p>
-            </li>`;
-          }).join("")}</ul>`;
-      }).join("");
-      return `<div class="mt-3 text-sm text-slate-300">
-        <p class="text-amber-300">${escapeHTML(status)}. Check the source for your nationality, route, items and exceptions.</p>
-        <p>UK government entry advice may be specific to British citizens. A research prompt does not establish that a restriction exists.</p>
-        ${checks}${sections || "<p>No non-visa alert recorded yet; other issues may still apply.</p>"}
-      </div>`;
-    }
-
-    function renderGuidance(iso) {
-      return `${renderTravelRestrictions(iso)}
-        <details class="mb-4 rounded border border-amber-700 bg-slate-900 p-4">
-          <summary class="cursor-pointer font-semibold text-amber-300">Preliminary travel alerts</summary>
-          ${renderFirstScanAlerts(iso)}
-        </details>`;
-    }
-
     function renderDestination() {
       const dest = currentDestination;
       if (!dest) return;
@@ -1305,46 +1280,18 @@
       }
 
       const stagesMeta = [
-        { key: "preArrival", title: "1. Pre-Arrival & Planning", icon: "📋" },
-        { key: "arrival24h", title: "2. Arrival & First 24 Hours", icon: "⚡" },
-        { key: "mobility", title: "3. Local Travel & Mobility", icon: "🛴" },
-        { key: "dailyLiving", title: "4. Daily Immersion & Living", icon: "🍕" },
-        { key: "socialCode", title: "5. Being a Guest & Social Code", icon: "🤝" }
+        {key:"preArrival", title:"Travel plans and booking"},
+        {key:"arrival24h", title:"Arrival, phone service and power"},
+        {key:"mobility", title:"Getting around"},
+        {key:"dailyLiving", title:"Everyday essentials"},
+        {key:"socialCode", title:"Local customs and etiquette"}
       ];
-
       const container = document.getElementById("destination-view");
       const metadata = destinationIndex.find(destination => destination.id === dest.id);
       const mapCity = metadata?.capital || metadata?.city || dest.city || dest.country;
       const mapQuery = encodeURIComponent(`${mapCity}, ${dest.country}`);
       const mapUrl = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
-      const profileStatus = metadata?.profileStatus === "complete"
-        ? `<span class="text-xs text-emerald-300">Profile complete</span>`
-        : `<span class="text-xs text-amber-300">Profile in progress</span>`;
-      container.innerHTML = `
-        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 shadow-xl">
-          <div class="flex justify-between items-center mb-4 pb-3 border-b border-slate-700">
-            <div>
-                <div class="flex flex-wrap items-center gap-2">
-                <h2 class="text-2xl font-black text-emerald-400">${escapeHTML(metadata.country)}</h2>
-                ${profileStatus}
-              </div>
-              <p class="text-xs text-slate-400">Region: ${dest.region} | ISO: ${dest.iso}</p>
-            </div>
-            <span class="text-xs bg-slate-900 border border-slate-700 px-3 py-1 rounded-full text-slate-300 font-mono">ID: ${dest.id}</span>
-          </div>
-            <details id="country-map-details" class="mb-4 border-b border-slate-700 pb-4">
-              <summary class="cursor-pointer text-xs font-semibold text-cyan-300 hover:text-cyan-200">Show country map</summary>
-              <figure class="mt-2">
-                <figcaption class="mb-2 flex flex-wrap items-baseline justify-between gap-2 text-xs text-slate-300">
-                  <span><strong class="text-slate-100">${escapeHTML(mapCity)}</strong> · ${escapeHTML(dest.country)}</span>
-                  <span>Boundaries: <a class="text-cyan-300 underline" href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> · <a class="text-cyan-300 underline" href="${mapUrl}" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></span>
-                </figcaption>
-                <div id="country-map" class="h-64 w-full overflow-hidden rounded border border-slate-600 bg-sky-50 sm:h-72" role="application" aria-label="Country boundaries centered on ${escapeHTML(dest.country)}"></div>
-              </figure>
-            </details>
-          ${renderGuidance(dest.iso)}
-          <div class="space-y-4">
-            ${stagesMeta.filter(s => activeStageFilter === "all" || activeStageFilter === s.key).map(s => {
+      const stages = Object.fromEntries(stagesMeta.map(s => {
         const stageData = dest.stages[s.key] || {};
           const simple = (stageData.simple || Object.values(stageData).join(" ") || "No data yet.")
             .split(/\n+/)
@@ -1372,26 +1319,42 @@
               <a class="mt-1 inline-block text-xs text-emerald-300 underline" href="${escapeHTML(electrical.source)}" target="_blank" rel="noreferrer">Electrical reference</a>
             </figure>`
           : `<p class="border-t border-slate-700/50 pt-3 text-xs text-slate-400">Electrical plug diagram not yet verified for this destination.</p>`;
-        return `
-                <div class="bg-slate-900 p-4 rounded-lg border border-slate-700">
-                  <h3 class="text-sm font-bold uppercase tracking-wider text-emerald-300 mb-2">${s.icon} ${s.title}</h3>
-                  <div class="space-y-2 text-sm text-slate-300">
-                    <div class="bg-slate-800 p-2.5 rounded border border-slate-700/60">
-                      <strong>⚡ Quick Summary:</strong>
-                      <ul class="mt-1 list-disc space-y-1 pl-5">${simple}</ul>
-                    </div>
-                    ${s.key === "preArrival" ? `<p><a class="text-cyan-300 underline" href="https://kchorst.github.io/VisaBrowser/#country=${encodeURIComponent(dest.iso)}" target="_blank" rel="noopener noreferrer">Check passport and visa requirements in VisaBrowser ↗</a></p>` : ""}
-                    ${connectivityNote}
-                    ${electricalMarkup}
-                    <details class="group bg-slate-800/60 p-2.5 rounded border border-slate-700/40">
-                      <summary class="cursor-pointer text-xs font-semibold text-emerald-400 hover:text-emerald-300">Tap for Detailed Deep-Dive & Tactical Breakdown</summary>
-                      <ul class="mt-2 list-disc space-y-2 pl-5 text-xs text-slate-300 leading-relaxed border-t border-slate-700/50 pt-2">${detailed}</ul>
-                    </details>
-                  </div>
-                </div>
-              `;
-      }).join("")}
+        return [s.key, `<details class="topic" id="stage-${s.key}">
+          <summary>${s.title}</summary>
+          <div class="stage-copy">
+            <ul class="list-disc pl-5">${simple}</ul>
+            <!-- local-topics -->
+            ${connectivityNote}
+            ${electricalMarkup}
+            <details><summary>More detail</summary>
+            <ul class="list-disc pl-5">${detailed}</ul></details>
+          </div></details>`];
+      }));
+      const power = dest.electrical;
+      const facts = [metadata.capital, metadata.currency,
+        power && `Plugs ${power.socketTypes.join("/")} · ${power.voltage} V`].filter(Boolean);
+      container.innerHTML = `
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 shadow-xl">
+          <div class="flex justify-between items-center">
+            <div>
+                <div class="flex flex-wrap items-center gap-2">
+                <h2 class="text-2xl font-black text-emerald-400">${escapeHTML(metadata.country)}</h2>
+              </div>
+              <p class="text-sm text-slate-300">${facts.map(escapeHTML).join(" · ")}</p>
+              <a class="visa-link" href="https://kchorst.github.io/VisaBrowser/#country=${encodeURIComponent(dest.iso)}" target="_blank" rel="noopener noreferrer">Check passport and visa requirements ↗</a>
+            </div>
           </div>
+            <details id="country-map-details" class="mb-4 border-b border-slate-700 pb-4">
+              <summary class="cursor-pointer text-xs font-semibold text-cyan-300 hover:text-cyan-200">Show country map</summary>
+              <figure class="mt-2">
+                <figcaption class="mb-2 flex flex-wrap items-baseline justify-between gap-2 text-xs text-slate-300">
+                  <span><strong class="text-slate-100">${escapeHTML(mapCity)}</strong> · ${escapeHTML(dest.country)}</span>
+                  <span>Boundaries: <a class="text-cyan-300 underline" href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> · <a class="text-cyan-300 underline" href="${mapUrl}" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></span>
+                </figcaption>
+                <div id="country-map" class="h-64 w-full overflow-hidden rounded border border-slate-600 bg-sky-50 sm:h-72" role="application" aria-label="Country boundaries centered on ${escapeHTML(dest.country)}"></div>
+              </figure>
+            </details>
+          ${renderGuidance(metadata.guidance, stages)}
         </div>
       `;
       const mapDetails = container.querySelector("#country-map-details");

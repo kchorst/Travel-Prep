@@ -1,9 +1,11 @@
-const SHELL_CACHE = "travelprep-s06-shell-v79";
-const DATA_CACHE = "travelprep-s06-data-v1";
+const SHELL_CACHE = "travelprep-s08-shell-v79";
+const DATA_CACHE = "travelprep-s08-data-v1";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
   "./destination-index.mjs",
+  "./travel-topics.mjs",
+  "./guidance-view.mjs",
   "./travel-restrictions.js",
   "./travel-restrictions-update.js",
   "./first-scan-alerts.js",
@@ -95,7 +97,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((key) =>
-        (key.startsWith("travelprep-s06-shell-") && key !== SHELL_CACHE)
+        (key.startsWith("travelprep-s08-shell-") && key !== SHELL_CACHE)
       ).map((key) => caches.delete(key)))
     )
   );
