@@ -1,0 +1,49 @@
+name: S14 coverage and browser checks
+on:
+  push:
+    branches: [s14-alert-reconciliation-20261215]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 11450e68f9131a150bc53a7e08cdee15218b2963
+          path: visa
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Validate both snapshots
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          git diff --exit-code -- data/index.json
+          node scripts/validate-data-shards.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          python scripts/test-first-scan-alerts.py
+          python scripts/test-reconciliation.py visa
+          node scripts/prepare-pages-artifact.mjs
+          cd visa
+          npm test
+          python -m pip install -r scripts/requirements.txt
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Exercise isolated Chromium journeys
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py
+          cd visa
+          python -u tests/browser_acceptance.py

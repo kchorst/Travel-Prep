@@ -1,4 +1,4 @@
-const SHELL_CACHE = "travel-engine-shell-v80";
+const SHELL_CACHE = "travel-engine-shell-s14-1";
 const DATA_CACHE = "travel-engine-data-v1";
 const SHELL_ASSETS = [
   "./",

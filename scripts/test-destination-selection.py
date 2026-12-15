@@ -51,6 +51,7 @@ def verify_sources(page, iso):
       if (nodes.length !== expected.length) return false;
       if (!global) {
         const ids = [...root.querySelectorAll(".topic[id^=topic-]")].map(t=>t.id).sort();
+        if (root.querySelector("[data-topic-count]")?.dataset.topicCount !== String(ids.length)) return false;
         const links = [...root.querySelectorAll(".topic-index button")];
         const names = links.map(b=>b.textContent);
         if (new Set(ids).size !== ids.length ||

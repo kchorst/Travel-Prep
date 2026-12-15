@@ -169,10 +169,12 @@ export function renderGuidance(row, stages = {}, global = false) {
     return `<details class="guide-section"><summary>${escape(section)}<span>${entries.length}</span></summary>
       ${entries.join("")}</details>`;
   }).join("");
-  const open = row.research.openChecks;
+  // Count distinct topics from both source feeds, including cross-references.
+  const open = topics.length - available.length;
   return `<div class="guide">${renderPriority(row,buckets)}${conflicts}${lookup}${output}
     <details class="coverage"><summary>Coverage and limitations</summary>
     <p>Check nationality, route and exceptions. UK entry advice may apply specifically to British citizens.
     Preliminary checks do not establish a rule. Missing guidance does not mean travel is unrestricted.</p>
-    ${open ? `<p>${escape(open)} research checks have no recorded finding.</p>` : ""}</details></div>`;
+    <p data-topic-count="${available.length}">This guide covers ${available.length} of ${topics.length} topics, including preliminary leads.
+    ${open ? `${open} ${open === 1 ? "topic has" : "topics have"} no entry here.` : "Check the scope of each entry."}</p></details></div>`;
 }
