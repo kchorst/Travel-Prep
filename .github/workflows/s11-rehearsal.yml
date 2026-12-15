@@ -1,7 +1,7 @@
-name: S11 isolated browser rehearsal
+name: TravelPrep isolated browser rehearsal
 on:
   push:
-    branches: [s11-rehearsal-20261215]
+    branches: [s11-rehearsal-20261215, s12-release-1.3.0]
     paths-ignore: ['docs/**']
 permissions:
   contents: read
@@ -50,3 +50,7 @@ jobs:
           python -m playwright install --with-deps chromium
           PRODUCTION_ROOT=baseline/dist VISA_ROOT=visa/site python -u scripts/test-rehearsal.py
           PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py
+          python -m http.server 8611 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server"' EXIT
+          PREVIEW_URL=http://127.0.0.1:8611/ python -u scripts/test-pages.py

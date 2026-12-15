@@ -83,6 +83,8 @@ def exercise(browser, base):
     context.set_offline(True)
     page.reload()
     saved(page,True)
+    expect(page.locator("#app-version")).to_have_text("v1.3.0")
+    expect(page.locator("#data-update-banner")).to_be_visible()
     print("Candidate restored trip, reminder and destination offline")
     path = tp/"data/index.json"
     original = path.read_bytes()

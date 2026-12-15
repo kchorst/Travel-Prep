@@ -1,9 +1,16 @@
 # TravelPrep
-- **Problem:** Travel preparation information is scattered and may be unavailable when connectivity drops.
-- **Architecture:** A static progressive web app provides destination profiles, locally saved trips, and optional offline profile caching.
-- **Verified scope:** The published [destination index](data/index.json) contains 196 profiles; coverage and freshness vary by destination.
 
-TravelPrep is an offline-capable travel reference and trip-planning app for 196 destinations. Browse sourced country profiles, compare travel-preparation guidance by stage, build a country itinerary, and save profile data for offline use.
+[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.0.md)
+
+Choose from 275 destinations. Read guidance by topic, build a trip from 196 full profiles and save it for offline use. The other 79 destinations show available guidance with a limited coverage label.
+
+## What's new in v1.3.0
+
+One destination selector now brings together practical advice, restrictions and preliminary checks. Use **Find a topic A–Z** to jump to a subject. Expand **Sources and dates** to see the evidence. Where sources disagree, the guide identifies what to verify.
+
+American Samoa, Croatia and Japan also have selected priority checks. Read the full guidance for other conditions and exceptions. Open [VisaBrowser](https://kchorst.github.io/VisaBrowser/) for passport-specific checks.
+
+Returning users can reload online, check for **v1.3.0**, then choose **Update available** or **Save offline**. Wait for the saved profile count before disconnecting.
 
 Travel information can change. Verify current entry, health, safety, transportation, and other time-sensitive details with official sources before travel. A profile marked complete means it meets this project's data-coverage checks; it is not a guarantee that every fact or external link is current.
 
@@ -140,7 +147,7 @@ Map boundaries are from [Natural Earth](https://www.naturalearthdata.com/), and 
 - 196 destination profiles, organized into five preparation stages.
 - Quick summaries and expandable profile detail. Profile citation records are maintained in the data; electrical reference links are shown where available.
 - Interactive country-boundary map; select a country to open its profile, or open a Google Maps search for the destination.
-- Country selector browsing in A–Z order, by distance from the selected capital, or by the stop order of the saved itinerary. Nearest is the default: arrows select the closest capital east or west; this is not a recommended travel route.
+- Country selector browsing in A–Z order, by distance from the selected capital, or by the stop order of the saved itinerary. A–Z is the default. Nearest uses capital locations for full profiles.
 - Search countries by name, capital, region, or ISO code and select a result to open its profile. An optional selection mode adds multiple results to a trip.
 - A collapsed-by-default itinerary with multiple named, locally saved trips and add, reorder, remove, and clear controls.
 - Offline app shell, map boundaries, and priority profiles, with an option to cache every profile.

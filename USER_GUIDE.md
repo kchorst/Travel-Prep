@@ -1,40 +1,40 @@
-# TravelPrep v1.2.26 User Guide
+# TravelPrep v1.3.0 User Guide
 
-Open **Travel restrictions** to see sourced guidance under **Before you go** and **During your visit**. For a destination without a full profile, select it in **Preliminary travel alerts** to see any available advisories.
+[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) and choose a **Destination**. Use **Find a topic A–Z** to jump to the guidance you need.
 
 TravelPrep is a travel-planning reference, not an official source of travel authorization or live conditions. Check official government and provider sources for current requirements and conditions before departure.
 
 ## Choose a Destination
 
-**Preliminary travel alerts** covers 275 destinations. Selecting one also opens its full profile when available. For the 79 destinations with limited coverage, the previous profile disappears and you can read the available guidance. Profile filters and adding the current country to a trip become available again when you choose a full profile. Existing stops stay in your itinerary.
+The A–Z list includes 196 full profiles and 79 destinations with limited coverage. Limited destinations show their own guidance. Nearest browsing and adding a trip stop require a full profile. Switching destinations preserves your itinerary.
 
-Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.2.26 before going offline.
+Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.3.0 before going offline.
 
-Use the **Country** selector to choose a destination. The search button under **Country browse order** finds countries by name, capital, region, or ISO code; select a result to view its profile. **Country browse order** changes which countries appear in the selector and in what order:
+Select **Find a destination** to search by name, alias, capital, region or code. Use **Browse order** to change the list.
 
 TravelPrep remembers the last selected country in this browser and opens it next time. A first visit with no saved choice starts at Albania.
 
-A destination link from VisaBrowser opens that country’s TravelPrep profile when available. If TravelPrep has no profile for that destination, it displays a notice above the country selector.
+A destination link from VisaBrowser opens the matching guidance. If a code is unknown, choose a destination from the list.
 
-- **A–Z** lists destinations alphabetically.
-- **Nearest** is the default and lists countries by distance from the selected capital. The right arrow opens the closest capital east, and the left arrow opens the closest capital west, using longitude around the globe. This is not a border map or a recommended travel route.
+- **A–Z** is the default. It lists all 275 destinations.
+- **Nearest** lists full profiles by distance from the selected capital. The right arrow opens the closest capital east, and the left arrow opens the closest capital west, using longitude around the globe. This is not a border map or a recommended travel route.
 - **Trip** shows only countries in your saved itinerary, in stop order. This option is available after adding at least one stop; add, remove, and reorder stops in the separate **Trip itinerary** section.
 
 In A–Z and Trip modes, the previous and next buttons move through the active order. On a keyboard, the left and right arrow keys also browse destinations unless focus is in a control or on the map. On touch screens, swipe horizontally over the profile to move between destinations.
 
 ## Read a Profile
 
-Each profile groups guidance into five stages: **Plan**, **Arrive**, **Move**, **Live**, and **Connect**. Select a stage to filter the profile, or select **All** to show every stage. Expand **Tap for Detailed Deep-Dive & Tactical Breakdown** for more detail. Citation records are maintained in the profile data but are not currently displayed as clickable source links in the profile view. An electrical reference link is shown where available.
+On a full profile, use **Plan**, **Arrive**, **Transport**, **Daily life** or **Etiquette** to open a practical guide. **Overview** collapses the sections. Follow topic links for related local requirements.
 
-The **Pre-Arrival & Planning** section links to the same destination in VisaBrowser for passport and visa checks. The link needs internet access.
+On a full profile, select **Check passport and visa requirements** to open the destination in VisaBrowser. The link shares only the destination code.
 
 The profile label indicates whether the destination meets the project's profile-completeness criteria. It does not certify that details are current or replace checking official sources.
 
-### Travel restrictions
+### Check rules and evidence
 
-On a supported profile, expand **Travel restrictions**. **Before you go** covers selected rules for arrival, baggage and items you carry. **During your visit** covers selected rules for local conduct, activities and site access. Check each note's scope and date, then follow its source link for more detail. The notes are available offline when the profile is cached. Source links need internet access.
+Open a topic, read who the guidance covers and expand **Sources and dates**. Source pages need internet access. A conflict notice links to the disputed topic. Check the question with the relevant authority. A preliminary lead does not establish a rule.
 
-Expand **Preliminary travel alerts** and select any of the 275 destinations, even when it has no full profile. Matching profiles also have a **Preliminary first-scan alerts** panel. The scan status, research prompts, unresolved conflicts, sources and dates indicate what still needs checking; they do not prove a restriction applies or that unlisted issues do not exist. Source links need internet access.
+American Samoa, Croatia and Japan have selected **Priority travel checks**. Use **Details and evidence** to open the supporting record. Read the remaining topics even when no priority check appears. **Coverage and limitations** explains gaps. Global aviation guidance is separate.
 
 ## Use the Map
 
