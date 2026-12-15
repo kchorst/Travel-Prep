@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: kchorst/VisaBrowser
-          ref: 1c2dd31b037528b92ba578973263857427bcc805
+          ref: be5f456fb6c65e8dd687bd92689fe695a2062680
           path: visa
           persist-credentials: false
       - uses: actions/checkout@v6
