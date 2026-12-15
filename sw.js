@@ -1,5 +1,5 @@
-const SHELL_CACHE = "travelprep-s09-shell-v79";
-const DATA_CACHE = "travelprep-s09-data-v1";
+const SHELL_CACHE = "travelprep-s10-shell-v79";
+const DATA_CACHE = "travelprep-s10-data-v1";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
@@ -97,7 +97,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((key) =>
-        (key.startsWith("travelprep-s09-shell-") && key !== SHELL_CACHE)
+        (key.startsWith("travelprep-s10-shell-") && key !== SHELL_CACHE)
       ).map((key) => caches.delete(key)))
     )
   );

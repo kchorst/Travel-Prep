@@ -7,6 +7,9 @@ const escape = value => String(value ?? "").replace(/[&<>"']/g, c =>
 function label({note, flags}) {
   if (flags.includes("conflict")) return "Conflicting guidance · verify before relying on this";
   if (flags.includes("research prompt")) return "Check with the authority · rule unconfirmed";
+  if (flags.includes("missing date")) return "Check date unavailable · verify current guidance";
+  if (note.status?.endsWith("_partial")) return "Partial guidance · confirm applicable conditions";
+  if (note.status?.includes("scope_review")) return "Check who this guidance covers";
   if (note.type) return note.type;
   if (note.status === "carrier_policy") return "Carrier policy";
   if (note.status?.includes("lead")) return "Preliminary information · check applicability";
@@ -86,6 +89,9 @@ export function priorityActions(row, buckets, today = new Date().toISOString().s
     const [original,scope] = reviewedRecords[id];
     const matches = buckets.flatMap(({items}) => items)
       .filter(item => item.evidence.some(e => e.note.id === id));
+    // A separate conflicting statement must also stop promotion of this topic.
+    if (matches.some(match => buckets.some(b => b.topic.code === match.primary &&
+      b.items.some(item => item.evidence.some(e => e.flags.includes("conflict")))))) continue;
     if (!matches.length || matches.some(item => item.evidence.some(({note,flags}) =>
       flags.length || (note.id === id && (note.url !== url || note.checked !== checked ||
         note.text !== original || note.scope !== scope))))) continue;
@@ -102,6 +108,15 @@ export function priorityActions(row, buckets, today = new Date().toISOString().s
   return '<section aria-label="Priority travel checks"><h3>Priority travel checks</h3><p>Selected checks reviewed ' + reviewDate + '. Review the full guidance below.</p>' + citizen +
      actions.map(a => '<article class="finding"><strong>' + labels[a.kind] + '</strong><p>' + escape(a.text) + '</p><button type="button" data-record="' + escape(a.id) + '" data-related="' + escape(a.code) + '">Details and evidence</button></article>').join("") + '</section>';
  }
+
+// Questions identify the scope of an unresolved conflict without choosing a rule.
+const verificationQuestions = {
+  CITES: "Ask the wildlife authority whether your souvenir needs a permit for your route.",
+  DRONE_IMPORT: "Before packing a drone, confirm import permission with customs at your arrival airport.",
+  POWER_BANK_AIR: "Before flying, confirm battery capacity, quantity and storage limits with your airline.",
+  ARRIVAL_FORMS: "Confirm the submission window for your route with immigration before departure.",
+  CURRENCY: "Ask customs which valuables count and whether the exact threshold triggers a declaration on entry or exit."
+};
 
 // Keep cross-references even when a topic has no standalone statement.
 export function renderGuidance(row, stages = {}, global = false) {
@@ -130,23 +145,32 @@ export function renderGuidance(row, stages = {}, global = false) {
      stage("socialCode", ["CLOTHING_CONDUCT","PUBLIC_BEHAVIOR","PHOTOS","RELIGION_SPEECH"])],
     [], []
   ];
+  const available = topics.filter(t => byCode.has(t.code) || references.has(t.code));
+  const alphabetical = [...available].sort((a,b) => a.name.localeCompare(b.name, "en"));
+  const lookup = alphabetical.length ? `<details class="topic-index"><summary>Find a topic A–Z</summary>
+    <ul>${alphabetical.map(t => `<li><button type="button" data-related="${t.code}">${escape(t.name)}</button></li>`).join("")}</ul></details>` : "";
+  const disputed = new Set(buckets.filter(b => b.items.some(item =>
+    item.evidence.some(e => e.flags.includes("conflict")))).map(b => b.topic.code));
+  const conflicts = alphabetical.filter(t => disputed.has(t.code)).map(t =>
+    `<p class="dispute"><strong>Sources disagree.</strong> ${escape(verificationQuestions[t.code] || "Confirm the current rule with the authority.")}
+    <button type="button" data-related="${t.code}">Review ${escape(t.name)}</button></p>`).join("");
   const output = sections.map((section, i) => {
     const entries = stageGroups[i].filter(Boolean);
-    for (const topic of topics.filter(t => t.section === section)) {
+    for (const topic of (section === "Special activities" ? alphabetical : available).filter(t => t.section === section)) {
       const items = byCode.get(topic.code) || [];
       const related = [...(references.get(topic.code) || [])];
       if (!items.length && !related.length) continue;
       const links = related.map(t =>
         `<button type="button" data-related="${t.code}">See ${escape(t.name)}</button>`).join("");
       entries.push(`<details class="topic" id="topic-${topic.code}">
-        <summary>${escape(topic.name)}</summary>${items.map(statement).join("")}${links}</details>`);
+        <summary>${escape(topic.name)}${disputed.has(topic.code) ? " · Sources disagree" : ""}</summary>${items.map(statement).join("")}${links}</details>`);
     }
     if (!entries.length) return "";
     return `<details class="guide-section"><summary>${escape(section)}<span>${entries.length}</span></summary>
       ${entries.join("")}</details>`;
   }).join("");
   const open = row.research.openChecks;
-  return `<div class="guide">${renderPriority(row,buckets)}${output}
+  return `<div class="guide">${renderPriority(row,buckets)}${conflicts}${lookup}${output}
     <details class="coverage"><summary>Coverage and limitations</summary>
     <p>Check nationality, route and exceptions. UK entry advice may apply specifically to British citizens.
     Preliminary checks do not establish a rule. Missing guidance does not mean travel is unrestricted.</p>

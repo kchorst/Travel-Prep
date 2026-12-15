@@ -79,7 +79,7 @@
     <div class="site-brand">
       <img width="38" height="38" src="./icon-192.png" alt="">
       <h1>TravelPrep</h1>
-      <span id="app-version" aria-label="S09 preview based on v1.2.26">Preview</span>
+      <span id="app-version" aria-label="S10 preview based on v1.2.26">Preview</span>
       <button id="download-all-profiles" type="button" title="Save all profiles offline">Save offline</button>
     </div>
   </header>
@@ -261,18 +261,18 @@
     let countryMapRenderRequest = 0;
     let worldMapDataRequest = null;
     let storageDatabasePromise = null;
-    const DATA_VERSION_STORAGE_KEY = "travelprep-s09-data-version";
-    const OFFLINE_UPDATE_PENDING_STORAGE_KEY = "travelprep-s09-offline-update-pending";
-    const CURRENT_DESTINATION_STORAGE_KEY = "travelprep-s09-current-destination";
-    const UPDATE_CHECKED_AT_STORAGE_KEY = "travelprep-s09-update-checked-at";
-    const UPDATE_REMINDER_INTERVAL_STORAGE_KEY = "travelprep-s09-update-reminder-interval";
+    const DATA_VERSION_STORAGE_KEY = "travelprep-s10-data-version";
+    const OFFLINE_UPDATE_PENDING_STORAGE_KEY = "travelprep-s10-offline-update-pending";
+    const CURRENT_DESTINATION_STORAGE_KEY = "travelprep-s10-current-destination";
+    const UPDATE_CHECKED_AT_STORAGE_KEY = "travelprep-s10-update-checked-at";
+    const UPDATE_REMINDER_INTERVAL_STORAGE_KEY = "travelprep-s10-update-reminder-interval";
     const UPDATE_REMINDER_DEFAULT_DAYS = 30;
     let updateCheckFailed = false;
-    const TRIP_DATABASE_NAME = "travelprep-s09-storage";
+    const TRIP_DATABASE_NAME = "travelprep-s10-storage";
     const TRIP_DATABASE_VERSION = 1;
     const TRIP_DATABASE_STORE = "itineraries";
     const TRIP_DATABASE_KEY = "active-trip";
-    const LEGACY_TRIP_STORAGE_KEY = "travelprep-s09-itinerary-v1";
+    const LEGACY_TRIP_STORAGE_KEY = "travelprep-s10-itinerary-v1";
 
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("./sw.js")
@@ -1183,6 +1183,8 @@
       const button = event.target.closest("[data-related]");
       if (!button) return;
       const topic = document.getElementById("topic-" + button.dataset.related);
+      const lookup = button.closest(".topic-index");
+      if (lookup) lookup.open = false;
       revealEntry(topic);
       if (!button.dataset.record) return;
       const record = [...topic.querySelectorAll("[data-evidence]")]

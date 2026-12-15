@@ -49,6 +49,18 @@ def verify_sources(page, iso):
       ];
       const nodes = [...root.querySelectorAll("[data-evidence]")];
       if (nodes.length !== expected.length) return false;
+      if (!global) {
+        const ids = [...root.querySelectorAll(".topic[id^=topic-]")].map(t=>t.id).sort();
+        const links = [...root.querySelectorAll(".topic-index button")];
+        const names = links.map(b=>b.textContent);
+        if (new Set(ids).size !== ids.length ||
+            JSON.stringify(ids) !== JSON.stringify(links.map(b=>"topic-"+b.dataset.related).sort()) ||
+            names.some((v,i)=>i && names[i-1].localeCompare(v,"en")>0)) return false;
+        if (root.querySelectorAll("[data-record]").length !== ({AS:2,HR:1,JP:2}[code] || 0)) return false;
+        if (root.querySelectorAll(".guide").length !== 1 ||
+            document.querySelector("#first-scan-panel, #first-scan-results, #first-scan-destination")) return false;
+        if (expected.some(([,n])=>n.status==="conflicting_authority_guidance") !== !!root.querySelector(".dispute")) return false;
+      }
       return expected.every(([source,n]) => {
         const el = nodes.find(e => e.dataset.source === source && e.dataset.evidence === n.id);
         if (!el || !el.closest("article").textContent.includes(n.text.trim()) ||
@@ -83,6 +95,17 @@ def exercise(browser, base, width):
     page.goto(base + "#country=AS")
     check_partial(page, "AS")
     priorities(page, 2)
+    page.locator(".topic-index summary").press("Enter")
+    jump = page.locator(".topic-index button").first
+    code = jump.get_attribute("data-related")
+    jump.press("Enter")
+    expect(page.locator("#topic-" + code + " > summary")).to_be_focused()
+    expect(page.locator(".topic-index[open]")).to_have_count(0)
+    picker.select_option(PROFILES["PH"]["id"])
+    check_full(page, "PH")
+    page.locator(".dispute button").press("Enter")
+    expect(page.locator("#topic-ARRIVAL_FORMS > summary")).to_be_focused()
+    expect(page.locator("#topic-ARRIVAL_FORMS")).to_contain_text("Conflicting guidance")
     picker.select_option(PROFILES["JP"]["id"])
     check_full(page, "JP")
     priorities(page, 2)
@@ -208,7 +231,7 @@ def offline(browser, base, width):
     page = browser.new_page(viewport={"width": width, "height": 820})
     page.goto(base + "#country=HR")
     check_full(page, "HR")
-    page.evaluate("localStorage.setItem('travelprep-s09-data-version', 'older')")
+    page.evaluate("localStorage.setItem('travelprep-s10-data-version', 'older')")
     page.reload()
     expect(page.locator("#data-update-banner")).to_be_visible()
     page.click("#download-all-profiles")
