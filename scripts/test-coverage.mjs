@@ -5,6 +5,9 @@ import {organizeGuidance} from "../travel-topics.mjs";
 import "../first-scan-alerts.js";
 import "../travel-restrictions.js";
 import "../travel-restrictions-update.js";
+import "../guidance-before.js";
+import "../guidance-during.js";
+import "../guidance-departure.js";
 
 const profiles = JSON.parse(readFileSync(new URL("../data/index.json", import.meta.url))).destinations;
 const {destinations} = buildDestinationIndex(profiles, firstScanTravelAlerts, travelRestrictions);
@@ -48,7 +51,7 @@ for (const row of destinations) {
 }
 for (const [name,data] of [["coverage",rows],["review",exceptions]]) {
   const csv = data.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(",")).join("\n")+"\n";
-  const path = new URL("../research/s10-"+name+".csv",import.meta.url);
+  const path = new URL("../research/s15-s16/"+name+".csv",import.meta.url);
   if (process.argv.includes("--report")) writeFileSync(path,csv);
   else assert.equal(readFileSync(path,"utf8"),csv,"Review changed evidence and regenerate "+name);
 }

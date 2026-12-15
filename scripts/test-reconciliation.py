@@ -11,8 +11,12 @@ def read(name):
 
 grid={(d,t) for d in audit["scan"] for t,_ in audit["topics"]}
 assert len(grid)==9625
-tp,vb=({(d,t) for app,d,t,*_ in audit["records"] if app==tag} for tag in ("TP","VB"))
+additions={(app,d,t,i) for app,d,t,i,mode in audit["additions"]}
+tp,vb=({(d,t) for app,d,t,i,*_ in audit["records"] if app==tag and (app,d,t,i) not in additions} for tag in ("TP","VB"))
 assert len(tp)==5251 and len(vb)==1919 and len(vb-tp)==181
+expected=set()
+overlaps=set()
+routes=set()
 queues=set()
 ids=set()
 decisions=Counter()
@@ -27,6 +31,12 @@ for name,section,count in zip(["before","during","departure","specialist"],dict.
         for i in row["finding_ids"].split("|"):
             assert i and i not in ids
             ids.add(i)
+            if name!="specialist":
+                if row["review"]=="overlap":
+                    overlaps.add((*k,i))
+                else:
+                    expected.add((*k,i))
+                    if row["route"]=="also_check_VB": routes.add(k)
 assert len(ids)==3375 and decisions["conflict"]==24 and decisions["overlap"]==7
 gaps=read("gaps")
 assert len(gaps)==846
@@ -39,3 +49,13 @@ for r in summary:
                       ("absent_travel_prep",grid-tp),("absent_both",grid-(tp|vb)),("candidates",queues),("gaps",grid-(tp|vb|queues))]:
         assert int(r[key])==sum(code==d for code,_ in pairs),(key,d)
 print("S14 passed: all 9,625 cells reconciled, 3,375 unique candidate IDs, 846 gaps")
+
+current={(d,t,i) for app,d,t,i in additions if app=="TP"}
+visa={(d,t,i) for app,d,t,i in additions if app=="VB"}
+assert current==expected and len(current)==2724
+assert visa <= current and len(visa)==474
+assert {(d,t) for d,t,i in visa}==routes
+assert overlaps <= set(map(tuple,audit["references"])) and len(overlaps)==6
+assert len({(d,t) for d,t,i in current})==2704
+assert len({(d,t) for d,t,i in visa})==473
+print("S15/S16 passed: 2,704 new topic entries, six linked topics, 474 VisaBrowser records")

@@ -4,6 +4,9 @@ import {buildDestinationIndex} from '../destination-index.mjs';
 import '../first-scan-alerts.js';
 import '../travel-restrictions.js';
 import '../travel-restrictions-update.js';
+import "../guidance-before.js";
+import "../guidance-during.js";
+import "../guidance-departure.js";
 
 const profiles = JSON.parse(readFileSync(new URL('../data/index.json', import.meta.url))).destinations;
 const scan = globalThis.firstScanTravelAlerts;

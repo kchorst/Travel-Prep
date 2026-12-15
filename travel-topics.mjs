@@ -415,6 +415,16 @@ export function reviewFlags(note) {
   return flags;
 }
 
+// Existing statements indexed under a second research topic. Never repeat their text.
+const relatedTopics = new Map(Object.entries({
+  "closeout-20261205-er-before_go-arrival_forms": "ARRIVAL_FORMS",
+  "closeout-20261205-ir-before_go-arrival_forms": "ARRIVAL_FORMS",
+  "pending-20261204-r3-kg-before_go-clothing": "CLOTHING",
+  "s2-20261126-my-symbolic-cloth-import": "CLOTHING",
+  "closeout-20261205-sd-before_go-arrival_forms": "ARRIVAL_FORMS",
+  "pending-20261204-r2-sb-during_visit-photos": "PHOTOS"
+}));
+
 // Call once per S05 destination, or independently for globalAviation.
 // Retain source objects verbatim. A shared statement never upgrades evidence strength.
 export function organizeGuidance({restrictions, alerts}) {
@@ -432,6 +442,8 @@ export function organizeGuidance({restrictions, alerts}) {
       }
       const item = grouped.get(key);
       if (topic.code !== item.primary && !item.related.includes(topic.code)) item.related.push(topic.code);
+      const related = relatedTopics.get(note.id);
+      if (related && related !== item.primary && !item.related.includes(related)) item.related.push(related);
       item.evidence.push({source, code: topic.code, note, flags});
     }
   }

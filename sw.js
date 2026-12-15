@@ -1,4 +1,4 @@
-const SHELL_CACHE = "travel-engine-shell-s14-1";
+const SHELL_CACHE = "travel-engine-shell-s16-1";
 const DATA_CACHE = "travel-engine-data-v1";
 const SHELL_ASSETS = [
   "./",
@@ -7,7 +7,7 @@ const SHELL_ASSETS = [
   "./travel-topics.mjs",
   "./guidance-view.mjs",
   "./travel-restrictions.js",
-  "./travel-restrictions-update.js",
+  "./travel-restrictions-update.js", "./guidance-before.js", "./guidance-during.js", "./guidance-departure.js",
   "./first-scan-alerts.js",
   "./manifest.json",
   "./styles.css",

@@ -8,7 +8,7 @@ root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument("research", type=Path, help="Directory with both cumulative CSVs")
 parser.add_argument("visa", type=Path, help="VisaBrowser checkout")
-parser.add_argument("--out", type=Path, default=root/"research/s14")
+parser.add_argument("--out", type=Path, default=root/"research/s15-s16/remaining")
 args = parser.parse_args()
 def load(name):
     with (args.research/name).open(encoding="utf-8-sig",newline="") as f:
@@ -41,6 +41,10 @@ for app,d,t,i,text,url in published["records"]:
     by_id[i].add((d,t))
     by_text[d,normalize(text)].add(t)
     by_url[d,url].add(t)
+# Count only explicit secondary references that actually link to existing material.
+for d,t,i in published.get("references",[]):
+    if i in by_id and any(code==d for code,_ in by_id[i]):
+        live[d,t].add("TP")
 evidence = defaultdict(list)
 excluded = Counter()
 for r in findings:

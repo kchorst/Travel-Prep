@@ -5,6 +5,9 @@ import {topics, organizeGuidance} from "../travel-topics.mjs";
 import "../first-scan-alerts.js";
 import "../travel-restrictions.js";
 import "../travel-restrictions-update.js";
+import "../guidance-before.js";
+import "../guidance-during.js";
+import "../guidance-departure.js";
 
 const profiles = JSON.parse(readFileSync(new URL("../data/index.json", import.meta.url))).destinations;
 const {destinations, globalAviation} = buildDestinationIndex(profiles, firstScanTravelAlerts, travelRestrictions);

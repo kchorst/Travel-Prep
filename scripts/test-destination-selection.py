@@ -68,6 +68,8 @@ def verify_sources(page, iso):
             !el.closest("article").textContent.includes(n.scope) ||
             !el.textContent.includes(n.checked || "Check date unavailable") ||
             el.querySelector("a")?.getAttribute("href") !== n.url) return false;
+        const links = [...el.querySelectorAll("a")].slice(1).map(a=>a.getAttribute("href"));
+        if (JSON.stringify(links)!==JSON.stringify(n.additionalUrls || [])) return false;
         if (n.status === "conflicting_authority_guidance" &&
             !el.closest("article").textContent.includes("Conflicting guidance")) return false;
         return true;
@@ -96,6 +98,9 @@ def exercise(browser, base, width):
     page.goto(base + "#country=AS")
     check_partial(page, "AS")
     priorities(page, 2)
+    expect(page.locator("#topic-DEPARTURE")).to_contain_text("TSA")
+    expect(page.locator("#topic-DRIVING")).to_contain_text("Drive on the right")
+    expect(page.locator("#topic-CUSTOMS")).to_contain_text("Arriving passengers")
     page.locator(".topic-index summary").press("Enter")
     jump = page.locator(".topic-index button").first
     code = jump.get_attribute("data-related")

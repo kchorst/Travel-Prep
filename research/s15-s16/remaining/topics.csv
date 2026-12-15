@@ -1,0 +1,36 @@
+section,topic,both,TP_only,VB_only,candidate,gap
+Before you go,ENTRY_DOCUMENTS,146,4,125,0,0
+Before you go,ARRIVAL_FORMS,226,46,3,0,0
+Before you go,HEALTH,184,87,4,0,0
+Before you go,MEDICINE,126,143,6,0,0
+Before you go,CURRENCY,150,122,2,0,1
+Before you go,CUSTOMS,155,106,14,0,0
+Before you go,BIOSECURITY,163,95,17,0,0
+Before you go,VAPING,109,132,1,0,33
+Before you go,PLASTICS,93,145,0,0,37
+Before you go,POWER_BANK_AIR,116,159,0,0,0
+Before you go,CLOTHING,44,123,0,0,108
+Before you go,DRIVING_DOCS,40,233,0,0,2
+Before you go,AREA_PERMITS,38,233,2,0,2
+During your visit,REGISTRATION,26,233,0,0,16
+During your visit,COMMERCE,0,216,0,0,59
+During your visit,COMMUNICATIONS,0,205,0,0,70
+During your visit,DRIVING,0,254,0,0,21
+During your visit,CURFEWS,2,193,0,0,80
+During your visit,MEDICINE_POSSESSION,0,257,0,0,18
+During your visit,CLOTHING_CONDUCT,0,215,0,0,60
+During your visit,PUBLIC_BEHAVIOR,0,270,0,0,5
+During your visit,RELIGION_SPEECH,0,228,0,0,47
+During your visit,PHOTOS,0,271,0,0,4
+During your visit,PROTECTED_AREAS,0,256,0,0,19
+During your visit,HERITAGE,0,220,0,0,55
+During your visit,ENVIRONMENT,0,244,0,0,31
+During your visit,COLLECTING,0,238,0,0,37
+Leaving the destination,DEPARTURE,82,193,0,0,0
+Leaving the destination,EXIT_EXPORT,148,121,1,0,5
+Leaving the destination,CITES,136,137,0,0,2
+Special activities,MEDIA,34,71,0,108,62
+Special activities,DRONE_IMPORT,47,58,0,163,7
+Special activities,DRONE_OPERATION,0,158,0,116,1
+Special activities,PETS,83,54,6,125,7
+Special activities,ELECTRONICS,63,30,0,125,57

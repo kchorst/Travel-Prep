@@ -16,15 +16,19 @@ function label({note, flags}) {
   return "Preliminary guidance";
 }
 
-function evidence({note, source}) {
-  const date = note.checked ? "Checked " + escape(note.checked) : "Check date unavailable";
+function evidence({note, source, code}) {
+  const departure = topics.some(t => t.code === code && t.section === "Leaving the destination");
+  const extra = (note.additionalUrls || []).map((url,index) =>
+    ` · <a href="${escape(url)}" target="_blank" rel="noopener noreferrer">Source ${index+2}</a>`).join("");
+  const provenance = note.review && note.review !== "checked" ? "Research date " : "Checked ";
+  const date = note.checked ? provenance + escape(note.checked) : "Check date unavailable";
   const authority = escape(note.authority || "Source");
   const link = /^https?:\/\//i.test(note.url) ?
     `<a href="${escape(note.url)}" target="_blank" rel="noopener noreferrer">${authority}</a>` : authority;
   return `<li data-source="${source}" data-evidence="${escape(note.id)}">
-    ${link} · ${date}<br>${escape(note.title || note.category)} ·
+    ${link}${extra} · ${date}<br>${escape(note.title || note.category)} ·
     ${escape(note.type || note.status?.replaceAll("_", " "))} ·
-    ${note.phase === "before_go" ? "Before travel" : "During the visit"}</li>`;
+    ${departure ? "Leaving the destination" : note.phase === "before_go" ? "Before travel" : "During the visit"}</li>`;
 }
 
 function statement(item) {
