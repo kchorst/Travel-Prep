@@ -1,0 +1,52 @@
+name: S11 isolated browser rehearsal
+on:
+  push:
+    branches: [s11-rehearsal-20261215]
+    paths-ignore: ['docs/**']
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: 3a8bebec1493b178efcbf8986f260255614cd9f0
+          path: baseline
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: eafa026f0ae94910b7f51247680727a7d4c74d9e
+          path: visa
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Build both snapshots
+        run: |
+          for dir in baseline .; do
+            (
+              cd "$dir"
+              npm ci
+              npm run build:css
+              node scripts/build-data-shards.mjs
+              node scripts/validate-data-shards.mjs
+              node scripts/prepare-pages-artifact.mjs
+            )
+          done
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          python scripts/test-first-scan-alerts.py
+      - name: Rehearse upgrade and rollback in Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          PRODUCTION_ROOT=baseline/dist VISA_ROOT=visa/site python -u scripts/test-rehearsal.py
+          PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py

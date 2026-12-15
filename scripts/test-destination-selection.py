@@ -231,7 +231,7 @@ def offline(browser, base, width):
     page = browser.new_page(viewport={"width": width, "height": 820})
     page.goto(base + "#country=HR")
     check_full(page, "HR")
-    page.evaluate("localStorage.setItem('travelprep-s10-data-version', 'older')")
+    page.evaluate("localStorage.setItem('travelprep-data-version', 'older')")
     page.reload()
     expect(page.locator("#data-update-banner")).to_be_visible()
     page.click("#download-all-profiles")

@@ -1,5 +1,5 @@
-const SHELL_CACHE = "travelprep-s10-shell-v79";
-const DATA_CACHE = "travelprep-s10-data-v1";
+const SHELL_CACHE = "travel-engine-shell-v80";
+const DATA_CACHE = "travel-engine-data-v1";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
@@ -54,14 +54,7 @@ async function storeShard(cache, url, response, name, expectedHash) {
   if (digest !== expectedHash) throw new Error(`Integrity check failed for ${name}`);
 
   await cache.put(url, response.clone());
-  const prefix = `${name}.`;
-  for (const request of await cache.keys()) {
-    const pathname = new URL(request.url).pathname;
-    const filename = pathname.substring(pathname.lastIndexOf("/") + 1);
-    if (request.url !== url && filename.startsWith(prefix) && filename.endsWith(".json")) {
-      await cache.delete(request);
-    }
-  }
+  // Keep the previous content-addressed file usable during interrupted upgrades.
   return response;
 }
 
@@ -70,38 +63,44 @@ async function notifyUpdateCheck(type) {
   clients.forEach(client => client.postMessage({ type }));
 }
 
-self.addEventListener("install", (event) => {
+// Publish an index only after replacing every previously saved region.
+async function stageIndex(shellCache, response) {
+  const index = await response.clone().json();
+  const data = await caches.open(DATA_CACHE);
+  const saved = new Set((await data.keys()).map(r => new URL(r.url).pathname.split("/").pop().split(".")[0]));
+  const required = new Set([...index.defaultShards, ...Object.keys(index.shards).filter(n => saved.has(n))]);
+  for (const name of required) {
+    const shard = index.shards[name];
+    if (!shard) throw new Error("Missing region: " + name);
+    const url = new URL(shard.url, self.registration.scope).href;
+    if (await data.match(url)) continue;
+    const file = await fetch(url, {cache: "reload"});
+    if (!file.ok) throw new Error("Cannot refresh region: " + name);
+    await storeShard(data, url, file, name, shard.sha256);
+  }
+  await shellCache.put(INDEX_URL, response.clone());
+}
+
+self.addEventListener("install", event => {
   event.waitUntil((async () => {
-    const shellCache = await caches.open(SHELL_CACHE);
-    await shellCache.addAll(SHELL_ASSETS.map(url => new Request(url, { cache: "reload" })));
-
-    const indexResponse = await fetch(INDEX_URL, { cache: "no-cache" });
-    if (!indexResponse.ok) throw new Error("Unable to fetch destination index");
-    await shellCache.put(INDEX_URL, indexResponse.clone());
-    const index = await indexResponse.json();
-    const dataCache = await caches.open(DATA_CACHE);
-
-    for (const name of index.defaultShards) {
-      const shard = index.shards[name];
-      if (!shard) throw new Error(`Default shard missing from index: ${name}`);
-      const url = new URL(shard.url, self.registration.scope).href;
-      const response = await fetch(url);
-      if (!response.ok) throw new Error(`Unable to fetch default shard: ${name}`);
-      await storeShard(dataCache, url, response, name, shard.sha256);
-    }
+    const shell = await caches.open(SHELL_CACHE);
+    await shell.addAll(SHELL_ASSETS.map(url => new Request(url, { cache: "reload" })));
+    const index = await fetch(INDEX_URL, {cache:"no-cache"});
+    if (!index.ok) throw new Error("Unable to fetch destination index");
+    await stageIndex(shell, index);
+    await self.skipWaiting();
   })());
-  self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((key) =>
-        (key.startsWith("travelprep-s10-shell-") && key !== SHELL_CACHE)
+        (key.startsWith("travel-engine-shell-") && key !== SHELL_CACHE && key !== "travel-engine-shell-v79")
       ).map((key) => caches.delete(key)))
     )
   );
-  self.clients.claim();
+  event.waitUntil(self.clients.claim());
 });
 
 self.addEventListener("message", (event) => {
@@ -136,7 +135,7 @@ self.addEventListener("message", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET" || new URL(event.request.url).origin !== self.location.origin) return;
+  if (event.request.method !== "GET" || !event.request.url.startsWith(self.registration.scope)) return;
 
   if (event.request.url === INDEX_URL) {
     event.respondWith((async () => {
@@ -144,7 +143,7 @@ self.addEventListener("fetch", (event) => {
         const response = await fetch(event.request, { cache: "no-cache" });
         if (!response.ok) throw new Error("Destination index request failed");
         const cache = await caches.open(SHELL_CACHE);
-        await cache.put(INDEX_URL, response.clone());
+        await stageIndex(cache, response);
         await notifyUpdateCheck("UPDATE_CHECK_SUCCEEDED");
         return response;
       } catch {
@@ -173,13 +172,8 @@ self.addEventListener("fetch", (event) => {
         if (entry) return await storeShard(cache, event.request.url, response, entry[0], entry[1].sha256);
         return response;
       } catch {
-        const requestedName = requestUrl.pathname.substring(requestUrl.pathname.lastIndexOf("/") + 1).split(".")[0];
-        const oldVersion = (await cache.keys()).find(request => {
-          const pathname = new URL(request.url).pathname;
-          const filename = pathname.substring(pathname.lastIndexOf("/") + 1);
-          return filename.startsWith(`${requestedName}.`) && filename.endsWith(".json");
-        });
-        return oldVersion ? await cache.match(oldVersion) : Response.error();
+        // Never substitute a different digest for the requested region.
+        return Response.error();
       }
     })());
     return;
