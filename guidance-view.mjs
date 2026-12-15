@@ -41,33 +41,66 @@ function statement(item) {
  // S09 pilot: editorial summaries, never inferred from keywords or evidence labels.
  // Match the original source ID, URL and checked date; changed research needs review.
  const reviewedActions = [
-   ["AS","stage-20261202b-as-before_go-entry_documents","https://legalaffairs.as.gov/usvisa30day","2026-12-02","conditional",100,"If using the territorial 30-day U.S. visa/waiver permit route, obtain approval before traveling."],
-   ["AS","stage-20261202b-as-before_go-arrival_forms","https://legalaffairs.as.gov/usvisa30day","2026-12-02","conditional",90,"For that permit route, prepare a round-trip ticket within 30 days and accommodation or host details."],
-   ["HR","level2-20261205-registration-hr-registration","https://gov.hr/?id=1433&lang=en&url=print","2026-12-05","advice",80,"Have identification ready and confirm your lodging provider handles registration within 24 hours."],
-   ["JP","stage-20261202-round4-jp-before_go-entry_documents","https://www.mofa.go.jp/j_info/visit/visa/visaonline.html","2026-12-02","conditional",100,"If traveling on a Japan eVISA, be ready to display the live visa issuance notice at check-in; a screenshot or printout is insufficient."],
-   ["JP","medc-jp-controlled-inbound-JP","https://www.ncd.mhlw.go.jp/en/application2.html","2026-11-22","conditional",95,"If carrying regulated medicine, check its ingredients and obtain any required permission before departure."]
+   ["AS","stage-20261202b-as-before_go-entry_documents","https://legalaffairs.as.gov/usvisa30day","2026-12-02","conditional",100,"For the 30-day permit, apply online before travel and show approval on arrival. This route covers valid U.S. visa or green card holders and citizens of U.S. Visa Waiver Program countries."],
+   ["AS","stage-20261202b-as-before_go-arrival_forms","https://legalaffairs.as.gov/usvisa30day","2026-12-02","conditional",90,"For the 30-day visa or waiver permit, prepare a round-trip ticket within 30 days, verified lodging and a local phone number."],
+   ["HR","level2-20261205-registration-hr-registration","https://gov.hr/?id=1433&lang=en&url=print","2026-12-05","advice",80,"At paid lodging, have ID ready. Your accommodation provider must register you in eVisitor within 24 hours of arrival."],
+   ["JP","stage-20261202-round4-jp-before_go-entry_documents","https://www.mofa.go.jp/j_info/visit/visa/visaonline.html","2026-12-02","conditional",100,"If traveling on a Japan eVISA, be ready to display the live visa issuance notice at the airport. Screenshots, PDFs and printouts are not accepted."],
+   ["JP","medc-jp-controlled-inbound-JP","https://www.ncd.mhlw.go.jp/en/application2.html","2026-11-22","conditional",110,"Check medicine ingredients before travel. Some substances are prohibited. For permitted narcotics or stimulant raw materials, apply for permission at least 14 days ahead."]
  ];
- export function priorityActions(row, buckets, today = new Date().toISOString().slice(0,10)) {
-   const actions = [];
-   for (const [destination,id,url,checked,kind,rank,text] of reviewedActions) {
-     if (row.code !== destination) continue;
-     for (const {topic,items} of buckets) for (const item of items) {
-       const match = item.evidence.find(e => e.note.id === id && e.note.url === url && e.note.checked === checked);
-       if (!match || item.evidence.some(e => e.flags.length)) continue;
-       const age = (Date.parse(today) - Date.parse("2026-12-15")) / 86400000;
-       const current = Number.isFinite(age) && age >= 0 && age <= 90;
-       actions.push({id,code:topic.code,kind:current ? kind : "recheck",rank,text,url});
-     }
-   }
-   actions.sort((a,b) => b.rank-a.rank || a.id.localeCompare(b.id));
-   return [...actions.filter(a => a.kind === "critical"), ...actions.filter(a => a.kind !== "critical").slice(0,3)];
- }
+const reviewedRecords = {
+  "stage-20261202b-as-before_go-entry_documents": [
+    "American Samoa has a separate, nonextendable 30-day visitor permit route for travelers with a valid U.S. visa or green card, or citizenship in a U.S. Visa Waiver Program country. Apply online and present the approval on arrival. A separate 10-day route applies to qualifying Samoa-born holders of Samoa-issued passports.",
+    "American Samoa territorial immigration. Eligibility applies only to the named permit routes."
+  ],
+  "stage-20261202b-as-before_go-arrival_forms": [
+    "Applications under the U.S. visa or waiver 30-day visitor permit route require a roundtrip ticket within the authorized 30-day period, verified accommodation and local contact information. The approved permit is presented to territorial immigration on arrival.",
+    "American Samoa 30-day visitor permit only."
+  ],
+  "medc-jp-controlled-inbound-JP": [
+    "The Narcotics Control Department distinguishes prior authorization for eligible prescribed narcotics and stimulant raw materials, documentary thresholds for psychotropics, and prohibited substances. Injectable psychotropics are treated differently from non-injectables.",
+    "Japan, inbound user-carried regulated medicines"
+  ],
+  "stage-20261202-round4-jp-before_go-entry_documents": [
+    "Japan’s current eVISA is a single-entry tourism visa for eligible ordinary passport holders. Eligibility depends on residence and can require an accredited agency or a designated package tour. Air travel is covered and sea travel is limited to scheduled Japan–Busan or Japan–Shanghai passenger ferries. Display the issuance notice live online, as printed copies, PDFs and screenshots are not accepted.",
+    "Japan, short-term eVISA tourism, passport/residence/route-specific conditions."
+  ],
+  "level2-20261205-registration-hr-registration": [
+    "In Croatia, covered paid lodging operators register guests in eVisitor within 24 hours of arrival and deregister them within 24 hours of departure. Owners of holiday homes, suites or apartments must also register occupants within 24 hours and deregister them on the last day. Have your identity document ready for the host.",
+    "Croatia, the national eVisitor tourist registration system, including the separately described nautical accommodation pathways."
+  ]
+};
+
+export function selectPriorities(actions) {
+  const ranked = [...actions].sort((a,b) => b.rank-a.rank || a.id.localeCompare(b.id));
+  return [...ranked.filter(a => a.kind === "critical"),
+    ...ranked.filter(a => a.kind !== "critical").slice(0,3)];
+}
+
+const reviewDate = "2026-12-15";
+export function priorityActions(row, buckets, today = new Date().toISOString().slice(0,10)) {
+  const age = (Date.parse(today) - Date.parse(reviewDate)) / 86400000;
+  const current = age >= 0 && age <= 90;
+  const actions = [];
+  for (const [destination,id,url,checked,kind,rank,text] of reviewedActions) {
+    if (row.code !== destination) continue;
+    const [original,scope] = reviewedRecords[id];
+    const matches = buckets.flatMap(({items}) => items)
+      .filter(item => item.evidence.some(e => e.note.id === id));
+    if (!matches.length || matches.some(item => item.evidence.some(({note,flags}) =>
+      flags.length || (note.id === id && (note.url !== url || note.checked !== checked ||
+        note.text !== original || note.scope !== scope))))) continue;
+    actions.push({id,code:matches[0].primary,kind:current ? kind : "recheck",rank,
+      text:current ? text : "Verify " + topics.find(t => t.code === matches[0].primary).name + " with the authority before travel.",url});
+  }
+  return selectPriorities(actions);
+}
  function renderPriority(row,buckets) {
    const actions = priorityActions(row,buckets);
    if (!actions.length) return "";
    const labels = {critical:"Critical",mandatory:"Required",conditional:"If applicable",advice:"Preparation advice",recheck:"Recheck current rule"};
-   return '<section aria-label="Priority travel checks"><h3>Priority travel checks</h3><p>Selected checks only; review all guidance for your circumstances.</p>' +
-     actions.map(a => '<article class="finding"><strong>' + labels[a.kind] + '</strong><p>' + escape(a.text) + '</p><button type="button" data-related="' + escape(a.code) + '">Details and evidence</button></article>').join("") + '</section>';
+   const citizen = row.code === "AS" ? '<p>U.S. citizen visiting from elsewhere? Check <a href="https://legalaffairs.as.gov/copy-of-usn-c-departure-docs">separate entry documents</a>. Confirm which requirements fit your visit with territorial immigration.</p>' : "";
+  return '<section aria-label="Priority travel checks"><h3>Priority travel checks</h3><p>Selected checks reviewed ' + reviewDate + '. Review the full guidance below.</p>' + citizen +
+     actions.map(a => '<article class="finding"><strong>' + labels[a.kind] + '</strong><p>' + escape(a.text) + '</p><button type="button" data-record="' + escape(a.id) + '" data-related="' + escape(a.code) + '">Details and evidence</button></article>').join("") + '</section>';
  }
 
 // Keep cross-references even when a topic has no standalone statement.

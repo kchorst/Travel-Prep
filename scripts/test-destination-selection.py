@@ -63,6 +63,17 @@ def verify_sources(page, iso):
     }""", iso), iso
 
 
+def priorities(page, count):
+    links = page.locator("#destination-view [data-record]")
+    expect(links).to_have_count(count)
+    for button in links.all():
+        key = button.get_attribute("data-record")
+        button.press("Enter")
+        record = page.locator(f'[data-evidence="{key}"] a:focus')
+        expect(record).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+
 def exercise(browser, base, width):
     page = browser.new_page(viewport={"width": width, "height": 820}, service_workers="block")
     errors = []
@@ -71,8 +82,14 @@ def exercise(browser, base, width):
     picker = page.locator("#destination-select")
     page.goto(base + "#country=AS")
     check_partial(page, "AS")
+    priorities(page, 2)
+    picker.select_option(PROFILES["JP"]["id"])
+    check_full(page, "JP")
+    priorities(page, 2)
+    verify_sources(page, "JP")
     picker.select_option(PROFILES["HR"]["id"])
     check_full(page, "HR")
+    priorities(page, 1)
     page.get_by_role("button", name="Arrive", exact=True).click()
     expect(page.locator("#stage-arrival24h img").first).to_be_visible()
     link = page.locator("#stage-arrival24h [data-related]").first
@@ -187,13 +204,17 @@ def missing_region(browser, base):
     print("Missing region and retry passed")
 
 
-def offline(browser, base):
-    page = browser.new_page(viewport={"width": 375, "height": 820})
+def offline(browser, base, width):
+    page = browser.new_page(viewport={"width": width, "height": 820})
     page.goto(base + "#country=HR")
     check_full(page, "HR")
+    page.evaluate("localStorage.setItem('travelprep-s09-data-version', 'older')")
+    page.reload()
+    expect(page.locator("#data-update-banner")).to_be_visible()
     page.click("#download-all-profiles")
     expect(page.locator("#offline-download-status")).to_contain_text(
         f"Saved all {len(PROFILES)} profiles", timeout=60000)
+    expect(page.locator("#data-update-banner")).to_be_hidden()
     page.context.set_offline(True)
     page.goto(base + "#country=AS")
     page.reload()
@@ -201,8 +222,12 @@ def offline(browser, base):
     page.select_option("#destination-select", PROFILES["HR"]["id"])
     check_full(page, "HR")
     verify_sources(page, "HR")
+    priorities(page, 1)
+    page.select_option("#destination-select", PROFILES["JP"]["id"])
+    check_full(page, "JP")
+    priorities(page, 2)
     page.close()
-    print("Offline switch passed")
+    print(width, "Offline switch passed")
 
 
 if __name__ == "__main__":
@@ -215,6 +240,7 @@ if __name__ == "__main__":
                 exercise(browser, url, size)
             delayed(browser, url)
             missing_region(browser, url)
-            offline(browser, url)
+            for size in (375, 768, 1280):
+                offline(browser, url, size)
             browser.close()
         server.shutdown()
