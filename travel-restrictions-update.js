@@ -22,6 +22,17 @@
       "authority": "UAE Legislation, Crimes and Penalties Law article 176(3)–(4)",
       "url": "https://www.uaelegislation.gov.ae/en/legislations/1529/download#page=55",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-s16-x-0004",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check whether your goods require approval or are prohibited before exporting them.",
+      "scope": "Departure · Restricted and prohibited goods",
+      "type": "Limited scope · customs guidance",
+      "authority": "adcustoms.gov.ae",
+      "url": "https://www.adcustoms.gov.ae/Policies-and-Regulations/Restricted-Banned-Commodities/",
+      "checked": "2026-12-16"
     }
   ],
   "AR": [
@@ -81,6 +92,127 @@
       "authority": "American Samoa Code Annotated, §41.0304, published in ILO NATLEX and corroborated by current ASBA codification.",
       "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/98680/USA98680.pdf#page=18",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-s16-d-0023",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Plan to use US dollars and check accepted payment methods with merchants.",
+      "scope": "Payment of debts and obligations",
+      "type": "Limited scope · territorial code",
+      "authority": "asbar.org",
+      "url": "https://asbar.org/code-annotated/27-2501-legal-tender/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0024",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check device compatibility roaming costs and island coverage with your provider before relying on service.",
+      "scope": "Mobile hotspot users",
+      "type": "Advisory · telecommunications provider offer",
+      "authority": "astca.as",
+      "url": "https://www.astca.as/prepaid-mifi-data-plans/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0025",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the right and follow local signs and lawful passing rules.",
+      "scope": "Drivers on sufficiently wide highways",
+      "type": "Limited scope · territorial code",
+      "authority": "asbar.org",
+      "url": "https://asbar.org/code-annotated/22-0305-driving-on-right-hand-side-of-highway/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0026",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Ask your host about local Sā times and wait quietly if entering a village during the prayer period.",
+      "scope": "Village evening prayer period",
+      "type": "Advisory · park visitor etiquette",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/npsa/planyourvisit/upload/NPSA-Visitor-Guide.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0027",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Ask territorial health and customs authorities about your specific controlled medicine and required authorization.",
+      "scope": "Controlled substances",
+      "type": "Limited scope · territorial code",
+      "authority": "asbar.org",
+      "url": "https://asbar.org/code-annotated/13-1022-possession-of-controlled-substance-unlawful/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0028",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress modestly and ask your host about village-specific customs and permissions.",
+      "scope": "Village visitors",
+      "type": "Advisory · park visitor guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/npsa/planyourvisit/upload/NPSA-Visitor-Guide.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0029",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not consume alcohol or possess an open container at the named restricted park sites.",
+      "scope": "Named trails and sites",
+      "type": "Limited scope · park superintendent compendium",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/npsa/learn/management/lawsandpolicies.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0031",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave artifacts in place and contact a ranger if you see damage.",
+      "scope": "Archaeological materials on park land",
+      "type": "Limited scope · park authority guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/subjects/archeology/guidelines-for-visiting.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0032",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Use appropriate disposal facilities and do not leave litter.",
+      "scope": "Specified public land waters and property",
+      "type": "Limited scope · territorial code",
+      "authority": "asbar.org",
+      "url": "https://asbar.org/code-annotated/46-4806-littering/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0014",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Bring TSA-accepted identification for the departure security checkpoint; do not rely on an American Samoa Certificate of Identity.",
+      "scope": "Departure · Air passengers aged 18 and over",
+      "type": "Limited scope · government checkpoint guidance",
+      "authority": "legalaffairs.as.gov",
+      "url": "https://legalaffairs.as.gov/copy-of-certificates-of-identity",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0015",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Declare purchases on entry to US customs territory and check your personal exemption with CBP.",
+      "scope": "Departure · Eligible returning US residents arriving from American Samoa",
+      "type": "Limited scope · regulation and customs guidance",
+      "authority": "ecfr.gov",
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-D",
+      "checked": "2026-12-16"
     }
   ],
   "AT": [
@@ -131,6 +263,94 @@
       "authority": "Åland Government, Collection of Laws, Act 2021:12, sections 7 and 13.",
       "url": "https://www.regeringen.ax/node/11184#page=2",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-s16-d-0036",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Plan for euro payments and check cashpoint availability on your route.",
+      "scope": "Currency and cash access",
+      "type": "Limited scope · tourism information",
+      "authority": "visitaland.com",
+      "url": "https://visitaland.com/en/practical-info/bank-and-post-offices/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0037",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check the permitted frequency and licence status of transmitting equipment before use.",
+      "scope": "Radio transmitters and equipment",
+      "type": "Limited scope · national regulator guidance",
+      "authority": "traficom.fi",
+      "url": "https://www.traficom.fi/en/radio-licences-and-frequencies/users-radio-equipment/buying-and-using-radio-equipment",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0042",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Avoid threatening or abusive material targeting protected groups and seek local legal advice if uncertain.",
+      "scope": "Public messages targeting protected groups",
+      "type": "Limited scope · national criminal code translation",
+      "authority": "finlex.fi",
+      "url": "https://www.finlex.fi/api/media/statute-foreign-language-translation/893995/mainPdf/main.pdf?timestamp=2025-12-04T06%3A17%3A49.000Z",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0044",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check signs and the rules for each protected area before landing or camping.",
+      "scope": "Nature reserves and protected islands",
+      "type": "Limited scope · tourism visitor guidance",
+      "authority": "visitaland.com",
+      "url": "https://visitaland.com/en/practical-info/nature-and-right-of-public-access/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0046",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Use a campsite where possible; seek landowner permission and check fire warnings and site rules.",
+      "scope": "Camping and outdoor fires",
+      "type": "Advisory · tourism visitor guidance",
+      "authority": "visitaland.com",
+      "url": "https://visitaland.com/en/practical-info/nature-and-right-of-public-access/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0047",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Check protected species and reserve rules before picking; do not pick orchids.",
+      "scope": "Personal plant picking",
+      "type": "Limited scope · tourism visitor guidance",
+      "authority": "visitaland.com",
+      "url": "https://visitaland.com/en/practical-info/nature-and-right-of-public-access/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0018",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check your airline's check-in and bag-drop deadlines before flying from Mariehamn.",
+      "scope": "Departure · Air travelers",
+      "type": "Advisory · airport operator guidance",
+      "authority": "finavia.fi",
+      "url": "https://www.finavia.fi/en/airport/check-in",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0019",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check Swedish tax allowances and declarations before bringing purchases from Åland into Sweden.",
+      "scope": "Departure · Goods brought into Sweden from Åland",
+      "type": "Limited scope · customs guidance",
+      "authority": "tullverket.se",
+      "url": "https://www.tullverket.se/en/startpage/private/travelling/feeswhenshoppingwhiletravelling.4.311bf4f016e69d6ea0d5a8.html",
+      "checked": "2026-12-16"
     }
   ],
   "BA": [
@@ -291,6 +511,17 @@
       "authority": "Department of Justice Canada, Criminal Code section 419",
       "url": "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-419.html",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-s16-d-0153",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Do not possess or use a jammer unless a specific applicable exemption authorizes it.",
+      "scope": "Devices meeting jammer definition",
+      "type": "Limited scope · official regulatory guidance",
+      "authority": "ised-isde.canada.ca",
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/safety-and-compliance/compliance-and-enforcement/jammers-are-prohibited-canada-thats-law",
+      "checked": "2026-12-16"
     }
   ],
   "CO": [
@@ -464,6 +695,116 @@
       "authority": "Dominican Civil Aviation Institute, NOTAM A0743/26 citing JAC Resolution 141-2026",
       "url": "https://aip.sna.gob.do/Nof/NotamsInForce#page=1",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-s16-d-0254",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Expect prices in pesos and agree acceptance and exchange terms before paying in another currency.",
+      "scope": "Visitor payments",
+      "type": "Advisory · tourism guidance",
+      "authority": "godominicanrepublic.com",
+      "url": "https://www.godominicanrepublic.com/travel/travel-tips",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0255",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check eligibility and obtain applicable amateur-radio registration before operating.",
+      "scope": "Visiting foreign amateur radio operators",
+      "type": "Limited scope · regulator regulation",
+      "authority": "indotel.gob.do",
+      "url": "https://indotel.gob.do/wp-content/uploads/2023/11/Res.-129-2023-reglamento-Radioaficionados-2023-1.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0257",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Avoid illegal drugs and check prescribed ingredients separately with Dominican authorities.",
+      "scope": "Illegal drugs",
+      "type": "Advisory · foreign government advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0258",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress for the venue rather than the beach and check its individual policy.",
+      "scope": "Cities and attractions",
+      "type": "Advisory · tourism guidance",
+      "authority": "godominicanrepublic.com",
+      "url": "https://www.godominicanrepublic.com/travel/travel-tips",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0260",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask the environment ministry about authorization before educational or commercial filming in a protected area.",
+      "scope": "Educational or commercial recording in protected areas",
+      "type": "Limited scope · government permit service",
+      "authority": "ambiente.gob.do",
+      "url": "https://ambiente.gob.do/permiso-para-realizar-grabaciones-en-areas-protegidas/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0261",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check whether your protected area uses tickets or requires written authorization before visiting.",
+      "scope": "Protected-area entry",
+      "type": "Limited scope · government permit service",
+      "authority": "ambiente.gob.do",
+      "url": "https://ambiente.gob.do/permiso-de-entrada-a-las-areas-protegidas/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0262",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Check with the heritage authority before organizing an activity at a monument or monumental public space.",
+      "scope": "Use of monuments and monumental public spaces",
+      "type": "Limited scope · government resolution",
+      "authority": "cultura.gob.do",
+      "url": "https://cultura.gob.do/wp-content/uploads/2026/01/Resolucion-No.-22-2022.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0263",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not dump waste on coasts or into the sea.",
+      "scope": "Coasts and territorial waters",
+      "type": "Limited scope · government decree",
+      "authority": "ambiente.gob.do",
+      "url": "https://ambiente.gob.do/wp/download/1744/decretos/293568/decreto-no-112-95-que-declara-de-alto-interes-nacional-la-efectiva-proteccion-de-las-playas-y-arrecifes.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0264",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not remove beach sand or reef materials; check rules before collecting other natural items.",
+      "scope": "Beaches and reef materials",
+      "type": "Limited scope · government decree",
+      "authority": "ambiente.gob.do",
+      "url": "https://ambiente.gob.do/wp/download/1744/decretos/293568/decreto-no-112-95-que-declara-de-alto-interes-nacional-la-efectiva-proteccion-de-las-playas-y-arrecifes.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0070",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Confirm processing and quantity with the mining ministry before exporting amber or larimar; the certificate exception is below the stated thresholds.",
+      "scope": "Departure · Processed or semiprocessed amber and larimar",
+      "type": "Limited scope · ministry resolution",
+      "authority": "mem.gob.do",
+      "url": "https://www.mem.gob.do/wp-content/uploads/2022/11/R-MEM-REG-035-2022-_11212022103906.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "EG": [
@@ -762,6 +1103,61 @@
       "authority": "Guatemala Superintendency of Tax Administration, RECAUCA IV",
       "url": "https://portal.sat.gob.gt/portal/descarga/1895/legislacion-aduanera/18352/recauca-iv-resolucion-224-2008-comieco-xlix.pdf#page=181",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-s16-d-0371",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "The currency is the quetzal; confirm accepted payment methods with the merchant.",
+      "scope": "Currency and payment",
+      "type": "Limited scope · legal requirement",
+      "authority": "banguat.gob.gt",
+      "url": "https://banguat.gob.gt/sites/default/files/banguat/leyes/2025/ley_monetaria.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0375",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Confirm controlled-medicine rules and documentation with Guatemalan authorities.",
+      "scope": "Illegal drugs and medication",
+      "type": "Advisory · consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0376",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Respect site rules and confirm ceremony access requirements with the site.",
+      "scope": "Managed Maya ceremonial sites",
+      "type": "Limited scope · official venue guidance",
+      "authority": "noticias.mcd.gob.gt",
+      "url": "https://noticias.mcd.gob.gt/2025/10/08/acceso-con-respeto-requisitos-del-acuerdo-ministerial-981-2011-para-ingresar-a-los-sitios-sagrados/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0378",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Confirm ceremony arrangements with the site and follow its designated-area rules.",
+      "scope": "Managed Maya ceremonial sites",
+      "type": "Limited scope · official venue guidance",
+      "authority": "noticias.mcd.gob.gt",
+      "url": "https://noticias.mcd.gob.gt/2025/10/21/el-ministerio-de-cultura-y-deportes-promueve-la-practica-espiritual-en-sitios-arqueologicos-protegidos/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0381",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not export cultural property without confirming its classification and applicable authorization.",
+      "scope": "Cultural property",
+      "type": "Limited scope · legal requirement",
+      "authority": "mcd.gob.gt",
+      "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/LEY_PARA_LA_PROTECCION_DEL_PATRIMONIO_CULTURAL_y_NATURAL.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "GY": [
@@ -786,6 +1182,182 @@
       "authority": "Bank of Guyana, Bank of Guyana Act, section 20",
       "url": "https://bankofguyana.org.gy/Documents/Legislation/cap8502.pdf#page=11",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-329",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not pack vaping products without confirming their status and any required approval with GRA.",
+      "scope": "Imports of covered vaping products",
+      "type": "Limited scope · Official government announcement",
+      "authority": "dpi.gov.gy",
+      "url": "https://dpi.gov.gy/press-release-finance-minister-signs-vaping-order-published-in-official-gazette/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-330",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid covered foam products and check baggage packaging with customs.",
+      "scope": "Expanded-polystyrene products",
+      "type": "Limited scope · Published regulations",
+      "authority": "parliament.gov.gy",
+      "url": "https://parliament.gov.gy/documents/documents-laid/5548-enivornmental_protection_%28expanded_polystyrene_ban%29_regulations_no._8_of_2015.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-332",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid wearing military-style clothing that resembles Guyana Defence Force uniform unless authorized.",
+      "scope": "Defence Force uniforms and similar dress",
+      "type": "Limited scope · Published legislation",
+      "authority": "mola.gov.gy",
+      "url": "https://mola.gov.gy/laws/Volume%205%20Cap.%2012.22%20-%2017.021696969718.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-333",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Arrange your visit through an authorized operator and check current access conditions.",
+      "scope": "Kaieteur National Park",
+      "type": "Limited scope · Official venue guidance",
+      "authority": "portal.gov.gy",
+      "url": "https://portal.gov.gy/services/kaieteur-national-park-visitor-access",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0405",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Bring identification and ask your accommodation what details it needs.",
+      "scope": "Covered tourism accommodation",
+      "type": "Limited scope · official law",
+      "authority": "mola.gov.gy",
+      "url": "https://mola.gov.gy/laws/Volume%2018%20Cap.%2091.02%20-%2096.011695663596.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0406",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check authorization and exemptions for your exact transmitter with the Telecommunications Agency.",
+      "scope": "Covered radio equipment and spectrum",
+      "type": "Limited scope · official authority",
+      "authority": "portal.gov.gy",
+      "url": "https://portal.gov.gy/services/frequency-authorisation-for-radio-equipment",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0407",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Use extra caution at night and check rental and licence requirements before driving.",
+      "scope": "Drivers including visitors",
+      "type": "Advisory · foreign consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/guyana/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0409",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Follow the heritage site's posted conduct and dress requirements.",
+      "scope": "National Trust heritage sites",
+      "type": "Limited scope · official venue rules",
+      "authority": "ntg.gov.gy",
+      "url": "https://ntg.gov.gy/visitor-rules/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0410",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Consult current advice and local legal information; public affection may attract negative attention.",
+      "scope": "LGBT travelers",
+      "type": "Advisory · foreign consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/guyana/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0412",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Obtain PAC guidance before commercial filming or photography; ask about personal photography and drones separately.",
+      "scope": "PAC-managed protected areas and parks",
+      "type": "Limited scope · official authority",
+      "authority": "portal.gov.gy",
+      "url": "https://portal.gov.gy/services/filming-and-photography-permit-within-protected-areas",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0413",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Obtain prior PAC permission and any other required permits before covered research.",
+      "scope": "Research in national protected areas",
+      "type": "Limited scope · official authority describing law",
+      "authority": "portal.gov.gy",
+      "url": "https://portal.gov.gy/services/research-and-collection-permit-within-protected-areas",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0414",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave heritage artifacts undisturbed and follow site rules.",
+      "scope": "National Trust heritage sites",
+      "type": "Limited scope · official venue rules",
+      "authority": "ntg.gov.gy",
+      "url": "https://ntg.gov.gy/visitor-rules/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0415",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not harm wildlife; check site rules and any applicable authorization.",
+      "scope": "National protected areas",
+      "type": "Limited scope · official law",
+      "authority": "parliament.gov.gy",
+      "url": "https://parliament.gov.gy/documents/acts/3636-act_no._14.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0416",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not remove wildlife or parts without confirming the applicable legal rules and permissions.",
+      "scope": "National protected areas",
+      "type": "Limited scope · official law",
+      "authority": "parliament.gov.gy",
+      "url": "https://parliament.gov.gy/documents/acts/3636-act_no._14.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0102",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask the wildlife commission about authorization before taking any wildlife specimen out.",
+      "scope": "Departure · Wildlife exports",
+      "type": "Limited scope · legislation",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/guy199414.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0103",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Confirm the species and required export documents with the wildlife commission before travel.",
+      "scope": "Departure · Wildlife specimens",
+      "type": "Limited scope · government regulator",
+      "authority": "wildlife.gov.gy",
+      "url": "https://wildlife.gov.gy/about-the-wildlife-division/licensing-and-permitting-division/",
+      "checked": "2026-12-16"
     }
   ],
   "HN": [
@@ -935,6 +1507,39 @@
       "authority": "Indonesia Directorate General of Customs and Excise, Kendari Customs",
       "url": "https://kendari.beacukai.go.id/mandatory/impor.html",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-350",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Confirm the exact ingredient and documentation with BPOM and customs before travel.",
+      "scope": "Passenger medicines for personal use",
+      "type": "Limited scope · Official BPOM guidance",
+      "authority": "pekanbaru.pom.go.id",
+      "url": "https://pekanbaru.pom.go.id/storage/medialain/Balai-Besar-POM-di-Pekanbaru-Cara%20Mengirim%20atau%20Membawa%20Obat%20Penggunaan%20Pribadi%20dari%20Luar%20Negeri.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-351",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Check your amounts and use the correct declaration channel for your route.",
+      "scope": "Cross-border cash and specified instruments",
+      "type": "Limited scope · Official customs guidance",
+      "authority": "beacukai.go.id",
+      "url": "https://www.beacukai.go.id/selamat-datang",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-352",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare covered goods and ask quarantine about the exact product and origin.",
+      "scope": "Inbound animal fish and plant commodities and products",
+      "type": "Limited scope · Official quarantine guidance",
+      "authority": "karantinaindonesia.go.id",
+      "url": "https://karantinaindonesia.go.id/inspektorat/berita/jangan-asal-bawa-masuk-komoditas-dari-luar-negeri-wajib-lapor-karantina",
+      "checked": "2026-12-16"
     }
   ],
   "IS": [
@@ -972,6 +1577,259 @@
       "authority": "Jersey Legal Information Board, Immigration (Hotel Records) (Jersey) Order 1999, Articles 2–4",
       "url": "https://www.jerseylaw.je/laws/current/ro_9354",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-381",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For private aircraft travel ensure the pilot submits the Jersey GENDEC before departure.",
+      "scope": "Private aircraft including charter and helicopters",
+      "type": "Guidance · official aviation guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/travel/maritimeaviation/civilaviation/pages/privatepilots.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-382",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check reciprocal coverage and carry insurance for healthcare and repatriation.",
+      "scope": "Visitors from countries without reciprocal agreements",
+      "type": "Limited scope · official healthcare guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Health/Travelling/Pages/OtherCountries.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-383",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check your controlled medicine and documentation with Jersey authorities before travel.",
+      "scope": "Eligible prescribed controlled medicines",
+      "type": "Limited scope · official open general licence",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/government/planningperformance/pages/ministerialdecisions.aspx?docid=028E2551-49EC-4C81-B98D-24DF2ACC114E&showreport=yes",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-384",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check item-specific restrictions and obtain any required permit before packing.",
+      "scope": "Restricted goods in baggage",
+      "type": "Limited scope · official customs guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/travel/informationadvice/importsexports/pages/imports.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-385",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check the current allowance table and declare e-liquid exceeding your allowance.",
+      "scope": "Noncommercial imports by travelers aged 17 or older",
+      "type": "Limited scope · official customs guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/travel/informationadvice/dutyfree/pages/allowances.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-386",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Expect restrictions on retail carrier bags and check separately before importing bags commercially.",
+      "scope": "Traders and covered carrier bags",
+      "type": "Limited scope · official retail guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Industry/RetailHospitality/Shops/SingleUsePlastics/pages/singleusebags.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-387",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry eligible power banks in the cabin protected from short circuits and check your carrier's current rules.",
+      "scope": "Passenger power banks on applicable international flights",
+      "type": "Limited scope · ICAO technical instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-388",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Check wildlife-derived clothing and any required permits with Jersey Customs.",
+      "scope": "Clothing containing CITES-listed species",
+      "type": "Limited scope · official customs guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/travel/informationadvice/importsexports/pages/imports.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-389",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Carry a valid licence for your vehicle and check any additional requirements for your licence with Jersey authorities.",
+      "scope": "Visitors driving a vehicle",
+      "type": "Limited scope · official licensing guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Travel/Motoring/DriverLicensing/pages/applyingdrivinglicence.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-390",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check whether your planned activity could disturb protected wildlife and requires a licence.",
+      "scope": "Activities affecting protected wildlife",
+      "type": "Limited scope · official wildlife licensing guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Environment/LandMarineWildlife/LegalProtectionSpecies/pages/protectedspecieslicences.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0468",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check acceptance of Jersey notes before using or exchanging them off-island.",
+      "scope": "Currency in Jersey",
+      "type": "Limited scope · government information",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Leisure/Jersey/Pages/Profile.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0470",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left and obey posted limits; the island maximum is 40 mph.",
+      "scope": "Drivers on Jersey roads",
+      "type": "Limited scope · government guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/LifeEvents/MovingToJersey/LivingInJersey/pages/traveltransport.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0471",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Keep proof of your prescription and do not smoke or share prescribed unlicensed cannabis products.",
+      "scope": "Prescribed unlicensed cannabis-based medicinal products",
+      "type": "Limited scope · government health guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Health/PublicHealth/Pages/UnlicensedCannabisBasedMedicinalProducts.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0472",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Do not use official or deceptive uniforms to gain prohibited access.",
+      "scope": "Official or deceptive uniforms used for specified purposes",
+      "type": "Limited scope · primary legislation",
+      "authority": "jerseylaw.je",
+      "url": "https://jerseylaw.je/laws/current/l_15_1952",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0473",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not smoke in enclosed public places; check venue rules and designated exceptions.",
+      "scope": "Enclosed public places and workplaces",
+      "type": "Limited scope · government legal guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/industry/healthsafetywork/smokefree/pages/nosmokingregs.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0474",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Obtain required ATC and other permissions before flying in restricted airspace.",
+      "scope": "Drone flights in restricted airspace",
+      "type": "Limited scope · airport operational guidance",
+      "authority": "jerseyairport.com",
+      "url": "https://www.jerseyairport.com/corporate-and-general-aviation/drones/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0475",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check site-specific access and activity rules before visiting or collecting.",
+      "scope": "Four designated Ramsar sites",
+      "type": "Limited scope · government conservation information",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Environment/SeaCoast/Pages/Ramsar.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0476",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Ask Jersey planning authorities before altering or repairing a listed place.",
+      "scope": "Works to listed buildings and places",
+      "type": "Limited scope · government planning guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/PlanningBuilding/ListedBuildingPlaces/Pages/Newlistedbuildings.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0477",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Follow marked routes and site signs and leave wildlife and habitats undisturbed.",
+      "scope": "Countryside visitors",
+      "type": "Advisory · government countryside guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Environment/AccessCountryside/Pages/CountrysideCode.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0478",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Check current species limits seasons and permit requirements before collecting shellfish.",
+      "scope": "Recreational fishing and shellfish collection",
+      "type": "Limited scope · government fisheries guidance",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Industry/FarmingFishing/Fishing/pages/fishingregulations.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0115",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If flying privately ensure your pilot submits the GENDEC before departure.",
+      "scope": "Departure · Pilots of private business charter aircraft and helicopters",
+      "type": "Guidance · government regulator",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/travel/maritimeaviation/civilaviation/pages/privatepilots.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0116",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask Jersey Customs whether your item requires individual export authorization.",
+      "scope": "Departure · Goods subject to export controls",
+      "type": "Limited scope · government licence",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/SiteCollectionDocuments/Travel%20and%20transport/LD%20Open%20General%20Export%20Licence%2006042021.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0117",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check your specimen with Jersey's CITES authority and arrange the required permit and customs endorsement before departure.",
+      "scope": "Departure · CITES-listed specimens and derivatives",
+      "type": "Limited scope · government regulator",
+      "authority": "gov.je",
+      "url": "https://www.gov.je/Industry/PetsAndLivestock/PetMovements/Pages/CITES.aspx",
+      "checked": "2026-12-16"
     }
   ],
   "JO": [
@@ -1277,6 +2135,39 @@
       "authority": "Government of Kazakhstan",
       "url": "https://www.gov.kz/org/abay/documents/details/784980?lang=ru",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-422",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check your medicine and documents with Kazakhstan Customs before departure; use the red corridor when required.",
+      "scope": "Inbound air passengers",
+      "type": "Limited scope · customs guidance",
+      "authority": "gov.kz",
+      "url": "https://www.gov.kz/org/kgd-mangistau/press/news/details/1324385?lang=en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-423",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check the exact food or plant item and its origin with the relevant authorities before packing.",
+      "scope": "Inbound air passengers",
+      "type": "Limited scope · customs guidance",
+      "authority": "gov.kz",
+      "url": "https://www.gov.kz/org/kgd-mangistau/press/news/details/1324385?lang=en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-424",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not bring vapes or vape liquids into Kazakhstan, even for personal use.",
+      "scope": "Imports including personal use",
+      "type": "Guidance · customs guidance on law",
+      "authority": "gov.kz",
+      "url": "https://www.gov.kz/org/kgd-zko/press/news/details/1038243?lang=en",
+      "checked": "2026-12-16"
     }
   ],
   "LI": [
@@ -1569,6 +2460,17 @@
       "authority": "Liberia National Wildlife Conservation and Protected Area Management Law",
       "url": "https://ekmsliberia.info/wp-content/uploads/2019/11/2016-National-Wildlife-Protected-Area-Law-2.pdf#page=32",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0132",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not export a wild animal without checking the permit health certificate and species-specific restrictions.",
+      "scope": "Departure · Wild animals including pets",
+      "type": "Limited scope · legislation",
+      "authority": "lla.gov.lr",
+      "url": "https://lla.gov.lr/index.php/downloadable-resources/policies-laws-regulations-repository?download=70%3Aforestry-reform-law-of-2006&start=20",
+      "checked": "2026-12-16"
     }
   ],
   "MA": [
@@ -1861,6 +2763,17 @@
       "authority": "Electoral Commission of Namibia",
       "url": "https://www.ecn.na/wp-content/uploads/2024/11/Constitution-of-Namibia-English-2021.pdf#page=37",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-524",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered cash and instruments totaling N$100,000 or more at entry or departure.",
+      "scope": "Entry and departure",
+      "type": "Limited scope · financial intelligence determination",
+      "authority": "fic.na",
+      "url": "https://www.fic.na/wp-content/uploads/2026/03/Determination-No-3-of-2016-cross-border-declaration-of-cash-and-BNIs.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "NE": [
@@ -1988,6 +2901,17 @@
       "authority": "Norwegian Customs",
       "url": "https://www.toll.no/en/travelling-to-and-from-norway/goods-for-tourists",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-552",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check the product, origin and quantity before packing; surrender noncompliant animal products on arrival.",
+      "scope": "Personal food imports",
+      "type": "Limited scope · food safety authority",
+      "authority": "mattilsynet.no",
+      "url": "https://www.mattilsynet.no/en/food-and-beverages/personal-import-of-food-to-norway",
+      "checked": "2026-12-16"
     }
   ],
   "NU": [
@@ -2023,6 +2947,127 @@
       "authority": "Government of Niue, Domestic Fishing Act, section 13; Niue Tourism church-services guidance",
       "url": "https://www.gov.nu/media/pages/information/bfc8b91513-1764012795/niue_laws_vol2_ul2022.pdf#page=61",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-557",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Confirm your medicine, supplier and documents with Niue Health or Customs before packing.",
+      "scope": "Controlled drugs at entry or exit",
+      "type": "Limited scope · legislation",
+      "authority": "niue.tradeportal.org",
+      "url": "https://niue.tradeportal.org/media/Act%20288%20Misuse%20of%20Drugs%20Act%202007.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-560",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Cover swimwear outside beaches and pools and ask your hosts about church dress.",
+      "scope": "Villages and church visits",
+      "type": "Advisory · tourism guidance",
+      "authority": "niueisland.com",
+      "url": "https://www.niueisland.com/see-and-do/art-and-culture",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-561",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check site rules and any necessary permission before entering protected or tapu areas.",
+      "scope": "Designated protected areas",
+      "type": "Limited scope · legislation",
+      "authority": "gov.nu",
+      "url": "https://www.gov.nu/media/pages/information/bfc8b91513-1764012795/niue_laws_vol2_ul2022.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0641",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Confirm accommodation for your full stay and check acceptable arrangements with Niue Immigration.",
+      "scope": "Visitor accommodation before arrival",
+      "type": "Limited scope · tourism entry guidance",
+      "authority": "niueisland.com",
+      "url": "https://www.niueisland.com/discover-niue/travelling-to-niue",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0646",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress modestly for church and ask your hosts about local expectations.",
+      "scope": "Church services",
+      "type": "Advisory · tourism cultural guidance",
+      "authority": "niueisland.com",
+      "url": "https://www.niueisland.com/see-and-do/church-services",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0648",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Respect worship and avoid nearby sea tracks and swimming areas during services.",
+      "scope": "Areas near village churches and greens during services",
+      "type": "Advisory · tourism cultural guidance",
+      "authority": "niueisland.com",
+      "url": "https://www.niueisland.com/see-and-do/church-services",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0649",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Do not take marine resources in the protected area; confirm current boundaries and access rules with fisheries authorities.",
+      "scope": "Moana Mahu Marine Protected Area",
+      "type": "Limited scope · government statement",
+      "authority": "gov.nu",
+      "url": "https://www.gov.nu/media-releases/prime-minister-of-niue-delivers-statement-at-3rd-united-nations-ocean-conference-unoc3-plenary",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0650",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Check an object's status with Tāoga Niue before export; covered objects require a permit.",
+      "scope": "Export of antiquities and protected objects",
+      "type": "Limited scope · primary law international repository",
+      "authority": "wipo.int",
+      "url": "https://www.wipo.int/wipolex/en/legislation/details/16031",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0651",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Use designated waste disposal points and ask your host about local arrangements.",
+      "scope": "Waste disposal",
+      "type": "Limited scope · law",
+      "authority": "gov.nu",
+      "url": "https://www.gov.nu/media/pages/information/bfc8b91513-1764012795/niue_laws_vol2_ul2022.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0177",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check destination biosecurity requirements and arrange Niue export clearance before departure when certification or treatment is required.",
+      "scope": "Departure · Items including baggage requiring destination certification or treatment",
+      "type": "Limited scope · territorial legislation",
+      "authority": "gov.nu",
+      "url": "https://www.gov.nu/media/pages/information/5977ee14d1-1764012821/niue_laws_vol1_il2022.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0178",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Identify the species and check New Zealand import documentation before bringing wildlife items from Niue.",
+      "scope": "Departure · Wildlife items entering New Zealand after Niue",
+      "type": "Limited scope · foreign destination wildlife agency",
+      "authority": "doc.govt.nz",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/endangered-species/permits/importing-protected-items/",
+      "checked": "2026-12-16"
     }
   ],
   "NZ": [
@@ -2060,6 +3105,94 @@
       "authority": "Royal Oman Police, Foreigners’ Residence Law, Articles 12–13; Ministry of Heritage and Tourism's 2026 executive regulations",
       "url": "https://www.rop.gov.om/pdfs/roplaws/ROPRULE-7.pdf#page=5",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-566",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Dress conservatively and check the requirements of each religious venue.",
+      "scope": "Visitors and religious sites",
+      "type": "Advisory · government visitor advice",
+      "authority": "fm.gov.om",
+      "url": "https://www.fm.gov.om/en/visitors/travel-advice-for-visitors/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-567",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Arrange the appropriate reserve permit and check seasonal landing rules with the authority or operator.",
+      "scope": "Dimaniyat Islands Nature Reserve",
+      "type": "Limited scope · environment authority guidance",
+      "authority": "ea.gov.om",
+      "url": "https://ea.gov.om/en/authority-services/service-catalogue/service-catalogue/paid-entry-permit-to-dimaniyat-islands-nature-reserve/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0655",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check with the telecommunications regulator before using specialized radio equipment.",
+      "scope": "New radio equipment and frequencies",
+      "type": "Limited scope · official guidance",
+      "authority": "gov.om",
+      "url": "https://gov.om/en/w/get-new-radio-license",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0658",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the reserve's zoning and obtain any required permission before entering restricted areas.",
+      "scope": "Nature reserve zones",
+      "type": "Limited scope · law",
+      "authority": "oman.om",
+      "url": "https://oman.om/docs/default-source/default-document-library/the-law-on-nature-reserves-and-wildlife-conservation.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0660",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Follow the management plan and posted rules for the particular reserve.",
+      "scope": "Nature reserves",
+      "type": "Limited scope · law",
+      "authority": "oman.om",
+      "url": "https://oman.om/docs/default-source/default-document-library/the-law-on-nature-reserves-and-wildlife-conservation.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0661",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Ask the environment authority before collecting wildlife samples or removing protected plants.",
+      "scope": "Specified wildlife and protected plants",
+      "type": "Limited scope · law",
+      "authority": "oman.om",
+      "url": "https://oman.om/docs/default-source/default-document-library/the-law-on-nature-reserves-and-wildlife-conservation.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0180",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask the Environment Authority whether your non-CITES wildlife item needs an export permit.",
+      "scope": "Departure · Non-CITES wildlife",
+      "type": "Limited scope · official environment permit service",
+      "authority": "gov.om",
+      "url": "https://gov.om/en/w/get-permit-to-import-export-or-re-export-of-wildlife-not-listed-in-the-cites",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0181",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Identify the species and arrange applicable CITES documents before export.",
+      "scope": "Departure · CITES-listed plants animals and derivatives",
+      "type": "Limited scope · official environment permit service",
+      "authority": "gov.om",
+      "url": "https://gov.om/en/w/get-permit-to-import-export-or-re-export-of-endangered-wildlife-species-listed-in-the-cites-appendices",
+      "checked": "2026-12-16"
     }
   ],
   "PE": [
@@ -2084,6 +3217,17 @@
       "authority": "Peru, Supreme Decree 157-2026-PCM, El Peruano",
       "url": "https://busquedas.elperuano.pe/dispositivo/NL/2579916-2",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-571",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare plant and animal products and confirm current origin-specific rules with SENASA before packing.",
+      "scope": "Accompanied passenger baggage",
+      "type": "Limited scope · agricultural authority guidance",
+      "authority": "gob.pe",
+      "url": "https://www.gob.pe/institucion/senasa/campa%C3%B1as/6969-amigo-viajero",
+      "checked": "2026-12-16"
     }
   ],
   "PL": [
@@ -2222,6 +3366,17 @@
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/paraguay",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0191",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Apply for the SENACSA veterinary certificate and check the destination's pet-entry conditions.",
+      "scope": "Departure · Companion dogs and cats",
+      "type": "Limited scope · official animal health agency",
+      "authority": "senacsa.gov.py",
+      "url": "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/viajar-con-mascotas/",
+      "checked": "2026-12-16"
     }
   ],
   "SA": [
@@ -2235,6 +3390,28 @@
       "authority": "Saudi Communications, Space and Technology Commission, with UK FCDO travel guidance",
       "url": "https://www.cst.gov.sa/en/regulations-and-licenses/regulations/specifications-of-personal-mobile-communications-devices-via-satellite-and-associated-devices-1591",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-630",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Dress modestly in public and avoid images or wording that violate public decency.",
+      "scope": "Visitors in public places",
+      "type": "Guidance · official public decorum guidance",
+      "authority": "visa.visitsaudi.com",
+      "url": "https://visa.visitsaudi.com/Home/PublicDecorum",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-631",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check whether your protected area and planned activity require a permit before visiting.",
+      "scope": "Protected areas designated by the competent center",
+      "type": "Guidance · official regulation",
+      "authority": "mewa.gov.sa",
+      "url": "https://www.mewa.gov.sa/en/Ministry/AboutMinistry/RulesAndConditions/RulesLibrary/Docs/Executive%20Regulation%20for%20the%20Protected%20Areas.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "SJ": [
@@ -2270,6 +3447,149 @@
       "authority": "Governor of Svalbard, with Jan Mayen station visitor guidance",
       "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-646",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check the alcohol quota for your arrival mode and stay; verify vaping rules separately.",
+      "scope": "Alcohol purchases by eligible visitors",
+      "type": "Limited scope · governor guidance",
+      "authority": "sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/en/alcohol/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-647",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Carry rubbish out of the field and dispose of it at designated facilities.",
+      "scope": "Waste disposal in and outside land-use planning areas",
+      "type": "Limited scope · environmental legislation",
+      "authority": "sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/contentassets/45f24e88de42498387da557becffa26f/en-svalbard-environmental-protection-act.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-649",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Confirm that your license is valid for your planned Svalbard vehicle with the Norwegian Public Roads Administration.",
+      "scope": "Snowmobile driving and foreign licenses",
+      "type": "Limited scope · governor guidance",
+      "authority": "sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/en/traffic/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0746",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Bring a working payment card and check cash access before arrival.",
+      "scope": "Payments at tourist information",
+      "type": "Limited scope · destination operator guidance",
+      "authority": "visitsvalbard.com",
+      "url": "https://www.visitsvalbard.com/en/practical-information/tourist-information",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0748",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Check the current visitor snowmobile map and conditions before riding.",
+      "scope": "Snowmobile users",
+      "type": "Limited scope · governor regulatory guidance",
+      "authority": "sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/en/motor-traffic/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0749",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check mainland Norway entry rules and separately confirm rules for Svalbard or Jan Mayen.",
+      "scope": "Travelers bringing medicines into Norway",
+      "type": "Limited scope · medicines authority guidance",
+      "authority": "dmp.no",
+      "url": "https://www.dmp.no/en/manufacturing-import-and-retailing-of-medicines/importing-medicines-for-personal-use/bringing-medicines-into-norway-by-travel",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0750",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress for rapidly changing Arctic weather and ask your operator what equipment is supplied.",
+      "scope": "Visitors and field excursions",
+      "type": "Advisory · destination safety guidance",
+      "authority": "visitsvalbard.com",
+      "url": "https://www.visitsvalbard.com/en/practical-information/prepare-your-journey/clothing",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0752",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Avoid discriminatory or hateful statements and check the applicable law",
+      "scope": "Specified discriminatory or hateful statements",
+      "type": "Limited scope · legislation",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/nor246930eng.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0754",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the official map and obtain any required permission before visiting",
+      "scope": "Specified protected areas and tourist landings",
+      "type": "Limited scope · government guidance",
+      "authority": "sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0755",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not disturb protected remains and check the protection zone",
+      "scope": "Protected cultural monuments",
+      "type": "Limited scope · government guidance",
+      "authority": "sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/en/the-governor-of-svalbard/environmental-protection/cultural-heritage-management/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0756",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Leave no permanent traces and follow site-specific environmental rules",
+      "scope": "Protected-area visits",
+      "type": "Limited scope · government guidance",
+      "authority": "sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0207",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Leave protected historical objects in place and consult the Governor before moving or exporting an artifact.",
+      "scope": "Departure · Protected movable historical objects originating or found in Svalbard",
+      "type": "Limited scope · official legislation",
+      "authority": "sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/contentassets/45f24e88de42498387da557becffa26f/en-svalbard-environmental-protection-act.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0208",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and route with Norwegian authorities before carrying wildlife products.",
+      "scope": "Departure · Endangered-species products",
+      "type": "Limited scope · official customs guidance",
+      "authority": "toll.no",
+      "url": "https://www.toll.no/en/goods/travelling-with-endangered-animal-and-plant-species",
+      "checked": "2026-12-16"
     }
   ],
   "SO": [
@@ -2393,6 +3713,17 @@
       "authority": "European Union Agency for Asylum",
       "url": "https://www.euaa.europa.eu/coi/somalia/2025/country-focus/13-individuals-contravening-sharia-and-customary-lawstenets/132-individuals-contravening-religious-and-customary-tenets-elsewhere-somalia",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-671",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing plastic bags and confirm packaging exceptions with the relevant authority",
+      "scope": "Plastic bags",
+      "type": "Limited scope · Federal ministry announcement",
+      "authority": "moecc.gov.so",
+      "url": "https://moecc.gov.so/somalia-announces-ban-on-plastic-bags-to-combat-pollution/",
+      "checked": "2026-12-16"
     }
   ],
   "SS": [
@@ -2784,6 +4115,50 @@
       "authority": "Turks and Caicos Attorney General's Chambers",
       "url": "https://www.gov.tc/agc/component/edocman/01-01-tci-constitution-2-3/fdocument?Itemid=9999#page=17",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-700",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare agricultural items and check permits and origin restrictions before travel",
+      "scope": "Plants flowers soil and specified foods",
+      "type": "Limited scope · Department of Agriculture guidance",
+      "authority": "gov.tc",
+      "url": "https://www.gov.tc/pressoffice/latest/the-department-of-agriculture-would-like-to-inform-the-public-of-travel-do-s-and-dont-s",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0816",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Check work and production permissions before commercial filming",
+      "scope": "Covered short-term gainful or commercial work",
+      "type": "Limited scope · official immigration guidance",
+      "authority": "borderforce.gov.tc",
+      "url": "https://borderforce.gov.tc/visas-permits",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0228",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Apply for the relevant export permission before packing lobster or scale fish.",
+      "scope": "Departure · Lobster and scale-fish exports",
+      "type": "Limited scope · official environment guidance",
+      "authority": "agc.gov.tc",
+      "url": "https://agc.gov.tc/decr/regulations/forms-fees",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0229",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "For checked baggage, confirm the three-shell allowance; obtain required CITES paperwork for other conch exports.",
+      "scope": "Departure · Queen conch exports",
+      "type": "Limited scope · official environment guidance",
+      "authority": "agc.gov.tc",
+      "url": "https://agc.gov.tc/decr/regulations/forms-fees",
+      "checked": "2026-12-16"
     }
   ],
   "TJ": [
@@ -2953,6 +4328,50 @@
       "authority": "Cultural Etiquette Pacific Islands guide archived by SPREP",
       "url": "https://library.sprep.org/sites/default/files/2023-05/2020_Cultural_Etiquette_Pacific_Islands.pdf#page=115",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-s16-d-0846",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Confirm current SIM roaming and internet options with Teletok and your host",
+      "scope": "Atoll telecommunications",
+      "type": "Limited scope · official government information",
+      "authority": "tokelau.org.nz",
+      "url": "https://www.tokelau.org.nz/Tokelau%2BGovernment/Government%2BDepartments/Energy%2Band%2BTelecommunications.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0856",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Ask the relevant Taupulega before fishing or collecting",
+      "scope": "Nukunonu customary closures",
+      "type": "Limited scope · government publication",
+      "authority": "tokelau.org.nz",
+      "url": "https://www.tokelau.org.nz/site/tokelau/Utuola%20E-News%20Vol%201.%20Issue%202..pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0239",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask the liaison office about current biosecurity clearance for handicrafts before departure.",
+      "scope": "Departure · Outbound travelers with handicrafts",
+      "type": "Advisory · official biosecurity notice",
+      "authority": "tokelau.org.nz",
+      "url": "https://www.tokelau.org.nz/Bulletin/Oct%2B2025/Public%2BNotice%2BBiosecurity%2BClearance%2Bfor%2BOutbound%2BTravellers.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0240",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "If your Tokelau journey clears Samoa customs, check Samoa’s permit requirements for your wildlife item.",
+      "scope": "Departure · CITES goods entering Samoa",
+      "type": "Limited scope · official transit customs guidance",
+      "authority": "mygov.gov.ws",
+      "url": "https://mygov.gov.ws/service/duty-free-goods/",
+      "checked": "2026-12-16"
     }
   ],
   "TL": [
@@ -3693,6 +5112,171 @@
       "authority": "Ascension Island Government, Moving to Ascension Island guide",
       "url": "https://www.ascension.gov.ac/wp-content/uploads/2019/07/20190528-Moving-to-Ascension-2.pdf#page=10",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-831",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete the arrival card and report to immigration as instructed.",
+      "scope": "Every person landing",
+      "type": "Guidance · binding local law",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/20260626_Entry-Control-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-834",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Complete and submit the passenger customs declaration unless customs waives it.",
+      "scope": "Passengers entering Ascension",
+      "type": "Guidance · binding local regulations",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/customs-ordinance.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-835",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Dispose of litter properly and check any additional restrictions for the place you visit.",
+      "scope": "Litter in public places",
+      "type": "Limited scope · binding local law",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/Litter-Ordinance.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-836",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Check the operating airline's capacity and stowage rules and carry eligible power banks in the cabin.",
+      "scope": "Actual passenger flight legs",
+      "type": "Limited scope · aviation technical instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-837",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Check your licence vehicle class and visitor-period eligibility with the licensing officer before driving.",
+      "scope": "Qualifying visitors driving the vehicle class shown on their licence",
+      "type": "Limited scope · binding local law",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/Road-Traffic-Ordinance.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0970",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm merchant acceptance and carry an alternative payment method.",
+      "scope": "Tourist payments",
+      "type": "Limited scope · bank service information",
+      "authority": "sainthelenabank.com",
+      "url": "https://www.sainthelenabank.com/products-and-services/tourist-card/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0972",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left and check current signs and local restrictions.",
+      "scope": "Road users",
+      "type": "Advisory · government operational guidance",
+      "authority": "espo.nasa.gov",
+      "url": "https://espo.nasa.gov/sites/default/files/documents/ATom-2_DeployGuide_ASC_final.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0973",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Do not occupy or light beach huts after 21:00; check reserve notices.",
+      "scope": "Beach huts and specified reserves",
+      "type": "Limited scope · government guidance and reported regulation",
+      "authority": "ascension.gov.ac",
+      "url": "https://www.ascension.gov.ac/turtle-guidelines",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0975",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Follow smoke-free signs and ask about designated smoking areas.",
+      "scope": "Smoke-free places",
+      "type": "Limited scope · primary legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/Control-of-Tobacco-Ordinance-.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0976",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Conscience and expression are constitutionally protected subject to lawful limitations.",
+      "scope": "Persons in Ascension",
+      "type": "Limited scope · constitutional legislation",
+      "authority": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/uksi/2009/1751/schedule/part/3/chapter/2/made",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0977",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid flash photography around turtles and check drone and filming permissions separately.",
+      "scope": "Turtle watching",
+      "type": "Advisory · government conservation guidance",
+      "authority": "ascension.gov.ac",
+      "url": "https://www.ascension.gov.ac/turtle-guidelines",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0979",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Check whether the site is designated and obtain any required permission before diving or salvage.",
+      "scope": "Designated wreck areas",
+      "type": "Limited scope · primary legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/Protection-of-Wrecks-Asc-Ordinance.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0273",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Present yourself to immigration and complete the departure card before leaving Ascension.",
+      "scope": "Departure · Persons intending to leave",
+      "type": "Limited scope · official legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/20260626_Entry-Control-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0274",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check the species and obtain any required export permit or re-export certificate before departure.",
+      "scope": "Departure · CITES Appendix I–III specimens",
+      "type": "Limited scope · official historical legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/Control-of-Trade-in-End-Species-Ordinance.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0275",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask Ascension's CITES authority which documents and exceptions apply to the specimen and route.",
+      "scope": "Departure · CITES specimens entering or leaving Ascension",
+      "type": "Limited scope · official historical legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/Control-of-Trade-in-End-Species-Ordinance.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "X-HAINAN": [
@@ -3717,6 +5301,204 @@
       "authority": "Sanya Tourism, Culture, Radio, Television and Sports Bureau",
       "url": "https://lwj.sanya.gov.cn/wljsite/tzgg/202611/b651a61b43b5436b82bfad6447fda5fd.shtml",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-911",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Check whether you need an arrival card at your first international entry to China.",
+      "scope": "Foreign entrants subject to arrival cards",
+      "type": "Limited scope · immigration consular notice",
+      "authority": "tl.china-embassy.gov.cn",
+      "url": "https://tl.china-embassy.gov.cn/eng/lsfw/rn/202611/t20261105_12053695.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-912",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Ask the relevant authority whether your status requires a health examination or certificate.",
+      "scope": "People required to undergo entry-exit registration medical examinations",
+      "type": "Limited scope · provincial government guidance",
+      "authority": "en.hainan.gov.cn",
+      "url": "https://en.hainan.gov.cn/englishsite/mr2/202506/280db98f61dd429f91f9c68dc60f1f70.shtml",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-914",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare foreign cash equivalent to USD 5,000 or more on arrival; if carrying more than USD 5,000 that you intend to take out again, obtain the endorsed declaration forms.",
+      "scope": "Foreign cash on China entry; additional forms when intending to re-export more than USD 5,000",
+      "type": "Limited scope · government customs guidance",
+      "authority": "english.shanghai.gov.cn",
+      "url": "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Customsclearance/20260813/8582012c04ad46be9f2fec3e99479278.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-915",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check declarations and restrictions at your international customs entry point and ask about any later domestic controls.",
+      "scope": "Inbound passenger goods",
+      "type": "Limited scope · government customs guidance",
+      "authority": "english.shanghai.gov.cn",
+      "url": "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Customsclearance/20260813/8582012c04ad46be9f2fec3e99479278.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-916",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Ask customs before carrying food plants animals or soil into China.",
+      "scope": "Specified plants animals foods and soil",
+      "type": "Limited scope · government customs guidance",
+      "authority": "en.hainan.gov.cn",
+      "url": "https://en.hainan.gov.cn/englishsite/LQA/202508/1e4aa630cfd54071b195a79d0514e0f6.shtml?ddtab=true",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-917",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check the allowance and product rules for your route age and e-cigarette before packing.",
+      "scope": "Alcohol tobacco and electronic cigarettes",
+      "type": "Limited scope · government customs guidance",
+      "authority": "english.cq.gov.cn",
+      "url": "https://english.cq.gov.cn/services/entryandexit/FAQs/202606/t20260629_15782361.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-918",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Check the current Hainan prohibited-product list before carrying or using disposable plastics.",
+      "scope": "Products in the provincial prohibition list",
+      "type": "Limited scope · provincial regulation",
+      "authority": "policy.mofcom.gov.cn",
+      "url": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=70151",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-920",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Ask Hainan traffic police about eligibility and obtain any required temporary permit before driving.",
+      "scope": "Eligible overseas short-stay drivers",
+      "type": "Limited scope · provincial government guidance",
+      "authority": "en.hainan.gov.cn",
+      "url": "https://en.hainan.gov.cn/englishsite/TQA/202507/4cbcbf4898574a1aa619d99aac699816.shtml?ddtab=true",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-921",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Confirm open routes and any required approval with park management before visiting.",
+      "scope": "Protected zones and visitor routes",
+      "type": "Limited scope · provincial regulation",
+      "authority": "policy.mofcom.gov.cn",
+      "url": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=105276",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1069",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check the current offshore duty-free allowance and pickup options for your domestic departure.",
+      "scope": "Qualifying travelers aged 16 or older leaving the island but not China",
+      "type": "Limited scope · provincial official policy summary",
+      "authority": "en.hainan.gov.cn",
+      "url": "https://en.hainan.gov.cn/englishsite/sPolicy/202506/7c675606dbc1498d9bdac81c19e8d60b.shtml?ddtab=true",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1070",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Bring accepted identification and check registration requirements with the mobile provider.",
+      "scope": "Local SIM activation",
+      "type": "Limited scope · government-hosted practical guidance",
+      "authority": "en.hainan.gov.cn",
+      "url": "https://en.hainan.gov.cn/englishsite/Connected/202506/4f3b1ed3cce44875ab65ac4f77a7a5fb.shtml?ddtab=true",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1071",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Keep right and follow applicable lanes and traffic signals.",
+      "scope": "Motor and non-motor vehicles on roads",
+      "type": "Limited scope · statute official translation",
+      "authority": "english.court.gov.cn",
+      "url": "https://english.court.gov.cn/2015-08/17/c_1170130_5.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1072",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Confirm your medicine’s active ingredient and required documentation with Chinese authorities.",
+      "scope": "Illegal drugs and travelers with medicines",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1076",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask local authorities before photographing sensitive sites.",
+      "scope": "Sensitive and restricted military areas",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1077",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the exact reserve’s current entry and activity rules before visiting.",
+      "scope": "Core and buffer zones",
+      "type": "Limited scope · government-published news summary",
+      "authority": "english.www.gov.cn",
+      "url": "https://english.www.gov.cn/policies/latestreleases/202602/09/content_WS6989e8aac6d00ca5f9a08feb.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1080",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Check local access and species rules before collecting; avoid protected species and sensitive habitats.",
+      "scope": "Beachcombing and sensitive habitats",
+      "type": "Advisory · provincial visitor guidance",
+      "authority": "en.hainan.gov.cn",
+      "url": "https://en.hainan.gov.cn/englishsite/Leisure/202610/a60430035d354e57a3082c3194cb3c0a.shtml",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0297",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If using Hainan's regional visa-free scheme, check with immigration before traveling onward to another mainland province or using a mainland departure airport.",
+      "scope": "Departure · Hainan 30-day visa-free scheme for eligible ordinary-passport holders",
+      "type": "Limited scope · official immigration guidance",
+      "authority": "en.nia.gov.cn",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c180637/content.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0298",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Before international departure, check foreign-cash documentation with Customs or SAFE if carrying more than US$5,000 equivalent.",
+      "scope": "Departure · Foreign-currency banknotes at international exit",
+      "type": "Limited scope · official foreign exchange rules",
+      "authority": "safe.gov.cn",
+      "url": "https://www.safe.gov.cn/tianjin/2024/0430/2466.html",
+      "checked": "2026-12-16"
     }
   ],
   "X-SAB": [
@@ -3752,6 +5534,116 @@
       "authority": "Malaysia Ministry of Transport, road safety regulations; Road Transport Department and federal Road Transport Act 1987.",
       "url": "https://www.mot.gov.my/en/land/safety/road-safety-regulation",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-981",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare reportable goods and check allowances for your route and the relevant state checkpoint.",
+      "scope": "International travelers and baggage",
+      "type": "Limited scope · official customs guidance",
+      "authority": "customs.gov.my",
+      "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-982",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Ask Sarawak veterinary and plant authorities about permits before carrying animals or biological products.",
+      "scope": "Air cargo animals and animal products",
+      "type": "Limited scope · official aeronautical publication",
+      "authority": "aip.caam.gov.my",
+      "url": "https://aip.caam.gov.my/aip/eAIP/2025-09-04-AIRAC/html/eAIP/WM-GEN-1.4-en-MS.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-983",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Ask customs about declaration and restrictions on your vaping products before arrival.",
+      "scope": "International passenger imports",
+      "type": "Limited scope · official customs guidance",
+      "authority": "customs.gov.my",
+      "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-985",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry no more than two protected power banks in cabin baggage and check capacity and airline restrictions.",
+      "scope": "Applicable flight segments",
+      "type": "Limited scope · international aviation instruction",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1146",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm carnet eligibility and the re-export deadline with customs before bringing commercial goods.",
+      "scope": "Eligible temporary commercial imports",
+      "type": "Limited scope · Malaysian customs guidance",
+      "authority": "customs.gov.my",
+      "url": "https://www.customs.gov.my/en/individu/ata-carnet?highlight=WyJhdGEiXQ%3D%3D",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1148",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check current boundaries hours and exceptions with local police before boating.",
+      "scope": "Boat travel in affected coastal areas",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/malaysia",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1152",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask Sabah Parks about approval for your filming project and any additional Sipadan or drone permissions.",
+      "scope": "Sabah Parks filming projects",
+      "type": "Limited scope · park authority guidance",
+      "authority": "sabahparks.org.my",
+      "url": "https://www.sabahparks.org.my/services/filming",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1153",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Do not fly a recreational drone in Sabah Parks; seek prior approvals for eligible work.",
+      "scope": "Sabah Parks protected areas",
+      "type": "Limited scope · park authority guidance",
+      "authority": "sabahparks.org.my",
+      "url": "https://www.sabahparks.org.my/services/drone-usages",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0315",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check declaration thresholds and procedures with customs at your departure point.",
+      "scope": "Departure · Travelers entering or leaving Malaysia",
+      "type": "Limited scope · official customs",
+      "authority": "customs.gov.my",
+      "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0316",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check the species and obtain applicable Sarawak wildlife and CITES documents before export.",
+      "scope": "Departure · Wildlife exports from Sarawak",
+      "type": "Limited scope · state wildlife authority",
+      "authority": "elp.sarawakforestry.com",
+      "url": "https://elp.sarawakforestry.com/login/license_info.php",
+      "checked": "2026-12-16"
     }
   ],
   "X-SHT": [
@@ -3776,6 +5668,160 @@
       "authority": "Ascension Island Government, Moving to Ascension Island guide",
       "url": "https://www.ascension.gov.ac/wp-content/uploads/2019/07/20190528-Moving-to-Ascension-2.pdf#page=10",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-998",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For Saint Helena have evidence of departure plans prearranged accommodation and sufficient funds.",
+      "scope": "Applicants for short-term entry permits",
+      "type": "Limited scope · official immigration guidance",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/st-helena/government/portfolios/safety-security-and-home-affairs/immigration/short-term-entry-permit/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1001",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered currency and instruments totaling over GBP 6000 or equivalent when entering or leaving Saint Helena.",
+      "scope": "Entry and departure",
+      "type": "Limited scope · customs ordinance",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1002",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods outside your applicable allowance and ask customs if uncertain.",
+      "scope": "Arriving travelers",
+      "type": "Limited scope · customs ordinance and form",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1003",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check licences for plants and produce and thoroughly clean outdoor gear before entering Saint Helena.",
+      "scope": "Items brought to the island",
+      "type": "Limited scope · official biosecurity guidance",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/biosecurity-guidance-for-individuals-travelling-to-st-helena/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1006",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry no more than two protected power banks in cabin baggage and check capacity and airline restrictions.",
+      "scope": "Applicable flight segments",
+      "type": "Limited scope · international aviation instruction",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1008",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check which entry permission applies to your Saint Helena visit and vessel call.",
+      "scope": "entrants without automatic right or exemption",
+      "type": "Limited scope · local government guidance",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/st-helena/entry-requirements/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1169",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check payment options and fees before relying on cards.",
+      "scope": "Saint Helena island visitors",
+      "type": "Advisory · bank information",
+      "authority": "sainthelenabank.com",
+      "url": "https://www.sainthelenabank.com/products-and-services/tourist-information/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1171",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Observe posted limits; the general maximum is 30 mph and some vehicle classes are limited to 20 mph.",
+      "scope": "Road vehicles on Saint Helena",
+      "type": "Limited scope · local legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/20260512_Road-Traffic-Ordinance_Consolidated.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1172",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check Port Control's current access level before visiting Rupert's Beach.",
+      "scope": "Rupert's Beach and bay",
+      "type": "Limited scope · port authority guidance",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/ruperts-beach-access-guide/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1174",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "In Jamestown drink only on appropriately licensed premises or consenting private property; avoid public drunkenness.",
+      "scope": "Jamestown and public places",
+      "type": "Limited scope · local legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/Summary-Offences-Ordinance.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1176",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Respect privacy and obtain consent before drone recording; consult the Harbour Master before flying near the port.",
+      "scope": "Drone recording and port flights",
+      "type": "Limited scope · government drone guidance",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/drone-usage-in-st-helena/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0321",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Vessel and aircraft operators should arrange customs clearance before departure.",
+      "scope": "Departure · Ships and aircraft departing Saint Helena",
+      "type": "Limited scope · territorial legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0322",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask Saint Helena Customs about the entry and any item-specific permit before export.",
+      "scope": "Departure · Goods delivered to a customs area for export",
+      "type": "Limited scope · territorial legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0323",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the listing and any permit or exemption with Saint Helena's management authority.",
+      "scope": "Departure · Listed specimens on Saint Helena",
+      "type": "Limited scope · territorial legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/app/uploads/2026/09/Environmental-Protection-Ordinance-2016.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "X-TDC": [
@@ -3789,6 +5835,116 @@
       "authority": "Tristan da Cunha Government, Conservation Department",
       "url": "https://www.tristandc.com/wildlife/biosecurityrules-2025-10-02.php",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-1031",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Arrange vessel clearance and check permits and biosecurity rules before taking goods ashore.",
+      "scope": "visiting vessels and passengers",
+      "type": "Limited scope · local government vessel guidance",
+      "authority": "tristandc.com",
+      "url": "https://www.tristandc.com/shipping/visiting-vessel-information-2026-04.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1208",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm accepted payment methods and fees before sailing.",
+      "scope": "Participating merchants and remote payments",
+      "type": "Guidance · Island administration payment guidance",
+      "authority": "tristandc.com",
+      "url": "https://tristandc.com/news-2026-09-11-pay-by-link.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1209",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Vessel operators should contact Tristan Radio and confirm current instructions.",
+      "scope": "Visiting vessels",
+      "type": "Guidance · Island vessel guidance",
+      "authority": "tristandc.com",
+      "url": "https://tristandc.com/shipping/visiting-vessel-information-2026-04.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1210",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Arrange local transport with a driver.",
+      "scope": "Local vehicle hire",
+      "type": "Guidance · Island visitor guidance",
+      "authority": "tristandc.com",
+      "url": "https://www.tristandc.com/visitsexcursions.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1211",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check harbour opening and Harbourmaster instructions.",
+      "scope": "Harbour visitors and vessels",
+      "type": "Limited scope · Island harbour guidance",
+      "authority": "tristandc.com",
+      "url": "https://tristandc.com/shipping/visiting-vessel-information-2026-04.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1212",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Confirm the medicine and documentation with Tristan authorities before packing.",
+      "scope": "Illegal drugs and prescribed controlled medicines",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1215",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Confirm authorization before attempting to land at Inaccessible Island.",
+      "scope": "Island landings",
+      "type": "Guidance · Island administration guidance",
+      "authority": "tristandc.com",
+      "url": "https://www.tristandc.com/visitsadmin.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1216",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Confirm separate landing arrangements with the Administration.",
+      "scope": "Island landings",
+      "type": "Limited scope · Island administration guidance",
+      "authority": "tristandc.com",
+      "url": "https://www.tristandc.com/visitsadmin.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0329",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If operating a vessel advise Tristan Radio before departure.",
+      "scope": "Departure · Visiting vessels",
+      "type": "Limited scope · harbour authority guidance",
+      "authority": "tristandc.com",
+      "url": "https://tristandc.com/shipping/visiting-vessel-information-2026-04.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0330",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Have expedition materials classified before shipment and obtain any required approval.",
+      "scope": "Departure · Covered hazardous wastes and ozone-depleting substances",
+      "type": "Limited scope · territorial legislation",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/documents/Prohibited-Substances-TdC-Ordinance.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "X-TIB": [
@@ -3813,6 +5969,127 @@
       "authority": "Beijing Taiwan Affairs Service Center, corroborated by UK FCDO China regional risks",
       "url": "https://www.bjstb.gov.cn/bjtb/zmhd/wwtbbss/1320178/1328039/1319295/index.html",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-1036",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Check whether you must complete China's arrival card at your international entry point.",
+      "scope": "foreign entrants subject to arrival-card requirements",
+      "type": "Limited scope · Chinese consular notice",
+      "authority": "tl.china-embassy.gov.cn",
+      "url": "https://tl.china-embassy.gov.cn/eng/lsfw/rn/202611/t20261105_12053695.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1037",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Discuss altitude risks and evacuation arrangements with a health professional before your trip.",
+      "scope": "high-altitude itineraries",
+      "type": "Advisory · public health guidance",
+      "authority": "wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1040",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare applicable goods and cash at your international checkpoint and check any separate domestic restrictions.",
+      "scope": "international entry and exit",
+      "type": "Limited scope · Chinese customs announcement",
+      "authority": "gov.cn",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202504/P020250404445611224125.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1041",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check each food, plant or animal product with China Customs before international entry.",
+      "scope": "inbound international passengers",
+      "type": "Limited scope · Chinese government customs guidance",
+      "authority": "en.hainan.gov.cn",
+      "url": "https://en.hainan.gov.cn/englishsite/LQA/202508/1e4aa630cfd54071b195a79d0514e0f6.shtml?ddtab=true",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1044",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Check capacity, cabin stowage and any stricter airline rules for every flight.",
+      "scope": "passengers on applicable international flights",
+      "type": "Limited scope · ICAO technical instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1045",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Check the Chinese driving credential and Tibet-specific travel permissions for your itinerary.",
+      "scope": "eligible short-stay foreign drivers",
+      "type": "Limited scope · Chinese government guidance",
+      "authority": "english.www.gov.cn",
+      "url": "https://english.www.gov.cn/2025special/bizexpatsinchina2025",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1219",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Confirm your accommodation registration and any local Tibet requirements.",
+      "scope": "Foreign accommodation registration",
+      "type": "Guidance · National immigration authority notice",
+      "authority": "en.nia.gov.cn",
+      "url": "https://en.nia.gov.cn/n147418/n147468/c237295/content.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1220",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm accepted payment methods and carry a backup.",
+      "scope": "Visitor payments",
+      "type": "Advisory · Chinese government payment guide",
+      "authority": "english.www.gov.cn",
+      "url": "https://english.www.gov.cn/news/202408/22/content_WS66c71b3ec6d0868f4e8ea2b1.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1221",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check the rules for your service and equipment before use.",
+      "scope": "Internet and VPN services",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1223",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Confirm your medicine's active ingredient and required documentation with Chinese authorities.",
+      "scope": "Illegal drugs and prescribed medicines",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0333",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check foreign-cash documentation before leaving mainland China.",
+      "scope": "Departure · Foreign banknotes on international departure",
+      "type": "Limited scope · foreign exchange regulation",
+      "authority": "safe.gov.cn",
+      "url": "https://www.safe.gov.cn/tianjin/2024/0430/2466.html",
+      "checked": "2026-12-16"
     }
   ],
   "ZA": [
@@ -3850,6 +6127,149 @@
       "authority": "Republic of Zambia Government Gazette, Preservation of Public Security Regulations 2017, archived by ZambiaLII",
       "url": "https://media.zambialii.org/media/legislation/42068/source_file/be5a3408a9459478/zm-act-si-2017-55-publication-document.pdf#page=11",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s15s16-1079",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Check current cash and monetary-instrument reporting rules with ZRA before crossing.",
+      "scope": "Currency declaration on entry or exit",
+      "type": "Limited scope · customs authority guidance",
+      "authority": "zra.org.zm",
+      "url": "https://www.zra.org.zm/wp-content/uploads/2024/02/User-Guide-for-the-Integrated-Border-Declaration-Form-Process-on-the-Customs-Portal-and-TaxOnApp.pdf#page=13",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1081",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For Proflight, carry eligible power banks in hand baggage and obtain approval where required; check every connecting carrier.",
+      "scope": "Power banks and lithium batteries",
+      "type": "Limited scope · carrier policy",
+      "authority": "proflight-zambia.com",
+      "url": "https://proflight-zambia.com/email_templates/pre-flight-email/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1082",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid official-looking uniforms and insignia unless authorized; check a particular item with authorities.",
+      "scope": "Official uniforms, similar dress and insignia",
+      "type": "Limited scope · law",
+      "authority": "npa.gov.zm",
+      "url": "https://www.npa.gov.zm/wp-content/uploads/2023/02/Penal-Code-Act.pdf#page=83",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1083",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Confirm entry permits, fees and activity rules for each protected area before visiting.",
+      "scope": "National parks, community partnership parks and designated sanctuaries",
+      "type": "Limited scope · law",
+      "authority": "parliament.gov.zm",
+      "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/The%20%20Zambia%20Wildlife%20Act%2C%202015.pdf#page=30",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1264",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Provide the particulars required by your accommodation provider.",
+      "scope": "Covered accommodation establishments",
+      "type": "Guidance · primary legislation",
+      "authority": "parliament.gov.zm",
+      "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/The%20Tourism%20and%20Hospitality%20Act%2C%202015.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1265",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check the appropriate permission with Zambia Immigration before undertaking business or work.",
+      "scope": "Business visitors intending to remain over 30 days",
+      "type": "Limited scope · immigration authority guidance",
+      "authority": "zambiaimmigration.gov.zm",
+      "url": "https://www.zambiaimmigration.gov.zm/permit-types/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1266",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check with ZICTA whether your particular radio or communications equipment needs approval.",
+      "scope": "Equipment type approval",
+      "type": "Limited scope · regulator publication",
+      "authority": "zicta.zm",
+      "url": "https://www.zicta.zm/media/publications",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1269",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Avoid wearing official uniforms or clothing resembling them without authorization.",
+      "scope": "Official uniforms and distinctive marks",
+      "type": "Limited scope · primary legislation",
+      "authority": "npa.gov.zm",
+      "url": "https://www.npa.gov.zm/wp-content/uploads/2023/02/Penal-Code-Act.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1272",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check park entry conditions and obtain any required permission for commercial filming.",
+      "scope": "National parks and community partnership parks",
+      "type": "Limited scope · primary legislation",
+      "authority": "parliament.gov.zm",
+      "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/The%20%20Zambia%20Wildlife%20Act%2C%202015.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1273",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not excavate or collect relics without checking permits; consult the Commission before export.",
+      "scope": "Ancient heritage and relics",
+      "type": "Limited scope · primary legislation",
+      "authority": "parliament.gov.zm",
+      "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1274",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Check the rules and management plan for the particular protected area.",
+      "scope": "Designated environmentally protected areas",
+      "type": "Limited scope · primary legislation",
+      "authority": "zambiatradeportal.gov.zm",
+      "url": "https://www.zambiatradeportal.gov.zm/kcfinder/upload/files/Legal_1574162305.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0346",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain the required wildlife export permit before exporting a wild animal or its meat.",
+      "scope": "Departure · Wild animals or wild-animal meat",
+      "type": "Limited scope · government trade portal",
+      "authority": "zambiatradeportal.gov.zm",
+      "url": "https://www.zambiatradeportal.gov.zm/index.php?id=1256&r=searchMeasures%2Fview",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0347",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species listing and obtain any required export and destination documents.",
+      "scope": "Departure · Listed wild fauna and flora exports",
+      "type": "Limited scope · government trade portal",
+      "authority": "zambiatradeportal.gov.zm",
+      "url": "https://www.zambiatradeportal.gov.zm/index.php?r=searchProcedure/view1&id=106",
+      "checked": "2026-12-16"
     }
   ],
   "NP": [
@@ -4063,6 +6483,28 @@
       "authority": "Togo Official Gazette",
       "url": "https://jo-togo.darkaa.com/pdf/bbda1d605d27156a08a4ef623e5602f34578afd141ccf3451577a4f7f6484800.pdf#page=52",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-719",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Ask Customs whether your effects need formal temporary admission or qualify for the ordinary passenger allowance.",
+      "scope": "Eligible nonresident visitors using formal temporary admission",
+      "type": "Limited scope · official customs procedure",
+      "authority": "intercom.tg",
+      "url": "https://intercom.tg/procedures/fiche/importation-temporaire-objets-personnels-voyageurs",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-720",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check veterinary authorization and certificates before bringing animal products or live animals.",
+      "scope": "Imports of covered animal products and live animals",
+      "type": "Limited scope · official trade guidance",
+      "authority": "intercom.tg",
+      "url": "https://www.intercom.tg/ressources/glossaire-certificat-sanitaire",
+      "checked": "2026-12-16"
     }
   ],
   "MG": [
@@ -4142,6 +6584,39 @@
       "authority": "Madagascar National Parks",
       "url": "https://parcs-madagascar.com/questions-frequenteset-reponses/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-475",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry your prescription and check controlled medicines with Customs before travel.",
+      "scope": "Personal medicines",
+      "type": "Limited scope · customs guidance",
+      "authority": "douanes.gov.mg",
+      "url": "https://www.douanes.gov.mg/particulier/guide-de-passage-en-douane/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-476",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Check whether your plastic bags are covered or exempt before carrying them.",
+      "scope": "Plastic bags and sachets up to 50 microns",
+      "type": "Limited scope · decree",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/Mad166163.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0146",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain applicable export documents and declare precious metals and jewelry over 250 g.",
+      "scope": "Departure · Regulated goods and jewelry in departing baggage",
+      "type": "Limited scope · government customs",
+      "authority": "douanes.gov.mg",
+      "url": "https://www.douanes.gov.mg/particulier/guide-de-passage-en-douane/",
+      "checked": "2026-12-16"
     }
   ],
   "CF": [
@@ -4155,6 +6630,61 @@
       "authority": "Bank of Central African States, CEMAC regulation Article 79",
       "url": "https://www.beac.int/wp-content/uploads/2020/06/REGULATION_compressed.pdf#page=25",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "s15s16-s16-d-0174",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check current local orders and hours before moving at night; Canada advises against all travel.",
+      "scope": "Outside Bangui",
+      "type": "Advisory · consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/central-african-republic",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0176",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Ask park management for current forest clothing and equipment advice.",
+      "scope": "Dzanga-Sangha forest and wet-season activities",
+      "type": "Advisory · park visitor guidance",
+      "authority": "dzanga-sangha.org",
+      "url": "https://dzanga-sangha.org/wp-content/uploads/2019/06/Terms-and-conditions-visitors.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0178",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Confirm current access, fees and wildlife-visit conditions directly with park management.",
+      "scope": "Dzanga-Sangha Protected Areas",
+      "type": "Limited scope · park visitor guidance",
+      "authority": "dzanga-sangha.org",
+      "url": "https://dzanga-sangha.org/wp-content/uploads/2019/06/Terms-and-conditions-visitors.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0180",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not litter and follow park staff instructions on routes and stops.",
+      "scope": "Protected areas",
+      "type": "Limited scope · national law reproduction",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/caf207260.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0181",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave wildlife eggs and nests undisturbed and ask the park before collecting anything.",
+      "scope": "Wildlife eggs and protected areas",
+      "type": "Limited scope · national law reproduction",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/caf207260.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "SK": [
@@ -4526,6 +7056,39 @@
       "authority": "Serbian Civil Aviation Directorate",
       "url": "https://cad.gov.rs/strana/36291/Frequently-Asked-Questions-FAQ-Regarding-Foreign-Drone-Operations-in-the-Republic-of-Serbia?lang=en",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-613",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check food and plant restrictions before packing; qualifying EU-origin plant exemptions have quantity and pest-risk conditions.",
+      "scope": "Personal noncommercial food and qualifying plants",
+      "type": "Limited scope · official customs guidance",
+      "authority": "carina.rs",
+      "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0195",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain the appropriate cultural export permit before taking a covered object out of Serbia.",
+      "scope": "Departure · Personal noncommercial cultural objects",
+      "type": "Limited scope · official customs",
+      "authority": "carina.rs",
+      "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0196",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check permits for each protected pet or plant before crossing Serbia's border.",
+      "scope": "Departure · Protected pets and plants",
+      "type": "Limited scope · official customs",
+      "authority": "carina.rs",
+      "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html",
+      "checked": "2026-12-16"
     }
   ],
   "JM": [
@@ -4605,6 +7168,50 @@
       "authority": "Jamaica Ministry of Labour and Social Security",
       "url": "https://mlss.gov.jm/departments/work-permit/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-394",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Check your operating carrier's capacity and stowage rules for every flight.",
+      "scope": "JetBlue-operated flights",
+      "type": "Limited scope · carrier policy",
+      "authority": "jetblue.com",
+      "url": "https://www.jetblue.com/help/batteries",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-395",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Contact the heritage authority before undertaking archaeological or heritage research.",
+      "scope": "Archaeological and heritage research",
+      "type": "Limited scope · official heritage permit form",
+      "authority": "jnht.gov.jm",
+      "url": "https://www.jnht.gov.jm/download/forms_permit.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0479",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Confirm authorization reciprocal eligibility and permitted frequencies before transmitting.",
+      "scope": "Amateur radio operators",
+      "type": "Limited scope · regulator guidance",
+      "authority": "sma.gov.jm",
+      "url": "https://sma.gov.jm/amateur-radio/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0485",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Check the designation and visitor conditions at each historic site.",
+      "scope": "National monuments and protected national heritage",
+      "type": "Limited scope · heritage authority guidance",
+      "authority": "jnht.gov.jm",
+      "url": "https://www.jnht.gov.jm/legal.php",
+      "checked": "2026-12-16"
     }
   ],
   "SR": [
@@ -4629,6 +7236,94 @@
       "authority": "Belgian Federal Public Service Foreign Affairs",
       "url": "https://diplomatie.belgium.be/nl/landen/suriname/reizen-naar-suriname-reisadvies/lokale-wetgeving-suriname",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "s15s16-672",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry prescriptions and check controlled-medicine permits and quantities before travel",
+      "scope": "Travellers carrying medicines",
+      "type": "Advisory · Immigration and customs form guidance",
+      "authority": "icf.sr",
+      "url": "https://icf.sr/faq/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-675",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Check the specific material and packaging with Customs before travel",
+      "scope": "Enumerated products and tariff classifications",
+      "type": "Limited scope · Published legal amendment",
+      "authority": "gov.sr",
+      "url": "https://gov.sr/wp-content/uploads/2022/05/sb-2019-no-44-besch-min-hi-wijz-besl-negatieve-lijst.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-676",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Keep eligible power banks in the cabin and follow screening instructions",
+      "scope": "Passengers and crew carrying listed devices",
+      "type": "Limited scope · Civil aviation advisory circular",
+      "authority": "casas.sr",
+      "url": "https://www.casas.sr/wp-content/uploads/2026/03/AC-4015-PDF-final.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0787",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Check the IDP and licence requirements for your issuing country and rental agreement",
+      "scope": "UK licence holders",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/suriname/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0790",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Respect local law when exercising religious or expressive rights",
+      "scope": "Religion and expression",
+      "type": "Limited scope · constitution",
+      "authority": "gov.sr",
+      "url": "https://gov.sr/wp-content/uploads/2023/09/grondwet_suriname-1.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0216",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Complete the Immigration Customs Form within the permitted window and confirm procedures for your crossing.",
+      "scope": "Departure · Passengers traveling to or from Suriname",
+      "type": "Limited scope · government hosted guide",
+      "authority": "gov.sr",
+      "url": "https://gov.sr/wp-content/uploads/2025/07/IOM_GuideForImmigrants_A4_48p_v3_2025_03_P-web2.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0217",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check whether your item requires an export licence and obtain it before departure if required.",
+      "scope": "Departure · Goods for which an export licence is required",
+      "type": "Limited scope · official ministry notice",
+      "authority": "gov.sr",
+      "url": "https://gov.sr/wp-content/uploads/2026/06/Wijziging-besluit-negatieve-lijst-1.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0218",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask Nature Management whether your plant or animal item needs an export permit.",
+      "scope": "Departure · Wildlife and plant exports",
+      "type": "Limited scope · official authority guidance",
+      "authority": "gov.sr",
+      "url": "https://gov.sr/ministeries/ministerie-van-grondbeleid-en-bosbeheer/de-dienst-s-lands-bosbeheer-lbb/",
+      "checked": "2026-12-16"
     }
   ],
   "RE": [
@@ -4675,6 +7370,116 @@
       "authority": "Légifrance",
       "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006340313",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-611",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check current Réunion customs allowances and declare goods above them; verify vape devices and liquids separately.",
+      "scope": "Noncommercial accompanied baggage",
+      "type": "Limited scope · official customs guidance",
+      "authority": "reunion.gouv.fr",
+      "url": "https://www.reunion.gouv.fr/Actions-de-l-Etat/Economie-commerce-exterieur-et-fiscalite-locale/Info-Douanes-pratiques/Voyageurs/Franchises-voyageurs",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0718",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Expect to complete a lodging police form if you are a foreign guest in covered accommodation.",
+      "scope": "Foreign guests in covered tourist accommodation",
+      "type": "Limited scope · official legal guidance",
+      "authority": "service-public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33458",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0719",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check the applicable cash limit and payment method before making a large purchase.",
+      "scope": "Cash payments to professionals",
+      "type": "Limited scope · official legal guidance",
+      "authority": "service-public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10999?lang=fr",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0720",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Do not drink and drive; check the current limit for your driver category.",
+      "scope": "Drivers and alcohol testing",
+      "type": "Limited scope · local government guidance",
+      "authority": "reunion.gouv.fr",
+      "url": "https://www.reunion.gouv.fr/Actions-de-l-Etat/Securite-protection-des-personnes-et-des-biens/Securite-routiere/Alcool-au-volant-modification-du-seuil-du-taux-delictuel-d-alcoolemie",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0721",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check the latest volcano alert and route closures before visiting.",
+      "scope": "Volcano enclosure visitors",
+      "type": "Limited scope · local government notice",
+      "authority": "reunion.gouv.fr",
+      "url": "https://www.reunion.gouv.fr/index.php/Actualites/Communiques-de-presse/Retour-en-phase-de-vigilance",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0722",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check authorization and documentation for any controlled medicine before travel.",
+      "scope": "Illicit use of classified narcotics",
+      "type": "Limited scope · official legal guidance",
+      "authority": "service-public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33341",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0723",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Check the public-space face-covering rule and its exceptions.",
+      "scope": "Face concealment in public spaces",
+      "type": "Limited scope · official legal guidance",
+      "authority": "service-public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21613?lang=en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0724",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Observe no-smoking signs and check local rules.",
+      "scope": "Smoking in specified public spaces",
+      "type": "Limited scope · local government guidance",
+      "authority": "reunion.gouv.fr",
+      "url": "https://www.reunion.gouv.fr/Actions-de-l-Etat/Solidarite-cohesion-sociale-et-politique-de-la-ville/Prevention-et-lutte-contre-les-addictions/EXTENSION-DES-ESPACES-PUBLICS-SANS-TABAC",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0193",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask Réunion Customs which certificate or licence applies to your object and route.",
+      "scope": "Departure · Specified cultural goods",
+      "type": "Limited scope · French customs guidance",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/particuliers/vous-demenagez/letranger/vous-demenagez-letranger-avec-des-biens-culturels",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0194",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check your species and route with Réunion Customs and obtain required documents before departure.",
+      "scope": "Departure · CITES specimens crossing relevant borders",
+      "type": "Limited scope · French customs guidance",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-specimens-proteges-cites",
+      "checked": "2026-12-16"
     }
   ],
   "SZ": [
@@ -4831,6 +7636,28 @@
       "authority": "Eswatini Legal Information Institute",
       "url": "https://eswatinilii.org/akn/sz/act/1972/9/eng%401998-12-01",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-697",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered cash and instruments totalling more than E15000 equivalent to Customs or police",
+      "scope": "All persons entering or leaving",
+      "type": "Guidance · Revenue authority guidance",
+      "authority": "ers.org.sz",
+      "url": "https://www.ers.org.sz/CustomExcise/GeneralRules",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0812",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid photographing government or military subjects royal residences and official ceremonies; ask local authorities first",
+      "scope": "Government and military subjects royal residences and official ceremonies",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/eswatini#laws",
+      "checked": "2026-12-16"
     }
   ],
   "NI": [
@@ -4943,6 +7770,39 @@
       "authority": "Nicaragua National Assembly legislative digest",
       "url": "https://digesto.asamblea.gob.ni/consultas/util/pdf.php?rdd=gTYZTRj3r8Y%3D&type=rdd#page=29",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-551",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check item- and origin-specific permits and inspection before carrying food, plants or animal products.",
+      "scope": "Imports and transit of regulated goods",
+      "type": "Limited scope · quarantine authority",
+      "authority": "ipsa.gob.ni",
+      "url": "https://www.ipsa.gob.ni/CUARENTENA-AGROPECUARIA",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0635",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Ask your host about appropriate business attire.",
+      "scope": "Business meetings",
+      "type": "Advisory · US commercial guidance",
+      "authority": "trade.gov",
+      "url": "https://www.trade.gov/country-commercial-guides/nicaragua-business-travel-etiquette",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0175",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and required export documents with MARENA before carrying wildlife products.",
+      "scope": "Departure · CITES wildlife and plants",
+      "type": "Limited scope · official environment agency",
+      "authority": "marena.gob.ni",
+      "url": "https://www.marena.gob.ni/requisitos/",
+      "checked": "2026-12-16"
     }
   ],
   "VA": [
@@ -4956,6 +7816,182 @@
       "authority": "Vatican Museums",
       "url": "https://m.museivaticani.va/content/dam/museivaticani/pdf/visita_musei/servizi_visitatori/Regolamento_guardaroba_en.pdf#page=2",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "s15s16-769",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "For a Vatican visit via Italy check Italian and transit passport and visa requirements for your documents and itinerary.",
+      "scope": "Visit via Italy",
+      "type": "Advisory · Italian consular guidance",
+      "authority": "consvancouver.esteri.it",
+      "url": "https://consvancouver.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-770",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If subject to Italian external-border checks carry evidence of your stay and sufficient funds as applicable.",
+      "scope": "Applicable third-country travelers",
+      "type": "Limited scope · Italian official guidance",
+      "authority": "esteri.it",
+      "url": "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/condizioni_ingresso/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-771",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Tell museum staff if you need emergency assistance during your visit.",
+      "scope": "Museum visitors",
+      "type": "Limited scope · venue official information",
+      "authority": "museivaticani.va",
+      "url": "https://www.museivaticani.va/content/museivaticani-mobile/en/organizza-visita/servizi-per-i-visitatori/primo-soccorso.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-772",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Confirm opening and stock before relying on the parapharmacy; check prescribed and controlled medicines with the relevant authorities.",
+      "scope": "St Peter's Square visitors",
+      "type": "Limited scope · official agency announcement",
+      "authority": "vaticanstate.va",
+      "url": "https://vaticanstate.va/en/component/content/article/opening-of-a-parapharmacy-in-st-peters-square.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-774",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check Italian customs guidance for declarable and restricted goods before entering Italy.",
+      "scope": "Arrival in Italy before a Vatican visit",
+      "type": "Advisory · Italian consular guidance",
+      "authority": "ambwashingtondc.esteri.it",
+      "url": "https://ambwashingtondc.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/altri-servizi/dogana/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-775",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before entering Italy check your products and origin against EU food and plant rules and their exceptions.",
+      "scope": "Products brought from outside the covered area",
+      "type": "Limited scope · EU official guidance",
+      "authority": "europa.eu",
+      "url": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-778",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Keep power banks in cabin baggage and check capacity and stricter rules with each airline; do not recharge them on board.",
+      "scope": "Passenger power banks",
+      "type": "Limited scope · ICAO technical instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-780",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Ask Vatican authorities about access and recognition of your driving credentials before planning to drive inside.",
+      "scope": "Driving licence issuance",
+      "type": "Limited scope · official agency information",
+      "authority": "vaticanstate.va",
+      "url": "https://www.vaticanstate.va/en/component/content/article/the-vatican-department-of-motor-vehicles-and-its-responsibilities.html?Itemid=216&catid=54",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0893",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "The official currency is the euro; check payment methods with the venue",
+      "scope": "Official currency",
+      "type": "Limited scope · legislation",
+      "authority": "vaticanstate.va",
+      "url": "https://vaticanstate.va/phocadownload/leggi-decreti/Leggemonetaria1.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0895",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Archive scholars should use the stated access procedure and not expect vehicular access",
+      "scope": "Visiting scholars",
+      "type": "Limited scope · venue guidance",
+      "authority": "archivioapostolicovaticano.va",
+      "url": "https://www.archivioapostolicovaticano.va/content/aav/en/contatti/come-raggiungerci.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0897",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check your controlled medicine and prescription with Italian authorities and confirm Vatican requirements separately",
+      "scope": "Controlled medicines when traveling via Italy",
+      "type": "Limited scope · italian health authority guidance",
+      "authority": "incb.org",
+      "url": "https://www.incb.org/incb/uploads/documents/Travellers/files/ITA_ENG_2026.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0899",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Allow time for security screening and check current admission arrangements",
+      "scope": "Visitor security screening",
+      "type": "Limited scope · venue guidance",
+      "authority": "basilicasanpietro.va",
+      "url": "https://www.basilicasanpietro.va/en/entering-the-basilica",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0901",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not eat during this tour or smoke on the bus or in tour areas.",
+      "scope": "Open-bus gardens tour",
+      "type": "Limited scope · venue rules",
+      "authority": "museivaticani.va",
+      "url": "https://www.museivaticani.va/content/dam/museivaticani/pdf/visita_musei/scegli_visita/giardini/Giardini_Vaticani_open_bus_info_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0902",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave flowers plants and herbs in place on the tour.",
+      "scope": "Open-bus gardens tour",
+      "type": "Limited scope · venue rules",
+      "authority": "museivaticani.va",
+      "url": "https://www.museivaticani.va/content/dam/museivaticani/pdf/visita_musei/scegli_visita/giardini/Giardini_Vaticani_open_bus_info_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0252",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask Vatican authorities to classify a historical object and confirm required authorization before removing it.",
+      "scope": "Departure · Covered cultural property",
+      "type": "Limited scope · official legislation",
+      "authority": "vaticanstate.va",
+      "url": "https://vaticanstate.va/phocadownload/leggi-decreti/normativa-penale/Decreto%20N.%20%20CCCXXIX%20All.%2018.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0253",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before crossing an EU external border with wildlife items, ask Italian CITES authorities which documents apply.",
+      "scope": "Departure · Third-country EU border crossings through Italy",
+      "type": "Limited scope · official regulatory guidance",
+      "authority": "environmental-data.ec.europa.eu",
+      "url": "https://environmental-data.ec.europa.eu/cites/reference-guide/chapters/04_4_personal_effects_household_goods_and_hunting_trophies.html",
+      "checked": "2026-12-16"
     }
   ],
   "LT": [
@@ -5081,6 +8117,28 @@
       "authority": "Syrian Constitutional Declaration via UNHCR Refworld",
       "url": "https://www.refworld.org/sites/default/files/2026-06/sryia_constituional_declaration.pdf",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-691",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Confirm yellow-fever certificate requirements for your route with Syrian authorities",
+      "scope": "Air passengers arriving from yellow-fever endemic areas",
+      "type": "Limited scope · Civil aviation publication",
+      "authority": "eaip.gaca.gov.sy",
+      "url": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/section/40",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-692",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare foreign currency above USD 5000 equivalent on air arrival and confirm current procedures",
+      "scope": "Arriving air passengers",
+      "type": "Limited scope · Civil aviation publication",
+      "authority": "eaip.gaca.gov.sy",
+      "url": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/section/40",
+      "checked": "2026-12-16"
     }
   ],
   "BH": [
@@ -5250,6 +8308,17 @@
       "authority": "Government of South Georgia and the South Sandwich Islands",
       "url": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf#page=8",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0369",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Follow the Grytviken church’s capacity and service conditions.",
+      "scope": "Grytviken church",
+      "type": "Limited scope · official venue guidance",
+      "authority": "gov.gs",
+      "url": "https://gov.gs/wp-content/uploads/2025/11/GRY01-Grytviken.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "MZ": [
@@ -5689,6 +8758,39 @@
       "authority": "VUCE and URSEC",
       "url": "https://vuce.gub.uy/equipos-controlados-por-ursec/",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "s15s16-765",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry appropriate personal quantities and the prescription for non-OTC medicines; check controlled drugs separately.",
+      "scope": "Tourist baggage",
+      "type": "Limited scope · official customs guidance",
+      "authority": "aduanas.gub.uy",
+      "url": "https://www.aduanas.gub.uy/innovaportal/v/12000/14/innova.front/equipaje-de-turistas-extranjeros-o-uruguayos-que-retornan-de-viajes.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-766",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered cash and valuables over USD 10000 or equivalent when crossing Uruguay's border.",
+      "scope": "Travelers entering or leaving",
+      "type": "Limited scope · official customs guidance",
+      "authority": "aduanas.gub.uy",
+      "url": "https://www.aduanas.gub.uy/innovaportal/v/2416/1/innova.front/sistema-de-prevencion-y-control-del-lavado-de-activos.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-767",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not pack covered devices without confirming their treatment with Uruguay Customs.",
+      "scope": "Import of covered devices and heated-tobacco products",
+      "type": "Limited scope · national decree",
+      "authority": "gub.uy",
+      "url": "https://www.gub.uy/ministerio-salud-publica/institucional/normativa/decreto-n-125025-se-sustituye-articulo-1o-del-decreto-534009",
+      "checked": "2026-12-16"
     }
   ],
   "MO": [
@@ -5836,6 +8938,72 @@
       "authority": "Rwanda Ministry of Justice",
       "url": "https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Publications/Laws/Law_relating_to_arms_Page_13-63.pdf#page=70",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-623",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Confirm each medicine and any documentation or controlled-drug approval with Rwandan authorities before departure.",
+      "scope": "Personal prescription medicines",
+      "type": "Advisory · foreign government health advice",
+      "authority": "wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/rwanda",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-626",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Pack layers and suitable footwear for your activities and check venue-specific dress requirements.",
+      "scope": "Visitors including national park travelers",
+      "type": "Advisory · official tourism advice",
+      "authority": "visitrwanda.com",
+      "url": "https://visitrwanda.com/facts/what-to-wear/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0729",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check RURA licensing before operating amateur radio.",
+      "scope": "Amateur radio installation and operation",
+      "type": "Limited scope · regulator regulation",
+      "authority": "rura.rw",
+      "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Regulatory_Instruments/ICT_Regulations_and_Guidelines/Regulation_on_Radio_Frequency_Management_in_Rwanda.pdf#page=21",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0730",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Book a gorilla-tracking permit and check current eligibility and briefing rules.",
+      "scope": "Gorilla tracking",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "visitrwanda.com",
+      "url": "https://visitrwanda.com/interests/gorilla-tracking/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0731",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Ask the heritage authority whether an object is protected and whether export authorization is possible.",
+      "scope": "National cultural heritage export",
+      "type": "Limited scope · published legislation",
+      "authority": "rwandaheritage.gov.rw",
+      "url": "https://www.rwandaheritage.gov.rw/fileadmin/user_upload/RCHA/Publications/Laws___Policies/Cultural_Heritage_law.pdf#page=19",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0198",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check the relevant goods category and any export permit with Rwanda Customs.",
+      "scope": "Departure · EAC customs exports",
+      "type": "Limited scope · official revenue authority",
+      "authority": "rra.gov.rw",
+      "url": "https://www.rra.gov.rw/fileadmin/img/prohibited-and-restricted-goods.html",
+      "checked": "2026-12-16"
     }
   ],
   "BG": [
@@ -5963,6 +9131,17 @@
       "authority": "U.S. Federal Aviation Administration",
       "url": "https://www.faa.gov/newsroom/lithium-batteries-baggage",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "s15s16-s16-d-0225",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Check the dress expectations of theatres and restaurants you plan to visit.",
+      "scope": "Visitor clothing and venues",
+      "type": "Advisory · tourism guidance",
+      "authority": "cuba.travel",
+      "url": "https://www.cuba.travel/en/useful-information/accessories-for-traveling",
+      "checked": "2026-12-16"
     }
   ],
   "GH": [
@@ -6132,6 +9311,17 @@
       "authority": "Malawi Government Trade Portal",
       "url": "https://portal.trade.gov.mw/en-gb/site/display/150",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0162",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Identify the specimen and ask National Parks and Wildlife which permit and ownership evidence apply.",
+      "scope": "Departure · Protected or listed wildlife",
+      "type": "Limited scope · official trade portal",
+      "authority": "portal.trade.gov.mw",
+      "url": "https://portal.trade.gov.mw/en-gb/search-procedure/view/159",
+      "checked": "2026-12-16"
     }
   ],
   "CW": [
@@ -6178,6 +9368,105 @@
       "authority": "Curaçao Social and Economic Council, constitutional text",
       "url": "https://ser.cw/wp-content/uploads/sites/280/2018/02/Staatsregeling-Curacao.pdf#page=2",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0226",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Confirm your authorised stay and any extension or accommodation reporting requirements.",
+      "scope": "Tourist stay extensions",
+      "type": "Limited scope · immigration authority guidance",
+      "authority": "immigrationcur.org",
+      "url": "https://immigrationcur.org/en/dep/toerist/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0228",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Contact the regulator for authorisation before operating amateur radio.",
+      "scope": "Amateur radio operators",
+      "type": "Limited scope · telecommunications regulator guidance",
+      "authority": "rac.cw",
+      "url": "https://rac.cw/sectors/telecommunications/authorizations/radio-amateurs/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0231",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check your cannabis medicine and any authorisation with Curaçao authorities before carrying it.",
+      "scope": "Hemp extract and tincture",
+      "type": "Limited scope · ordinance",
+      "authority": "gobiernu.cw",
+      "url": "https://gobiernu.cw/wp-content/uploads/2024/07/74.-Opiumlv.-2024-2.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0232",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Observe no-smoking signs and check the rules for your venue.",
+      "scope": "Tobacco smoking",
+      "type": "Limited scope · ordinance",
+      "authority": "gobiernu.cw",
+      "url": "https://gobiernu.cw/wp-content/uploads/2024/02/17.-GT-Lv-beperking-tabaksgebruik-3.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0233",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Obtain the applicable radio admission and check aviation registration and flight permission before flying.",
+      "scope": "Drone operations",
+      "type": "Limited scope · telecommunications regulator guidance",
+      "authority": "rac.cw",
+      "url": "https://rac.cw/sectors/telecommunications/drone-registration/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0234",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Do not bring a dog into Christoffel National Park without checking any special-animal exception.",
+      "scope": "Christoffel National Park",
+      "type": "Limited scope · park policy",
+      "authority": "christoffelpark.org",
+      "url": "https://www.christoffelpark.org/opening-hours-fees",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0235",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Consult the heritage authority before altering a protected monument.",
+      "scope": "Alterations to protected monuments",
+      "type": "Limited scope · heritage fund guidance",
+      "authority": "monumentenfonds.org",
+      "url": "https://monumentenfonds.org/technisch-restauratieplan/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0236",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not litter; use a bin or take your waste away.",
+      "scope": "Shete Boka National Park",
+      "type": "Limited scope · park policy",
+      "authority": "shetebokapark.org",
+      "url": "https://www.shetebokapark.org/faq-regulations",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0064",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check the current airport charge and whether your airline has included it in your ticket.",
+      "scope": "Departure · Air passengers departing Curaçao",
+      "type": "Limited scope · airport operator fee schedule",
+      "authority": "curacao-airport.com",
+      "url": "https://curacao-airport.com/passenger-facility-charge/",
+      "checked": "2026-12-16"
     }
   ],
   "PF": [
@@ -6202,6 +9491,127 @@
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-en-polynesie-francaise",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-573",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check customs allowances and ask about your exact vaping device and liquid before packing.",
+      "scope": "Arriving passengers with tobacco or alcohol",
+      "type": "Limited scope · customs guidance",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/douane/faq/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-574",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Expect retail bag restrictions and check current exceptions.",
+      "scope": "Retail packaging",
+      "type": "Limited scope · environment authority guidance",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2025/10/DIREN-Grand-Public-Sept25-web-light.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-575",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Ask the heritage department whether your planned activity needs authorization.",
+      "scope": "Temporary occupation at Taputapuātea",
+      "type": "Limited scope · heritage authority application",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/dcp/wp-content/uploads/sites/25/2023/02/Formulaire-AOT-TTA.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0667",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check the displayed CFP-franc price and accepted payment methods before purchasing.",
+      "scope": "Consumer-facing sellers and service providers",
+      "type": "Limited scope · official guidance",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/dgae/professionnels/prix-et-commerce/laffichage-des-prix/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0668",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check import authorization for specialized radio equipment before bringing it.",
+      "scope": "Import of radio equipment",
+      "type": "Limited scope · official guidance",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/douane/reglementations/reglementations-particulieres-et-prohibitions/les-appareils-de-radiocommunication/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0669",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Do not drink and drive; check whether a stricter rule applies to you.",
+      "scope": "Drivers",
+      "type": "Limited scope · official guidance",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/dsp/drogues-addictions/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0674",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask the site manager whether your planned shoot needs authorization.",
+      "scope": "Filing an occupation application",
+      "type": "Limited scope · official venue form",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/dcp/wp-content/uploads/sites/25/2023/02/Formulaire-AOT-TTA.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0675",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the rules and boundaries for the specific Fakarava atoll before your activity.",
+      "scope": "Intracommunal maritime area and atolls",
+      "type": "Limited scope · official guidance",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/dca/pga-de-fakarava/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0676",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "At marae follow marked paths and do not climb or walk on archaeological structures.",
+      "scope": "Listed cultural sites",
+      "type": "Advisory · official venue guidance",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/dcp/nos-sites-culturels-2/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0183",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare covered cash and instruments at or above the threshold before departure and retain your declaration.",
+      "scope": "Departure · Covered cash entering or leaving",
+      "type": "Limited scope · official customs",
+      "authority": "service-public.pf",
+      "url": "https://www.service-public.pf/douane/reglementations/reglementations-particulieres-et-prohibitions/les-mouvements-transfrontaliers-dargent-liquide/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0184",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and obtain any required permit before carrying coral, shells or other protected products.",
+      "scope": "Departure · Protected species and international movement",
+      "type": "Limited scope · territorial protected species guide",
+      "authority": "service-public.pf",
+      "url": "https://service-public.pf/art/wp-content/uploads/sites/55/2025/01/WEB-GUIDE-DES-ESPECES-PROTEGEES-PF-VF.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "BD": [
@@ -6237,6 +9647,83 @@
       "authority": "Bangladesh Ministry of Law",
       "url": "https://bdlaws.minlaw.gov.bd/act-367/section-24587.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0056",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Check whether you must register and your applicable deadline with immigration police.",
+      "scope": "non-exempt foreigners with visas exceeding 90 days",
+      "type": "Limited scope · domestic police guidance",
+      "authority": "immi.specialbranch.gov.bd",
+      "url": "https://immi.specialbranch.gov.bd/Frner_reg_rules",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0057",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Do not undertake employment on a tourist visa; check permission for your planned activity.",
+      "scope": "T tourist visa holders",
+      "type": "Limited scope · domestic visa policy",
+      "authority": "immi.specialbranch.gov.bd",
+      "url": "https://immi.specialbranch.gov.bd/docs/visa_policy.pdf#page=30",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0060",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check current local police orders and follow security instructions.",
+      "scope": "locations affected by unrest",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0062",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress modestly and check individual religious sites' requirements.",
+      "scope": "visitors in public",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0065",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Ask the archaeology authority before exporting an object that may be an antiquity.",
+      "scope": "objects qualifying as antiquities",
+      "type": "Limited scope · domestic law",
+      "authority": "archaeology.gov.bd",
+      "url": "https://archaeology.gov.bd/pages/static-pages/6922de72933eb65569e1aac6",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0025",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Keep your authenticated FMJ if you declared currency on arrival and check the rules before taking unspent currency out.",
+      "scope": "Departure · Foreign nationals departing with currency brought in",
+      "type": "Limited scope · central bank circular",
+      "authority": "bb.org.bd",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/fepd/aug132026fepd-130.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0026",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Confirm the species, license, CITES certificate and authorized export port before carrying wildlife products.",
+      "scope": "Departure · Schedule 4 wildlife and derivatives",
+      "type": "Limited scope · government export policy",
+      "authority": "bangladeshtradeportal.gov.bd",
+      "url": "https://bangladeshtradeportal.gov.bd/kcfinder/upload/files/Legal_1756180440.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "X-NCY": [
@@ -6261,6 +9748,116 @@
       "authority": "Northern Cyprus official gazette",
       "url": "https://basimevi.gov.ct.tr/Portals/6/2023/176.pdf?ver=2023-08-10-205208-107#page=41",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-955",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Check identity and travel-document requirements for your crossing and nationality with the relevant authorities.",
+      "scope": "Persons crossing the Green Line",
+      "type": "Limited scope · EU green line regulation",
+      "authority": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/eur/2004/866/body/data.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-956",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Arrange suitable private health insurance and check emergency and evacuation coverage for your destinations.",
+      "scope": "European Health Insurance Card holders",
+      "type": "Limited scope · European Commission guidance",
+      "authority": "employment-social-affairs.ec.europa.eu",
+      "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/cyprus-european-health-insurance-card_en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-958",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered cash at or above EUR 10000 when entering or leaving through Republic checkpoints; check Green Line rules separately.",
+      "scope": "Republic entry and exit points",
+      "type": "Limited scope · official customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-961",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Do not take listed single-use food-contact plastic items across the covered crossing without checking customs rules.",
+      "scope": "Specified goods crossing the Green Line",
+      "type": "Limited scope · official customs list",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/all/735E8D607051B4FFC2258ABA003C91D4/%24file/LIST%20OF%20GOODS%20THAT%20ARE%20ALLOWED%20OR%20PROHIBITED.pdf?openelement=",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-962",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry no more than two protected power banks in cabin baggage and do not recharge them on board; confirm capacity and carrier rules.",
+      "scope": "Applicable flight segments",
+      "type": "Limited scope · international aviation instruction",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-963",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Check your licence recognition and written rental and insurance cover for both sides before crossing.",
+      "scope": "Drivers crossing with rental vehicles",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1120",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Ask the Republic's migration authority how your documents affect your intended stay and crossing.",
+      "scope": "People relying on northern residence permits",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1121",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Obtain independent legal advice and verify title and consent before a property transaction.",
+      "scope": "Potential buyers of property in the north",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/guidance/how-to-property-in-cyprus",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1127",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid photographing military or other sensitive sites and follow posted instructions.",
+      "scope": "Photography near sensitive sites",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0309",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check your passport-specific stay allowance and exit status with the relevant authorities.",
+      "scope": "Departure · British citizen passport visitors",
+      "type": "Advisory · consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements",
+      "checked": "2026-12-16"
     }
   ],
   "AL": [
@@ -6340,6 +9937,28 @@
       "authority": "Albanian National Agency of Protected Areas",
       "url": "https://akzm.gov.al/wp-content/uploads/2020/07/LIGJ-nr.-81-date-4.5.2017Zonat-e-Mbrojtura-perditesim.pdf",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0008",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Before exporting art or heritage objects, check their classification and obtain the required permit and object passport.",
+      "scope": "Departure · Exported art and cultural heritage objects",
+      "type": "Limited scope · customs guidance",
+      "authority": "dogana.gov.al",
+      "url": "https://dogana.gov.al/english/c/174/316/cultural-heritage-articles",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0009",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check whether your specimen is listed and obtain any required permission before crossing the border.",
+      "scope": "Departure · Species on annexes and domestic protected lists",
+      "type": "Limited scope · customs guidance",
+      "authority": "dogana.gov.al",
+      "url": "https://dogana.gov.al/english/c/177/238/endangered-wild-fauna-and-flora-cites",
+      "checked": "2026-12-16"
     }
   ],
   "X-GAL": [
@@ -6386,6 +10005,138 @@
       "authority": "National Assembly of Ecuador",
       "url": "https://www.asambleanacional.gob.ec/sites/default/files/constituciondelarepublicadelecuador-incluyereformas-consultapopular7demayo.pdf#page=26",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-901",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Check the current Transit Control Card procedure and your return-ticket and identification requirements.",
+      "scope": "Tourists and qualifying transient visitors",
+      "type": "Limited scope · Galápagos Governing Council guidance",
+      "authority": "gobiernogalapagos.gob.ec",
+      "url": "https://www.gobiernogalapagos.gob.ec/preguntas-y-respuestas-frecuentes-control-migratorio-tct/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-902",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Discuss your full itinerary with a clinician and confirm Ecuador's current vaccine entry requirements.",
+      "scope": "Island-only exposure versus international itinerary",
+      "type": "Advisory · US CDC travel health advice",
+      "authority": "wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Ecuador",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-903",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry the appropriate prescription and check controlled ingredients and any additional authorization before entry.",
+      "scope": "Medicines in passenger personal effects",
+      "type": "Limited scope · Ecuador customs resolution",
+      "authority": "aduana.gob.ec",
+      "url": "https://www.aduana.gob.ec/gacnorm/data/2025/08/14/16/SENAE-SENAE-2017-0345-RE-CDA.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-904",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Confirm the declaration procedure and aggregation for your international itinerary.",
+      "scope": "Covered cash and specified valuables",
+      "type": "Limited scope · Ecuador customs announcement",
+      "authority": "aduana.gob.ec",
+      "url": "https://www.aduana.gob.ec/comunicado-a-la-ciudadania/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-905",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check whether your international-leg goods require a customs form and check Galápagos biosecurity separately.",
+      "scope": "Passengers or crew carrying goods subject to declaration",
+      "type": "Limited scope · Ecuador customs announcement",
+      "authority": "aduana.gob.ec",
+      "url": "https://www.aduana.gob.ec/comunicado-a-la-ciudadania/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-910",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check your current protected-area fee category and any separate entry paperwork before flying.",
+      "scope": "Protected-area visitor levy",
+      "type": "Limited scope · park authority guidance",
+      "authority": "galapagos.gob.ec",
+      "url": "https://galapagos.gob.ec/tributo-de-ingreso/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1060",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Check Council authorization before arranging transport of a vehicle or machinery to Galápagos.",
+      "scope": "Motor vehicles or machinery shipped to the province",
+      "type": "Limited scope · local regulation",
+      "authority": "gobiernogalapagos.gob.ec",
+      "url": "https://www.gobiernogalapagos.gob.ec/wp-content/uploads/downloads/2025/06/REGLAMENTO-DE-INGRESO-Y-CONTROL-DE-VEHICULOS-Y-MAQUINARIA-GPS.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1063",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Check and follow each protected site’s conduct rules and visiting hours.",
+      "scope": "San Cristóbal protected visitor sites",
+      "type": "Limited scope · park authority notice",
+      "authority": "galapagos.gob.ec",
+      "url": "https://galapagos.gob.ec/dpng-ejecuta-controles-en-sitios-de-visita-turisticos-de-san-cristobal/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1064",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Do not fly a recreational drone in protected areas; obtain park approval for an eligible project.",
+      "scope": "Drone and professional filming projects",
+      "type": "Limited scope · park authority manual",
+      "authority": "galapagos.gob.ec",
+      "url": "https://galapagos.gob.ec/2025/files/MANUAL-REGULACION-PROYECTOS-FILMACION-Y-FOTOGRAFIA-EN-GALAPAGOS.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1065",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Stay on trails and at least two metres from wildlife; do not touch or feed animals.",
+      "scope": "Protected-area visitor sites",
+      "type": "Limited scope · park visitor rules",
+      "authority": "galapagos.gob.ec",
+      "url": "https://galapagos.gob.ec/campana-yo-si-cumplo-promueve-el-respeto-de-las-reglas-de-visita-en-galapagos/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1067",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not spearfish for tourism or sport; check approved experiential fishing with the park.",
+      "scope": "Tourist and sport fishing",
+      "type": "Limited scope · park regulation",
+      "authority": "galapagos.gob.ec",
+      "url": "https://www.galapagos.gob.ec/wp-content/uploads/downloads/RESOLUCIONES/2021/00030.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0296",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not move endemic wildlife from Galápagos without confirming the prohibition and any exceptional authorization with Ecuador's CITES authority.",
+      "scope": "Departure · Endemic Galápagos species and four named iguanas",
+      "type": "Limited scope · intergovernmental notice indexed excerpt",
+      "authority": "cites.org",
+      "url": "https://cites.org/sites/default/files/notifications/E-Notif-2025-063.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "BL": [
@@ -6410,6 +10161,105 @@
       "authority": "French government legal publication, Légifrance",
       "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000877839/2026-04-23",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0096",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "The euro is the local currency; check applicable cash-payment limits.",
+      "scope": "euro banknotes and coins",
+      "type": "Guidance · domestic monetary authority guidance",
+      "authority": "iedom.fr",
+      "url": "https://www.iedom.fr/Les-billets-et-pieces-en-euro?lang=en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0097",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check your vessel licence and operator credentials before using marine VHF.",
+      "scope": "French waters and maritime VHF",
+      "type": "Limited scope · domestic radio authority guidance",
+      "authority": "anfr.fr",
+      "url": "https://www.anfr.fr/gerer/radiomaritime/faq",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0101",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid open fires and beach barbecues; ask the collectivity about private-event permits.",
+      "scope": "Public areas and beaches",
+      "type": "Limited scope · territorial agency guidance",
+      "authority": "agencedelenvironnement.fr",
+      "url": "https://www.agencedelenvironnement.fr/en/page/on-the-beach",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0102",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check reserve zoning and mooring rules before boating.",
+      "scope": "Marine reserve and specified coastal areas",
+      "type": "Limited scope · territorial agency guidance",
+      "authority": "agencedelenvironnement.fr",
+      "url": "https://www.agencedelenvironnement.fr/fr/page/sur-l-eau",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0103",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Respect site notices and ask the authority before moving material or undertaking work.",
+      "scope": "Gustavia",
+      "type": "Limited scope · official territorial document",
+      "authority": "actes.eservices-comstbarth.fr",
+      "url": "https://actes.eservices-comstbarth.fr/PJ/Deliberation%20CT/Deliberation%20CT_2021/2021_039_ct_annexe_1.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0104",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not take dogs onto beaches; follow wildlife and habitat notices.",
+      "scope": "Island beaches",
+      "type": "Limited scope · territorial agency guidance",
+      "authority": "agencedelenvironnement.fr",
+      "url": "https://www.agencedelenvironnement.fr/en/page/on-the-beach",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0033",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Complete outgoing clearance and retain the customs-stamped certificate; arrange printing and endorsement when required.",
+      "scope": "Departure · Pleasure-boat captains departing by sea",
+      "type": "Limited scope · government maritime guidance",
+      "authority": "demarche.numerique.gouv.fr",
+      "url": "https://demarche.numerique.gouv.fr/commencer/declaration-clearance-antilles",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0034",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check receiving-territory declarations and allowances before taking purchases to mainland France or an overseas department.",
+      "scope": "Departure · Goods arriving from Saint Barthélemy",
+      "type": "Limited scope · customs guidance",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/fiche/cas-particuliers-de-lile-de-saint-martin-et-de-lile-de-saint-barthelemy",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0035",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not collect beach souvenirs; check the species and all export and destination documents before buying coral.",
+      "scope": "Departure · Coral and coastal souvenirs",
+      "type": "Limited scope · environmental agency guidance",
+      "authority": "agencedelenvironnement.fr",
+      "url": "https://www.agencedelenvironnement.fr/en/page/on-the-beach",
+      "checked": "2026-12-16"
     }
   ],
   "SC": [
@@ -6546,6 +10396,72 @@
       "authority": "Legislative Assembly of El Salvador",
       "url": "https://www.asamblea.gob.sv/sites/default/files/2025-08/19830038%20CONSTITUCIO%CC%81N%20DE%20LA%20REPU%CC%81BLICA.pdf#page=5",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-684",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Check current restrictions with each protected area before visiting",
+      "scope": "Protected natural areas during a holiday period",
+      "type": "Limited scope · Environment ministry announcement",
+      "authority": "ambiente.gob.sv",
+      "url": "https://www.ambiente.gob.sv/anp-libres-de-plastico-de-un-solo-uso/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0803",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Protect natural resources and follow site conservation rules in protected areas",
+      "scope": "Protected natural areas",
+      "type": "Limited scope · legislation",
+      "authority": "rcc.marn.gob.sv",
+      "url": "https://rcc.marn.gob.sv/bitstream/handle/123456789/290/LEY_AREAS_NATURALES_PROTEGIDAS.pdf?isAllowed=y&sequence=1",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0804",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not collect wildlife or natural material in a protected area without required authorization",
+      "scope": "Protected natural areas",
+      "type": "Limited scope · legislation",
+      "authority": "rcc.marn.gob.sv",
+      "url": "https://rcc.marn.gob.sv/bitstream/handle/123456789/290/LEY_AREAS_NATURALES_PROTEGIDAS.pdf?isAllowed=y&sequence=1",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0222",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If a Salvadoran child travels without both parents, arrange the required authorization from the absent parent.",
+      "scope": "Departure · Salvadoran children and adolescents",
+      "type": "Limited scope · official migration guidance",
+      "authority": "migracion.gob.sv",
+      "url": "https://www.migracion.gob.sv/control-migratorio-preguntas/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0223",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check with the environment ministry before exporting wildlife or wildlife products.",
+      "scope": "Departure · Wildlife imports exports and re-exports",
+      "type": "Limited scope · official ministry service",
+      "authority": "ambiente.gob.sv",
+      "url": "https://www.ambiente.gob.sv/servicios/permiso-para-exportacion-importacion-y-reexportacion-de-especies-de-vida-silvestre/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0224",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Confirm the species and required authorization with the ministry before travel.",
+      "scope": "Departure · Wildlife movement",
+      "type": "Limited scope · official ministry service",
+      "authority": "ambiente.gob.sv",
+      "url": "https://www.ambiente.gob.sv/servicios/permiso-para-exportacion-importacion-y-reexportacion-de-especies-de-vida-silvestre/",
+      "checked": "2026-12-16"
     }
   ],
   "TW": [
@@ -6761,6 +10677,28 @@
       "authority": "Trinidad and Tobago Ministry of Agriculture",
       "url": "https://agriculture.gov.tt/media-releases/2025-sea-turtle-nesting-season-begins-march-1st/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0244",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Contact the Forestry Division before exporting wild plants or animals.",
+      "scope": "Departure · Wild flora and fauna exports",
+      "type": "Limited scope · official forestry service",
+      "authority": "agriculture.gov.tt",
+      "url": "https://agriculture.gov.tt/about-us/divisions/forestry-division/permit-export-wild-flora-fauna/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0245",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check Trinidad and Tobago export requirements separately before departing with wildlife products.",
+      "scope": "Departure · Regulated fisheries imports",
+      "type": "Limited scope · official fisheries import guidance",
+      "authority": "agriculture.gov.tt",
+      "url": "https://agriculture.gov.tt/about-us/divisions/fisheries-division/import-applications-and-duty-relief-licence-commonly-referred-to-as-ministers-licence/",
+      "checked": "2026-12-16"
     }
   ],
   "AO": [
@@ -6941,6 +10879,17 @@
       "authority": "Saint Pierre and Miquelon Tourism",
       "url": "https://www.tourisme-saint-pierre-et-miquelon.com/en/12-practical-tips.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-581",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Keep spare batteries in the cabin and confirm current power-bank limits with the operating airline.",
+      "scope": "Air Saint-Pierre-operated flights",
+      "type": "Limited scope · carrier policy",
+      "authority": "airsaintpierre.com",
+      "url": "https://www.airsaintpierre.com/travel-informations/dangerous-goods",
+      "checked": "2026-12-16"
     }
   ],
   "AI": [
@@ -7022,6 +10971,83 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html?os=__",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "s15s16-945",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "If extending a regional visa check the current testing procedure with the residency directorate.",
+      "scope": "First extension of an official regional visa",
+      "type": "Limited scope · regional government service",
+      "authority": "services.gov.krd",
+      "url": "https://services.gov.krd/en/service/moi-56-en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-949",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Obtain official guidance and any required licence before transporting wild animals.",
+      "scope": "Wild-animal imports",
+      "type": "Limited scope · regional environment authority",
+      "authority": "gov.krd",
+      "url": "https://gov.krd/boe-en/services/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-951",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry protected power banks in cabin baggage and check capacity and carrier rules for every flight.",
+      "scope": "Passenger power banks",
+      "type": "Limited scope · international aviation instruction",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1107",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Check your admitted stay and extension eligibility and apply before expiry.",
+      "scope": "Eligible visitors seeking visa extension",
+      "type": "Limited scope · regional government service",
+      "authority": "services.gov.krd",
+      "url": "https://services.gov.krd/en/service/moi-56-en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1108",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm current payment arrangements with the crossing before paying border levies.",
+      "scope": "Customs duties and taxes at border crossings",
+      "type": "Limited scope · regional government notice",
+      "authority": "gov.krd",
+      "url": "https://gov.krd/dmi-en/activities/news-and-press-releases/2023/october/customs-duties-at-border-crossings-will-now-be-levied-in-iraqi-dinar/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1119",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Ask the board about licensing seasons and permitted species before hunting.",
+      "scope": "People intending to hunt",
+      "type": "Limited scope · regional government service",
+      "authority": "gov.krd",
+      "url": "https://gov.krd/boe-en/services/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0306",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Carry your passport and accepted evidence of lawful stay; confirm checkpoint requirements.",
+      "scope": "Departure · Foreigners departing the Kurdistan Region",
+      "type": "Limited scope · regional government",
+      "authority": "visit.gov.krd",
+      "url": "https://visit.gov.krd/travel-to-kri",
+      "checked": "2026-12-16"
     }
   ],
   "TN": [
@@ -7259,6 +11285,28 @@
       "authority": "US Department of State",
       "url": "https://2021-2025.state.gov/wp-content/uploads/2022/04/MAURITANIA-2021-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf#page=4",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-506",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry a recent prescription and confirm your medicine and entry route with Mauritanian Customs.",
+      "scope": "Travelers carrying medicines",
+      "type": "Limited scope · customs guidance",
+      "authority": "douanes.mr",
+      "url": "https://www.douanes.mr/view/BDm2Xn9/B19A7B10eJG",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-507",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash and valuables as directed; check outbound limits and documentation with Customs.",
+      "scope": "Entry and departure",
+      "type": "Limited scope · customs guidance",
+      "authority": "douanes.mr",
+      "url": "https://www.douanes.mr/view/9YnAzN0/bDYrylLAd34",
+      "checked": "2026-12-16"
     }
   ],
   "SH": [
@@ -7327,6 +11375,17 @@
       "authority": "UK legislation, St Helena constitutional schedule",
       "url": "https://www.legislation.gov.uk/uksi/2009/1751/schedule/paragraph/15/data.htm",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0205",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and applicable CITES documents with Saint Helena Biosecurity before taking it abroad.",
+      "scope": "Departure · CITES Appendix I–III specimens",
+      "type": "Limited scope · official biosecurity guidance",
+      "authority": "sainthelena.gov.sh",
+      "url": "https://www.sainthelena.gov.sh/st-helena/government/portfolios/environment-natural-resources-planning/agriculture-and-natural-resources-division/biosecurity-st-helena/",
+      "checked": "2026-12-16"
     }
   ],
   "LV": [
@@ -7476,6 +11535,28 @@
       "authority": "Republic of the Congo General Secretariat of Government",
       "url": "https://www.sgg.cg/fr/journal-officiel/constitution.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0184",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid photographing sensitive sites and check locally before using a camera or drone.",
+      "scope": "Sensitive sites",
+      "type": "Advisory · consular advice",
+      "authority": "diplomatie.gouv.fr",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/congo/conseils-aux-voyageurs-informations-utiles",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0055",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Keep customs-duty payment evidence and check separately whether your object needs heritage or export clearance.",
+      "scope": "Departure · Antiques and traditional objects",
+      "type": "Limited scope · host event customs guidance",
+      "authority": "afdb.congo-annualmeetings.cg",
+      "url": "https://afdb.congo-annualmeetings.cg/formalites-douanieres/",
+      "checked": "2026-12-16"
     }
   ],
   "GQ": [
@@ -7992,6 +12073,17 @@
       "authority": "Sudan legislature via FAOLEX",
       "url": "https://www.fao.org/faolex/en/documents/LEX-FAOC197764/wildlife-and-national-parks-protection-act-of-1986-sdn-1986",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-636",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Ask Sudan Customs about current reporting and currency limits before entering or leaving.",
+      "scope": "Travelers carrying foreign currency across borders",
+      "type": "Limited scope · central bank circular",
+      "authority": "cbos.gov.sd",
+      "url": "https://cbos.gov.sd/ar/node/23788/",
+      "checked": "2026-12-16"
     }
   ],
   "BN": [
@@ -8150,6 +12242,17 @@
       "authority": "Nauru Trade Portal",
       "url": "https://nauru.tradeportal.org/media/Illicit%20Drugs%20Control%20Act%202004.pdf#page=8",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-556",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Obtain the applicable fishing authorization before fishing and check local management-area restrictions.",
+      "scope": "Non-Nauruan citizens fishing in fisheries waters",
+      "type": "Limited scope · consolidated regulation",
+      "authority": "ronlaw.gov.nr",
+      "url": "https://ronlaw.gov.nr/assets/docs%2Flaws%2F2026%2FCoastal%20Fisheries%20and%20Aquaculture%20Regulations%202026_serv5%20%281%29.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "VU": [
@@ -8207,6 +12310,28 @@
       "authority": "Vanuatu Tourism Office",
       "url": "https://www.vanuatu.travel/en/cultural-etiquette-for-hiking-in-vanuatu",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0263",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check the exact item and obtain any required permit before exporting cultural objects, wildlife or kava.",
+      "scope": "Departure · Listed restricted exports",
+      "type": "Limited scope · official customs regulation",
+      "authority": "vanuatucustoms.gov.vu",
+      "url": "https://vanuatucustoms.gov.vu/home/section/customs/travellers/prohibited-exports.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0264",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Contact the environment department and arrange any required CITES documents and inspection before departure.",
+      "scope": "Departure · Listed CITES specimens",
+      "type": "Limited scope · official environment agency",
+      "authority": "depc.gov.vu",
+      "url": "https://depc.gov.vu/index.php/forms-and-fees/cites",
+      "checked": "2026-12-16"
     }
   ],
   "LU": [
@@ -8376,6 +12501,17 @@
       "authority": "United States Antarctic Program",
       "url": "https://www.usap.gov/usapgov/travelAndDeployment/documents/USAP-Participant-Guide-2026.pdf#page=46",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0016",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Enter an Antarctic Specially Protected Area only under the appropriate permit and follow its conditions.",
+      "scope": "Antarctic Specially Protected Areas",
+      "type": "Guidance · treaty protocol",
+      "authority": "documents.ats.aq",
+      "url": "https://documents.ats.aq/cep/handbook/Annex_V_e.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "BW": [
@@ -8444,6 +12580,17 @@
       "authority": "Government of Botswana",
       "url": "https://gov.bw/sites/default/files/2020-03/Waste%20Management%20Act_1.pdf#page=15",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0139",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check each ingredient and required permissions with Botswana’s medicines authority before travel.",
+      "scope": "Traveler medicine import and local possession",
+      "type": "Limited scope · official statute text",
+      "authority": "bomra.co.bw",
+      "url": "https://www.bomra.co.bw/wp-content/uploads/2026/06/Medicines-and-Related-Substances-Act-2025-2.pdf#page=32",
+      "checked": "2026-12-16"
     }
   ],
   "MV": [
@@ -8558,6 +12705,39 @@
       "authority": "Mauritius Attorney General's Office",
       "url": "https://attorneygeneral.govmu.org/Documents/Laws%20of%20Mauritius/A-Z%20Acts/C/Co/Constitution%2C%20GN%2054%20of%201968.pdf#page=16",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-515",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not pack vaping products without first checking their treatment with Mauritius Customs.",
+      "scope": "Imports of covered vaping goods",
+      "type": "Limited scope · government notification",
+      "authority": "qr.wto.org",
+      "url": "https://qr.wto.org/en/qrs/9845/11110",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-516",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check the site's classification and any activity permits with the parks authority.",
+      "scope": "Statutory open and closed reserves",
+      "type": "Limited scope · legislation",
+      "authority": "attorneygeneral.govmu.org",
+      "url": "https://attorneygeneral.govmu.org/Documents/Laws%20of%20Mauritius/A-Z%20Acts/N/Na/National%20Terrestrial%20Biodiversity%20and%20National%20Parks%20Act-I9.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0604",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Contact the Mauritius Film Development Corporation before organizing a film shoot.",
+      "scope": "Film producers",
+      "type": "Limited scope · government regulatory guidance",
+      "authority": "mauritiusfilm.govmu.org",
+      "url": "https://mauritiusfilm.govmu.org/mfdc/?page_id=2648",
+      "checked": "2026-12-16"
     }
   ],
   "RU": [
@@ -8615,6 +12795,61 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-616",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "If traveling on a unified e-visa carry medical insurance valid in Russia for your entire stay unless an official reciprocal exemption applies.",
+      "scope": "Unified e-visa holders",
+      "type": "Guidance · official consular guidance",
+      "authority": "evisa.kdmid.ru",
+      "url": "https://evisa.kdmid.ru/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-619",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check adult tobacco and alcohol allowances and separately verify vape hardware and liquids before packing.",
+      "scope": "Adult personal-use tobacco and alcohol imports",
+      "type": "Limited scope · official customs guidance",
+      "authority": "domodedovo.customs.gov.ru",
+      "url": "https://domodedovo.customs.gov.ru/folder/8488",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-621",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Check Aeroflot's current power-bank capacity and stowage rules before each flight.",
+      "scope": "Passengers carrying power banks",
+      "type": "Limited scope · carrier policy",
+      "authority": "aeroflot.ru",
+      "url": "https://www.aeroflot.ru/info/security/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-622",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Obtain the appropriate Sochi park pass or special-zone permission and check trail fees and closures.",
+      "scope": "Access depends on park zone and trail",
+      "type": "Guidance · park authority guidance",
+      "authority": "npsochi.ru",
+      "url": "https://npsochi.ru/tickets/propusk/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0197",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check classification and obtain any required cultural export documents before departure.",
+      "scope": "Departure · Cultural valuables",
+      "type": "Limited scope · prior government customs guidance finding",
+      "authority": "tokyo.mid.ru",
+      "url": "https://tokyo.mid.ru/upload/frl/425/20250123/015/39l8l4xisiqag4l8i0h2geycpafdr0z5.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "DZ": [
@@ -8705,6 +12940,28 @@
       "authority": "Algerian Official Gazette",
       "url": "https://www.joradp.dz/FTP/jo-francais/2025/F2025012.pdf#page=16",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0265",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Do not manually use a mobile phone while driving a moving vehicle.",
+      "scope": "Drivers of moving vehicles",
+      "type": "Limited scope · official gazette",
+      "authority": "joradp.dz",
+      "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026036.pdf#page=10",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0266",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid photographing military or guarded sites and ask authorities about filming permissions.",
+      "scope": "Military or guarded locations",
+      "type": "Advisory · foreign government advice",
+      "authority": "diplomatie.belgium.be",
+      "url": "https://diplomatie.belgium.be/fr/pays/algerie/voyager-en-algerie-conseils-aux-voyageurs/legislation-locale-en-algerie",
+      "checked": "2026-12-16"
     }
   ],
   "KG": [
@@ -8953,6 +13210,28 @@
       "authority": "UK Home Office",
       "url": "https://www.gov.uk/government/publications/pakistan-country-policy-and-information-notes/country-policy-and-information-note-christians-and-christian-converts-pakistan-july-2026-accessible",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-578",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Check current declaration and export limits with Pakistan Customs and the State Bank before travel.",
+      "scope": "International arrivals and departures",
+      "type": "Limited scope · government customs FAQ",
+      "authority": "fto.gov.pk",
+      "url": "https://fto.gov.pk/assets/img/FAQs_Customs.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0685",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Keep left and wear a seat belt; follow posted speed limits and current road notices.",
+      "scope": "Road users",
+      "type": "Advisory · official guidance",
+      "authority": "nhmp.gov.pk",
+      "url": "https://www.nhmp.gov.pk/public/travel-advisory",
+      "checked": "2026-12-16"
     }
   ],
   "CM": [
@@ -9089,6 +13368,39 @@
       "authority": "Government of Palau",
       "url": "https://www.palaugov.pw/about-palau/constitution/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-605",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not bring or use e-cigarettes or covered components in Palau; ask Customs about a specific product.",
+      "scope": "Electronic cigarettes and covered components",
+      "type": "Limited scope · official customs guidance",
+      "authority": "pristineparadisepalau.com",
+      "url": "https://pristineparadisepalau.com/customs/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-606",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Arrange the correct permit and confirm current site access before visiting the Rock Islands or Jellyfish Lake.",
+      "scope": "Rock Islands Southern Lagoon visitors",
+      "type": "Limited scope · state site-management guidance",
+      "authority": "kororstategov.com",
+      "url": "https://www.kororstategov.com/pdf/Fact%20Sheet_2.15.13.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0190",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check the exact species and current Palau authorization before packing shells or marine specimens.",
+      "scope": "Departure · Specified marine species and parts",
+      "type": "Limited scope · legislation UNODC copy",
+      "authority": "sherloc.unodc.org",
+      "url": "https://sherloc.unodc.org/cld/en/legislation/plw/palau_national_code_-_title_27_fishing/chapter_12/section_1204-1205/section_1204-1205.html",
+      "checked": "2026-12-16"
     }
   ],
   "BS": [
@@ -9146,6 +13458,28 @@
       "authority": "Government of The Bahamas",
       "url": "https://cdn.bahamas.gov.bs/tenant/tenantbngisc/documents/All%20Documents/1973-10801-20240627154256.pdf#page=22",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0043",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Confirm current species, season and vessel limits before taking a sport-fishing catch out of The Bahamas.",
+      "scope": "Departure · Departures on permitted foreign sport-fishing vessels",
+      "type": "Limited scope · tourism authority guidance",
+      "authority": "bahamas.com",
+      "url": "https://www.bahamas.com/plan-your-trip/fishing/fishing-faq",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0044",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Identify your item's species and schedule and confirm any required permit before export.",
+      "scope": "Departure · Scheduled wildlife specimens",
+      "type": "Limited scope · law",
+      "authority": "laws.bahamas.gov.bs",
+      "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2004/2004-0026/2004-0026_1.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "AG": [
@@ -9236,6 +13570,17 @@
       "authority": "Government of Antigua and Barbuda",
       "url": "https://laws.gov.ag/wp-content/uploads/2018/08/cap-250.pdf#page=4",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0007",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "For more than USD 10000 equivalent in cash or negotiable bearer instruments, contact ONDCP well before departure and follow its declaration and approval process.",
+      "scope": "Departure · Outbound cash or bearer instruments exceeding USD 10000 equivalent",
+      "type": "Limited scope · government guidance",
+      "authority": "ondcp.gov.ag",
+      "url": "https://ondcp.gov.ag/files/forms/Requirement-to-complete-declaration-forms-for-travellers-A.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "BQ": [
@@ -9304,6 +13649,17 @@
       "authority": "STINAPA Bonaire, protected-area manager",
       "url": "https://stinapabonaire.org/contact/frequently-asked-questions/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0120",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Check local smoking and vaping rules on the island and at your venue.",
+      "scope": "Saba tobacco and related-product sales",
+      "type": "Limited scope · local ordinance official text",
+      "authority": "lokaleregelgeving.overheid.nl",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR740384",
+      "checked": "2026-12-16"
     }
   ],
   "SI": [
@@ -9372,6 +13728,17 @@
       "authority": "Financial Administration of Slovenia",
       "url": "https://www.fu.gov.si/en/life_events_individuals/travellers_personal_luggage/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0744",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Respect local customs and check attire requirements at individual venues.",
+      "scope": "Visitors respecting local customs",
+      "type": "Advisory · destination etiquette guidance",
+      "authority": "visit-idrija.si",
+      "url": "https://www.visit-idrija.si/mma/Tips_for_Responsible_Traveller.pdf/2022092914122143/?m=1664453541#page=3",
+      "checked": "2026-12-16"
     }
   ],
   "KI": [
@@ -9497,6 +13864,17 @@
       "authority": "Andorra Official Gazette",
       "url": "https://bopa.mca.ad/en/llei/25-2004/art-19",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0002",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and required export or re-export documents with Andorra's environment department.",
+      "scope": "Departure · Wild animals and animal products",
+      "type": "Limited scope · government guidance",
+      "authority": "govern.ad",
+      "url": "https://www.govern.ad/ca/tematiques/medi-ambient-i-sostenibilitat/medi-natural-i-biodiversitat/fauna/tinenca-transport-importacio-i-exportacio-de-la-fauna",
+      "checked": "2026-12-16"
     }
   ],
   "CL": [
@@ -9554,6 +13932,17 @@
       "authority": "Library of the National Congress of Chile",
       "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=ley-de-culto",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0060",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Request your pet's SAG export certificate in advance and check destination-specific health requirements.",
+      "scope": "Departure · Dogs cats and ferrets leaving Chile",
+      "type": "Limited scope · government veterinary guidance",
+      "authority": "sag.gob.cl",
+      "url": "https://www.sag.gob.cl/guia-de-tramite/autorizacion-sanitaria-para-salir-de-chile-con-perros-gatos-y-hurones",
+      "checked": "2026-12-16"
     }
   ],
   "LS": [
@@ -9644,6 +14033,17 @@
       "authority": "Lesotho legislation via FAOLEX",
       "url": "https://faolex.fao.org/docs/pdf/les41401.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0524",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left and check road and weather conditions before mountain travel.",
+      "scope": "Public roads",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/lesotho",
+      "checked": "2026-12-16"
     }
   ],
   "PN": [
@@ -9712,6 +14112,61 @@
       "authority": "Pitcairn Islands legislature via FAOLEX",
       "url": "https://faolex.fao.org/docs/pdf/pit75220.pdf",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-584",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Before taking alcohol to Pitcairn confirm the licence process with local authorities.",
+      "scope": "Alcohol imports",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/pitcairn-island/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-586",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Ask Pitcairn Police about licensing before planning to ride a quad bike.",
+      "scope": "Longer-term visitors using quad bikes",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/pitcairn-island/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0689",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Plan for no mobile network and check internet access and charges with your host.",
+      "scope": "Visitor connectivity",
+      "type": "Advisory · consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/pitcairn-island/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0691",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "For a church visit wear tidy casual clothing and respect local observance.",
+      "scope": "Church visitors",
+      "type": "Advisory · official tourism guidance",
+      "authority": "visitpitcairn.pn",
+      "url": "https://www.visitpitcairn.pn/already-booked",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0692",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check current marine conservation regulations before diving or anchoring.",
+      "scope": "Diving and anchoring",
+      "type": "Limited scope · law",
+      "authority": "static1.squarespace.com",
+      "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/655853003a72a15e2d5ff09b/1700287239469/Cap%2B48%2B-%2BPitcairn%2BIslands%2BMarine%2BProtected%2BArea%2B2017%2BRev%2BEd.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "NF": [
@@ -9725,6 +14180,105 @@
       "authority": "Norfolk Island Church of England",
       "url": "https://norfolkislandchurchofengland.com/about-us/frequently-asked-questions/",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "s15s16-538",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For an Australian international border crossing declare cash of AUD 10,000 or more or equivalent; ask ABF about your island leg.",
+      "scope": "Australian international border legs",
+      "type": "Limited scope · border force guidance",
+      "authority": "abf.gov.au",
+      "url": "https://www.abf.gov.au/form-listing/forms/b465.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-539",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check permission and any personal-traveler exception with ABF before bringing vaping goods.",
+      "scope": "International import into Australia",
+      "type": "Limited scope · border force guidance",
+      "authority": "abf.gov.au",
+      "url": "https://www.abf.gov.au/prohibited-goods-subsite/Pages/nicotine-electronic-cigarettes-vapes.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-544",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check whether your planned activity needs a park permit before arranging it.",
+      "scope": "Specified park activities",
+      "type": "Limited scope · park authority",
+      "authority": "norfolkislandnationalpark.gov.au",
+      "url": "https://norfolkislandnationalpark.gov.au/plan/plan-your-trip/permits/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0625",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check roaming, device compatibility and local SIM or eSIM options before relying on your mainland plan.",
+      "scope": "Mobile connectivity",
+      "type": "Advisory · park authority guidance",
+      "authority": "norfolkislandnationalpark.gov.au",
+      "url": "https://norfolkislandnationalpark.gov.au/plan/plan-your-trip/phone-internet/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0628",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check the exact substance and applicable authorization with local authorities before carrying it.",
+      "scope": "Controlled hallucinogenic substances",
+      "type": "Limited scope · primary law",
+      "authority": "legislation.gov.au",
+      "url": "https://www.legislation.gov.au/C2015Q00116/latest/text",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0631",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave wreck material undisturbed and check site-specific protections and permit requirements before diving or salvage.",
+      "scope": "Protected underwater cultural heritage",
+      "type": "Limited scope · primary law index",
+      "authority": "legislation.gov.au",
+      "url": "https://www.legislation.gov.au/C2018A00085/2026-07-01/2026-07-01/text",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0632",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Stay on marked tracks, take rubbish away and do not feed wildlife.",
+      "scope": "Norfolk Island National Park",
+      "type": "Limited scope · park authority guidance",
+      "authority": "norfolkislandnationalpark.gov.au",
+      "url": "https://norfolkislandnationalpark.gov.au/plan/plan-your-trip/staying-safe/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0633",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave natural materials in place in the national park and ask the park about any proposed activity.",
+      "scope": "Norfolk Island National Park",
+      "type": "Limited scope · park authority guidance",
+      "authority": "norfolkislandnationalpark.gov.au",
+      "url": "https://norfolkislandnationalpark.gov.au/plan/plan-your-trip/staying-safe/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0170",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check species and permit requirements for international travel; check separate wildlife and biosecurity rules for mainland travel.",
+      "scope": "Departure · International versus domestic movements",
+      "type": "Limited scope · prior federal legislation finding",
+      "authority": "legislation.gov.au",
+      "url": "https://www.legislation.gov.au/C2004A00485/2026-02-20/2026-02-20/text/original/pdf/2",
+      "checked": "2026-12-16"
     }
   ],
   "WF": [
@@ -9826,6 +14380,50 @@
       "authority": "Légifrance, French foreign entry and residence code",
       "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042772102/2026-07-29",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-808",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete and submit the phytosanitary form; check the process if arriving by sea.",
+      "scope": "All entrants; distribution method described for air arrivals",
+      "type": "Guidance · official government guidance",
+      "authority": "wallis-et-futuna.gouv.fr",
+      "url": "https://www.wallis-et-futuna.gouv.fr/index.php/Actualites/Mise-a-jour-de-la-fiche-phytosanitaire-d-entree-sur-le-territoire-de-Wallis-et-Futuna",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-809",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Keep eligible power banks in your cabin baggage and check capacity and other limits with each operating airline.",
+      "scope": "Only flights operated by Aircalin",
+      "type": "Limited scope · carrier rule",
+      "authority": "aircalin.com",
+      "url": "https://www.aircalin.com/en/baggages/checked-baggages",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-811",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check ownership and ask permission where needed before visiting a site or using a beach in front of a home.",
+      "scope": "Private attractions and beaches in front of homes",
+      "type": "Advisory · visitor guidance",
+      "authority": "wallis-futuna.travel",
+      "url": "https://wallis-futuna.travel/en/maps/25-a-voir-a-faire/infos-pratiques",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0940",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress appropriately and follow local church and heritage-site customs.",
+      "scope": "Visitors to churches and heritage sites",
+      "type": "Advisory · territorial tourism guidance",
+      "authority": "wallis-futuna.travel",
+      "url": "https://wallis-futuna.travel/en/maps/25-a-voir-a-faire/infos-pratiques",
+      "checked": "2026-12-16"
     }
   ],
   "HK": [
@@ -9982,6 +14580,17 @@
       "authority": "Hong Kong Antiquities and Monuments Office",
       "url": "https://www.amo.gov.hk/en/archaeology/application-licence/index.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0417",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check your exact medicine with Hong Kong authorities and carry the required prescription or authorization.",
+      "scope": "Travelers carrying medicines",
+      "type": "Limited scope · official government explanation",
+      "authority": "info.gov.hk",
+      "url": "https://www.info.gov.hk/gia/general/202610/21/P2026102100405.htm",
+      "checked": "2026-12-16"
     }
   ],
   "BM": [
@@ -10039,6 +14648,94 @@
       "authority": "Bermuda Laws Online",
       "url": "https://bermudalaws.bm/Laws/Consolidated%20Law/1968/Bermuda%20Constitution%20Order%201968#page=17",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0106",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Use the customs rate applicable to the import date when declaring goods.",
+      "scope": "Imported-goods customs valuation",
+      "type": "Limited scope · customs administrative guidance",
+      "authority": "www2.gov.bm",
+      "url": "https://www2.gov.bm/weekly-exchange-rates-importers",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0107",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Do not assume decriminalization permits cannabis use or import; check your medicine with Bermuda authorities.",
+      "scope": "Cannabis possession and public use",
+      "type": "Limited scope · government ministerial statement",
+      "authority": "www2.gov.bm",
+      "url": "https://www2.gov.bm/news/ministerial-statement-clarification-legal-status-cannabis-possession",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0108",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Obtain a parks drone permit and check separate aviation permissions before flying.",
+      "scope": "Drone flights in national parks",
+      "type": "Limited scope · parks agency guidance",
+      "authority": "www2.gov.bm",
+      "url": "https://www2.gov.bm/services/parks-special-permit-small-unmanned-aircraft",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0109",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Do not visit Nonsuch independently; ask the department about authorized supervised visits.",
+      "scope": "Nonsuch Island",
+      "type": "Limited scope · government reserve guidance",
+      "authority": "gov.bm",
+      "url": "https://www.gov.bm/about-nonsuch-island",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0110",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Check a wreck’s classification and required permission before diving or removing anything.",
+      "scope": "Historic wrecks and marine heritage",
+      "type": "Limited scope · statute official text",
+      "authority": "bermudalaws.bm",
+      "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/2001/Historic%20Wrecks%20Act%202001",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0111",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not disturb or collect wildlife; check species-specific rules and permits.",
+      "scope": "Protected species",
+      "type": "Limited scope · government wildlife guidance",
+      "authority": "gov.bm",
+      "url": "https://www.gov.bm/articles/protected-animals",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0036",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Researchers should obtain applicable sample-export and CITES permits before leaving Bermuda.",
+      "scope": "Departure · Marine scientific research samples",
+      "type": "Limited scope · government research guidance",
+      "authority": "gov.bm",
+      "url": "https://www.gov.bm/online-services/apply-do-marine-scientific-research-bermuda",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0037",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Identify the species and arrange any required CITES document and export-day inspection before travel.",
+      "scope": "Departure · CITES specimens and derivatives",
+      "type": "Limited scope · government permit guidance",
+      "authority": "www3.gov.bm",
+      "url": "https://www3.gov.bm/online-services/movement-endangered-species-items",
+      "checked": "2026-12-16"
     }
   ],
   "BB": [
@@ -10129,6 +14826,17 @@
       "authority": "Barbados Office of the Attorney General",
       "url": "https://oag.gov.bb/attachments/Control%20of%20Disposable%20Plastice%20Act%2C%202020-8.pdf#page=12",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0023",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check your specimen with the CITES Management Authority and obtain any required export or re-export document.",
+      "scope": "Departure · Second Schedule specimens in international trade",
+      "type": "Limited scope · law",
+      "authority": "agriculture.gov.bb",
+      "url": "https://agriculture.gov.bb/attachments/CITES%20Act_1.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "NG": [
@@ -10208,6 +14916,61 @@
       "authority": "Nigeria Customs Service, CET Schedule 4 absolute import prohibitions",
       "url": "https://customs.gov.ng/wp-content/uploads/2025/12/CET-Schedules.pdf#page=5",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-546",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered currency or valuables at US$10,000 or more and present the declaration to Customs.",
+      "scope": "Entry and departure",
+      "type": "Limited scope · customs portal",
+      "authority": "cdf.nigeriatradehub.gov.ng",
+      "url": "https://cdf.nigeriatradehub.gov.ng/new/cdf.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-547",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check current allowances with Nigeria Customs and ask separately about vaping goods.",
+      "scope": "Visitor baggage",
+      "type": "Advisory · consular guidance",
+      "authority": "cgonbuea.org",
+      "url": "https://www.cgonbuea.org/customs-service/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-549",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Check the operating airline's current power-bank rules for every flight.",
+      "scope": "Flights operated by Nigerian airlines",
+      "type": "Limited scope · aviation authority",
+      "authority": "ncaa.gov.ng",
+      "url": "https://www.ncaa.gov.ng/documents/all-operators-letter-aol/safety-requirements-for-the-carriage-of-power-banks-on-aircraft/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0171",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check whether your object is an antiquity and obtain any required museum commission permit before export.",
+      "scope": "Departure · Antiquities",
+      "type": "Limited scope · legislation UNESCO copy",
+      "authority": "media.unesco.org",
+      "url": "https://media.unesco.org/sites/default/files/webform/mhm001/ncmm-act-n19-lfn-2022.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0172",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask NAQS and the environment ministry which wildlife and CITES permits your specimen needs.",
+      "scope": "Departure · Wildlife import and export",
+      "type": "Limited scope · official quarantine procedure",
+      "authority": "naqs.gov.ng",
+      "url": "https://naqs.gov.ng/wp-content/uploads/2020/07/NAQS_SOP.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "GM": [
@@ -10276,6 +15039,17 @@
       "authority": "The Gambia Ministry of Environment",
       "url": "https://meccnar.gov.gm/parks-and-wildlife",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0360",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check access and any guide or permit requirements with the specific reserve.",
+      "scope": "Designated protected areas",
+      "type": "Limited scope · official authority information",
+      "authority": "meccnar.gov.gm",
+      "url": "https://meccnar.gov.gm/information-protected-areas-gambia",
+      "checked": "2026-12-16"
     }
   ],
   "X-CLP": [
@@ -10289,6 +15063,39 @@
       "authority": "Légifrance",
       "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000048567048",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "s15s16-882",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check each ingredient and quantity with French authorities and every boarding or transit jurisdiction before packing.",
+      "scope": "Controlled medicines on the itinerary",
+      "type": "Limited scope · French customs guidance",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1035",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Confirm operator recognition and the appropriate Clipperton call sign with ANFR before transmitting.",
+      "scope": "Amateur-radio operators",
+      "type": "Limited scope · French regulator guidance",
+      "authority": "anfr.fr",
+      "url": "https://www.anfr.fr/gerer/radioamateurs/les-indicatifs",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0288",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Plan departure within your authorization and apply for any renewal at least 15 days before expiry.",
+      "scope": "Departure · Clipperton access authorizations",
+      "type": "Limited scope · official legislation indexed excerpt",
+      "authority": "legifrance.gouv.fr",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048568177",
+      "checked": "2026-12-16"
     }
   ],
   "UM": [
@@ -10313,6 +15120,94 @@
       "authority": "US Fish and Wildlife Service",
       "url": "https://www.fws.gov/apps/sites/default/files/documents/2025-01/midway-atoll-nwr-visitor-map-nov-2024.pdf#page=1",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "s15s16-755",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Confirm access and traveler documents with the responsible refuge before planning a trip.",
+      "scope": "Henderson Field transient aircraft",
+      "type": "Limited scope · official refuge and aviation guidance",
+      "authority": "fws.gov",
+      "url": "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge/rules-and-policies",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-757",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Before an authorized visit ask your operator and insurer about medical care and evacuation coverage for your route.",
+      "scope": "Authorized refuge visitors",
+      "type": "Limited scope · official agency information",
+      "authority": "fws.gov",
+      "url": "https://www.fws.gov/locations/palmyra-atoll-national-wildlife-refuge",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-759",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "On a qualifying U.S. international crossing report more than USD 10000 in currency and covered instruments; confirm the reporting process for your route.",
+      "scope": "Qualifying international movements",
+      "type": "Limited scope · official federal guidance",
+      "authority": "cbp.gov",
+      "url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-760",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check goods processing with CBP and the current administering agency before shipping to or from your specific island.",
+      "scope": "Goods moving to or from Midway Wake or Johnston",
+      "type": "Limited scope · federal regulation",
+      "authority": "govinfo.gov",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol1/pdf/CFR-2025-title19-vol1-sec7-2.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-764",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Confirm that your refuge authorizes the vehicle and recognizes your licence and documentation before driving.",
+      "scope": "Authorized vehicle operation",
+      "type": "Limited scope · federal regulation",
+      "authority": "govinfo.gov",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/pdf/CFR-2025-title50-vol9-sec27-31.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0882",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "For any authorized activity confirm fees with the refuge manager",
+      "scope": "Approved activity fees",
+      "type": "Limited scope · refuge authority guidance",
+      "authority": "fws.gov",
+      "url": "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0891",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Confirm boundaries and obtain any required fishing authorization before fishing",
+      "scope": "Monument fishing",
+      "type": "Limited scope · refuge authority guidance",
+      "authority": "fws.gov",
+      "url": "https://www.fws.gov/locations/pacific-islands-heritage-marine-national-monument/laws-and-regulations",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0250",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Leave objects and organisms in place and ask refuge staff about any research permission.",
+      "scope": "Departure · Visiting-vessel refuge use",
+      "type": "Limited scope · official refuge draft",
+      "authority": "fws.gov",
+      "url": "https://www.fws.gov/rivers/rivers/rivers/sites/default/files/documents/Palmyra%20Boating%20Compatibility-Determination-PANWR%20draft%20July%2012%202023.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "MH": [
@@ -10471,6 +15366,28 @@
       "authority": "Central Bank of Curaçao and Sint Maarten",
       "url": "https://www.centralbank.cw/faq/currency",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-689",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Check licence and insurance requirements and consider carrying an international driving permit",
+      "scope": "Visitors driving on the island",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/sint-maarten",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-690",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Obtain a dive tag before diving without a club and register your vessel with the manager",
+      "scope": "Independent diving and vessel operators in Man of War Shoal",
+      "type": "Guidance · Marine park manager",
+      "authority": "naturefoundationsxm.org",
+      "url": "https://naturefoundationsxm.org/marine-park/",
+      "checked": "2026-12-16"
     }
   ],
   "DM": [
@@ -10552,6 +15469,39 @@
       "authority": "Norwegian Polar Institute",
       "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "s15s16-s16-d-0129",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Before paying for an exclusive site or station ask the operator and Norwegian authorities to explain the authorization.",
+      "scope": "State land and private rights",
+      "type": "Limited scope · Norwegian government legal explanation",
+      "authority": "regjeringen.no",
+      "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-33-20142015/id2415895/?ch=6",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0136",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Ask Norwegian authorities before moving historic objects or expedition relics.",
+      "scope": "Cultural-object import export and return",
+      "type": "Limited scope · reserve regulation official translation",
+      "authority": "lovdata.no",
+      "url": "https://lovdata.no/dokument/SFE/forskrift/1971-12-17-9",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0045",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Plan aircraft routes and any necessary authorization with the Norwegian Polar Institute.",
+      "scope": "Departure · Aircraft operating near Nyrøysa",
+      "type": "Limited scope · regulation",
+      "authority": "lovdata.no",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2005-06-24-687",
+      "checked": "2026-12-16"
     }
   ],
   "YT": [
@@ -10655,6 +15605,105 @@
       "authority": "National Bank of the Republic of North Macedonia",
       "url": "https://www.nbrm.mk/WBStorage/Files/WebBuilder_Decision_on_issuing_and_main_features_of_banknotes_in_denominations_of_10_and_50_denars.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-478",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check current health and transit requirements for your itinerary.",
+      "scope": "Yellow fever vaccination",
+      "type": "Advisory · public health guidance",
+      "authority": "wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/north-macedonia",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-479",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check current product and origin controls before bringing animal products or plants.",
+      "scope": "Animal products and plants in baggage",
+      "type": "Limited scope · customs guidance",
+      "authority": "customs.gov.mk",
+      "url": "https://customs.gov.mk/en-GB/zivotni.nspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-483",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Dress appropriately for monasteries and check each venue's requirements.",
+      "scope": "Monastery visitors",
+      "type": "Advisory · tourism guidance",
+      "authority": "tourismmacedonia.gov.mk",
+      "url": "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/A-gudie-to-the-monasteries-in-the-RM-1.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0557",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check your radio and frequency with the regulator before transmitting.",
+      "scope": "Radio spectrum and transmitting devices",
+      "type": "Limited scope · regulator information",
+      "authority": "aek.mk",
+      "url": "https://aek.mk/radiocommunications-department/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0558",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Use sidelights or dipped headlights while driving including in daylight.",
+      "scope": "Road driving",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0562",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Check an object’s classification and required export documents with customs and the heritage authority.",
+      "scope": "Export of cultural objects",
+      "type": "Limited scope · customs authority guidance",
+      "authority": "customs.gov.mk",
+      "url": "https://www.customs.gov.mk/en-GB/pocetna/fizicki-lica/patnici/istoriska-i-kulturna-vrednost.nspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0148",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If you registered directly with police check deregistration 24 hours before leaving and keep your registration document.",
+      "scope": "Departure · Visitors who registered directly with police",
+      "type": "Advisory · foreign consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia/entry-requirements",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0149",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Retain entry currency declarations and ask Customs about your permitted outbound amount.",
+      "scope": "Departure · Outbound foreign cash and foreign-currency cheques",
+      "type": "Limited scope · government customs",
+      "authority": "customs.gov.mk",
+      "url": "https://www.customs.gov.mk/en-GB/pocetna/e-carina/exim/iznesuvanje-na-stranski-pari.nspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0150",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not transport endangered wildlife products without checking whether movement is prohibited and whether a licence is available.",
+      "scope": "Departure · Endangered wildlife and derived products",
+      "type": "Limited scope · government customs",
+      "authority": "customs.gov.mk",
+      "url": "https://customs.gov.mk/en-GB/pocetna/za-nas/carinska-regulativa/zagrozeni-zivotni-i-rastenija.nspx",
+      "checked": "2026-12-16"
     }
   ],
   "ER": [
@@ -10802,6 +15851,17 @@
       "authority": "Hlawga Park via Myanmar Digital News",
       "url": "https://mdn.gov.mm/en/hlawga-park-urges-visitors-follow-5-donts",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0153",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Confirm that your souvenir is not an antique and check any other export requirements before flying.",
+      "scope": "Departure · Air passenger baggage",
+      "type": "Limited scope · official aeronautical guidance",
+      "authority": "ais.gov.mm",
+      "url": "https://ais.gov.mm/wp-content/uploads/2025/07/GEN-1.3.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "FM": [
@@ -11083,6 +16143,17 @@
       "authority": "Moldova Customs Service",
       "url": "https://customs.gov.md/en/articles/medicamente-1915-ro",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-460",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check the product-specific quantities and health controls before carrying food.",
+      "scope": "Travelers crossing customs frontier",
+      "type": "Limited scope · customs guidance",
+      "authority": "customs.gov.md",
+      "url": "https://customs.gov.md/ro/articles/introducerea-si-scoaterea-marfurilor",
+      "checked": "2026-12-16"
     }
   ],
   "IQ": [
@@ -11263,6 +16334,28 @@
       "authority": "National Parks of Montenegro",
       "url": "https://nparkovi.me/edukativni-kutak/ukljuci-se/prijavi-nedozvoljeno",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0540",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress modestly and ask the church about its visitor rules.",
+      "scope": "Orthodox churches",
+      "type": "Advisory · Church authority guidance",
+      "authority": "mitropolija.com",
+      "url": "https://mitropolija.com/2023/03/23/kako-se-treba-vladati-u-hramu/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0141",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask the culture ministry whether your object requires temporary export approval before leaving.",
+      "scope": "Departure · Temporary export of covered cultural goods",
+      "type": "Limited scope · government service",
+      "authority": "gov.me",
+      "url": "https://www.gov.me/en/documents/08dbd813-a578-4e88-86c7-1ff29ad0d01d",
+      "checked": "2026-12-16"
     }
   ],
   "BO": [
@@ -11331,6 +16424,61 @@
       "authority": "Bolivia government, Constitution of 2009",
       "url": "https://www.fps.gob.bo/wp-content/uploads/2026/10/CONSTITUCION-POLITICA-DEL-ESTADO.pdf#page=8",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0114",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Avoid illegal drugs and confirm the status of each prescribed ingredient with Bolivian authorities.",
+      "scope": "Illegal drugs",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/bolivia/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0116",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the specific park’s zones entry procedures and current restrictions.",
+      "scope": "Nationally protected areas",
+      "type": "Limited scope · statutory text in official compilation",
+      "authority": "sernap.gob.bo",
+      "url": "https://www.sernap.gob.bo/wp-content/uploads/2025/09/Normas-SERNAP-SEP-2025.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0118",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Remove your waste and follow the specific protected area’s instructions.",
+      "scope": "Short-duration basic-services activities in protected areas",
+      "type": "Limited scope · protected-area agency guidance",
+      "authority": "sernap.gob.bo",
+      "url": "https://www.sernap.gob.bo/index.php/autorizacion-de-ingreso-a-las-areas-protegidas/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0119",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Ask the protected-area authority before collecting specimens or other material.",
+      "scope": "Scientific collection in protected areas",
+      "type": "Limited scope · regulatory text in official compilation",
+      "authority": "sernap.gob.bo",
+      "url": "https://www.sernap.gob.bo/wp-content/uploads/2025/09/Normas-SERNAP-SEP-2025.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0042",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check your species and apply to the competent Bolivian authority for any required CITES document.",
+      "scope": "Departure · CITES certificate applications",
+      "type": "Limited scope · government regulatory compendium",
+      "authority": "sernap.gob.bo",
+      "url": "https://www.sernap.gob.bo/wp-content/uploads/2025/09/Compendio_InstrumentosRegulacionGestionBiodi-1.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "DJ": [
@@ -11568,6 +16716,72 @@
       "authority": "Panama Electoral Tribunal",
       "url": "https://constitucion.te.gob.pa/constitucion-vigente/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-568",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Answer the customs declaration accurately if your covered combined value is US$10000 or more.",
+      "scope": "Traveler declaration",
+      "type": "Limited scope · customs declaration form",
+      "authority": "declaraciondeviajero.ana.gob.pa",
+      "url": "https://declaraciondeviajero.ana.gob.pa/Declaracion/pages/formulario4.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-569",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods as required and check allowances and item-specific restrictions before arrival.",
+      "scope": "Traveler baggage on entry",
+      "type": "Limited scope · customs guidance",
+      "authority": "tramites.ana.gob.pa",
+      "url": "https://tramites.ana.gob.pa/w_proceso/GestiondeDespacho.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-570",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare these items as requested and check quarantine requirements for each product.",
+      "scope": "Traveler declaration",
+      "type": "Limited scope · customs declaration form",
+      "authority": "declaraciondeviajero.ana.gob.pa",
+      "url": "https://declaraciondeviajero.ana.gob.pa/Declaracion/pages/formulario4.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0662",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Wear a seat belt in a car and a suitable helmet on a bicycle or motorcycle.",
+      "scope": "Motor vehicles and cycles",
+      "type": "Limited scope · regulation",
+      "authority": "transito.gob.pa",
+      "url": "https://transito.gob.pa/wp-content/uploads/2025/02/Regalmento_ATTT_2025.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0665",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "For a foreign film production check registration and location permits with the film authorities.",
+      "scope": "Foreign film productions",
+      "type": "Limited scope · official guidance",
+      "authority": "mici.gob.pa",
+      "url": "https://mici.gob.pa/requisitos/amp/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0182",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Arrange the MIDA export license and current veterinary documents before traveling with your dog, cat or ferret.",
+      "scope": "Departure · Departing dogs cats and ferrets",
+      "type": "Limited scope · official agriculture ministry",
+      "authority": "mida.gob.pa",
+      "url": "https://mida.gob.pa/2026/11/26/mida-recuerda-requisitos-sanitarios-obligatorios-para-viajes-con-mascotas/",
+      "checked": "2026-12-16"
     }
   ],
   "XK": [
@@ -11691,6 +16905,50 @@
       "authority": "Government of Kosovo investment portal",
       "url": "https://mik.rks-gov.net/investing-in-kosova/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-1067",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check Kosovo's current tobacco and alcohol allowances and declare goods as required; check vaping rules separately.",
+      "scope": "Qualifying noncommercial incoming passenger baggage",
+      "type": "Limited scope · law",
+      "authority": "dogana.rks-gov.net",
+      "url": "https://dogana.rks-gov.net/sharedfolder/DocumentsLeg/2024_6a0eeabd-8cc2-4faf-be39-f540a0ec1f23.pdf#page=184",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1255",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Carry your prescription or medical report and check the rules for each medicine with Kosovo authorities.",
+      "scope": "Personal medicines carried across the border",
+      "type": "Limited scope · primary legislation",
+      "authority": "gzk.rks-gov.net",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2712",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1256",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Check the rules for your activity and the specific protected area before visiting.",
+      "scope": "Nature protection and protected areas",
+      "type": "Limited scope · primary legislation",
+      "authority": "gzk.rks-gov.net",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2716",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0342",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and applicable cross-border documentation with the environment authority.",
+      "scope": "Departure · Protected wild species and derivatives",
+      "type": "Limited scope · legislation",
+      "authority": "cps.rks-gov.net",
+      "url": "https://cps.rks-gov.net/wp-content/uploads/2020/08/Law-of-Nature-Protection.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "ML": [
@@ -11748,6 +17006,28 @@
       "authority": "UK FCDO",
       "url": "https://www.gov.uk/foreign-travel-advice/mali/safety-and-security",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0151",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check your artwork and gold with Mali Customs before departure; declare goods as required.",
+      "scope": "Departure · Traveler exports",
+      "type": "Limited scope · official customs",
+      "authority": "douanes.gouv.ml",
+      "url": "https://douanes.gouv.ml/quavez-vous-declarer-0",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0152",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting hunting products, obtain the applicable CITES documentation and check destination rules.",
+      "scope": "Departure · Hunting products",
+      "type": "Limited scope · official customs",
+      "authority": "douanes.gouv.ml",
+      "url": "https://douanes.gouv.ml/quavez-vous-declarer-0",
+      "checked": "2026-12-16"
     }
   ],
   "ZW": [
@@ -11783,6 +17063,28 @@
       "authority": "Zimbabwe Parks and Wildlife Management Authority",
       "url": "https://www.zimparks.org.zw/wp-content/uploads/2025/07/De-gazetted-Tariffs-July-2025-revised.pdf#page=3",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-1085",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check your medicine and any authorization with Zimbabwe's medicines authority before travel.",
+      "scope": "Medicine import and export",
+      "type": "Limited scope · customs authority guidance",
+      "authority": "zimra.co.zw",
+      "url": "https://www.zimra.co.zw/customs/restricted-and-prohibited-goods",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0348",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask ZimParks whether your souvenir qualifies for a visitor export permit before buying it.",
+      "scope": "Departure · Wildlife products trophies and protected plants",
+      "type": "Limited scope · wildlife authority guidance",
+      "authority": "zimparks.org.zw",
+      "url": "https://www.zimparks.org.zw/media/2024/04/import-export-1.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "AM": [
@@ -11917,6 +17219,17 @@
       "authority": "UK FCDO",
       "url": "https://www.gov.uk/foreign-travel-advice/armenia/warnings-and-insurance",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0010",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check export authorization with Armenia's culture authorities before taking cultural property or original archival documents across the EAEU external border.",
+      "scope": "Departure · Covered cultural property and archival documents",
+      "type": "Limited scope · government decision",
+      "authority": "arlis.am",
+      "url": "https://arlis.am/en/acts/229545",
+      "checked": "2026-12-16"
     }
   ],
   "MQ": [
@@ -11985,6 +17298,50 @@
       "authority": "Légifrance",
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527448",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-504",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Keep power banks protected in the cabin and check each operating carrier's limits.",
+      "scope": "Flights serving Martinique",
+      "type": "Limited scope · international aviation instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0588",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Stay on the reserve’s identified paths and check current closures.",
+      "scope": "Pedestrian access",
+      "type": "Limited scope · French reserve decree",
+      "authority": "legifrance.gouv.fr",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052984209/2026-11-08",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0158",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask Customs which documents apply before moving a protected cultural object from Martinique.",
+      "scope": "Departure · Cultural goods",
+      "type": "Limited scope · French customs guidance",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/sites/default/files/2023-05/30/affiche-voyageurs-martinique-2023.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0159",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and route with Customs before carrying a protected specimen or souvenir.",
+      "scope": "Departure · Protected specimens and derivatives",
+      "type": "Limited scope · French customs guidance",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/sites/default/files/2023-05/30/affiche-voyageurs-martinique-2023.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "AF": [
@@ -12121,6 +17478,17 @@
       "authority": "Principality of Monaco",
       "url": "https://legimonaco.mc/constitution%401962.12.17/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-459",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Stay out of the designated works zone unless authorized; check current notices and boundaries.",
+      "scope": "Specified Larvotto maritime works zone",
+      "type": "Guidance · ministerial order",
+      "authority": "journaldemonaco.gouv.mc",
+      "url": "https://journaldemonaco.gouv.mc/Journaux/2026/Journal-8816/Arrete-Ministeriel-n-2026-489-du-3-septembre-2026-instituant-une-zone-interdite-temporaire-dans-l-espace-maritime-pour-cause-de-travaux",
+      "checked": "2026-12-16"
     }
   ],
   "PG": [
@@ -12156,6 +17524,39 @@
       "authority": "CASA Papua New Guinea",
       "url": "https://casapng.gov.pg/admin/images/7d2e59aa6d8415e3b6103e53ecebf289.pdf#page=6",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-576",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered currency and valuables totaling K20000 or more using the required form.",
+      "scope": "Imports and exports of covered cash and valuables",
+      "type": "Limited scope · customs reporting form",
+      "authority": "customs.gov.pg",
+      "url": "https://customs.gov.pg/uploads/CMCV.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-577",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Arrange your trek permit through a licensed operator and confirm current access and fees.",
+      "scope": "Kokoda Track trekkers",
+      "type": "Limited scope · site authority guidance",
+      "authority": "kokodatrackauthority.org",
+      "url": "https://www.kokodatrackauthority.org/x,963,345,0/trek-permits-for-the-kokoda-track.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0186",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check species classification and permits before carrying wildlife souvenirs on a cruise.",
+      "scope": "Departure · Cruise passenger and crew baggage",
+      "type": "Limited scope · prior official customs finding",
+      "authority": "customs.gov.pg",
+      "url": "https://www.customs.gov.pg/pdf/info_sheet/passenger_ships%282%29.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "KY": [
@@ -12213,6 +17614,39 @@
       "authority": "UK legislation portal, Cayman Islands Constitution Order 2009",
       "url": "https://www.legislation.gov.uk/uksi/2009/1379/pdfs/uksi_20091379_en.pdf#page=14",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-419",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Do not bring cannabis or CBD products; check any prescribed controlled medicine and required authorization with Customs.",
+      "scope": "Inbound cannabis and controlled substances",
+      "type": "Limited scope · customs guidance",
+      "authority": "otp.gov.ky",
+      "url": "https://otp.gov.ky/web/cbc/travel/entry-requirements",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-420",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods as directed and check the separate process for unaccompanied baggage.",
+      "scope": "Accompanied personal effects",
+      "type": "Limited scope · customs guidance",
+      "authority": "gov.ky",
+      "url": "https://gov.ky/web/cbc/trade/imports/regulations",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0127",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Do not export live fish or other live marine life; check separate rules for souvenirs.",
+      "scope": "Departure · Live fish and marine life",
+      "type": "Limited scope · government environment guidance",
+      "authority": "doe.ky",
+      "url": "https://doe.ky/wp-content/uploads/2021/03/Marine-Parks-Brochure-March-18-2021.pdf#page=2",
+      "checked": "2026-12-16"
     }
   ],
   "VC": [
@@ -12314,6 +17748,17 @@
       "authority": "Tobago Cays Marine Park",
       "url": "https://www.tobagocays.org/regulations-fees/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-784",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Check whether you need a temporary permit or IDP registration before driving; confirm current fee and validity.",
+      "scope": "Visitors with foreign licences",
+      "type": "Limited scope · official government guidance",
+      "authority": "finance.gov.vc",
+      "url": "https://finance.gov.vc/finance/index.php/frequently-asked-questions/248-what-is-the-procedure-in-acquiring-a-temporary-vincentian-drivers-license",
+      "checked": "2026-12-16"
     }
   ],
   "NC": [
@@ -12371,6 +17816,116 @@
       "authority": "New Caledonia Province Sud",
       "url": "https://www.province-sud.nc/juribaseweb/juribase/Html/8a818f8544e1c8110144e20909b51285/htmlByVersionContenu?_responseMode=html&versionContenuId=8a8186916e916e53016e917718c5212c",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-529",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Check recognition of your licence and the rental company's permit requirements before booking.",
+      "scope": "Rental-car visitors",
+      "type": "Advisory · tourism guidance",
+      "authority": "nouvellecaledonie.travel",
+      "url": "https://www.nouvellecaledonie.travel/app/uploads/nouvelle-caledonie/2023/03/Depliant_roadtrip_Nouvelle_Caledonie_2020.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-530",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check the mapped reserve and obtain any required authorization before visiting.",
+      "scope": "Coral Sea Natural Park reserves",
+      "type": "Limited scope · park authority",
+      "authority": "mer-de-corail.gouv.nc",
+      "url": "https://mer-de-corail.gouv.nc/fr/missions-du-parc-proteger/reglementation-en-vigueur",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0613",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "For a covered long stay check residence-permit timing with the High Commission.",
+      "scope": "Covered non-EU long stays",
+      "type": "Limited scope · government immigration guidance",
+      "authority": "nouvelle-caledonie.gouv.fr",
+      "url": "https://www.nouvelle-caledonie.gouv.fr/index.php/Demarches/Accueil-des-etrangers/Conditions-de-sejour-des-etrangers-en-Nouvelle-Caledonie/Vous-etes-ressortissant-d-un-pays-qui-ne-fait-pas-partie-de-l-Union-europeenne",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0614",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Apply to ANFR before operating amateur radio and check station declaration requirements.",
+      "scope": "Nonresident amateur radio operators visiting at most three months",
+      "type": "Limited scope · regulator guidance",
+      "authority": "anfr.fr",
+      "url": "https://www.anfr.fr/outre-mer/nouvelle-caledonie/radioamateurs",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0617",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Check civil aviation requirements before commercial drone use and respect privacy.",
+      "scope": "Commercial drone operations",
+      "type": "Limited scope · tourism guidance",
+      "authority": "newcaledonia.travel",
+      "url": "https://www.newcaledonia.travel/frequently-asked-questions/drone-regulations/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0618",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check reserve boundaries and obtain any required authorization; do not enter integral reserves without an applicable derogation.",
+      "scope": "Coral Sea Natural Park reserves",
+      "type": "Limited scope · park authority guidance",
+      "authority": "mer-de-corail.gouv.nc",
+      "url": "https://mer-de-corail.gouv.nc/fr/missions-du-parc-proteger/reglementation-en-vigueur",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0620",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not feed or deliberately disturb wildlife or discharge harmful material in natural reserves.",
+      "scope": "Coral Sea Natural Park natural reserves",
+      "type": "Limited scope · park authority guidance",
+      "authority": "mer-de-corail.gouv.nc",
+      "url": "https://mer-de-corail.gouv.nc/fr/missions-du-parc-proteger/reglementation-en-vigueur",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0165",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare covered funds of EUR 10000 or more when your route crosses a foreign border; retain the completed declaration.",
+      "scope": "Departure · Funds crossing a French-to-foreign border",
+      "type": "Limited scope · official customs",
+      "authority": "douane.gouv.nc",
+      "url": "https://douane.gouv.nc/node/125",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0166",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask the culture authority about authorization before taking covered heritage objects or archives out.",
+      "scope": "Departure · Covered cultural heritage and archives",
+      "type": "Limited scope · territorial museum guidance",
+      "authority": "museenouvellecaledonie.gouv.nc",
+      "url": "https://museenouvellecaledonie.gouv.nc/le-musee/service-des-musees-et-du-patrimoine/autorisation-dexportation-de-biens-culturels",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0167",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask SIVAP about your specimen and obtain any required documents before departure.",
+      "scope": "Departure · CITES-listed specimens and parts",
+      "type": "Limited scope · official customs",
+      "authority": "douane.gouv.nc",
+      "url": "https://douane.gouv.nc/node/125",
+      "checked": "2026-12-16"
     }
   ],
   "LC": [
@@ -12406,6 +17961,50 @@
       "authority": "Saint Lucia Ministry of External Affairs",
       "url": "https://homeaffairs.govt.lc/news/ensuring-a-safe-saint-lucian-carnival-2026--drone-safety",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-434",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare incoming currency and monetary instruments worth over USD 10000 equivalent to Customs.",
+      "scope": "Incoming currency and monetary instruments",
+      "type": "Limited scope · law",
+      "authority": "attorneygeneralchambers.com",
+      "url": "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/customs-control-and-management-act/part-2-restricted-imports",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-436",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Do not pack military-style camouflage or uniforms without checking the required written permission.",
+      "scope": "Imports of specified camouflage and uniforms",
+      "type": "Limited scope · law",
+      "authority": "attorneygeneralchambers.com",
+      "url": "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/customs-control-and-management-act/part-2-restricted-imports",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0517",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Provide the information requested during your property's check-in.",
+      "scope": "Levy collectors and registered accommodation providers",
+      "type": "Limited scope · Statute",
+      "authority": "attorneygeneralchambers.com",
+      "url": "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/tourism-levy-act/section-19",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0131",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Arrange veterinary certification and check destination import conditions before taking an animal out.",
+      "scope": "Departure · Animals exported from Saint Lucia",
+      "type": "Limited scope · government service",
+      "authority": "govt.lc",
+      "url": "https://www.govt.lc/services/export-health-certificate",
+      "checked": "2026-12-16"
     }
   ],
   "GI": [
@@ -12463,6 +18062,17 @@
       "authority": "Gibraltar Laws",
       "url": "https://www.gibraltarlaws.gov.gi/uploads/constitution/Gibraltar_Constitution_Order_2006.pdf#page=3",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0343",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not feed Gibraltar's wild macaques.",
+      "scope": "People near wild Barbary macaques",
+      "type": "Guidance · government guidance on law",
+      "authority": "gibraltar.gov.gi",
+      "url": "https://www.gibraltar.gov.gi/environment/ape-management",
+      "checked": "2026-12-16"
     }
   ],
   "TO": [
@@ -12588,6 +18198,50 @@
       "authority": "Israel Airports Authority",
       "url": "https://www.iaa.gov.il/en/land-border-crossings/alenbi/fees/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0710",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check access and any permits with the authority controlling your chosen site.",
+      "scope": "Nature reserves and national parks",
+      "type": "Limited scope · published legislation",
+      "authority": "moh.gov.ps",
+      "url": "https://www.moh.gov.ps/portal/7-1999/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0712",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Leave wildlife nests and eggs undisturbed and check local protected-species rules.",
+      "scope": "Animals designated in implementing regulations",
+      "type": "Limited scope · published legislation",
+      "authority": "moh.gov.ps",
+      "url": "https://www.moh.gov.ps/portal/7-1999/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0713",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Check species and site rules before collecting or transporting natural items.",
+      "scope": "Animals designated in implementing regulations",
+      "type": "Limited scope · published legislation",
+      "authority": "moh.gov.ps",
+      "url": "https://www.moh.gov.ps/portal/7-1999/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0189",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and the authorities controlling your actual crossing before transporting wildlife.",
+      "scope": "Departure · Protected animal specimens",
+      "type": "Limited scope · domestic environment legislation",
+      "authority": "moh.gov.ps",
+      "url": "https://www.moh.gov.ps/portal/7-1999/",
+      "checked": "2026-12-16"
     }
   ],
   "SM": [
@@ -12601,6 +18255,138 @@
       "authority": "San Marino Grand and General Council",
       "url": "https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021091.html#page=1",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "s15s16-658",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Arrange comprehensive travel and medical insurance",
+      "scope": "Visitors relying on UK health cards",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/health",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-659",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check each medicine and any permits with San Marino and Italian authorities",
+      "scope": "Travellers carrying medicines",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/health",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-660",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered assets totalling EUR 10000 or more when crossing the border",
+      "scope": "Individuals entering or leaving with covered assets",
+      "type": "Guidance · Government guidance on decree",
+      "authority": "gov.sm",
+      "url": "https://www.gov.sm/pub1/GovSM/Amministrazione-Trasparente/Organizzazione-dell-Amministrazione/Forze-dell-ordine/Trasferimento-Transfrontaliero-Di-Denaro-Contante.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-661",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check origin and route before carrying food or plants",
+      "scope": "Personal consumption within the listed area",
+      "type": "Limited scope · EU government guidance",
+      "authority": "europa.eu",
+      "url": "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-662",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Follow local and venue restrictions and check carriage rules before travelling",
+      "scope": "E-cigarette sales and use",
+      "type": "Limited scope · Delegated decree",
+      "authority": "consigliograndeegenerale.sm",
+      "url": "https://www.consigliograndeegenerale.sm/on-line/home/in-evidenza-in-home-page/documento17093739.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-663",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid disposable plastic foodware and check item-specific exceptions",
+      "scope": "Specified single-use containers and tableware",
+      "type": "Limited scope · Delegated decree",
+      "authority": "gov.sm",
+      "url": "https://gov.sm/pub2/dam/jcr%3Af240d4e1-8eb6-44cc-a5bc-8b22a2088981/D.D.%20n.%2091-2021%20-%20Aggiornamento%20Codice%20Ambientale.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-664",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For Ryanair check the marked capacity and keep permitted power banks on your person or under the seat",
+      "scope": "Passengers on Ryanair",
+      "type": "Limited scope · Carrier policy",
+      "authority": "help.ryanair.com",
+      "url": "https://help.ryanair.com/hc/en-tr/sections/12503055461777-Permitted-Items-On-Board",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-665",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check historic-centre vehicle access and parking permits before driving there",
+      "scope": "Vehicle access and parking in the historic centre",
+      "type": "Limited scope · Civil police service guidance",
+      "authority": "gov.sm",
+      "url": "https://www.gov.sm/pub2/GovSM/dam/jcr%3A400e13d4-5bb2-4f23-8776-826b5d5f1096/20251209%20CARTA%20SERVIZI%20POLIZIA%20CIVILE.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0773",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "If staying over 30 days apply to the Foreigners' Office within that period",
+      "scope": "Foreigners intending to stay over 30 days",
+      "type": "Guidance · government guidance",
+      "authority": "gov.sm",
+      "url": "https://www.gov.sm/pub1/EsteriSM/en/Servizi-per-utenza/Informazioni-per-chi-visita-SMR.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0774",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm your status and required work authorization before working",
+      "scope": "Foreign work authorization",
+      "type": "Limited scope · legislation",
+      "authority": "gov.sm",
+      "url": "https://www.gov.sm/pub2/GovSM/dam/jcr%3Af1e2284b-5004-4486-bc95-d9bf511f250d/130-2021.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0213",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask San Marino authorities about export documentation before taking cultural property abroad.",
+      "scope": "Departure · Cultural property",
+      "type": "Limited scope · official treaty ratification",
+      "authority": "consigliograndeegenerale.sm",
+      "url": "https://www.consigliograndeegenerale.sm/on-line/home/streaming-video-consiglio/documento17154451.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0214",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check your specimen and route with the competent wildlife authority before travel.",
+      "scope": "Departure · Wildlife trade under the EU–San Marino framework",
+      "type": "Limited scope · official regional guidance",
+      "authority": "environmental-data.ec.europa.eu",
+      "url": "https://environmental-data.ec.europa.eu/cites/reference-guide/chapters/annexes_v.html",
+      "checked": "2026-12-16"
     }
   ],
   "IR": [
@@ -12693,6 +18479,17 @@
       "authority": "Samoa Tourism Authority",
       "url": "https://www.samoa.travel/discover/our-culture/protocols/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-x-0266",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Have the object classified and arrange the required offer, permission and advance Customs notice before export.",
+      "scope": "Departure · Samoan antiquities under the ordinance",
+      "type": "Limited scope · official legislation",
+      "authority": "ag.gov.ws",
+      "url": "https://www.ag.gov.ws/wp-content/uploads/2024/02/Samoan-Antiquities-Ordinance-1954.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "YE": [
@@ -12763,6 +18560,28 @@
       "authority": "Falkland Islands Legislative Assembly",
       "url": "https://www.gov.fk/assembly/wp-content/uploads/sites/30/2026/04/The-Falkland-Islands-Constitution-Order-2008-Final-Version-1.pdf",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0299",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the live avian-influenza register and site access before visiting.",
+      "scope": "Sites under avian-influenza response",
+      "type": "Limited scope · government site status",
+      "authority": "gov.fk",
+      "url": "https://www.gov.fk/agriculture/avian-influenza/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0082",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask Customs whether your specimen qualifies for an exemption and check destination requirements before departure.",
+      "scope": "Departure · CITES specimens and personal effects",
+      "type": "Limited scope · territorial legislation",
+      "authority": "legislation.gov.fk",
+      "url": "https://legislation.gov.fk/download/pdf/fd20cbb9-28cb-499b-b797-912fcdfd3321/67c8c477-bc85-4456-a3ff-92edfc4e55a1/fiord-2015-13_2017-07-31.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "LA": [
@@ -12866,6 +18685,127 @@
       "authority": "MTS Belarus",
       "url": "https://www.mts-by.com/help/obsluzhivanie/stat-abonentom-mts/dokumenty-udostoveryayushchie-lichnost-dlya-zaklyucheniya-dogovora/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "s15s16-861",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Confirm current declaration and export requirements with Belarus Customs and retain any stamped declaration.",
+      "scope": "International border movements",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-863",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check the precise plant product with Belarus authorities; do not assume baggage exemptions cover seeds or potatoes.",
+      "scope": "External entry and covered plant material",
+      "type": "Limited scope · EAEU primary rules",
+      "authority": "eec.eaeunion.org",
+      "url": "https://eec.eaeunion.org/upload/medialibrary/ab2/EKFT_en_ed.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-865",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry protected power banks in the cabin and check capacity and stricter airline rules.",
+      "scope": "Passenger flights only",
+      "type": "Limited scope · international aviation standard",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-866",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Confirm vehicle eligibility and required originals and authorization for your crossing.",
+      "scope": "Drivers crossing the border",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1007",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Confirm registration with your accommodation provider and check the applicable deadline.",
+      "scope": "Foreign guests staying more than 10 days",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1008",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check payment options and sanctions before travel and use licensed exchanges.",
+      "scope": "Visitors making payments or exchanging money",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1009",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Check toll and insurance requirements and do not drink and drive.",
+      "scope": "Drivers; especially foreign-plated vehicles",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1012",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid demonstrations and follow current official safety advice.",
+      "scope": "Visitors near demonstrations",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1014",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Do not photograph police or military personnel or strategic sites; ask if unsure.",
+      "scope": "Police; military; strategic sites",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0282",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Keep your stamped entry declaration and ask Belarus Customs about your exit declaration and cash limits.",
+      "scope": "Departure · Travelers carrying declarable cash or travelers cheques",
+      "type": "Advisory · foreign government travel advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0283",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "If UK sanctions apply to you, check the banknote rules before travel to Belarus and separately check exit and transit customs rules.",
+      "scope": "Departure · Persons subject to UK sanctions taking specified banknotes toward Belarus",
+      "type": "Limited scope · foreign sanctions guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/government/publications/complying-with-sanctions-relating-to-banknotes/complying-with-sanctions-relating-to-banknotes",
+      "checked": "2026-12-16"
     }
   ],
   "HR": [
@@ -12912,6 +18852,28 @@
       "authority": "Croatian Parliament",
       "url": "https://www.sabor.hr/en/information-access/important-legislation/constitution-republic-croatia-consolidated-text",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0431",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Cover up before entering Dubrovnik's historic core and follow current signs.",
+      "scope": "Historic city core",
+      "type": "Limited scope · local government enforcement notice",
+      "authority": "dubrovnik.hr",
+      "url": "https://www.dubrovnik.hr/vijesti/nedolicno-odjeveni-posjetitelji-novcano-kaznjeni-15940",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0432",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid disruptive public conduct and check current local rules and penalties.",
+      "scope": "Public-order offences",
+      "type": "Limited scope · official law",
+      "authority": "narodne-novine.nn.hr",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2023_05_47_806.html",
+      "checked": "2026-12-16"
     }
   ],
   "VI": [
@@ -12936,6 +18898,149 @@
       "authority": "U.S. Virgin Islands Election System, Revised Organic Act",
       "url": "https://vivote.gov/wp-content/uploads/2022/11/RevOrganicAct_1954.pdf#page=15",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-796",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC lists no yellow fever vaccination requirement for the USVI; check other destinations and current health advice.",
+      "scope": "Yellow fever entry vaccination",
+      "type": "Limited scope · CDC travel health guidance",
+      "authority": "wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/usvirgin-islands/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-798",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "On a qualifying international leg report more than USD 10000 in covered currency and instruments; check territorial requirements separately.",
+      "scope": "Qualifying international movements",
+      "type": "Limited scope · official federal guidance",
+      "authority": "cbp.gov",
+      "url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-799",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check USVI arrival rules and separate declarations when moving goods into U.S. customs territory.",
+      "scope": "Goods movements",
+      "type": "Limited scope · federal regulation",
+      "authority": "govinfo.gov",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol1/pdf/CFR-2025-title19-vol1-part101.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-801",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Carry your vape in the cabin protected against activation and do not recharge it on board; check local import rules separately.",
+      "scope": "Electronic smoking devices",
+      "type": "Limited scope · federal aviation guidance",
+      "authority": "faa.gov",
+      "url": "https://www.faa.gov/hazmat/packsafe/e-cigarettes-vaping",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-806",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Contact the park before arranging an event commercial operation or other special use.",
+      "scope": "Special uses and commercial operations",
+      "type": "Limited scope · National Park Service guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/viis/planyourvisit/permitsandreservations.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0925",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Arrange campground registration and check operating dates before camping.",
+      "scope": "Campground users",
+      "type": "Limited scope · NPS superintendent compendium",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/viis/learn/management/compendium.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0926",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Ask your lodging provider for the current tax-inclusive total.",
+      "scope": "Guests of covered short-term lodging",
+      "type": "Limited scope · territorial tax guidance",
+      "authority": "bir.vi.gov",
+      "url": "https://bir.vi.gov/content/booklets/tax_Structure_2021-01-31.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0928",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Observe Caneel Bay gate hours and posted closures; do not land on closed cays.",
+      "scope": "Visitors to Caneel Bay and listed offshore cays",
+      "type": "Limited scope · NPS superintendent compendium",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/viis/learn/management/compendium.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0930",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Keep swimwear on at park beaches and follow the public-nudity restriction.",
+      "scope": "Visitors in covered areas",
+      "type": "Limited scope · NPS superintendent compendium",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/viis/learn/management/compendium.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0931",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Use non-glass containers on park beaches and associated walkways and pavilions.",
+      "scope": "Beach users",
+      "type": "Limited scope · NPS superintendent compendium",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/viis/learn/management/compendium.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0932",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Check your group size and activity with the park before a planned shoot.",
+      "scope": "Filming and photography groups",
+      "type": "Limited scope · NPS permit guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/viis/planyourvisit/permitsandreservations.htm?fullweb=1",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0933",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave archaeological finds in place and tell a ranger.",
+      "scope": "Visitors encountering archaeological objects",
+      "type": "Limited scope · NPS official guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/subjects/archeology/guidelines-for-visiting.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0934",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Stay off closed cays and avoid damaging coral.",
+      "scope": "Visitors near rocky cays",
+      "type": "Limited scope · NPS superintendent compendium",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/viis/learn/management/compendium.htm",
+      "checked": "2026-12-16"
     }
   ],
   "FJ": [
@@ -12960,6 +19065,83 @@
       "authority": "Fiji Ministry of Immigration",
       "url": "https://www.immigration.gov.fj/authority-to-work-or-study-while-on-a-visitors-permit",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0288",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Ask the telecommunications authority whether your particular device needs approval or an import permit.",
+      "scope": "Imported telecommunications and radio equipment",
+      "type": "Limited scope · regulator guidance",
+      "authority": "taf.org.fj",
+      "url": "https://taf.org.fj/import-permit/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0291",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Avoid illegal drugs and confirm the status of each prescribed ingredient with Fiji authorities.",
+      "scope": "Illegal drugs",
+      "type": "Advisory · foreign government advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0294",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Check rules applicable to your specific religious or public activity.",
+      "scope": "Speech and religion",
+      "type": "Limited scope · constitutional text",
+      "authority": "wipo.int",
+      "url": "https://www.wipo.int/wipolex/en/legislation/details/15737",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0295",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask the National Trust whether your planned photography or filming needs a permit.",
+      "scope": "National Trust managed sites",
+      "type": "Limited scope · site operator permit",
+      "authority": "nationaltrust.org.fj",
+      "url": "https://nationaltrust.org.fj/wp-content/uploads/2020/11/NTOF-Photopgraphy-Permit.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0296",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check current opening hours and entry charges before visiting Sigatoka Sand Dunes.",
+      "scope": "Sigatoka Sand Dunes National Park",
+      "type": "Limited scope · site operator guidance",
+      "authority": "nationaltrust.org.fj",
+      "url": "https://nationaltrust.org.fj/ssd/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0297",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not plan a recreational visit to Sovi Basin; ask the Trust about research access.",
+      "scope": "Sovi Basin",
+      "type": "Limited scope · site operator guidance",
+      "authority": "nationaltrust.org.fj",
+      "url": "https://nationaltrust.org.fj/sovi-basin/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0079",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check currency limits and declare qualifying cash and instruments before departure; obtain prior approval where required.",
+      "scope": "Departure · Departing travelers carrying currency or bearer instruments",
+      "type": "Limited scope · customs currency guidance",
+      "authority": "frcs.org.fj",
+      "url": "https://frcs.org.fj/our-services/customs/travellers/departing-the-country/currency-declaration-3-2/",
+      "checked": "2026-12-16"
     }
   ],
   "X-SAL": [
@@ -12995,6 +19177,182 @@
       "authority": "ProColombia official tourism information",
       "url": "https://colombia.travel/en/practical-information/currency-information",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-987",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Check current immigration procedures for your international checkpoint; optional CheckMig does not replace travel documents.",
+      "scope": "International immigration checkpoints",
+      "type": "Limited scope · official immigration guidance",
+      "authority": "migracioncolombia.gov.co",
+      "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-988",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check your exact medication and documentation with INVIMA and customs before travel.",
+      "scope": "International arrivals",
+      "type": "Limited scope · official customs guidance",
+      "authority": "dian.gov.co",
+      "url": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/english.aspx",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-989",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered cash or monetary instruments over USD 10000 equivalent at the international border.",
+      "scope": "International arrivals and departures",
+      "type": "Limited scope · official customs regulation",
+      "authority": "normograma.superservicios.gov.co",
+      "url": "https://normograma.superservicios.gov.co/NORMOGRAMA/compilacion/docs/resolucion_dian_0046_2019.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-990",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Ask DIAN how to declare cameras and other valuables when traveling to the archipelago.",
+      "scope": "Travelers carrying specified valuables to the archipelago",
+      "type": "Limited scope · official customs decree",
+      "authority": "normograma.dian.gov.co",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1165_2019.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-992",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Follow applicable smoke-free and aerosol-free rules and check import restrictions separately.",
+      "scope": "Electronic nicotine and similar nicotine-free systems",
+      "type": "Limited scope · law",
+      "authority": "funcionpublica.gov.co",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=240576",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-993",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing listed disposable plastic articles to the archipelago and check the statutory exceptions.",
+      "scope": "Specified plastic bags plates straws and cups",
+      "type": "Limited scope · law",
+      "authority": "minambiente.gov.co",
+      "url": "https://www.minambiente.gov.co/wp-content/uploads/2021/06/ley-1973-2019.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-994",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry no more than two protected power banks in cabin baggage and check capacity and airline restrictions.",
+      "scope": "Applicable flight segments",
+      "type": "Limited scope · international aviation instruction",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-997",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Register and attend the park induction; confirm your route's guide reservation and fee requirements in advance.",
+      "scope": "Park visitors",
+      "type": "Limited scope · official park guidance",
+      "authority": "parquesnacionales.gov.co",
+      "url": "https://www.parquesnacionales.gov.co/Nuestros-Parques/Pnn-Amacayacu/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1157",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Register and attend the park induction; register at each participating community and check its contribution.",
+      "scope": "Amacayacu and participating communities",
+      "type": "Limited scope · park authority guidance",
+      "authority": "parquesnacionales.gov.co",
+      "url": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-amacayacu/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1159",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check current bathing hours locally and do not assume beaches are open for swimming overnight.",
+      "scope": "San Andrés beaches",
+      "type": "Limited scope · local government report",
+      "authority": "sanandres.gov.co",
+      "url": "https://www.sanandres.gov.co/autoridades-refuerzan-controles-para-garantizar-la-seguridad-en-las-playas/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1162",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not become intoxicated or consume psychoactive substances in Amacayacu.",
+      "scope": "Amacayacu",
+      "type": "Limited scope · park authority guidance",
+      "authority": "parquesnacionales.gov.co",
+      "url": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-amacayacu/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1166",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Carry out everything you bring into the park including waste.",
+      "scope": "Old Providence McBean Lagoon park",
+      "type": "Limited scope · park authority guidance",
+      "authority": "parquesnacionales.gov.co",
+      "url": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-old-providence-mcbean-lagoon/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1167",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave plants and animals in the park.",
+      "scope": "Old Providence McBean Lagoon park",
+      "type": "Limited scope · park authority guidance",
+      "authority": "parquesnacionales.gov.co",
+      "url": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-old-providence-mcbean-lagoon/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0318",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check your eligibility and declare qualifying archipelago purchases before taking them to mainland Colombia.",
+      "scope": "Departure · Archipelago to mainland Colombia only",
+      "type": "Limited scope · official customs",
+      "authority": "dian.gov.co",
+      "url": "https://www.dian.gov.co/aduanas/Documents/ABC-Puerto-Libre-San-Andres-Providencia-y-Santa-Catalina.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0319",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask DIAN whether Form 538 and purchase records are required for your archipelago journey.",
+      "scope": "Departure · Archipelago travelers using Form 538",
+      "type": "Limited scope · official customs",
+      "authority": "dian.gov.co",
+      "url": "https://www.dian.gov.co/atencionciudadano/formulariosinstructivos/Formularios/2024/Formulario_538_2024.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0320",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Identify shells or other wildlife products and verify permits and local conservation rules before moving them.",
+      "scope": "Departure · International movement of listed wildlife",
+      "type": "Limited scope · environment ministry",
+      "authority": "minambiente.gov.co",
+      "url": "https://www.minambiente.gov.co/tramites-y-servicios/mas-informacion-permisos-cites/",
+      "checked": "2026-12-16"
     }
   ],
   "IO": [
@@ -13030,6 +19388,17 @@
       "authority": "British Indian Ocean Territory Administration",
       "url": "https://www.biot.gov.io/visiting/permits/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0461",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not damage or remove historic material; obtain separate site access permission.",
+      "scope": "Protected historic sites and monuments",
+      "type": "Limited scope · territorial administration legal summary",
+      "authority": "biot.gov.io",
+      "url": "https://www.biot.gov.io/news/new-protection-for-biots-heritage-sites/",
+      "checked": "2026-12-16"
     }
   ],
   "EC": [
@@ -13087,6 +19456,94 @@
       "authority": "Ecuador Presidency",
       "url": "https://www.presidencia.gob.ec/wp-content/uploads/2024/07/CONSTITUCION_DE_LA_REPUBLICA_DEL_ECUADOR-2024-05-30.pdf#page=26",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0267",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Ecuador uses the US dollar; check merchant acceptance of particular denominations and cards.",
+      "scope": "Domestic monetary transactions",
+      "type": "Guidance · monetary regulation",
+      "authority": "bce.fin.ec",
+      "url": "https://www.bce.fin.ec/storage/BCE/RML/JPRM-2025-006-M.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0269",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not consume alcohol or smoke in protected areas; check site-specific exceptions.",
+      "scope": "Galápagos protected areas",
+      "type": "Limited scope · official gazette",
+      "authority": "esacc.corteconstitucional.gob.ec",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZWE3NzlkYWYtNWNlMy00Y2M4LWI4NGQtNTljNDU3Zjc4YzMyLnBkZiJ9",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0270",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Check park authorization before professional filming or drone photography and follow flash restrictions.",
+      "scope": "Galápagos protected areas",
+      "type": "Limited scope · official gazette",
+      "authority": "esacc.corteconstitucional.gob.ec",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZWE3NzlkYWYtNWNlMy00Y2M4LWI4NGQtNTljNDU3Zjc4YzMyLnBkZiJ9",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0272",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Stay on authorized paths and keep at least two metres from wildlife including your camera.",
+      "scope": "Galápagos protected areas",
+      "type": "Limited scope · official gazette",
+      "authority": "esacc.corteconstitucional.gob.ec",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZWE3NzlkYWYtNWNlMy00Y2M4LWI4NGQtNTljNDU3Zjc4YzMyLnBkZiJ9",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0273",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave sand and other natural materials in place in Galápagos protected areas.",
+      "scope": "Galápagos protected areas",
+      "type": "Limited scope · official gazette",
+      "authority": "esacc.corteconstitucional.gob.ec",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZWE3NzlkYWYtNWNlMy00Y2M4LWI4NGQtNTljNDU3Zjc4YzMyLnBkZiJ9",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0072",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Use an official exit checkpoint and confirm the child's required parental authorization before travel.",
+      "scope": "Departure · Ecuadorian minors and foreign resident minors",
+      "type": "Limited scope · immigration authority guidance",
+      "authority": "ministeriodegobierno.gob.ec",
+      "url": "https://www.ministeriodegobierno.gob.ec/requisitos-para-salir-del-pais/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0073",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask INPC to assess cultural objects and obtain the applicable non-heritage certificate before export.",
+      "scope": "Departure · Non-patrimonial cultural objects leaving Ecuador",
+      "type": "Limited scope · heritage authority guidance",
+      "authority": "patrimoniocultural.gob.ec",
+      "url": "https://www.patrimoniocultural.gob.ec/certificacion-de-bienes-culturales-no-patrimoniales-para-su-salida-el-exterior/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0074",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check your item's species and obtain any required Ecuadorian export authorization and destination import permit.",
+      "scope": "Departure · Noncommercial exports of CITES-listed specimens",
+      "type": "Limited scope · government permit service",
+      "authority": "gob.ec",
+      "url": "https://www.gob.ec/mae/tramites/emision-permiso-exportacion-especimenes-vida-silvestre-elementos-constitutivos-muestras-biologicas-fines-comerciales-listados-convencion-comercio-internacional-especies-amenazadas-flora-fauna-silvestre",
+      "checked": "2026-12-16"
     }
   ],
   "SB": [
@@ -13133,6 +19590,28 @@
       "authority": "Tourism Solomons",
       "url": "https://www.visitsolomons.com.sb/plan-your-adventure/travel-tips/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-632",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check your product's ingredients and packaging with Biosecurity; prescription and controlled medicines may have separate rules.",
+      "scope": "Qualifying plant-only personal therapeutic supplements",
+      "type": "Limited scope · official biosecurity guidance",
+      "authority": "biosecurity.gov.sb",
+      "url": "https://www.biosecurity.gov.sb/Importers/faq-importers-and-arrivals",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0200",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Confirm the species, applicable permits and any personal-effects exception with the wildlife authority before travel.",
+      "scope": "Departure · CITES specimens",
+      "type": "Limited scope · prior territorial legislation finding",
+      "authority": "parliament.gov.sb",
+      "url": "https://parliament.gov.sb/files/legislation/Acts/2017/Wildlife%20Protection%20and%20Management%20(Amendment)%20Act%202017.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "LB": [
@@ -13201,6 +19680,28 @@
       "authority": "Lebanon Ministry of Environment",
       "url": "https://www.moe.gov.lb/ProtectedAreas/regulations.htm",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-432",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Use permitted public hours and trails; ask the reserve manager about other access and activity approvals.",
+      "scope": "Nature reserves",
+      "type": "Limited scope · environment ministry visitor guidance",
+      "authority": "moe.gov.lb",
+      "url": "https://www.moe.gov.lb/ProtectedAreas/memories.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0515",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Confirm licence and permit requirements and insurance before driving.",
+      "scope": "Visitors intending to drive",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/lebanon",
+      "checked": "2026-12-16"
     }
   ],
   "KP": [
@@ -13247,6 +19748,17 @@
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/north-korea",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-413",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Confirm your airline's power-bank capacity and storage rules for every flight; protect it from short circuits.",
+      "scope": "Power banks on flights",
+      "type": "Limited scope · aviation industry guidance",
+      "authority": "iata.org",
+      "url": "https://www.iata.org/batteries",
+      "checked": "2026-12-16"
     }
   ],
   "AZ": [
@@ -13326,6 +19838,50 @@
       "authority": "Azerbaijan State Tax Service",
       "url": "https://www.taxes.gov.az/uploads/2022/qeydiyyat/1-VM.pdf#page=51",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0051",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check your park's ticket requirements and current trail access.",
+      "scope": "national park visitors",
+      "type": "Limited scope · domestic authority guidance",
+      "authority": "eco.gov.az",
+      "url": "https://eco.gov.az/az/melumat-merkezi/faq",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0052",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Follow reserve rules and do not hunt or fish there.",
+      "scope": "state nature reserves",
+      "type": "Limited scope · domestic law",
+      "authority": "frameworks.e-qanun.az",
+      "url": "https://frameworks.e-qanun.az/0/c_f_617.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0021",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Declare covered cultural items and confirm their classification and export documentation with Customs and the culture ministry.",
+      "scope": "Departure · Covered cultural property",
+      "type": "Limited scope · customs guidance",
+      "authority": "customs.gov.az",
+      "url": "https://customs.gov.az/uploads/traveler/2/99b03ae5a2d9cb7f209c8f0b73777667.pdf?v=1719044675",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0022",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the exact species and apply for required CITES documentation before export.",
+      "scope": "Departure · Covered threatened wildlife and plants",
+      "type": "Limited scope · government permit guidance",
+      "authority": "eco.gov.az",
+      "url": "https://www.eco.gov.az/az/biomuxteliflik/cites-icaze-sertifikatinin-alinmasi-ucun-lazim-olan-senedlerin-siyahisi",
+      "checked": "2026-12-16"
     }
   ],
   "HT": [
@@ -13372,6 +19928,39 @@
       "authority": "Haitian Constitution archived by the Organization of American States",
       "url": "https://www.oas.org/ext/Portals/33/Files/Member-States/Haiti_intro_text_fra_1.pdf#page=10",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-348",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry protected power banks in the cabin and check each airline’s rules.",
+      "scope": "Passenger power banks",
+      "type": "Limited scope · Official aviation guidance",
+      "authority": "faa.gov",
+      "url": "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0434",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Check local and venue restrictions before drinking in public.",
+      "scope": "General alcohol consumption",
+      "type": "Advisory · foreign consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/government/publications/haiti-guidance-for-victims-of-rape-and-sexual-assault/haiti-guidance-for-victims-of-rape-and-sexual-assault",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0435",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Ask ANAP about access closures guides and permits for your specific site.",
+      "scope": "Protected areas under ANAP jurisdiction",
+      "type": "Limited scope · official authority",
+      "authority": "mde.gouv.ht",
+      "url": "https://www.mde.gouv.ht/index.php/fr/agence-nationale-des-aires-protegees",
+      "checked": "2026-12-16"
     }
   ],
   "GW": [
@@ -13385,6 +19974,39 @@
       "authority": "Guinea-Bissau Directorate-General of Customs",
       "url": "https://dga.mef.gw/viajar-para-guine-bissau",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "s15s16-s16-d-0397",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Ask the regulator about licensing before operating amateur radio.",
+      "scope": "Amateur radio",
+      "type": "Limited scope · official regulator information",
+      "authority": "arn.gw",
+      "url": "https://arn.gw/radiocomunicacao/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0401",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check access and activity conditions with the relevant park before visiting.",
+      "scope": "Listed protected areas",
+      "type": "Limited scope · official authority",
+      "authority": "ibapgbissau.org",
+      "url": "https://ibapgbissau.org/areas-protegidas/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0098",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare qualifying currency and payment instruments and confirm other exit requirements with Customs.",
+      "scope": "Departure · Departing nonresidents carrying foreign currency",
+      "type": "Limited scope · customs authority guidance",
+      "authority": "alfandegas.mef.gw",
+      "url": "https://alfandegas.mef.gw/sobre/",
+      "checked": "2026-12-16"
     }
   ],
   "BJ": [
@@ -13442,6 +20064,17 @@
       "authority": "Benin Public Service Catalogue",
       "url": "https://catis.xroad.bj/publicservices/PS01468",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0093",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Follow your accommodation's check-in process and ask what documents it needs.",
+      "scope": "hotel operators",
+      "type": "Limited scope · domestic tax code",
+      "authority": "apisiteweb.impots.bj",
+      "url": "https://apisiteweb.impots.bj/media/6adcbd46ab83b_B%C3%A9nin-Code%20G%C3%A9n%C3%A9ral%20des%20Imp%C3%B4ts%202026.pdf#page=136",
+      "checked": "2026-12-16"
     }
   ],
   "BT": [
@@ -13510,6 +20143,17 @@
       "authority": "Bhutan Food and Drug Authority",
       "url": "https://bfda.gov.bt/wp-content/uploads/2025/08/NDPSSA-Act-2015.pdf#page=28",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0127",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check current local emergency orders and follow official instructions.",
+      "scope": "Emergency curfew powers",
+      "type": "Limited scope · penal code official text",
+      "authority": "oag.gov.bt",
+      "url": "https://oag.gov.bt/wp-content/uploads/2026/08/Penal-Code-of-Bhutan-2004_English-version_.pdf#page=72",
+      "checked": "2026-12-16"
     }
   ],
   "GF": [
@@ -13659,6 +20303,72 @@
       "authority": "Government of Montserrat",
       "url": "https://www.gov.ms/wp-content/uploads/2026/02/4.02-Penal-Code.pdf#page=35",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-513",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Ask FlyMontserrat and connecting carriers about your power bank before flying.",
+      "scope": "FlyMontserrat flights",
+      "type": "Limited scope · carrier guidance",
+      "authority": "flymontserrat.com",
+      "url": "https://www.flymontserrat.com/beforeyoufly.php",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-514",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check the live hazard level and access restrictions before visiting or sailing near the volcano.",
+      "scope": "Volcano hazard zones",
+      "type": "Limited scope · observatory guidance",
+      "authority": "mvo.ms",
+      "url": "https://www.mvo.ms/current-hazard-level/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0591",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check your permit conditions and work authorization before employment or self-employment.",
+      "scope": "Specified permit holders undertaking work",
+      "type": "Limited scope · immigration statute",
+      "authority": "gov.ms",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/13.01-Immigration-Act.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0597",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Arrange the required agency permissions before filming in Plymouth or Zone V.",
+      "scope": "Film productions",
+      "type": "Limited scope · tourism authority guidance",
+      "authority": "visitmontserrat.com",
+      "url": "https://www.visitmontserrat.com/filming/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0598",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the current boundaries and visitor rules for the particular site.",
+      "scope": "Land and marine protected-area designation",
+      "type": "Limited scope · environmental statute",
+      "authority": "gov.ms",
+      "url": "https://www.gov.ms/wp-content/uploads/2020/06/Conservation-and-Environmental-Management-Act-1.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0160",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check the species and obtain any required authorization before exporting protected fauna.",
+      "scope": "Departure · Protected fauna",
+      "type": "Limited scope · territorial legislation",
+      "authority": "gov.ms",
+      "url": "https://www.gov.ms/wp-content/uploads/2020/06/Conservation-and-Environmental-Management-Act-1.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "KN": [
@@ -13705,6 +20415,39 @@
       "authority": "Saint Kitts and Nevis Customs and Excise Department",
       "url": "https://skncustoms.com/Customs%20Policies/IMPORTATION%20OF%20CONTROLLED%20DRUGS.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-404",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On JetBlue follow its power-bank rules and check capacity and other carriers' requirements.",
+      "scope": "JetBlue-operated flights",
+      "type": "Limited scope · carrier policy",
+      "authority": "jetblue.com",
+      "url": "https://www.jetblue.com/help/batteries",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-406",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Confirm the temporary licence process and carry your current driving licence when applying.",
+      "scope": "Bona fide visitors seeking a temporary licence",
+      "type": "Limited scope · legislation",
+      "authority": "lawcommission.gov.kn",
+      "url": "https://lawcommission.gov.kn/wp-content/documents/Revised-Acts-of-St-Kitts-and-Nevis/Revised-Acts-of-St-Kitts-and-Nevis-2020/Ch-15_06-Vehicles-and-Road-Traffic-Act.pdf#page=29",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-407",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check current hours and admission fees; bring local government ID if claiming the resident rate.",
+      "scope": "Brimstone Hill Fortress",
+      "type": "Limited scope · venue guidance",
+      "authority": "brimstonehillfortress.org",
+      "url": "https://www.brimstonehillfortress.org/visit/hours-admission/",
+      "checked": "2026-12-16"
     }
   ],
   "X-ASH": [
@@ -13718,6 +20461,61 @@
       "authority": "Australian National Environmental Protection Agency",
       "url": "https://onlineservices.environment.gov.au/parks/australian-marine-parks/permits",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-840",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Have the vessel master confirm notice timing and the authorized clearance location with ABF before sailing.",
+      "scope": "Masters of vessels arriving from abroad",
+      "type": "Limited scope · official border guidance",
+      "authority": "abf.gov.au",
+      "url": "https://www.abf.gov.au/entering-and-leaving-australia/entering-and-leaving-by-sea/let-us-know-youre-coming",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-841",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Do not plan to land or anchor at Cartier without the required approval; seek current safety advice.",
+      "scope": "Vessels and visitors near Cartier",
+      "type": "Limited scope · official park safety guidance",
+      "authority": "australianmarineparks.gov.au",
+      "url": "https://australianmarineparks.gov.au/parks/north-west-marine-parks-network/cartier-island-marine-park/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0985",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Ask Parks Australia whether a vehicle can be brought ashore and where it may be used.",
+      "scope": "Motor vehicles and towed vehicles",
+      "type": "Limited scope · primary legislation",
+      "authority": "legislation.gov.au",
+      "url": "https://www.legislation.gov.au/F2025L01584/latest",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0987",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Ask the territory administrator which rules apply to your specific controlled medicine.",
+      "scope": "Applicable Northern Territory law",
+      "type": "Limited scope · primary legislation",
+      "authority": "legislation.gov.au",
+      "url": "https://www.legislation.gov.au/C1933A00060/latest",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0276",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Confirm your complete itinerary and reporting obligations with ABF before departure.",
+      "scope": "Departure · Voyages not part of travel to an inhabited place outside Australia",
+      "type": "Limited scope · official customs notice",
+      "authority": "abf.gov.au",
+      "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2024-38.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "CI": [
@@ -13742,6 +20540,61 @@
       "authority": "Presidency of Côte d’Ivoire",
       "url": "https://www.presidence.ci/wp-content/uploads/2025/06/Constitution-livret-ok.pdf#page=10",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0190",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check current product-specific export controls before commercial transactions.",
+      "scope": "Commercial exports",
+      "type": "Limited scope · official trade guidance",
+      "authority": "pwic.gouv.ci",
+      "url": "https://pwic.gouv.ci/exportations/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0192",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Check licence recognition, vehicle documents and insurance with local authorities and your rental provider.",
+      "scope": "UK-licensed drivers",
+      "type": "Advisory · consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0194",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Observe posted no-smoking and no-vaping rules and ask the venue about applicable restrictions.",
+      "scope": "Public places and public transport",
+      "type": "Limited scope · official government guidance",
+      "authority": "gouv.ci",
+      "url": "https://www.gouv.ci/index.php/actualite/lutte-antitabac-le-gouvernement-ivoirien-renforce-son-arsenal-juridique-2374",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0196",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Before taking art or crafts abroad, ask the relevant museum and customs about classification and export authorization.",
+      "scope": "Cultural-property exports",
+      "type": "Limited scope · official trade guidance",
+      "authority": "pwic.gouv.ci",
+      "url": "https://pwic.gouv.ci/objets-d-art-et-d-artisanat/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0198",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave natural objects undisturbed and ask park management before collecting specimens.",
+      "scope": "National parks and natural resources",
+      "type": "Limited scope · official ministry report",
+      "authority": "eauxetforets.gouv.ci",
+      "url": "https://eauxetforets.gouv.ci/sites/default/files/communique/rapport_risque_secteur_eaux_et_forets_2019.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "VE": [
@@ -13755,6 +20608,149 @@
       "authority": "Venezuelan Official Gazette, issue 6.804",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2024-04-24_Gaceta_Oficial_de_Venezuela_%28Extraordinaria%29.pdf#page=4",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-785",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry your prescription and check each medicine and quantity with Venezuelan authorities before travel.",
+      "scope": "Travelers needing personal medicines",
+      "type": "Advisory · Spanish consular advice",
+      "authority": "exteriores.gob.es",
+      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Venezuela",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-786",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Copa flights follow its two-bank 100 Wh limit and cabin stowage rules; check each other operator separately.",
+      "scope": "Personal power banks",
+      "type": "Limited scope · airline rule",
+      "authority": "help.copaair.com",
+      "url": "https://help.copaair.com/hc/fr/articles/36313181600791-Batteries-externes-portables-Power-Banks",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0905",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check payment options and use official exchange offices rather than the black market.",
+      "scope": "Travelers using currency or cards",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/venezuela",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0906",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Check the specific park's vehicle and motorcycle rules before driving.",
+      "scope": "Visitors driving in covered parks",
+      "type": "Limited scope · legal text via FAOLEX",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/ven234371.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0908",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Confirm current rules before using vaping or heated tobacco products.",
+      "scope": "Users of products covered by Resolution 414",
+      "type": "Limited scope · unofficial translation of legal instrument",
+      "authority": "assets.tobaccocontrollaws.org",
+      "url": "https://assets.tobaccocontrollaws.org/uploads/legislation/Venezuela/Venezuela-Res.-No.-414.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0909",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Canadian advice is to avoid discussing the Guayana Esequiba dispute in the border area.",
+      "scope": "Travelers in the border area",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/venezuela",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0910",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check access and activity rules with the specific protected area before visiting.",
+      "scope": "Protected-area visitors",
+      "type": "Limited scope · legal text via FAOLEX",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/ven234371.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0911",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not excavate or export protected finds without confirming authorization from the heritage authority.",
+      "scope": "Archaeological and paleontological work and protected objects",
+      "type": "Limited scope · legal text via third-party archive",
+      "authority": "derechodelacultura.org",
+      "url": "https://derechodelacultura.org/wp-content/uploads/2015/02/3_8_1_ven_ley_de_proteccion_patrimonio_cultural_1993.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0912",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Follow the current rules and zoning for the park you visit.",
+      "scope": "Protected-area visitors",
+      "type": "Limited scope · legal text via FAOLEX",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/ven234371.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0913",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave plants in place and check with park authorities before any collection.",
+      "scope": "People extracting forest or plant products",
+      "type": "Limited scope · legal text via FAOLEX",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/ven234371.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0256",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If you or your child may be Venezuelan, confirm passport and any minor-consent requirements with Venezuelan authorities before travel.",
+      "scope": "Departure · Canadian-Venezuelan dual nationals and children of Venezuelan parents",
+      "type": "Advisory · foreign government travel advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/venezuela",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0257",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Have cultural objects classified and confirm authorization with the Instituto del Patrimonio Cultural before export.",
+      "scope": "Departure · Cultural property covered by the 1993 law",
+      "type": "Limited scope · legislation third party copy",
+      "authority": "derechodelacultura.org",
+      "url": "https://derechodelacultura.org/wp-content/uploads/2015/02/3_8_1_ven_ley_de_proteccion_patrimonio_cultural_1993.pdf?view=download",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0258",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Confirm the species, applicable permit chain and any personal-effects exception with the Venezuelan CITES authority before departure.",
+      "scope": "Departure · CITES-listed wildlife specimens and derivatives",
+      "type": "Limited scope · gazette via intergovernmental repository",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/ven168026.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "GG": [
@@ -13768,6 +20764,127 @@
       "authority": "States of Guernsey Traffic and Highways",
       "url": "https://roadworks.gov.gg/trafficreport/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0329",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check where you can exchange local notes before onward travel.",
+      "scope": "Visitors making payments",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "visitguernsey.com",
+      "url": "https://www.visitguernsey.com/planning/useful-information/things-to-know-on-island/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0332",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check your medicine's schedule and the current licence conditions before bringing it.",
+      "scope": "Travelers with controlled medicines",
+      "type": "Limited scope · government controlled-drug guidance indexed",
+      "authority": "gov.gg",
+      "url": "https://gov.gg/article/186341/prescription-medicine",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0333",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not smoke in covered indoor public places or shared workplaces; check venue rules.",
+      "scope": "Smoking in public places and workplaces",
+      "type": "Limited scope · government guidance indexed",
+      "authority": "gov.gg",
+      "url": "https://gov.gg/smokefree",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0335",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Do not photograph film or record in the security screening area; follow staff instructions.",
+      "scope": "Passengers and recording-capable devices",
+      "type": "Guidance · airport operator policy",
+      "authority": "airport.gg",
+      "url": "https://www.airport.gg/securityfaqs",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0336",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Follow the seasonal puffin-friendly boating guidance near Burhou.",
+      "scope": "Mariners near the puffin breeding area",
+      "type": "Advisory · conservation organization guidance",
+      "authority": "alderneywildlife.org",
+      "url": "https://www.alderneywildlife.org/conservation-projects/ramsar/puffin-friendly-zone",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0337",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Consult Guernsey Planning before disturbing or working on a protected monument.",
+      "scope": "Protected monuments and sites",
+      "type": "Limited scope · government planning guidance indexed",
+      "authority": "gov.gg",
+      "url": "https://www.gov.gg/built_natural_historic_environment",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0338",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Check the individual beach and current seasonal dog restrictions before visiting.",
+      "scope": "Dog owners visiting affected beaches",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "visitguernsey.com",
+      "url": "https://www.visitguernsey.com/planning/useful-information/visiting-with-your-pet/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0339",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Check current permitted days size and possession conditions with Sea Fisheries before collecting ormers.",
+      "scope": "Ormer collectors",
+      "type": "Limited scope · government fisheries guidance indexed",
+      "authority": "gov.gg",
+      "url": "https://gov.gg/CHttpHandler.ashx?id=204979&p=0",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0086",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check your airline's identification and baggage rules and allow time for security.",
+      "scope": "Departure · Guernsey Airport passengers",
+      "type": "Advisory · airport operator guidance",
+      "authority": "airport.gg",
+      "url": "https://www.airport.gg/passenger-information/check-in",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0087",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask Sea Fisheries whether your fish or shellfish needs an export licence and whether an exemption applies.",
+      "scope": "Departure · Fish exports",
+      "type": "Limited scope · territorial legislation",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/gue68594.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0088",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Confirm the specimen's listing and required export or re-export document with Guernsey before travel.",
+      "scope": "Departure · Annex A B or C protected specimens",
+      "type": "Limited scope · territorial legislation",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/gue221862.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "EH": [
@@ -13781,6 +20898,39 @@
       "authority": "UK Foreign, Commonwealth and Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/western-sahara",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-s16-d-0279",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Check crossing status and current official safety advice before attempting the Mauritania crossing.",
+      "scope": "Buffer zone between border controls",
+      "type": "Advisory · foreign government advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/mauritania",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0282",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid photographing sensitive sites and ask people before taking their picture.",
+      "scope": "Sensitive sites and photographing people",
+      "type": "Advisory · foreign government advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0075",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Confirm crossing status and your nationality's Mauritanian entry requirements before leaving.",
+      "scope": "Departure · Southbound Guerguerat to PK 55 route",
+      "type": "Advisory · foreign government consular advice",
+      "authority": "diplomatie.gouv.fr",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/mauritanie/conseils-aux-voyageurs-entree-sejour",
+      "checked": "2026-12-16"
     }
   ],
   "VG": [
@@ -13794,6 +20944,116 @@
       "authority": "Virgin Islands Laws Online",
       "url": "https://laws.gov.vg/sites/default/files/consolidated_laws/2013/Criminial%20%26%20Elections%20Legislation/Criminal%20Code.pdf#page=136",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-792",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On American flights follow its two-bank 100 Wh cabin rules and check other carriers separately.",
+      "scope": "Passenger power banks",
+      "type": "Limited scope · airline rule",
+      "authority": "aa.com",
+      "url": "https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html?locale=en_US",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-793",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "With a UK licence check the 30-day rule before driving; confirm requirements for other licences with BVI authorities.",
+      "scope": "Visitors using a UK licence",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/british-virgin-islands/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-794",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check the applicable mooring authorization and whether your operator handles it.",
+      "scope": "Territorial moorings",
+      "type": "Limited scope · protected-area authority information",
+      "authority": "bvinpt.org",
+      "url": "https://www.bvinpt.org/resources",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0916",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check radio licensing or exemption eligibility with the regulator before operating.",
+      "scope": "Amateur and maritime radio users",
+      "type": "Limited scope · regulator guidance",
+      "authority": "trc.vg",
+      "url": "https://www.trc.vg/top-box/apply-for-licences/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0917",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left and check the licence rules applicable to you.",
+      "scope": "Drivers",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/british-virgin-islands/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0919",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check your medicine's controlled status and any authorization with local authorities.",
+      "scope": "People possessing controlled drugs",
+      "type": "Limited scope · territorial legal text",
+      "authority": "laws.gov.vg",
+      "url": "https://laws.gov.vg/sites/default/files/consolidated_laws/2020/Drugs%20Prevention%20of%20Misuse%20Act.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0921",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Check production filming and any park or drone approvals before filming.",
+      "scope": "Visiting film productions",
+      "type": "Limited scope · film commission guidance",
+      "authority": "bvifilm.com",
+      "url": "https://bvifilm.com/film-permit-requirements/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0922",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check boundaries and access or mooring rules for your particular protected area.",
+      "scope": "Visitors to protected areas",
+      "type": "Limited scope · park authority resources",
+      "authority": "bvinpt.org",
+      "url": "https://www.bvinpt.org/resources",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0923",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave wreck relics in place and check access rules with the Trust.",
+      "scope": "Rhone marine parks and protected-area heritage objects",
+      "type": "Limited scope · territorial legal text",
+      "authority": "laws.gov.vg",
+      "url": "https://laws.gov.vg/sites/default/files/2025-10/National%20Parks%20Act%20No.%204%20of%202006.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0924",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Use designated waste containers and follow the protected area's rules.",
+      "scope": "Visitors inside parks and protected areas",
+      "type": "Limited scope · territorial legal text",
+      "authority": "laws.gov.vg",
+      "url": "https://laws.gov.vg/sites/default/files/2025-10/National%20Parks%20Act%20No.%204%20of%202006.pdf",
+      "checked": "2026-12-16"
     }
   ],
   "TD": [
@@ -13807,6 +21067,3304 @@
       "authority": "UK Foreign, Commonwealth and Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s15s16-702",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check controlled medicines and obtain any required authorization before travel",
+      "scope": "Listed narcotic and psychotropic substances",
+      "type": "Limited scope · Published legal text on legal database",
+      "authority": "legitchad.org",
+      "url": "https://legitchad.org/textes/decrets/decret-17-1289-2017-08-15-pr-pm-msp/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-704",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Check plastic packaging and bags with Customs before travel",
+      "scope": "Non-biodegradable plastic packaging",
+      "type": "Limited scope · Published ministerial order",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/cha216017.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-706",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Dress discreetly and check venue-specific requirements",
+      "scope": "Visitors",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/chad",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0817",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Do not trade wild-game meat without confirming the open season and required approval",
+      "scope": "Wild-game meat traders and restaurateurs",
+      "type": "Limited scope · legislation in FAO repository",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/cha117920.pdf#page=26",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0821",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Ask Chad's health authority whether your exact medicine and documents are authorized",
+      "scope": "Scheduled narcotics and psychotropics",
+      "type": "Limited scope · legislative text in legal repository",
+      "authority": "legitchad.org",
+      "url": "https://legitchad.org/textes/decrets/decret-17-1289-2017-08-15-pr-pm-msp/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0823",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Be aware that UK consular advice reports same-sex sexual activity is illegal in Chad",
+      "scope": "Same-sex sexual activity",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0824",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the protected area's photography rules and obtain any required professional permit",
+      "scope": "Photography in protected areas",
+      "type": "Limited scope · legislation in FAO repository",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/cha117920.pdf#page=23",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0827",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not take protected wildlife or eggs; check species status and authorization",
+      "scope": "Protected wildlife and eggs",
+      "type": "Limited scope · legislation in FAO repository",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/cha117920.pdf#page=21",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0231",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Consult Chadian wildlife and customs authorities before taking animals or trophies abroad.",
+      "scope": "Departure · Live wild animals and trophies",
+      "type": "Limited scope · official legislation repository",
+      "authority": "faolex.fao.org",
+      "url": "https://faolex.fao.org/docs/pdf/cha117920.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "GU": [
+    {
+      "id": "s15s16-310",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check other health and transit requirements with your clinician and authorities.",
+      "scope": "Yellow fever",
+      "type": "Limited scope · Official health guidance",
+      "authority": "wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guam",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-314",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Keep your vape in the cabin protected against activation and do not recharge it onboard.",
+      "scope": "Electronic smoking devices",
+      "type": "Limited scope · Official aviation guidance",
+      "authority": "faa.gov",
+      "url": "https://www.faa.gov/hazmat/packsafe/e-cigarettes-vaping",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-315",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Bring a reusable shopping bag.",
+      "scope": "Retail and wholesale carryout bags",
+      "type": "Limited scope · Official regulatory guidance",
+      "authority": "epa.guam.gov",
+      "url": "https://epa.guam.gov/choose-to-reuse-mungna-maayek-i-plastek-act-of-2018/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-318",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Confirm current licence recognition and rental requirements before driving.",
+      "scope": "Listed foreign licences",
+      "type": "Limited scope · Historical legislation",
+      "authority": "archives.guamlegislature.gov",
+      "url": "https://archives.guamlegislature.gov/Public%20Laws/Public_Laws_27th/P.L.%2027-48.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-319",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Ask the park about permits before organizing a covered event or large group.",
+      "scope": "War in the Pacific National Historical Park",
+      "type": "Limited scope · Official park rules",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/wapa/learn/compendium.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0384",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Check USCIS registration guidance for your status and length of stay.",
+      "scope": "Applicable noncitizens staying 30 days or longer",
+      "type": "Limited scope · legal requirement and official guidance",
+      "authority": "uscis.gov",
+      "url": "https://www.uscis.gov/alienregistration",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0385",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Ask your lodging provider for the tax-inclusive price.",
+      "scope": "Taxable transient lodging",
+      "type": "Limited scope · legal requirement",
+      "authority": "col.guamcourts.gov",
+      "url": "https://col.guamcourts.gov/sites/default/files/11gc030.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0387",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Follow the park’s posted limits and its 5 mph parking-area limit.",
+      "scope": "Specified park roads and parking areas",
+      "type": "Limited scope · park regulation",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/wapa/learn/compendium.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0388",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check the minor curfew and its defenses before late outings.",
+      "scope": "Minors under 17 in public places or establishments",
+      "type": "Limited scope · legal requirement",
+      "authority": "col.guamcourts.gov",
+      "url": "https://col.guamcourts.gov/sites/default/files/9gc031.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0390",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Observe public-decency law and check venue-specific clothing rules.",
+      "scope": "Indecent exposure",
+      "type": "Limited scope · legal requirement",
+      "authority": "col.guamcourts.gov",
+      "url": "https://col.guamcourts.gov/sites/default/files/9gc028.pdf#page=10",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0392",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Check applicable venue and event rules before organizing an assembly.",
+      "scope": "Religion speech press and peaceful assembly",
+      "type": "Limited scope · legal requirement",
+      "authority": "uscode.house.gov",
+      "url": "https://uscode.house.gov/us/usc/119-136/t48/s1421b/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0394",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave archaeological objects where you find them and notify a ranger of damage.",
+      "scope": "Archaeological objects",
+      "type": "Limited scope · official park guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/subjects/archeology/guidelines-for-visiting.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0395",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not camp or light ground fires in the park; check designated grill rules.",
+      "scope": "Camping and fires",
+      "type": "Limited scope · park regulation",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/wapa/learn/compendium.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0096",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Do not export locally caught bivalves covered by this rule; ask Guam Agriculture about the exact species and specimen.",
+      "scope": "Departure · Locally caught marine bivalves other than Tridacna in the cited section",
+      "type": "Limited scope · territorial fisheries regulations",
+      "authority": "doag.guam.gov",
+      "url": "https://doag.guam.gov/wp-doag-content/uploads/2019/06/Fishing-Regulations.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "HM": [
+    {
+      "id": "s15s16-340",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check exemption conditions and vessel rules before bringing vaping products through Australia.",
+      "scope": "Arrivals by ship or aircraft",
+      "type": "Limited scope · Official Australian border guidance",
+      "authority": "odc.gov.au",
+      "url": "https://www.odc.gov.au/importers/importing-vaping-goods-australia",
+      "checked": "2026-12-16"
+    }
+  ],
+  "IM": [
+    {
+      "id": "s15s16-362",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Ask Isle of Man Customs what reporting and clearance your vessel and departure port require.",
+      "scope": "Private pleasure craft",
+      "type": "Limited scope · official customs guidance",
+      "authority": "gov.im",
+      "url": "https://www.gov.im/categories/tax-vat-and-your-money/customs-and-excise/arriving-and-leaving-the-island/arrival-and-departure-reporting",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-363",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check your eligibility and obtain insurance including any needed repatriation cover.",
+      "scope": "Eligible UK residents on short visits",
+      "type": "Limited scope · official healthcare guidance",
+      "authority": "gov.im",
+      "url": "https://www.gov.im/about-the-government/statutory-boards/manx-care/access-to-medical-services-for-visitors-to-the-isle-of-man/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-366",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Expect restrictions on local sale and supply of specified single-use plastics; check exceptions for the item.",
+      "scope": "Sale and supply of covered items",
+      "type": "Limited scope · official government guidance",
+      "authority": "gov.im",
+      "url": "https://www.gov.im/news/2023/jul/19/isle-of-man-single-use-plastic-ban-just-months-away/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-367",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry eligible power banks in the cabin protected from short circuits and confirm capacity and carrier-specific restrictions.",
+      "scope": "Passenger power banks on applicable international flights",
+      "type": "Limited scope · ICAO technical instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-369",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Obtain permission before motor access or an event in a plantation and check local closures.",
+      "scope": "Plantations and managed hill lands",
+      "type": "Limited scope · official land-management guidance",
+      "authority": "gov.im",
+      "url": "https://www.gov.im/categories/leisure-and-entertainment/recreation-on-hill-lands-and-in-plantations/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0443",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check payment methods and do not assume UK retailers will accept Manx notes.",
+      "scope": "Visitor currency",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "visitisleofman.com",
+      "url": "https://www.visitisleofman.com/visitor-information/useful-information/money-matters",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0444",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check whether your particular transmitter needs an Ofcom licence or qualifies for an exemption.",
+      "scope": "Radio spectrum and transmitters",
+      "type": "Limited scope · official regulator context",
+      "authority": "consult.gov.im",
+      "url": "https://consult.gov.im/communications-commission/future-use-of-spectrum/results/response-to-future-use-of-spectrum-consultation.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "IN": [
+    {
+      "id": "s15s16-370",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check quarantine and import conditions before packing food or plant material and complete applicable declarations.",
+      "scope": "Arriving passengers carrying specified goods",
+      "type": "Limited scope · official customs regulation",
+      "authority": "mumbaicustomszone3.gov.in",
+      "url": "https://mumbaicustomszone3.gov.in/Content/images/pdf/Notification-15-2026.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "MF": [
+    {
+      "id": "s15s16-465",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete the required pleasure-boat clearance when entering or leaving by sea.",
+      "scope": "Pleasure-boat captains arriving or departing by sea",
+      "type": "Limited scope · customs procedure",
+      "authority": "demarche.numerique.gouv.fr",
+      "url": "https://demarche.numerique.gouv.fr/commencer/declaration-clearance-antilles",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-467",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered cash or instruments of 10000 euros or more on the relevant route.",
+      "scope": "Physical cash movements to or from non-EU countries",
+      "type": "Limited scope · customs guidance",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-de-largent-liquide-especes-instruments-negociables-au-porteur-or-0",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-471",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry protected power banks in the cabin and check carrier capacity and use limits.",
+      "scope": "Passenger power banks",
+      "type": "Limited scope · international aviation instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-474",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Obtain the reserve manager's authorization before a qualifying overnight mooring.",
+      "scope": "Boats in the national nature reserve",
+      "type": "Guidance · reserve manager guidance",
+      "authority": "reservenaturelle-saint-martin.com",
+      "url": "https://reservenaturelle-saint-martin.com/fr/node/1159",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0542",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Euros are legal currency on the French side; check payment limits for larger transactions.",
+      "scope": "Euro cash payments",
+      "type": "Limited scope · Monetary authority guidance",
+      "authority": "iedom.fr",
+      "url": "https://www.iedom.fr/Les-billets-et-pieces-en-euro?lang=en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0543",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check your vessel's radio licence and operator qualifications before using marine VHF.",
+      "scope": "Fixed VHF or DSC handheld",
+      "type": "Limited scope · Radio regulator guidance",
+      "authority": "anfr.fr",
+      "url": "https://www.anfr.fr/gerer/radiomaritime/faq",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0547",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Follow reserve signs and check the zone table before camping or lighting a fire.",
+      "scope": "Specified reserve sites",
+      "type": "Limited scope · Reserve prefectural order",
+      "authority": "reservenaturelle-saint-martin.com",
+      "url": "https://reservenaturelle-saint-martin.com/sites/default/files/telechargements/arrete_prefectoral_anglais_2020_a.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0550",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Do not anchor on reefs or underwater vegetation; check the reserve's mooring rules.",
+      "scope": "Reserve boating",
+      "type": "Limited scope · Reserve prefectural order",
+      "authority": "reservenaturelle-saint-martin.com",
+      "url": "https://reservenaturelle-saint-martin.com/sites/default/files/telechargements/arrete_prefectoral_anglais_2020_a.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0552",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Give turtles space and do not touch or illuminate them; let hatchlings reach the sea unaided and notify the reserve.",
+      "scope": "Turtle nesting sites",
+      "type": "Advisory · official reserve guidance",
+      "authority": "reservenaturelle-saint-martin.com",
+      "url": "https://reservenaturelle-saint-martin.com/en/node/185",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0143",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Complete outgoing clearance and carry the customs-stamped certificate; arrange print endorsement where needed.",
+      "scope": "Departure · Pleasure-boat captains departing by sea",
+      "type": "Limited scope · government service",
+      "authority": "demarche.numerique.gouv.fr",
+      "url": "https://demarche.numerique.gouv.fr/commencer/declaration-clearance-antilles",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0144",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check receiving-territory tax and declaration rules for goods acquired in French Saint Martin.",
+      "scope": "Departure · Goods acquired or imported in French Saint Martin",
+      "type": "Limited scope · government customs",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/fiche/cas-particuliers-de-lile-de-saint-martin-et-de-lile-de-saint-barthelemy",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0145",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and required wildlife-trade documents for your exact route before carrying a souvenir.",
+      "scope": "Departure · Listed wildlife specimens",
+      "type": "Limited scope · international regulatory guidance",
+      "authority": "environmental-data.ec.europa.eu",
+      "url": "https://environmental-data.ec.europa.eu/cites/reference-guide/chapters/annexes_v.html",
+      "checked": "2026-12-16"
+    }
+  ],
+  "MP": [
+    {
+      "id": "s15s16-494",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check current health and transit requirements before departure.",
+      "scope": "Yellow fever vaccination",
+      "type": "Advisory · public health guidance",
+      "authority": "wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/northern-mariana-islands",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-499",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Check authorization before wearing a US military or Public Health Service uniform.",
+      "scope": "Unauthorized wear of specified US uniforms",
+      "type": "Limited scope · federal statute",
+      "authority": "uscode.house.gov",
+      "url": "https://uscode.house.gov/us/usc/119-118/t18/s702/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-500",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Carry your licence and confirm outside-licence eligibility with the motor vehicle bureau.",
+      "scope": "Drivers on Commonwealth highways",
+      "type": "Limited scope · territorial vehicle code",
+      "authority": "cnmilaw.org",
+      "url": "https://www.cnmilaw.org/pdf/cmc_section/T9/2202.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-501",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Ask the park about a permit before organizing a qualifying event.",
+      "scope": "Specified organized events and facility use",
+      "type": "Guidance · park service guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/amme/planyourvisit/permits.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0574",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check that your radio and intended service comply with current FCC rules before transmitting.",
+      "scope": "Personal radio services",
+      "type": "Limited scope · US federal regulation",
+      "authority": "govinfo.gov",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title47-vol5/pdf/CFR-2024-title47-vol5-part95.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0583",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave archaeological objects where you find them at national park sites.",
+      "scope": "Archaeological artifacts at NPS sites",
+      "type": "Limited scope · US National Park Service guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/subjects/archeology/guidelines-for-visiting.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0155",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare acquisitions on your onward US entry and check your eligibility and product limits with CBP.",
+      "scope": "Departure · Eligible returning residents entering US customs territory",
+      "type": "Limited scope · US federal regulation",
+      "authority": "govinfo.gov",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol2/pdf/CFR-2025-title19-vol2-sec148-33.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0156",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Do not export marine aquarium fish; ask CNMI wildlife officials about other specimens.",
+      "scope": "Departure · Marine aquarium fish",
+      "type": "Limited scope · territorial wildlife guidance",
+      "authority": "dlnr.cnmi.gov",
+      "url": "https://dlnr.cnmi.gov/dfw-laws-and-regulations.html",
+      "checked": "2026-12-16"
+    }
+  ],
+  "PR": [
+    {
+      "id": "s15s16-587",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Report the vessel's arrival to CBP and follow local inspection instructions.",
+      "scope": "Pleasure vessels from foreign ports or US Virgin Islands",
+      "type": "Limited scope · CBP operational guidance",
+      "authority": "cbp.gov",
+      "url": "https://www.cbp.gov/travel/pleasure-boats/pleasure-boat-locations/pr-us-vi",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-588",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check current health requirements and transit rules; CDC lists no Puerto Rico yellow-fever entry requirement.",
+      "scope": "Yellow-fever entry requirement",
+      "type": "Limited scope · CDC health guidance",
+      "authority": "wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Puerto-rico",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-592",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare agricultural and wildlife products and check whether your exact items are admissible.",
+      "scope": "International arrivals",
+      "type": "Limited scope · USDA guidance",
+      "authority": "aphis.usda.gov",
+      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/another-country",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-593",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Carry permitted vaping devices in the cabin protected against activation; do not charge them onboard.",
+      "scope": "Flights subject to US hazardous-material rules",
+      "type": "Limited scope · FAA guidance and federal regulation",
+      "authority": "faa.gov",
+      "url": "https://www.faa.gov/hazmat/packsafe/e-cigarettes-vaping",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-594",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Expect retail bag rules and check current requirements with local authorities.",
+      "scope": "Retail checkout bags",
+      "type": "Limited scope · legislative hearing report",
+      "authority": "senado.pr.gov",
+      "url": "https://senado.pr.gov/comision-analiza-cumplimiento-de-la-ley-de-bolsas-reusables-a-diez-anos-de-su-aprobacion",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-598",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Contact the park before planning a special event or other activity that may require a permit.",
+      "scope": "San Juan National Historic Site special uses",
+      "type": "Limited scope · National Park Service guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/saju/planyourvisit/permits.htm?fullweb=1",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0693",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "If your stay is 30 days or longer check whether USCIS registration applies to you.",
+      "scope": "Noncitizens depending on status and duration",
+      "type": "Limited scope · official immigration guidance",
+      "authority": "uscis.gov",
+      "url": "https://www.uscis.gov/alienregistration",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0698",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Confirm eligibility with Puerto Rico's medical cannabis authority before relying on an out-of-state identification.",
+      "scope": "Qualifying US medical cannabis patients or authorized caregivers",
+      "type": "Limited scope · official regulatory excerpt",
+      "authority": "salud.pr.gov",
+      "url": "https://www.salud.pr.gov/menuInst/download/1552",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0699",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not bring open alcohol into the park; follow its smoking and vaping restrictions.",
+      "scope": "Park visitors",
+      "type": "Limited scope · park regulation",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/saju/learn/management/compendium.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0700",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Check applicable venue and public-event rules before organizing a gathering.",
+      "scope": "Religious exercise and expression",
+      "type": "Limited scope · constitutional law",
+      "authority": "poderjudicial.pr",
+      "url": "https://poderjudicial.pr/constitucion/articulo-ii/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0703",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave archaeological objects in place and tell a ranger.",
+      "scope": "Visitors to NPS lands",
+      "type": "Limited scope · federal park guidance",
+      "authority": "nps.gov",
+      "url": "https://www.nps.gov/subjects/archeology/guidelines-for-visiting.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0187",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask US Fish and Wildlife Service about permits, inspection and the correct port for your wildlife item.",
+      "scope": "Departure · International regulated wildlife movement",
+      "type": "Limited scope · prior US federal regulation finding",
+      "authority": "ecfr.gov",
+      "url": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-14",
+      "checked": "2026-12-16"
+    }
+  ],
+  "SL": [
+    {
+      "id": "s15s16-651",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Confirm your medicines with Sierra Leone authorities and carry prescriptions and original packaging.",
+      "scope": "Personal prescription medicines",
+      "type": "Advisory · foreign government travel advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/sierra-leone",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-652",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash and bearer instruments exceeding USD 10000 equivalent when entering or leaving.",
+      "scope": "Arriving or departing with cash or bearer instruments",
+      "type": "Guidance · national legislation",
+      "authority": "moia.gov.sl",
+      "url": "https://www.moia.gov.sl/web/content/3149?download=true&unique=7b9e840c4a59037fcd9cfc3c983898a58148f527",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-653",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check with Sierra Leone authorities before bringing any vape product especially flavored liquids.",
+      "scope": "Tobacco and nicotine products including electronic systems",
+      "type": "Limited scope · national legislation",
+      "authority": "sierralii.gov.sl",
+      "url": "https://sierralii.gov.sl/akn/sl/act/2022/10/eng@2023-04-28#part_IX__sec_43",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0762",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check equipment type approval and any separate radio licence before use",
+      "scope": "Covered communications equipment",
+      "type": "Limited scope · regulation",
+      "authority": "natca.gov.sl",
+      "url": "https://natca.gov.sl/wp-content/uploads/2026/03/NATCOM-Telecommunications-Electronic-Communication-Equipment-Type-Approval-Regulations-2020.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0763",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Check licence and IDP requirements for your issuing country before driving",
+      "scope": "UK licence holders",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0764",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check police notices and follow any local movement restrictions",
+      "scope": "Changing security restrictions",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0766",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress and behave sensitively to local customs",
+      "scope": "Visitors in public",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0767",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Be aware of legal and personal safety risks affecting LGBT travellers",
+      "scope": "Same-sex sexual activity",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0210",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Before exporting precious minerals, confirm the applicable licence and documents with Sierra Leone mining authorities.",
+      "scope": "Departure · Gold diamonds and other covered precious minerals",
+      "type": "Advisory · foreign consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/sierra-leone",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0211",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species, origin and CITES documents with the management authority before export.",
+      "scope": "Departure · CITES-listed specimens",
+      "type": "Limited scope · official regulation",
+      "authority": "epa.gov.sl",
+      "url": "https://epa.gov.sl/wp-content/uploads/2024/04/Flora-and-Fauna-Regulation-2024.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "TF": [
+    {
+      "id": "s15s16-708",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Ask your operator and TAAF which authorization applies to your Antarctic activity.",
+      "scope": "French-regulated activities south of 60 degrees south",
+      "type": "Limited scope · official guidance",
+      "authority": "taaf.fr",
+      "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-en-antarctique/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-711",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare qualifying cash on the applicable French border crossing and check the onward vessel leg with Customs.",
+      "scope": "Relevant cross-border French leg",
+      "type": "Limited scope · customs guidance",
+      "authority": "douane.gouv.fr",
+      "url": "https://www.douane.gouv.fr/en/fiche/cash-reporting-obligation",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-712",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check current baggage declarations and equipment inventories with TAAF logistics.",
+      "scope": "Mission personnel and freight trunks",
+      "type": "Limited scope · official mission guidance",
+      "authority": "taaf.fr",
+      "url": "https://taaf.fr/content/uploads/2021/05/20210517-guidedemission.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0834",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Bring stable footwear and suitable waterproof and windproof clothing; follow current crew instructions",
+      "scope": "Marion Dufresne passengers and shore landings",
+      "type": "Advisory · official expedition passenger guidance",
+      "authority": "taaf.fr",
+      "url": "https://taaf.fr/content/uploads/2019/09/Conseils-aux-Voyageurs-document-information-OP3-2017.pdf#page=6",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0841",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not fish in strengthened marine protection zones; confirm boundaries with TAAF",
+      "scope": "Strengthened marine protection zones",
+      "type": "Limited scope · official territorial access guidance",
+      "authority": "taaf.fr",
+      "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-australes/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0233",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Assigned personnel should confirm return-baggage inventory and inspection procedures with their district head.",
+      "scope": "Departure · TAAF wintering personnel",
+      "type": "Advisory · official mission guidance",
+      "authority": "taaf.fr",
+      "url": "https://taaf.fr/content/uploads/2025/05/Guide-hivernant-2025.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0234",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Confirm current baggage inventory and weight limits with your district head before return.",
+      "scope": "Departure · TAAF wintering personnel",
+      "type": "Limited scope · official mission guidance",
+      "authority": "taaf.fr",
+      "url": "https://taaf.fr/content/uploads/2024/06/Guide-hivernant-2024.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "TM": [
+    {
+      "id": "s15s16-737",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not assume your vape or liquid is permitted; check directly with Customs before packing.",
+      "scope": "Electronic cigarettes",
+      "type": "Limited scope · official enforcement announcement",
+      "authority": "customs.gov.tm",
+      "url": "https://customs.gov.tm/en/news/712",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-740",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check whether each planned area needs special authorization and obtain it before travel.",
+      "scope": "Foreign and stateless visitors to restricted areas",
+      "type": "Limited scope · legislation",
+      "authority": "mejlis.gov.tm",
+      "url": "https://mejlis.gov.tm/single-law/226?lang=ru",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0858",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm business visa and work authorization requirements for your activity",
+      "scope": "Business visa application",
+      "type": "Limited scope · embassy guidance",
+      "authority": "austria.tmembassy.gov.tm",
+      "url": "https://austria.tmembassy.gov.tm/en/consular-services/visa-for-turkmenistan",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0862",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Be attentive to religious sensitivities during Ramadan and check site-specific dress rules",
+      "scope": "Ramadan",
+      "type": "Advisory · foreign consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0863",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Be cautious with public and online political commentary",
+      "scope": "Political and cultural commentary",
+      "type": "Advisory · foreign consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0864",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Check before photographing near airports or security and government sites",
+      "scope": "Sensitive locations",
+      "type": "Advisory · foreign consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0865",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check access and activity rules with the particular protected area",
+      "scope": "Protected natural areas",
+      "type": "Limited scope · government legal commentary",
+      "authority": "instsld.gov.tm",
+      "url": "https://instsld.gov.tm/en/nesirler/ayratyn-goralyan-tebigy-yerlerin-hukuk-duzgunlesdirilisi/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0867",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Ask the reserve about its current environmental conduct rules",
+      "scope": "Protected natural areas",
+      "type": "Limited scope · government legal commentary",
+      "authority": "instsld.gov.tm",
+      "url": "https://instsld.gov.tm/en/nesirler/ayratyn-goralyan-tebigy-yerlerin-hukuk-duzgunlesdirilisi/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0242",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and required export and destination documents before taking wildlife products abroad.",
+      "scope": "Departure · CITES-listed wildlife trade",
+      "type": "Limited scope · official ministry information",
+      "authority": "mineco.gov.tm",
+      "url": "https://mineco.gov.tm/?page=habar&habar=592",
+      "checked": "2026-12-16"
+    }
+  ],
+  "TZ": [
+    {
+      "id": "s15s16-744",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare qualifying currency and bearer instruments when entering or leaving Zanzibar.",
+      "scope": "Persons entering or leaving Zanzibar with currency or bearer instruments",
+      "type": "Limited scope · regulation",
+      "authority": "bot.go.tz",
+      "url": "https://www.bot.go.tz/Publications/Acts%2C%20Regulations%2C%20Circulars%2C%20Guidelines/Regulations/en/2025041318002774.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-746",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Check your operating airline's capacity markings stowage and onboard-use requirements.",
+      "scope": "Passengers on applicable international flights",
+      "type": "Limited scope · ICAO aviation standards",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-748",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Obtain a valid Katavi entry permit and check the rules for your planned activities.",
+      "scope": "Katavi National Park visitors",
+      "type": "Limited scope · official park guidance",
+      "authority": "tanzaniaparks.go.tz",
+      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1634497090-KA-ENG.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0871",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Ask the merchant about payment arrangements; the central bank describes a foreign-currency option for resident and nonresident transactions",
+      "scope": "Resident and nonresident transactions",
+      "type": "Limited scope · central bank guidance",
+      "authority": "bot.go.tz",
+      "url": "https://www.bot.go.tz/News/index/1147?lang=en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0877",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Obtain a valid park permit and confirm current entry conditions with Katavi",
+      "scope": "Park entry and visitor items",
+      "type": "Limited scope · park authority guidance",
+      "authority": "tanzaniaparks.go.tz",
+      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1634497090-KA-ENG.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0878",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Consult the antiquities authority before excavating or collecting potentially protected objects",
+      "scope": "Antiquities and covered protected objects",
+      "type": "Limited scope · legislation",
+      "authority": "oagmis.oag.go.tz",
+      "url": "https://oagmis.oag.go.tz/portal/acts/revised/437/download",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0879",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not litter or feed animals in Katavi National Park",
+      "scope": "Park conduct",
+      "type": "Limited scope · park authority guidance",
+      "authority": "tanzaniaparks.go.tz",
+      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1634497090-KA-ENG.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0880",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not pick or take park vegetation",
+      "scope": "Park vegetation",
+      "type": "Limited scope · park authority guidance",
+      "authority": "tanzaniaparks.go.tz",
+      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1634497090-KA-ENG.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0246",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Before exporting gemstones or mineral samples, check the permit, certificate and current fee with the Mining Commission.",
+      "scope": "Departure · Covered mineral and gemstone exports",
+      "type": "Limited scope · official mining guidance",
+      "authority": "tumemadini.go.tz",
+      "url": "https://www.tumemadini.go.tz/pages/procedures-for-exportation-of-minerals/",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-ABK": [
+    {
+      "id": "s15s16-814",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check each ingredient with Georgian authorities and confirm separate regional controls before carrying medicine.",
+      "scope": "Qualifying medicines containing narcotic or psychotropic substances brought for personal medical use",
+      "type": "Limited scope · Georgian consular guidance",
+      "authority": "netherlands.mfa.gov.ge",
+      "url": "https://netherlands.mfa.gov.ge/en/bringing-narcotics-and-psychotropic-substances-to-georgia",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-816",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Ask Georgian customs about your goods and route before travel; check separate regional requirements.",
+      "scope": "Travel through a Georgian customs checkpoint",
+      "type": "Limited scope · official customs guidance",
+      "authority": "rs.ge",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/What%20must%20We%20Know%20when%20Crossing%20the%20Custom%20Borders%20of%20Georgia.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-817",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check each food or plant item with Georgian authorities before packing and verify any regional controls separately.",
+      "scope": "Plants and animal products entering Georgia",
+      "type": "Limited scope · official customs guidance",
+      "authority": "rs.ge",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Benefits%20and%20Prohibitions%20during%20Phytosanitary%20and%20veterinary%20control.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0946",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Obtain Georgian legal guidance before business or arranging money transfers involving Abkhazia.",
+      "scope": "People arranging transfers or specified economic activities",
+      "type": "Limited scope · Georgian legal text",
+      "authority": "matsne.gov.ge",
+      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0947",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Seek Georgian advice before operating a communications service or other potentially regulated activity.",
+      "scope": "Operators of covered economic activities",
+      "type": "Limited scope · Georgian legal text",
+      "authority": "matsne.gov.ge",
+      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0950",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Confirm the exact medicine quantity and documentation with relevant customs authorities before travel.",
+      "scope": "Travelers carrying medically necessary narcotic or psychotropic medicines",
+      "type": "Limited scope · de facto customs rules",
+      "authority": "customsra.com",
+      "url": "https://customsra.com/wp-content/uploads/2023/06/porjadok-peremeshhenija-fiz.-licami-cherez-tam-uju-granicu-ra-tovarov-ne-dlja-kommercheskih-celej.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0267",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Ask Georgian authorities about the legality of your intended route and check actual checkpoint access separately.",
+      "scope": "Departure · International traffic involving Abkhazia",
+      "type": "Limited scope · official legislation",
+      "authority": "matsne.gov.ge",
+      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0268",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask Georgian authorities to classify any potentially controlled goods before moving them.",
+      "scope": "Departure · Military and dual-purpose goods involving Abkhazia",
+      "type": "Limited scope · official legislation",
+      "authority": "matsne.gov.ge",
+      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-AKD": [
+    {
+      "id": "s15s16-827",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry no more than two eligible protected power banks in the cabin and check your airline's current limits.",
+      "scope": "Flight legs to or from the itinerary",
+      "type": "Limited scope · aviation technical instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-ATH": [
+    {
+      "id": "s15s16-849",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Confirm your eligibility and reserve the permit with the Pilgrims' Bureau before travel; carry the identity document it requires.",
+      "scope": "Prospective pilgrims and visitors",
+      "type": "Limited scope · venue guidance",
+      "authority": "agioritikiestia.gr",
+      "url": "https://www.agioritikiestia.gr/index.php/en/visit-mount-athos",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-850",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Ask the Pilgrims' Bureau about consent and accompanying-adult requirements before arranging a minor's visit.",
+      "scope": "Young male educational visitors accompanied by a guardian or adult group leader",
+      "type": "Limited scope · venue guidance",
+      "authority": "agioritikiestia.gr",
+      "url": "https://www.agioritikiestia.gr/index.php/en/visit-mount-athos",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-851",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Arrange suitable insurance and ask your host about local care and evacuation arrangements.",
+      "scope": "Travelers needing healthcare or evacuation",
+      "type": "Advisory · consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/greece/health",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-852",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check your medicine with Greek authorities and carry the recommended documentation; ask your host about local arrangements.",
+      "scope": "Travelers carrying prescription or controlled medicines",
+      "type": "Advisory · consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/greece/health",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-853",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered cash of EUR 10000 or more when entering or leaving the EU and check any separate Greek requirements.",
+      "scope": "Persons entering or leaving the EU carrying covered cash of EUR 10000 or more",
+      "type": "Limited scope · binding EU law",
+      "authority": "eur-lex.europa.eu",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1672/oj",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0995",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Reserve overnight accommodation and confirm the permit and booking sequence with the Pilgrims' Bureau.",
+      "scope": "Overnight pilgrims",
+      "type": "Limited scope · pilgrim authority guidance",
+      "authority": "agioritikiestia.gr",
+      "url": "https://www.agioritikiestia.gr/en/visit-mount-athos",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0996",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm the current permit fee and payment method with the Pilgrims' Bureau.",
+      "scope": "Permit and monastery hospitality",
+      "type": "Advisory · pilgrim authority guidance",
+      "authority": "agioritikiestia.gr",
+      "url": "https://www.agioritikiestia.gr/en/visit-mount-athos",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0998",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Confirm your host monastery's arrival deadline and allow for travel delays.",
+      "scope": "Monastery gates",
+      "type": "Advisory · non-government pilgrim guide",
+      "authority": "athosfriends.org",
+      "url": "https://athosfriends.org/wp-content/uploads/2021/01/pilgrims-guide-2020.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0999",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Carry prescription documentation and confirm your medicine and quantity with Greek authorities.",
+      "scope": "Prescription and controlled medicines",
+      "type": "Advisory · consular advisory",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/greece/health",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1001",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Clergy should obtain advance written consent and confirm local arrangements.",
+      "scope": "Visiting clergy",
+      "type": "Limited scope · local visitor guidance",
+      "authority": "agioritikiestia.gr",
+      "url": "https://www.agioritikiestia.gr/en/visit-mount-athos",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1002",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask the monastery before photographing and do not assume video is permitted.",
+      "scope": "Visitors",
+      "type": "Limited scope · local visitor guidance",
+      "authority": "agioritikiestia.gr",
+      "url": "https://www.agioritikiestia.gr/en/visit-mount-athos",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1004",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not remove religious collection items; ask the monastery before handling objects.",
+      "scope": "Religious items in Athos collections",
+      "type": "Limited scope · local visitor guidance",
+      "authority": "agioritikiestia.gr",
+      "url": "https://www.agioritikiestia.gr/en/visit-mount-athos",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0279",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Plan your return within your permit dates or obtain an extension in Karyes; confirm vessel times.",
+      "scope": "Departure · Ordinary visitor permits",
+      "type": "Advisory · visitor authority guidance",
+      "authority": "agioritikiestia.gr",
+      "url": "https://www.agioritikiestia.gr/en/visit-mount-athos",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-CBZ": [
+    {
+      "id": "s15s16-870",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Ask your insurer about treatment and evacuation coverage on both sides and along your route.",
+      "scope": "Travel insurance and medical evacuation",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/health",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-872",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Confirm cash declaration requirements with Customs before your crossing.",
+      "scope": "North to south with cash brought through northern port or airport",
+      "type": "Limited scope · Cyprus customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/all/735E8D607051B4FFC2258ABA003C91D4/%24file/LIST%20OF%20GOODS%20THAT%20ARE%20ALLOWED%20OR%20PROHIBITED.pdf?openelement=",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-873",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check your goods and crossing with Customs; the value concession does not authorize prohibited goods.",
+      "scope": "Eligible noncommercial personal baggage",
+      "type": "Limited scope · Cyprus customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-874",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check each food or plant item with Customs before crossing; do not take pets or animal products without confirming the rule.",
+      "scope": "North to government-controlled areas",
+      "type": "Limited scope · Cyprus customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-875",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check tobacco and alcohol quantities with Customs and ask separately about vaping products.",
+      "scope": "Eligible north-to-south crossings",
+      "type": "Limited scope · Cyprus customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-876",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Do not cross with prohibited single-use food-contact plastic items; check the exact item with Customs.",
+      "scope": "Covered goods crossing to government-controlled areas",
+      "type": "Limited scope · Cyprus customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-877",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry protected power banks in the cabin and check capacity and airline restrictions.",
+      "scope": "Flights before a land crossing",
+      "type": "Limited scope · international aviation standard",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-878",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Confirm crossing eligibility and required registration and insurance for your vehicle.",
+      "scope": "Vehicle crossings and temporary introduction",
+      "type": "Limited scope · Cyprus customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1020",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Ask UNFICYP whether your proposed work or construction needs approval.",
+      "scope": "Work farming and construction",
+      "type": "Limited scope · UN operational guidance",
+      "authority": "unficyp.unmissions.org",
+      "url": "https://unficyp.unmissions.org/en/unficyp-buffer-zone-permits",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1022",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Choose a vehicle crossing and confirm current opening and insurance conditions.",
+      "scope": "People crossing by vehicle",
+      "type": "Limited scope · Cyprus Customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28?OpenDocument",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1026",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Stay on authorized routes and ask before entering or undertaking activities elsewhere.",
+      "scope": "Activities in controlled parts of the zone",
+      "type": "Limited scope · UN operational guidance",
+      "authority": "unficyp.unmissions.org",
+      "url": "https://unficyp.unmissions.org/en/unficyp-buffer-zone-permits",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1028",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask about access and photography restrictions at the exact site.",
+      "scope": "Photographers and filmmakers",
+      "type": "Limited scope · UN operational guidance",
+      "authority": "unficyp.unmissions.org",
+      "url": "https://unficyp.unmissions.org/en/unficyp-buffer-zone-permits",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1029",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Obtain any required approval before entering controlled areas away from authorized crossings.",
+      "scope": "Activities in controlled areas",
+      "type": "Limited scope · UN operational guidance",
+      "authority": "unficyp.unmissions.org",
+      "url": "https://unficyp.unmissions.org/en/unficyp-buffer-zone-permits",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0285",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Use an authorized crossing, carry your travel documents and confirm current opening arrangements.",
+      "scope": "Departure · Green Line crossings",
+      "type": "Limited scope · official customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0286",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check the goods list and direction-specific restrictions before crossing the Green Line.",
+      "scope": "Departure · Goods moving north to government-controlled areas",
+      "type": "Limited scope · official customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0287",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not carry animal-product souvenirs across the line without checking with Cyprus Customs; also check protected-species rules.",
+      "scope": "Departure · Animal products crossing north to government-controlled areas",
+      "type": "Limited scope · official customs guidance",
+      "authority": "mof.gov.cy",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/all/735E8D607051B4FFC2258ABA003C91D4/%24file/LIST%20OF%20GOODS%20THAT%20ARE%20ALLOWED%20OR%20PROHIBITED.pdf?openelement=",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-DMZ": [
+    {
+      "id": "s15s16-891",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Bring accepted original identification and check tour availability before travel.",
+      "scope": "Paju DMZ Peace Tour",
+      "type": "Limited scope · municipal site admission guidance",
+      "authority": "tour.paju.go.kr",
+      "url": "https://tour.paju.go.kr/user/tour/place/BD_tourPlaceInfoView.do?cntntsSn=374&menuCode=1&q_gubunCode=1004",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-892",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Check the current arrival-card navigator and submit a card if your category requires one.",
+      "scope": "International arrivals in covered categories",
+      "type": "Limited scope · Republic of Korea government guidance",
+      "authority": "korea.kr",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148940654",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-893",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check current designated areas and the required health declaration for your route.",
+      "scope": "International arrivals from designated quarantine areas",
+      "type": "Limited scope · KDCA government guidance",
+      "authority": "korea.kr",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148967719&pWise=main&pWiseMain=R5",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-894",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check your active ingredient with MFDS and obtain any required permit before entering Korea.",
+      "scope": "International entry with controlled medicines for self-treatment",
+      "type": "Limited scope · Republic of Korea medicines regulator",
+      "authority": "mfds.go.kr",
+      "url": "https://www.mfds.go.kr/eng/brd/m_60/view.do?seq=75669",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-896",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check the precise goods and declare any items that require declaration on international arrival.",
+      "scope": "International arrival with declarable goods",
+      "type": "Limited scope · Korea Tourism Organization guidance",
+      "authority": "english.visitkorea.or.kr",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=177&vcontsId=140627",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-897",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare covered animal and plant products and check certificates and origin restrictions with APQA.",
+      "scope": "International arrival with covered products",
+      "type": "Limited scope · Korea Tourism Organization and quarantine guidance",
+      "authority": "english.visitkorea.or.kr",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=453&vcontsId=140629",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-899",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Protect terminals and carry power banks in the cabin; confirm capacity and airline rules.",
+      "scope": "Incheon departures subject to the notice",
+      "type": "Limited scope · airport operator notice",
+      "authority": "airport.kr",
+      "url": "https://www.airport.kr/ap_ko/1011/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkYxNzUlMkYxMzkzNzYlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNg%3D%3D",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1049",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check the ingredient and obtain any required MFDS permit before entry.",
+      "scope": "Personal-treatment medicines containing controlled narcotic or psychotropic substances",
+      "type": "Limited scope · South Korean regulator guidance",
+      "authority": "mfds.go.kr",
+      "url": "https://www.mfds.go.kr/eng/brd/m_60/view.do?fbcl=&seq=72497",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1051",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Bring your passport and follow site rules and your guide’s instructions.",
+      "scope": "Controlled visitor sites beyond the civilian control line",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "english.visitkorea.or.kr",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=201636",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1053",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Do not photograph or film on the Paju DMZ Peace Tour course; check rules at other sites.",
+      "scope": "Specified Paju DMZ Peace Tour course",
+      "type": "Limited scope · municipal visitor rules",
+      "authority": "tour.paju.go.kr",
+      "url": "https://tour.paju.go.kr/user/tour/place/BD_tourPlaceInfoView.do?cntntsSn=374&menuCode=1&q_gubunCode=1004",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1056",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "On the Paju course do not capture wildlife or gather wild plants; do not dump waste.",
+      "scope": "Paju DMZ Peace Tour course",
+      "type": "Limited scope · municipal visitor rules",
+      "authority": "tour.paju.go.kr",
+      "url": "https://tour.paju.go.kr/user/tour/place/BD_tourPlaceInfoView.do?cntntsSn=374&menuCode=1&q_gubunCode=1004",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0291",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If departing through Incheon, complete any required customs declaration before security and present your passport and boarding pass.",
+      "scope": "Departure · International departures from Incheon Airport",
+      "type": "Limited scope · airport procedure",
+      "authority": "airport.kr",
+      "url": "https://airport.kr/ap_en/1431/subview.do",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0292",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask the heritage appraisal office about a historical object well before your flight.",
+      "scope": "Departure · Cultural assets leaving South Korea through Incheon",
+      "type": "Limited scope · airport official guidance",
+      "authority": "airport.kr",
+      "url": "https://www.airport.kr/ap_en/1429/subview.do",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0293",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask Korea Customs about permits for your wildlife item before bringing it in or taking it out.",
+      "scope": "Departure · Entry to South Korea with CITES wildlife products",
+      "type": "Limited scope · tourism authority guidance",
+      "authority": "english.visitkorea.or.kr",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=177&vcontsId=140628",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-JAN": [
+    {
+      "id": "s15s16-923",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Have your operator confirm vessel reporting and landing coordination before departure.",
+      "scope": "Vessel operators and landing visitors",
+      "type": "Limited scope · station visitor guidance",
+      "authority": "jan.mayen.no",
+      "url": "https://jan.mayen.no/nyheter/guidelines-for-ship-calls-and-visitors-to-jan-mayen-2023/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-927",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Ask Norwegian Customs how your goods and onward mainland entry are treated.",
+      "scope": "Goods crossings",
+      "type": "Limited scope · customs statutory guidance",
+      "authority": "toll.no",
+      "url": "https://www.toll.no/no/verktoy/regelverk/handboker/vareforselshandboken/1-2?requestedLang=en",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-928",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not introduce species into the reserve and ask the reserve authority before landing biological material.",
+      "scope": "Species and biological material in the reserve",
+      "type": "Limited scope · reserve regulation",
+      "authority": "lovdata.no",
+      "url": "https://lovdata.no/dokument/SFE/forskrift/2010-11-19-1456",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1083",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Do not assume landing permission allows driving; ask the reserve authority about your proposed activity.",
+      "scope": "Motorized land traffic",
+      "type": "Limited scope · reserve regulation",
+      "authority": "lovdata.no",
+      "url": "https://lovdata.no/dokument/SFE/forskrift/2010-11-19-1456",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1084",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Confirm landing availability and access with the station before departure.",
+      "scope": "Landing and access during construction",
+      "type": "Limited scope · station operational notice",
+      "authority": "jan.mayen.no",
+      "url": "https://jan.mayen.no/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1086",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Stay within the authorized visit area and follow station instructions.",
+      "scope": "Visitors landing by boat",
+      "type": "Limited scope · station visitor rules",
+      "authority": "jan.mayen.no",
+      "url": "https://jan.mayen.no/nyheter/guidelines-for-ship-calls-and-visitors-to-jan-mayen-2023/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1088",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Do not photograph antenna installations; ask station staff before photographing them.",
+      "scope": "Visitors photographing station installations",
+      "type": "Limited scope · station visitor rules",
+      "authority": "jan.mayen.no",
+      "url": "https://jan.mayen.no/nyheter/guidelines-for-ship-calls-and-visitors-to-jan-mayen-2023/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1090",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not disturb or remove protected heritage; consult the reserve authority.",
+      "scope": "Protected movable and fixed cultural heritage",
+      "type": "Limited scope · reserve regulation",
+      "authority": "lovdata.no",
+      "url": "https://lovdata.no/dokument/SFE/forskrift/2010-11-19-1456",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1091",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Protect wildlife and the landscape and take waste back with you; check permission for planned activities.",
+      "scope": "Activities affecting landscape wildlife or seabed",
+      "type": "Limited scope · reserve regulation",
+      "authority": "lovdata.no",
+      "url": "https://lovdata.no/dokument/SFE/forskrift/2010-11-19-1456",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1092",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave natural objects in place and consult the reserve authority before collecting.",
+      "scope": "Driftwood and mineral extraction",
+      "type": "Limited scope · reserve regulation",
+      "authority": "lovdata.no",
+      "url": "https://lovdata.no/dokument/SFE/forskrift/2010-11-19-1456",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0301",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check declaration and permit requirements for equipment before shipment.",
+      "scope": "Departure · Mainland exports to Jan Mayen",
+      "type": "Limited scope · official customs",
+      "authority": "toll.no",
+      "url": "https://www.toll.no/en/corporate/export/export-declaration/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0302",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask the Norwegian Environment Agency before moving wildlife specimens or products.",
+      "scope": "Departure · Listed specimens and derivatives",
+      "type": "Limited scope · official regulation",
+      "authority": "lovdata.no",
+      "url": "https://lovdata.no/dokument/SFE/forskrift/2018-06-15-889",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-JEJ": [
+    {
+      "id": "s15s16-933",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Check whether you need an arrival card for your international entry to Korea.",
+      "scope": "Foreign entrants subject to arrival reporting",
+      "type": "Limited scope · immigration authority guidance",
+      "authority": "moj.go.kr",
+      "url": "https://moj.go.kr/immigration/3509/subview.do",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-934",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check the current KDCA list and whether your itinerary requires Q-CODE or a health form.",
+      "scope": "Travellers with specified stay or transit histories",
+      "type": "Limited scope · public health authority guidance",
+      "authority": "travelhealth.kdca.go.kr",
+      "url": "https://travelhealth.kdca.go.kr/travel/component/file/ND_fileDownload.do?q_fileSn=5014944&q_fileId=4814cc06-da10-4015-aa60-60582fc262c3",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-935",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check each active ingredient and obtain MFDS permission in advance if required.",
+      "scope": "Self-treatment medicines containing controlled narcotics or psychotropics",
+      "type": "Limited scope · medicines regulator",
+      "authority": "mfds.go.kr",
+      "url": "https://www.mfds.go.kr/eng/brd/m_60/view.do?itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=75669",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-936",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered amounts above USD 10000 equivalent at entry and keep the certificate.",
+      "scope": "Foreign currency won and covered checks",
+      "type": "Limited scope · customs authority guidance",
+      "authority": "customs.go.kr",
+      "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=5500&mi=10800",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-937",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods requiring declaration and check separate restricted-goods and duty-free limits.",
+      "scope": "Passenger baggage",
+      "type": "Limited scope · local customs guidance",
+      "authority": "customs.go.kr",
+      "url": "https://www.customs.go.kr/jeju/cm/cntnts/cntntsView.do?cntntsId=829&mi=4916",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-938",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check your age product concentration and applicable allowance before bringing alcohol tobacco or vaping liquid.",
+      "scope": "Alcohol tobacco and nicotine liquid",
+      "type": "Limited scope · local customs guidance",
+      "authority": "customs.go.kr",
+      "url": "https://www.customs.go.kr/jeju/cm/cntnts/cntntsView.do?cntntsId=829&mi=4916",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-939",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "At participating outlets return eligible cups under the deposit system to recover the deposit.",
+      "scope": "Participating beverage outlets",
+      "type": "Limited scope · deposit system authority guidance",
+      "authority": "cosmo.or.kr",
+      "url": "https://www.cosmo.or.kr/menu.es?mid=a20202000000",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-940",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry protected power banks in cabin baggage and check airline and Korean domestic-flight rules.",
+      "scope": "Passenger power banks",
+      "type": "Limited scope · international aviation instruction",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-941",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Check the rules before wearing military uniforms or carrying covered military gear; confirm any claimed exception.",
+      "scope": "Covered military uniforms accoutrements and specified imitations",
+      "type": "Limited scope · national legislation",
+      "authority": "elaw.klri.re.kr",
+      "url": "https://elaw.klri.re.kr/kor_mobile/viewer.do?hseq=70924&key=3&type=sogan",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-942",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Check the issuing authority permit validity vehicle category and rental requirements before driving.",
+      "scope": "Qualifying foreign international driving permits",
+      "type": "Limited scope · road traffic authority guidance",
+      "authority": "safedriving.or.kr",
+      "url": "https://www.safedriving.or.kr/diGuide/selectDiGuide10.do",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-943",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check whether your Hallasan route needs a reservation and confirm its operating status before hiking.",
+      "scope": "Applicable trail sections",
+      "type": "Limited scope · park reservation service",
+      "authority": "visithalla.jeju.go.kr",
+      "url": "https://visithalla.jeju.go.kr/main/main.do?language=en_US",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1094",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Use Korean won and check whether your intended payment method is accepted.",
+      "scope": "Ordinary visitor payments",
+      "type": "Advisory · official tourism guidance",
+      "authority": "english.visitkorea.or.kr",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=374&vcontsId=140040",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1095",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check device compatibility and the provider’s pickup and identification requirements.",
+      "scope": "Visitors buying SIM or eSIM",
+      "type": "Advisory · official tourism guidance",
+      "authority": "english.visitkorea.or.kr",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140041",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1096",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Follow your rental company’s airport shuttle and return instructions.",
+      "scope": "Rental-car parking and pickup",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "english.visitkorea.or.kr",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=172001",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1098",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check your medicine’s classification and obtain any required MFDS approval before entering Korea.",
+      "scope": "Entry with medicines containing controlled narcotic or psychoactive substances for personal treatment",
+      "type": "Limited scope · drug authority import procedure",
+      "authority": "mfds.go.kr",
+      "url": "https://www.mfds.go.kr/eng/brd/m_60/view.do?seq=75669",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1100",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not drink alcohol or smoke in Hallasan National Park; check food and equipment rules before hiking.",
+      "scope": "Park visitors",
+      "type": "Limited scope · park authority visitor rules",
+      "authority": "visithalla.jeju.go.kr",
+      "url": "https://visithalla.jeju.go.kr/contents/contents.do?id=49&language=ko_KR",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1105",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Use the designated campground for camping and cooking and carry out your waste.",
+      "scope": "Park visitors",
+      "type": "Limited scope · park guidance",
+      "authority": "visithalla.jeju.go.kr",
+      "url": "https://visithalla.jeju.go.kr/contents/contents.do?id=49&language=ko_KR",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1106",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave plants insects soil and rocks in place and use designated trails.",
+      "scope": "Park visitors",
+      "type": "Limited scope · park guidance",
+      "authority": "visithalla.jeju.go.kr",
+      "url": "https://visithalla.jeju.go.kr/contents/contents.do?id=49&language=ko_KR",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0303",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare applicable cash and register valuables intended for return.",
+      "scope": "Departure · International departure",
+      "type": "Limited scope · official customs",
+      "authority": "customs.go.kr",
+      "url": "https://customs.go.kr/kcs_english/cm/cntnts/cntntsView.do?cntntsId=2720&mi=8032",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0304",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask customs to classify an antique and confirm any required authorization.",
+      "scope": "Departure · International departure",
+      "type": "Limited scope · official customs",
+      "authority": "customs.go.kr",
+      "url": "https://customs.go.kr/kcs_english/cm/cntnts/cntntsView.do?cntntsId=2720&mi=8032",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0305",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and export and destination permits before carrying wildlife products.",
+      "scope": "Departure · International movement of listed specimens",
+      "type": "Limited scope · official customs",
+      "authority": "customs.go.kr",
+      "url": "https://www.customs.go.kr/incheon/cm/cntnts/cntntsView.do?cntntsId=2360&mi=3579",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-PAP": [
+    {
+      "id": "s15s16-968",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check your exact medicine with the Narcotics Commissioner and seek any necessary permission before departure.",
+      "scope": "International travelers carrying narcotic or psychotropic medicines",
+      "type": "Limited scope · official government guidance",
+      "authority": "dor.gov.in",
+      "url": "https://dor.gov.in/international-travellers-requiring-ndps-medical-use",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-970",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check the applicable baggage allowance and declare restricted or dutiable goods at international entry.",
+      "scope": "International passenger baggage",
+      "type": "Limited scope · official baggage rules",
+      "authority": "indiabudget.gov.in",
+      "url": "https://www.indiabudget.gov.in/doc/cen/cus1426.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-971",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check plant import documents and quarantine clearance before carrying plants or seeds into India.",
+      "scope": "International passengers carrying plants or plant material",
+      "type": "Limited scope · official enforcement notice",
+      "authority": "pib.gov.in",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328178&lang=1&reg=3",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-973",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid listed banned single-use plastics and check local protected-area rules.",
+      "scope": "Specified single-use plastic items",
+      "type": "Limited scope · official environmental guidance",
+      "authority": "pwm.cpcb.gov.in",
+      "url": "https://pwm.cpcb.gov.in/faq",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1133",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Obtain confirmation and any necessary approval for your exact satellite device before carrying or using it.",
+      "scope": "Satellite phones and potentially other satellite devices",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1135",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check current district orders before travel and follow local instructions.",
+      "scope": "Travel in areas affected by unrest",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/india",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1136",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check the Indian classification and documentation requirements for each medicine before carrying it.",
+      "scope": "Travelers carrying medicines or drugs",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1137",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress respectfully and follow the specific site's instructions.",
+      "scope": "Visitors to religious sites",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0312",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Keep the temporary import certificate and present the items as customs directs when leaving India.",
+      "scope": "Departure · Tourists temporarily importing valuables",
+      "type": "Limited scope · official customs guidance",
+      "authority": "taxinformation.cbic.gov.in",
+      "url": "https://taxinformation.cbic.gov.in/view-pdf/1003304/ENG/Circulars",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0313",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Have a potentially protected object classified before attempting export.",
+      "scope": "Departure · Antiquities and art treasures",
+      "type": "Limited scope · legislation reproduction",
+      "authority": "sherloc.unodc.org",
+      "url": "https://sherloc.unodc.org/cld/en/legislation/ind/antiquities_and_art_treasures_act_of_1972/articles_3_4_5/antiquities_act.html",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-SOM": [
+    {
+      "id": "s15s16-1016",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Carry permitted power banks in cabin baggage and check capacity and any stricter carrier rules for every flight.",
+      "scope": "passengers on applicable air segments",
+      "type": "Limited scope · ICAO technical instructions",
+      "authority": "icao.int",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1019",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check local permissions and border status for your exact route before traveling.",
+      "scope": "border-area itineraries",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/regional-risks",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1182",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Confirm card access and plan a safe cash backup before travel.",
+      "scope": "Hargeisa and payment planning",
+      "type": "Advisory · consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1183",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Obtain route-specific security advice and check driving documents with local authorities.",
+      "scope": "Road travel",
+      "type": "Advisory · consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1186",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Follow local dress expectations and ask your host about Ramadan practices.",
+      "scope": "Public dress and Ramadan",
+      "type": "Advisory · consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1187",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid alcohol and check local law with Somaliland authorities.",
+      "scope": "Alcohol",
+      "type": "Advisory · consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1189",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid disturbances and do not photograph them; ask locally about other photography restrictions.",
+      "scope": "Unrest photography",
+      "type": "Advisory · consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-SOS": [
+    {
+      "id": "s15s16-1021",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Confirm invitation and registration procedures with the relevant de facto authorities and Georgian legal requirements separately.",
+      "scope": "Foreign visitors; nationality and purpose affect requirements",
+      "type": "Limited scope · de facto authority guidance",
+      "authority": "mfa.rsogov.org",
+      "url": "https://mfa.rsogov.org/en/node/1398",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1022",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check each ingredient and required declaration with Georgian Customs and separately verify regional checkpoint rules.",
+      "scope": "Entry through a Georgian customs checkpoint; qualifying medicines",
+      "type": "Limited scope · Georgian consular guidance",
+      "authority": "netherlands.mfa.gov.ge",
+      "url": "https://netherlands.mfa.gov.ge/en/bringing-narcotics-and-psychotropic-substances-to-georgia",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1023",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Confirm declaration requirements with Georgian Customs and separately check any regional checkpoint procedure.",
+      "scope": "Crossing Georgian customs borders with covered monetary instruments",
+      "type": "Limited scope · Georgian revenue authority guidance",
+      "authority": "rs.ge",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/What%20must%20We%20Know%20when%20Crossing%20the%20Custom%20Borders%20of%20Georgia.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1024",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check Georgian declaration rules for your goods and separately confirm regional checkpoint controls.",
+      "scope": "Georgian customs-border crossings",
+      "type": "Limited scope · Georgian revenue authority guidance",
+      "authority": "rs.ge",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/What%20must%20We%20Know%20when%20Crossing%20the%20Custom%20Borders%20of%20Georgia.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1028",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Verify private-vehicle documents, insurance and lawful access with the relevant authorities before driving.",
+      "scope": "Covered international passenger or freight operators",
+      "type": "Limited scope · de facto authority transport agreement",
+      "authority": "mfa.rsogov.org",
+      "url": "https://www.mfa.rsogov.org/ru/node/1222",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1195",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Obtain Georgian legal advice before business or money-transfer activity involving the region.",
+      "scope": "Tskhinvali region",
+      "type": "Limited scope · georgian legislation",
+      "authority": "matsne.gov.ge",
+      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1196",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Obtain Georgian advice before communications business activity in the region.",
+      "scope": "Tskhinvali region",
+      "type": "Limited scope · georgian legislation",
+      "authority": "matsne.gov.ge",
+      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1197",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Use available seatbelts and fastened motorcycle helmets; check documents and insurance separately.",
+      "scope": "Drivers and passengers",
+      "type": "Limited scope · de facto road enforcement law",
+      "authority": "ugo-osetia.ru",
+      "url": "https://ugo-osetia.ru/politika/dokumenty/postanovlenie-parlamenta-respubliki-yuzhnaya-osetiya-o-zakone-respubliki-yuzhnaya-osetiya-ob-administrativnoj-i-ugolovnoj-otvetstvennosti-za-narushenie-pravil-dorozhnogo-dvizheniya",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1199",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Ask the relevant authorities about your exact medicine and documentation before carrying it.",
+      "scope": "Specified psychoactive medicines",
+      "type": "Limited scope · de facto police report",
+      "authority": "mvdruo.ru",
+      "url": "https://mvdruo.ru/node/4525",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0326",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Ask Georgian authorities about the legality of your proposed route before travel.",
+      "scope": "Departure · International transport involving South Ossetia",
+      "type": "Limited scope · georgian legislation",
+      "authority": "matsne.gov.ge",
+      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0327",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask Georgian authorities to classify equipment before moving it.",
+      "scope": "Departure · Military and dual-purpose goods",
+      "type": "Limited scope · georgian legislation",
+      "authority": "matsne.gov.ge",
+      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-TRN": [
+    {
+      "id": "s15s16-1047",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Check whether your policy covers the itinerary, treatment and evacuation.",
+      "scope": "travelers considering insurance",
+      "type": "Advisory · UK consular guidance",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/warnings-and-insurance",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1050",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check your goods and declaration obligations with Moldovan Customs before crossing.",
+      "scope": "eligible noncommercial baggage at Moldovan entry",
+      "type": "Limited scope · Moldovan customs guidance",
+      "authority": "customs.gov.md",
+      "url": "https://customs.gov.md/ro/articles/3317-ro",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1051",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check product limits, health documents and declarations with Customs and food-safety authorities.",
+      "scope": "Moldovan customs-border crossings",
+      "type": "Limited scope · Moldovan customs guidance",
+      "authority": "customs.gov.md",
+      "url": "https://customs.gov.md/ro/articles/introducerea-si-scoaterea-marfurilor",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1053",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Confirm vehicle admission, right-of-use documents and insurance for your exact route.",
+      "scope": "eligible foreign-registered vehicles at Moldovan customs borders",
+      "type": "Limited scope · Moldovan customs guidance",
+      "authority": "customs.gov.md",
+      "url": "https://customs.gov.md/en/articles/titlul-en----------------------------------",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-1054",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Ask Border Police whether your precise route requires a border-area permit and whether an exception applies.",
+      "scope": "designated border areas",
+      "type": "Limited scope · Moldovan border police guidance",
+      "authority": "border.gov.md",
+      "url": "https://www.border.gov.md/en/en/border-zone-access",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1232",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Confirm your carrier's network and charges before relying on service in Transnistria.",
+      "scope": "Mobile roaming",
+      "type": "Limited scope · EU Commission announcement indexed",
+      "authority": "digital-strategy.ec.europa.eu",
+      "url": "https://digital-strategy.ec.europa.eu/ro/news/roaming-now-fully-operational-moldova",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1234",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check current crossing and movement restrictions before planning travel.",
+      "scope": "Ukraine crossings",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1235",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Confirm the substance and documentation with Moldovan customs and relevant checkpoint authorities.",
+      "scope": "Controlled narcotic and psychotropic substances",
+      "type": "Limited scope · Moldovan customs guidance",
+      "authority": "customs.gov.md",
+      "url": "https://customs.gov.md/en/articles/pastile-cu-efect-psihotrop-tainuite-depistate-in-rezultatul-controlului-vamal-2968-ro",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1236",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Be aware that even moderate protest or expression may attract enforcement.",
+      "scope": "Protest and expression",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1237",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Consult current advice and check specific restrictions before public activity.",
+      "scope": "Expression",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0335",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check the declaration method for your goods at the Moldovan external border.",
+      "scope": "Departure · Recognized Moldovan customs crossings",
+      "type": "Limited scope · official customs",
+      "authority": "customs.gov.md",
+      "url": "https://customs.gov.md/ro/articles/introducerea-si-scoaterea-marfurilor",
+      "checked": "2026-12-16"
+    }
+  ],
+  "X-UND": [
+    {
+      "id": "s15s16-1064",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Confirm your licence, status, insurance and route access with Israeli authorities before driving.",
+      "scope": "Foreign-licence driving in Israel",
+      "type": "Limited scope · official guidance",
+      "authority": "gov.il",
+      "url": "https://www.gov.il/BlobFolder/generalpage/driving/en/file_Driver%27s%20license%20conversion%20guide.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1245",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "UK drivers should check licence and insurance documentation and current route restrictions.",
+      "scope": "UK-licensed drivers",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/israel/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1249",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Avoid photographing official and military installations on the Syrian leg.",
+      "scope": "Syrian-leg photography",
+      "type": "Advisory · Canadian consular advice",
+      "authority": "travel.gc.ca",
+      "url": "https://travel.gc.ca/destinations/syria",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1252",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not travel to Ghajar or within 500 metres of the Area of Separation; elsewhere follow established roads and paths.",
+      "scope": "Travel and landmine risk",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/israel/regional-risks",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-1253",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave possible antiquities undisturbed and consult the responsible authority for the precise location.",
+      "scope": "Antiquities found in Israel outside licensed excavation",
+      "type": "Limited scope · legislation reproduced by UNODC",
+      "authority": "sherloc.unodc.org",
+      "url": "https://sherloc.unodc.org/cld/ar/legislation/isr/antiquities_law_no.27_of_1978/chapters_12/articles_1-3/antiquities_law.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0338",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If departing Ben Gurion allow time for security and bring your passport and boarding document.",
+      "scope": "Departure · Ben Gurion Airport departures",
+      "type": "Limited scope · airport authority policy",
+      "authority": "iaa.gov.il",
+      "url": "https://www.iaa.gov.il/en/airports/ben-gurion/securitybgn/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0339",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ask the antiquities authority to classify the object and confirm export eligibility before purchase.",
+      "scope": "Departure · Antiquities exported from Israel",
+      "type": "Limited scope · antiquities authority guidance",
+      "authority": "iaa.org.il",
+      "url": "https://www.iaa.org.il/page_asfanim/page/export",
+      "checked": "2026-12-16"
+    }
+  ],
+  "BF": [
+    {
+      "id": "s15s16-s16-d-0073",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check each controlled medicine with local authorities before travel.",
+      "scope": "illegal drug possession",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0078",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Consult the culture ministry before exporting art or cultural objects.",
+      "scope": "covered movable cultural property",
+      "type": "Limited scope · domestic law",
+      "authority": "an.bf",
+      "url": "https://www.an.bf/storage/Loi/EIjWjSwMcKbF0RuBgRVry0haFGhblKNmLe9enUMY.pdf#page=23",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0079",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Respect wildlife protections and check the rules for the specific site and species.",
+      "scope": "wildlife and wildlife protection areas",
+      "type": "Limited scope · UN-hosted domestic law",
+      "authority": "sherloc.unodc.org",
+      "url": "https://sherloc.unodc.org/cld/fr/legislation/bfa/loi_no._0032011an_portant_code_forestier_au_burkina_faso_/livre_ii_-_titre_i/article_71-77/livre_ii.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0028",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Check cultural-item classification before export; protected items may be prohibited except for specifically authorized temporary loans.",
+      "scope": "Departure · Classified or inventoried movable cultural property",
+      "type": "Limited scope · law",
+      "authority": "an.bf",
+      "url": "https://www.an.bf/storage/Loi/EIjWjSwMcKbF0RuBgRVry0haFGhblKNmLe9enUMY.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "BI": [
+    {
+      "id": "s15s16-s16-d-0084",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Do not drink and drive.",
+      "scope": "road drivers",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0085",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Expect nighttime police controls and check current local orders.",
+      "scope": "Bujumbura at night",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0086",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check prescribed controlled medicines with Burundian authorities before travel.",
+      "scope": "illegal drugs including cannabis",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/safety-and-security",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0087",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Be aware of reported public-intoxication penalties and risks to LGBT travelers.",
+      "scope": "public intoxication and same-sex relations",
+      "type": "Advisory · Belgian consular advice",
+      "authority": "diplomatie.belgium.be",
+      "url": "https://diplomatie.belgium.be/fr/pays/burundi/voyager-au-burundi-conseils-aux-voyageurs/legislation-locale-au-burundi",
+      "checked": "2026-12-16"
+    }
+  ],
+  "BZ": [
+    {
+      "id": "s15s16-s16-d-0144",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Apply for the appropriate amateur licence and equipment import permit before operating.",
+      "scope": "Visiting amateur radio operators",
+      "type": "Limited scope · telecom regulator guidance",
+      "authority": "puc.bz",
+      "url": "https://puc.bz/?p=8610",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0146",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Follow reserve staff instructions and do not enter active excavations or feed wildlife.",
+      "scope": "Archaeological reserves",
+      "type": "Advisory · official venue code",
+      "authority": "nichbelize.org",
+      "url": "https://nichbelize.org/code-of-conduct/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0148",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Leave prohibited camera supports and drones outside; obtain approval for commercial photography or filming.",
+      "scope": "Archaeological reserves",
+      "type": "Advisory · official venue code",
+      "authority": "nichbelize.org",
+      "url": "https://nichbelize.org/code-of-conduct/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0149",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the site classification and obtain any required written authorization before fishing or carrying related equipment.",
+      "scope": "National parks nature reserves wildlife sanctuaries and natural monuments",
+      "type": "Limited scope · statute official text",
+      "authority": "agm.gov.bz",
+      "url": "https://agm.gov.bz/uploads/laws/63976f2fde306_Cap_215_National_Protected_Areas_System_Act.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0151",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Check authorization and site rules before fishing or undertaking other regulated activities.",
+      "scope": "Specified protected areas",
+      "type": "Limited scope · national law",
+      "authority": "agm.gov.bz",
+      "url": "https://agm.gov.bz/uploads/laws/63976f2fde306_Cap_215_National_Protected_Areas_System_Act.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0152",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave plants, stones, soil and pottery in archaeological reserves.",
+      "scope": "Archaeological reserves",
+      "type": "Limited scope · official venue guidance",
+      "authority": "nichbelize.org",
+      "url": "https://nichbelize.org/code-of-conduct/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0049",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check the current fee and exemptions for your specific crossing before leaving Belize.",
+      "scope": "Departure · Noncitizens and nonpermanent residents at agency-managed border points",
+      "type": "Limited scope · regulation",
+      "authority": "agm.gov.bz",
+      "url": "https://agm.gov.bz/uploads/laws/63f5163e79f11_Cap_144_Border_Management_Agency_Regulations_1.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0050",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Identify your species and obtain any required wildlife-trade authorization before export.",
+      "scope": "Departure · Listed terrestrial species",
+      "type": "Limited scope · government wildlife guidance",
+      "authority": "forest.gov.bz",
+      "url": "https://forest.gov.bz/international-conventions/",
+      "checked": "2026-12-16"
+    }
+  ],
+  "CC": [
+    {
+      "id": "s15s16-s16-d-0163",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "On Home Island, cover your shoulders and knees as a sign of respect.",
+      "scope": "Home Island",
+      "type": "Advisory · official visitor guidance",
+      "authority": "cocoskeelingislands.com.au",
+      "url": "https://cocoskeelingislands.com.au/travel-info/plan/culture-shaped-by-islands/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0166",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Contact park management about a permit before commercial recording; confirm access separately.",
+      "scope": "Pulu Keeling National Park commercial recording",
+      "type": "Limited scope · official park guidance",
+      "authority": "pulukeelingnationalpark.gov.au",
+      "url": "https://pulukeelingnationalpark.gov.au/access/permits/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0167",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Contact park staff before planning access and check permits for marine activities.",
+      "scope": "Pulu Keeling National Park",
+      "type": "Limited scope · official park guidance",
+      "authority": "pulukeelingnationalpark.gov.au",
+      "url": "https://pulukeelingnationalpark.gov.au/access/park-access/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0168",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave wreck material undisturbed and check protected-zone and permit rules before diving.",
+      "scope": "Protected underwater cultural heritage",
+      "type": "Limited scope · federal law",
+      "authority": "legislation.gov.au",
+      "url": "https://www.legislation.gov.au/C2018A00085/latest",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0170",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Obtain the required park permit before recreational fishing and check rules for the precise marine zone.",
+      "scope": "Pulu Keeling National Park fishing",
+      "type": "Limited scope · official park guidance",
+      "authority": "pulukeelingnationalpark.gov.au",
+      "url": "https://pulukeelingnationalpark.gov.au/access/permits/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0051",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare prohibited exports and check whether your route and ticket are subject to the passenger movement charge.",
+      "scope": "Departure · Departing passengers",
+      "type": "Limited scope · official aviation guidance",
+      "authority": "airservicesaustralia.com",
+      "url": "https://www.airservicesaustralia.com/aip/current/aip/general_26NOV2026.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0052",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before taking or moving wildlife or souvenirs ask the environment department about permits for your species and route.",
+      "scope": "Departure · Certain protected species outside Commonwealth parks and reserves",
+      "type": "Limited scope · government regulatory guidance",
+      "authority": "dcceew.gov.au",
+      "url": "https://www.dcceew.gov.au/environment/biodiversity/threatened/permits/protected-species-permits-commonwealth-territories",
+      "checked": "2026-12-16"
+    }
+  ],
+  "CK": [
+    {
+      "id": "s15s16-s16-d-0200",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Bring sufficient cash for outer-island visits and confirm payment options with providers.",
+      "scope": "Outer-island payments",
+      "type": "Advisory · official tourism guidance",
+      "authority": "cookislands.travel",
+      "url": "https://cookislands.travel/sites/default/files/2026-05/ASPA%20Programme%20Update%2002%20%28A5%29.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0201",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check your device compatibility and island coverage before relying on mobile service.",
+      "scope": "Mobile connectivity",
+      "type": "Advisory · tourism guidance",
+      "authority": "cookislands.travel",
+      "url": "https://cookislands.travel/how-to-book/faq",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0202",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left and confirm that your licence covers your vehicle and stay.",
+      "scope": "Visitors driving permitted vehicle classes",
+      "type": "Limited scope · transport authority guidance",
+      "authority": "transport.gov.ck",
+      "url": "https://www.transport.gov.ck/corporate/licensing/drivers-licence/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0203",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check local signs and authorities for the current rā'ui boundary and permitted activities.",
+      "scope": "Site-specific rā'ui",
+      "type": "Limited scope · customary conservation guidance",
+      "authority": "environment.gov.ck",
+      "url": "https://environment.gov.ck/stewardship/protection/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0204",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Confirm your specific medicine and documents with Te Marae Ora before carrying it.",
+      "scope": "Qualifying overseas-prescribed medicinal cannabis",
+      "type": "Limited scope · health authority guidance",
+      "authority": "health.gov.ck",
+      "url": "https://www.health.gov.ck/tobacco-and-medicinal-cannabis/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0205",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress modestly for church and check the congregation's expectations.",
+      "scope": "Church attendance",
+      "type": "Advisory · tourism etiquette",
+      "authority": "cookislands.travel",
+      "url": "https://cookislands.travel/experiences/arts-culture/churches",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0208",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask the host or site manager before photographing at cultural sites.",
+      "scope": "Tourism familiarisation participants",
+      "type": "Advisory · programme conditions",
+      "authority": "cookislands.travel",
+      "url": "https://cookislands.travel/famil-programme-terms-condition",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0209",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check local rules before fishing or undertaking activities in protected waters.",
+      "scope": "Marine protected areas",
+      "type": "Limited scope · environment authority guidance",
+      "authority": "environment.gov.ck",
+      "url": "https://environment.gov.ck/marae-moana/eez-and-fishing/",
+      "checked": "2026-12-16"
+    }
+  ],
+  "CX": [
+    {
+      "id": "s15s16-s16-d-0239",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check roaming compatibility and coverage before travelling beyond settlements.",
+      "scope": "Phone and internet",
+      "type": "Advisory · park visitor guidance",
+      "authority": "christmasislandnationalpark.gov.au",
+      "url": "https://christmasislandnationalpark.gov.au/plan/plan-your-trip/phone-internet-access/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0241",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Cover up when visiting Kampong and follow local guidance on public nudity.",
+      "scope": "Kampong and public places",
+      "type": "Advisory · park cultural guidance",
+      "authority": "christmasislandnationalpark.gov.au",
+      "url": "https://christmasislandnationalpark.gov.au/discover/culture/respecting-culture/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0244",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask Parks Australia whether your commercial filming or photography needs a permit.",
+      "scope": "Commercial filming in national park",
+      "type": "Limited scope · park permit guidance",
+      "authority": "christmasislandnationalpark.gov.au",
+      "url": "https://christmasislandnationalpark.gov.au/plan/plan-your-trip/permits/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0245",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Obtain a park camping permit and check current site conditions.",
+      "scope": "National park camping",
+      "type": "Limited scope · park permit policy",
+      "authority": "christmasislandnationalpark.gov.au",
+      "url": "https://christmasislandnationalpark.gov.au/plan/plan-your-trip/permits/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0246",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave wreck material undisturbed and check whether access or activity needs a permit.",
+      "scope": "Protected underwater cultural heritage",
+      "type": "Limited scope · federal legislation",
+      "authority": "legislation.gov.au",
+      "url": "https://www.legislation.gov.au/C2018A00085/latest/text",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0248",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not spearfish in the park or interfere with protected crabs; check other collection rules separately.",
+      "scope": "National park fishing and island land crabs",
+      "type": "Limited scope · park visitor guidance",
+      "authority": "christmasislandnationalpark.gov.au",
+      "url": "https://christmasislandnationalpark.gov.au/static/cdf95f16f14147cd5e86fd84faaef8c1/cinp-document-visitor-guide.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0067",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare prohibited exports and confirm the passenger movement charge for your route and ticket.",
+      "scope": "Departure · Departing passengers",
+      "type": "Limited scope · official aviation guidance",
+      "authority": "airservicesaustralia.com",
+      "url": "https://www.airservicesaustralia.com/aip/current/aip/general_26NOV2026.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0068",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before taking or moving wildlife or souvenirs ask the environment department about permits for your species and route.",
+      "scope": "Departure · Certain protected species outside Commonwealth parks and reserves",
+      "type": "Limited scope · government regulatory guidance",
+      "authority": "dcceew.gov.au",
+      "url": "https://www.dcceew.gov.au/environment/biodiversity/threatened/permits/protected-species-permits-commonwealth-territories",
+      "checked": "2026-12-16"
+    }
+  ],
+  "FO": [
+    {
+      "id": "s15s16-s16-d-0302",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check payment and exchange arrangements before traveling or taking Faroese notes onward.",
+      "scope": "Visitors making payments",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "visitfaroeislands.com",
+      "url": "https://visitfaroeislands.com/en/plan-your-stay/get-ready-for-your-trip/general-facts/money",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0303",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Check your provider's Faroese roaming charges and route coverage.",
+      "scope": "Mobile users",
+      "type": "Advisory · official tourism guidance",
+      "authority": "visitfaroeislands.com",
+      "url": "https://visitfaroeislands.com/en/plan-your-stay/get-ready-for-your-trip/general-facts/phones-internet-services",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0304",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Use headlights and seatbelts; avoid off-road driving and parking in passing places.",
+      "scope": "Drivers and vehicle passengers",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "visitfaroeislands.com",
+      "url": "https://visitfaroeislands.com/inlinePage/plan-your-stay/getting-around",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0305",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Arrange an approved guide and check current access and path closures before hiking.",
+      "scope": "Visitors hiking in the outfield",
+      "type": "Limited scope · local visitor authority guidance",
+      "authority": "visitvagar.fo",
+      "url": "https://visitvagar.fo/en/visit-mykines/plan-your-stay6/mykines-protection-plan",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0306",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Keep medication in original packaging and carry a prescription if needed; check transit rules separately.",
+      "scope": "Medication for personal use",
+      "type": "Limited scope · government guidance",
+      "authority": "government.fo",
+      "url": "https://www.government.fo/en/foreign-relations/representations-of-the-faroe-islands-abroad/the-representation-of-the-faroe-islands-in-copenhagen/medication-to-the-faroe-islands-medication-passport",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0307",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Close gates and respect residents' privacy and the quiet of the countryside.",
+      "scope": "Visitors to settlements and countryside",
+      "type": "Advisory · official tourism guidance",
+      "authority": "visitfaroeislands.com",
+      "url": "https://visitfaroeislands.com/en/plan-your-stay/get-ready-for-your-trip/please-visit-responsibly",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0308",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Plan campervan or motorhome overnight stays at designated campsites.",
+      "scope": "Campervan and motorhome overnight stays",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "visitfaroeislands.com",
+      "url": "https://visitfaroeislands.com/inlinePage/plan-your-stay/getting-around",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0310",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Check site and landowner permissions before a commercial shoot.",
+      "scope": "Users of the tourism authority's photo bank",
+      "type": "Limited scope · official tourism archive terms",
+      "authority": "visitfaroeislands.com",
+      "url": "https://visitfaroeislands.com/en/press-professionals/toolbox/for-press-professionals/terms-conditions",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0311",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check current route access and guide or fee conditions before hiking.",
+      "scope": "Users of specified hiking routes",
+      "type": "Limited scope · official tourism guidance",
+      "authority": "visitfaroeislands.com",
+      "url": "https://visitfaroeislands.com/en/see-do/activities/hiking/hiking-fees",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0312",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave archaeological remains undisturbed and consult the National Museum before searching or moving material.",
+      "scope": "Visitors and detectorists at archaeological sites",
+      "type": "Advisory · archaeological association guidance",
+      "authority": "forn.fo",
+      "url": "https://forn.fo/en/kunning",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0313",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Clean and disinfect fishing gear before travel and check fishery-specific procedures.",
+      "scope": "Anglers bringing fishing equipment",
+      "type": "Advisory · official tourism guidance",
+      "authority": "visitfaroeislands.com",
+      "url": "https://visitfaroeislands.com/en/see-do/activities/at-sea/saltwater-fishing/disinfection-of-fishing-gear",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0314",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Ask the relevant authority and landowner before collecting research specimens.",
+      "scope": "Researchers and students",
+      "type": "Limited scope · research council guidance",
+      "authority": "gransking.fo",
+      "url": "https://www.gransking.fo/en/resources/research-permits",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0083",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check your operating airline's current check-in and bag-drop deadlines before going to Vágar.",
+      "scope": "Departure · Atlantic Airways departures",
+      "type": "Advisory · airline policy",
+      "authority": "atlanticairways.com",
+      "url": "https://www.atlanticairways.com/travel-information/before-your-flight/check-in/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0084",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Keep receipts for electronics you intend to bring back and check separate rules for restricted goods.",
+      "scope": "Departure · Personal travel luggage",
+      "type": "Limited scope · customs guidance",
+      "authority": "taks.fo",
+      "url": "https://www.taks.fo/en/individuals/duty-free/travel-luggage",
+      "checked": "2026-12-16"
+    }
+  ],
+  "GL": [
+    {
+      "id": "s15s16-s16-d-0346",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Check card acceptance for your itinerary and carry some Danish kroner.",
+      "scope": "Visitors making payments",
+      "type": "Advisory · official tourism guidance",
+      "authority": "visitgreenland.com",
+      "url": "https://visitgreenland.com/plan-your-trip/currency-and-payment-in-greenland/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0350",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Keep your prescription and confirm your exact medicine with the relevant authority.",
+      "scope": "Visitors carrying medication",
+      "type": "Limited scope · government representation guidance",
+      "authority": "grl-rep.dk",
+      "url": "https://grl-rep.dk/en/pas/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0351",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Remove your shoes when invited into a local home.",
+      "scope": "Private homes",
+      "type": "Advisory · official tourism advice",
+      "authority": "visitgreenland.com",
+      "url": "https://visitgreenland.com/plan-your-trip/faq/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0352",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid fighting or disruptive behavior and follow lawful police directions.",
+      "scope": "Publicly accessible places",
+      "type": "Limited scope · legal requirement",
+      "authority": "retsinformation.dk",
+      "url": "https://www.retsinformation.dk/eli/lta/2022/1562/Pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0353",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Be aware that publicly threatening or degrading a group because of its faith may be an offense.",
+      "scope": "Public statements or messages intended for wider dissemination",
+      "type": "Limited scope · legal requirement",
+      "authority": "retsinformation.dk",
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1187/Pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0354",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask before photographing people and respect a refusal.",
+      "scope": "Photographing people",
+      "type": "Advisory · official tourism advice",
+      "authority": "traveltrade.visitgreenland.com",
+      "url": "https://traveltrade.visitgreenland.com/faq/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0356",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave ancient monuments undisturbed and ask the National Museum before making changes.",
+      "scope": "Immovable ancient monuments",
+      "type": "Limited scope · official museum guidance",
+      "authority": "en.nka.gl",
+      "url": "https://en.nka.gl/museum/ancient-monuments/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0358",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Check the park rules before collecting and obtain permission where required.",
+      "scope": "Northeast Greenland National Park",
+      "type": "Limited scope · legal requirement",
+      "authority": "multisite.digitalimik.gl",
+      "url": "https://multisite.digitalimik.gl/media/t5qpw4bi/executive-order-national-park-in-north-and-east-greenland.pdf",
+      "checked": "2026-12-16"
+    }
+  ],
+  "MY": [
+    {
+      "id": "s15s16-s16-d-0609",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Do not carry illegal drugs or packages for others; check prescribed medicines with Malaysian authorities.",
+      "scope": "Possession and transit",
+      "type": "Advisory · UK consular advice",
+      "authority": "gov.uk",
+      "url": "https://www.gov.uk/foreign-travel-advice/malaysia/warnings-and-insurance",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-d-0610",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Arrange the climb and permit in advance and confirm guide and booking conditions with Sabah Parks.",
+      "scope": "Mount Kinabalu climb",
+      "type": "Limited scope · park authority guidance",
+      "authority": "sabahparks.org.my",
+      "url": "https://www.sabahparks.org.my/services/mount-kinabalu-climbing",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "s15s16-s16-x-0163",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check the species and obtain any required permit before exporting wildlife from Peninsular Malaysia.",
+      "scope": "Departure · Listed wildlife imports and exports",
+      "type": "Limited scope · official wildlife agency",
+      "authority": "wildlife.gov.my",
+      "url": "https://www.wildlife.gov.my/en/pelesenan/",
+      "checked": "2026-12-16"
     }
   ]
 };
