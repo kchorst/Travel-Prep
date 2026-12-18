@@ -33,6 +33,39 @@
       "authority": "adcustoms.gov.ae",
       "url": "https://www.adcustoms.gov.ae/Policies-and-Regulations/Restricted-Banned-Commodities/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-004",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "When arriving in Dubai with covered printed or audiovisual material, check whether an authority permit is needed; indecent or obscene imports are prohibited.",
+      "scope": "Dubai passenger import/baggage only; not other emirates or ordinary digital devices.",
+      "type": "Scoped official guidance",
+      "authority": "Dubai Government",
+      "url": "https://www.dubai.ae/web/dubai.ae/visit/arriving-to-dubai/customs-guidelines-for-travelers",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-005",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "For own-use import of a drone or its parts into Dubai, apply online for DCAA import authorization. The regulation requires registration as a recreational drone pilot or as an eligible operator organization. Confirm eligibility before traveling; flying requires separate permission.",
+      "scope": "Dubai own-use UAS and parts import regulated by DCAA; not all UAE emirates or airside transit.",
+      "type": "Scoped official guidance",
+      "authority": "Dubai Civil Aviation Authority",
+      "url": "https://betawebapi.dcaa.gov.ae/Uploads/pdfs/DocumentManagement/Shared/EN-DCAA-DCAR-2024-00010.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-006",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For the UAE companion dog or cat permit, allow for its 90-day validity from issue. Individuals generally may import a maximum of two companion animals per year, with returning resident pets excepted. Verify microchip and origin-specific health criteria.",
+      "scope": "UAE imported companion dogs/cats; individual annual limit and returning resident animal exception.",
+      "type": "Scoped official guidance",
+      "authority": "UAE Ministry of Climate Change and Environment",
+      "url": "https://www.moccae.gov.ae/ar/services/import-permit-pets",
+      "checked": "2026-12-17"
     }
   ],
   "AR": [
@@ -46,6 +79,17 @@
       "authority": "Argentina Customs (ARCA), General Resolution 4200 Annex IV",
       "url": "https://biblioteca.afip.gob.ar/pdfp/RG_4200_A04.pdf#page=8",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s19-prioritized-0314",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check SENASA’s approved list before bringing food into Argentina. Its traveler guidance allows specified factory-packaged and labeled foods in personal-consumption quantities, such as canned fish and processed fruit or vegetables; fresh produce, home-made products and other restricted goods may be prohibited or need authorization. Check exact item and origin before packing.",
+      "scope": "Argentina inbound passenger baggage, product/condition/origin-specific, not general permission for all foods.",
+      "type": "Scoped official guidance",
+      "authority": "Argentina SENASA",
+      "url": "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais",
+      "checked": "2026-12-18"
     }
   ],
   "AS": [
@@ -213,6 +257,39 @@
       "authority": "ecfr.gov",
       "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-D",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-023",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If you acquired your drone abroad, include it and its purchase price (or fair territorial retail value if not purchased) on your signed written American Samoa customs declaration before inspection. Ask Customs about any drone-specific approval before travel.",
+      "scope": "Arriving passengers/crew of any citizenship; foreign acquisitions; no blanket rule for preowned drones or flight permission.",
+      "type": "Scoped official guidance",
+      "authority": "American Samoa Code Annotated §27.1005, American Samoa Bar Association",
+      "url": "https://asbar.org/code-annotated/27-1005-customs-entry-and-declaration/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0317",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If bringing plant material such as live plants, seeds or cuttings into American Samoa, confirm the required permit from its Agriculture Department before travel. The territorial administrative code specifies plant type, quantity, origin and treatment conditions plus certification and inspection. Check whether your item is eligible.",
+      "scope": "Territorial entry of plant material, item and origin-specific; no food-wide or animal rule claim.",
+      "type": "Scoped official guidance",
+      "authority": "American Samoa Secretary, 2024 Administrative Code Title 24",
+      "url": "https://www.osas.as/_files/ugd/4c56eb_17f2f8713bb24174a74132c34a528dd1.pdf#page=38",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0321",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC’s American Samoa traveler guidance lists yellow fever vaccination as not required for destination entry (entry guidance updated April 2025). Check vaccination and document requirements separately for each transit location; consult a clinician about recommended travel vaccinations.",
+      "scope": "American Samoa yellow fever entry requirement only, attributed CDC guidance; no assumption about transit or other vaccines.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/american-samoa/",
+      "checked": "2026-12-18"
     }
   ],
   "AT": [
@@ -351,6 +428,83 @@
       "authority": "tullverket.se",
       "url": "https://www.tullverket.se/en/startpage/private/travelling/feeswhenshoppingwhiletravelling.4.311bf4f016e69d6ea0d5a8.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-027",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "In Åland, check Finland’s active restricted, prohibited and danger airspace and overlapping drone zones before each flight. Verify airport/area requirements and obtain any required permission.",
+      "scope": "Finnish civil aviation airspace framework applicable in Åland; no exact Mariehamn restriction asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Finnish Transport and Communications Agency (Traficom)",
+      "url": "https://www.traficom.fi/en/unmanned-aviation/where-flying-prohibited",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-028",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For noncommercial travel to Åland with a dog or cat from an EU country, Norway or Switzerland, check the identification, rabies and EU pet passport conditions, and the dog-specific tapeworm-treatment requirements and exemptions. For non-EU arrivals, check customs and separate animal entry requirements.",
+      "scope": "Åland accompanied, noncommercial dogs/cats; EU/Norway/Switzerland versus non-EU route distinction.",
+      "type": "Scoped official guidance",
+      "authority": "Nordic cooperation, Info Norden",
+      "url": "https://www.norden.org/en/info-norden/travelling-aland-dogs-or-cats",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-029",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Do not use FRS/GMRS radios, 1.2 GHz wireless cameras or US-market DECT cordless phones in Åland under Finnish frequency rules. Check conformity and permitted frequencies of other specialist equipment.",
+      "scope": "Finnish radio-equipment usage jurisdiction in Åland; not device carriage/import prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Traficom",
+      "url": "https://www.traficom.fi/en/radio-licences-and-frequencies/users-radio-equipment/buying-and-using-radio-equipment",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0330",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "When bringing plant material to Åland from outside the EU, most fresh fruits and vegetables, live plants, seeds for planting and cut flowers require a phytosanitary certificate; some plants cannot be imported at all. Even within the EU, special protected-zone rules apply to fire-blight host plants and seed potatoes. Confirm the product and origin before packing.",
+      "scope": "Åland Government guidance for private import of plants and plant products; external-EU rules and intra-EU protected-zone controls.",
+      "type": "Scoped official guidance",
+      "authority": "Åland Government Plant Inspection / Finnish Food Authority",
+      "url": "https://www.regeringen.ax/sites/default/files/attachments/page/inforsel_av_vaxter_privat_2019.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0333",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Nordic citizens traveling within the Nordic region to Åland may travel without a passport, but must be able to prove identity if required. A driving licence is not an official travel document. Check accepted identification with your airline or ferry. Other EU/Schengen nationals should carry a valid passport or national ID card, including children.",
+      "scope": "Intra-Nordic travel and EU/Schengen national travel to Åland; no generalized visa or non-European passport rule.",
+      "type": "Scoped official guidance",
+      "authority": "Nordic Council of Ministers / Info Norden",
+      "url": "https://www.norden.org/en/info-norden/passport-requirements-travel-aland",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0334",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "If eligible, carry your European Health Insurance Card for medically necessary public healthcare during a temporary stay in Åland. The card does not replace travel insurance or cover medical repatriation. Arrange separate insurance appropriate to your itinerary.",
+      "scope": "Qualifying insured temporary visitors to Åland; healthcare planning, not a mandatory entry certificate.",
+      "type": "Scoped official advisory",
+      "authority": "European Commission / Visit Åland",
+      "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_en",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0335",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For a journey to Åland involving arrival in Finland from another Schengen country, obtain a Schengen certificate for medicinal products covered by the narcotic or psychotropic substance rules. Confirm that your exact product and quantity qualify and arrange any needed documentation in the country of residence before travel.",
+      "scope": "Covered personal medicines arriving in Finland from another Schengen country; island-specific additional requirements not established.",
+      "type": "Scoped official guidance",
+      "authority": "Finnish Medicines Agency (Fimea)",
+      "url": "https://fimea.fi/en/pharmacies/schengen_certificates",
+      "checked": "2026-12-18"
     }
   ],
   "BA": [
@@ -474,6 +628,17 @@
       "authority": "Bosnia and Herzegovina Ministry of Foreign Trade and Economic Relations",
       "url": "https://mvteo.vijeceministara.gov.ba/bs/cites",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "s19-prioritized-0344",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Carry a valid passport or other travel document recognized by Bosnia and Herzegovina for entry. Foreign travelers should use an international border crossing during its operating hours unless they qualify for a separate neighboring-country crossing arrangement. Check accepted identity documents for your nationality.",
+      "scope": "Foreign nationals entering Bosnia and Herzegovina; entry document and designated international crossing conditions; separate nationality visa rules.",
+      "type": "Scoped official guidance",
+      "authority": "Service for Foreigners’ Affairs, Bosnia and Herzegovina",
+      "url": "https://sps.gov.ba/en/information-for-foreigners/entry-of-aliens-to-bih/",
+      "checked": "2026-12-18"
     }
   ],
   "BE": [
@@ -522,6 +687,28 @@
       "authority": "ised-isde.canada.ca",
       "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/safety-and-compliance/compliance-and-enforcement/jammers-are-prohibited-canada-thats-law",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-079",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Do not import radio jammers into Canada unless a specific applicable ministerial exemption authorizes the import. Ask ISED whether your equipment is a jammer.",
+      "scope": "Radio jammers at Canadian entry; not all radio communications equipment.",
+      "type": "Scoped official guidance",
+      "authority": "Innovation, Science and Economic Development Canada",
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/safety-and-compliance/compliance-and-enforcement/jammers-are-prohibited-canada-thats-law",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-078",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "If bringing in publications or other media that may meet Canada’s customs definitions of obscenity or hate propaganda, consult CBSA in advance; admissibility depends on the item and legal criteria.",
+      "scope": "Canada imports subject to content-specific customs classification, not blanket prohibition of ordinary publications.",
+      "type": "Scoped official guidance",
+      "authority": "Canada Border Services Agency",
+      "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d9/d9-1-17-eng.html",
+      "checked": "2026-12-17"
     }
   ],
   "CO": [
@@ -548,6 +735,17 @@
       "authority": "Costa Rica Ministry of Finance and National Customs Service, General Customs Law articles 114–115 as cited in resolution 0410-2026",
       "url": "https://www.hacienda.go.cr/docs/MH-DGA-AS-GER-RES-0410-2026.pdf#page=17",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s19-prioritized-0452",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Avoid bringing plant materials or souvenirs made of coconut or banana fiber, wicker, straw or seeds into Costa Rica without checking the applicable conditions and any required advance SFE approval. Costa Rica’s plant-health authority warns that such craft items are frequently confiscated on arrival.",
+      "scope": "Inbound passenger plant materials and plant-based crafts, not all souvenir imports or blanket food prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "Costa Rica Ministerio de Agricultura y Ganadería / Servicio Fitosanitario del Estado",
+      "url": "https://mag.go.cr/autoridades-llaman-a-viajeros-a-prevenir-riesgos-para-la-sanidad-vegetal-del-pais-durante-las-vacaciones/",
+      "checked": "2026-12-18"
     }
   ],
   "CV": [
@@ -660,6 +858,61 @@
       "authority": "Cabo Verde National Assembly",
       "url": "https://www.parlamento.cv/constituicao/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-111",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "If your planned drone flight requires authorization, apply to AAC with the pilot and aircraft details, purpose, exact location and site plan, timing and altitude. Wait for a decision before flying.",
+      "scope": "Foreign or domestic drone authorization applicants; source establishes procedure, not which flights require approval.",
+      "type": "Scoped official guidance",
+      "authority": "Cabo Verde Civil Aviation Agency",
+      "url": "https://aac.cv/index.php/artigos/operacoes-de-aeronaves-nao-tripuladas-drones",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-112",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For noncommercial entry or transit with fewer than five pets, including dogs, cats or ferrets, arrange an international veterinary health certificate. Animals from countries classified as rabies-infected have additional conditions; confirm exact requirements, especially if bringing five animals.",
+      "scope": "Cabo Verde, noncommercial import/introduction/transit of fewer than five pets; additional rabies-origin requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Cabo Verde Official Gazette, I Série no. 116, 8 October 2020",
+      "url": "https://boe.incv.cv/Bulletins/Download/3436#page=14",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0026",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not bring fresh meat for personal consumption into Cabo Verde without prior authorization from the national sanitary authority. For processed animal-origin foods, Article 76 specifies an official health certificate from the country of origin or labeling that clearly identifies origin and sanitary conditions. Confirm whether your specific food and baggage route qualify before packing.",
+      "scope": "Noncommercial animal-origin food entering Cabo Verde; fresh meat and processed products under Art.76, not general commercial import, plant or pet rules.",
+      "type": "Scoped official guidance",
+      "authority": "Cabo Verde Ministry of Agriculture and Environment / Official Bulletin",
+      "url": "https://maa.gov.cv/images/Pequ%C3%A1ria/Documentos/BO_I_s%C3%A9rie_n%C2%BA_116_de_08_outubro_policia_sanit%C3%A1ria.pdf#page=17",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0455",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Cabo Verde’s published passenger tax law lists a VAT and excise exemption for noncommercial baggage goods valued at up to CVE 15,000 per traveler (CVE 7,500 for under-15s), subject to qualifying goods and separate quantitative limits. Confirm the current limits with Customs before relying on them.",
+      "scope": "Imported passenger personal baggage, VAT/excise exemption under cited law only; age and product conditions; not an unrestricted goods allowance.",
+      "type": "Scoped official advisory",
+      "authority": "Cabo Verde Ministry of Finance, Law 33/VI/2003",
+      "url": "https://www.mf.gov.cv/documents/54571/64715/Lei%2Bn%C2%BA%2B33%2B-%2B2003%2B-%2BDesenvolvimento%2Bdo%2Bregime%2Brelativo%2B%C3%A0s%2Bisen%C3%A7%C3%B5es%2Bem%2BIVA%2Be%2Bem%2Bimposto%2Bsobre%2Bconsumos%2Bespeciais.pdf/f42d3be2-5d27-2874-1d42-51275b59c8ce?download=true&t=1552048878476&version=1.0#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0456",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Cabo Verde’s Customs Code regulation lists medicines in quantities corresponding to a traveler’s personal needs among qualifying duty-relieved baggage. Frequent border crossers are excluded from this concession. Verify medicine-specific legality and any authorization before travel.",
+      "scope": "Travelers’ personal-need medicines, duty-relief context under Art.202; no general permission to import controlled substances.",
+      "type": "Scoped official advisory",
+      "authority": "Cabo Verde Ministry of Finance, Customs Code Regulation",
+      "url": "https://www.mf.gov.cv/documents/54571/63592/Regulamento%2BC%C3%B3digo%2BAduaneiro.pdf/7dda5bba-c40a-63de-f384-980e663fffb5?download=true&t=1552062827839&version=1.0#page=34",
+      "checked": "2026-12-18"
     }
   ],
   "DO": [
@@ -805,6 +1058,83 @@
       "authority": "mem.gob.do",
       "url": "https://www.mem.gob.do/wp-content/uploads/2022/11/R-MEM-REG-035-2022-_11212022103906.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-135",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Entering the Dominican Republic with laptops? Customs guidance allows one laptop and one tablet per passenger duty-free; extra laptops are taxable, including a second work laptop. Ask Customs before bringing additional equipment.",
+      "scope": "Incoming personal baggage, including passenger taking personal and work laptops.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic Directorate General of Customs",
+      "url": "https://www.aduanas.gob.do/manual-del-viajero/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-134",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs and cats entering the Dominican Republic from the United States, use the APHIS-listed international health certificate. If at least 12 weeks old and eligible for rabies vaccination, vaccinate at least 30 days before travel; younger animals have certificate-specific conditions.",
+      "scope": "US-origin dogs and cats; rabies vaccination age exception.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-dominican-republic",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-133",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "IDAC guidance requires registration for drones weighing 250 grams or more. Before flying, check recreational or commercial permission, licensing and liability paperwork; foreign operators should confirm whether home-country exemptions can be documented.",
+      "scope": "Small RPAS operation; registration boundary according to IDAC guidance only; confirm aircraft weight, operational category and foreign credentials.",
+      "type": "Scoped official guidance",
+      "authority": "Instituto Dominicano de Aviación Civil",
+      "url": "https://www.idac.gob.do/drone/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-132",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "The Dominican tourism authority warns airport Customs may hold drones for a tax assessment. Before packing one, check declaration or temporary-admission treatment with Customs and ask IDAC which documents are currently needed.",
+      "scope": "Dominican Republic; traveler baggage advisory, not a statutory duty rate, import exemption or flight authorization.",
+      "type": "Scoped official advisory",
+      "authority": "Dominican Republic Ministry of Tourism",
+      "url": "https://es.godominicanrepublic.com/planea-tu-viaje/preguntas-frecuentes",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0031",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Dominican Customs lists a duty-free allowance of up to five liters of alcoholic beverages for adult travelers, and a tobacco allowance of 20 cigarette packs, 25 cigars or 200 grams of tobacco. Check the current declaration procedure if carrying more; these limits do not establish treatment of vaping devices or liquids.",
+      "scope": "Arriving passenger baggage; published conventional tobacco and alcohol allowances only.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic General Directorate of Customs",
+      "url": "https://www.aduanas.gob.do/manual-del-viajero/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0478",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "The Dominican Republic’s tourism ministry says foreign air passengers must have a round-trip air ticket for document checks before boarding. Dominican nationals and foreign residents of the Dominican Republic are excepted. Confirm your travel-document and route requirements if your itinerary differs.",
+      "scope": "Foreign air passengers, except Dominican nationals and foreign residents; not all surface travel.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic Ministry of Tourism",
+      "url": "https://www.godominicanrepublic.com/travel/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0479",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Dominican Customs allows personal-use medicines. For controlled or psychotropic medicines, carry the medical prescription supporting use during your stay; check any ingredient-specific health authority restrictions or authorizations before traveling.",
+      "scope": "Personal medicines in Dominican passenger baggage, prescription for controlled or psychotropic substances; no blanket authorization.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic Dirección General de Aduanas",
+      "url": "https://www.aduanas.gob.do/manual-del-viajero/",
+      "checked": "2026-12-18"
     }
   ],
   "EG": [
@@ -954,6 +1284,17 @@
       "authority": "Parliament of Grenada",
       "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap128A-GRENADA-CONSTITUTION-ACT.pdf#page=12",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-164",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For a dog or cat from the United States to Grenada, plan rabies and other vaccinations, the APHIS-endorsed international health certificate, and then an import permit. Confirm the certificate window and processing time with the Grenada Veterinary Department before booking.",
+      "scope": "US-origin dog/cat entry; certificate timing differs among published sources and is not asserted.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-grenada",
+      "checked": "2026-12-18"
     }
   ],
   "GP": [
@@ -1055,6 +1396,17 @@
       "authority": "DEAL Guadeloupe",
       "url": "https://www.guadeloupe.developpement-durable.gouv.fr/la-cites-a3669.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0541",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Guadeloupe is outside the Schengen area. If a visa is required for your nationality and status, obtain the applicable overseas-territory visa and separately check Schengen entry or transit requirements for any connection in European France.",
+      "scope": "Guadeloupe overseas visa jurisdiction; nationality/status-specific exemptions remain applicable.",
+      "type": "Scoped official guidance",
+      "authority": "France-Visas",
+      "url": "https://www.france-visas.gouv.fr/en/la-france-dans-l-espace-schengen",
+      "checked": "2026-12-18"
     }
   ],
   "GR": [
@@ -1158,6 +1510,39 @@
       "authority": "mcd.gob.gt",
       "url": "https://mcd.gob.gt/wp-content/uploads/2013/07/LEY_PARA_LA_PROTECCION_DEL_PATRIMONIO_CULTURAL_y_NATURAL.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-186",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before flying in Guatemala, consult DGAC’s current RPAS map under DO-004-2025, verify the exact site and obtain any required written DGAC authorization. The map is guidance, not permission to operate.",
+      "scope": "Drone geographic restriction map, not blanket permit requirement or customs clearance.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala Directorate General of Civil Aviation",
+      "url": "https://rpas.dgac.gob.gt/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-188",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "One mobile phone, a personal computer and specified cameras are listed as noncommercial traveler baggage under RECAUCA. Check customs treatment of additional or specialist equipment.",
+      "scope": "Guatemalan passenger baggage classification under regional rules; no blanket duty exemption or drone permit.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala Ministry of Economy / RECAUCA",
+      "url": "https://portal.mineco.gob.gt/sites/default/files/pdfs/res_224-2008_aprobacion_recauca.pdf#page=183",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0546",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Mexico’s foreign ministry warns against bringing psychotropic or opioid medicines into Guatemala, specifically naming tramadol and methadone. If you need such medicine, confirm the exact active ingredient, permits and documentation with Guatemalan authorities and your clinician before packing; do not stop prescribed treatment without clinical advice.",
+      "scope": "Attributed Mexican consular warning for Guatemala; not independently verified as blanket Guatemalan law or prescription exemption.",
+      "type": "Scoped official advisory",
+      "authority": "Mexico Secretary of Foreign Affairs",
+      "url": "https://portales.sre.gob.mx/guiadeviaje/103-ficha-de-paises/259-guatemala",
+      "checked": "2026-12-18"
     }
   ],
   "GY": [
@@ -1358,6 +1743,94 @@
       "authority": "wildlife.gov.gy",
       "url": "https://wildlife.gov.gy/about-the-wildlife-division/licensing-and-permitting-division/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-196",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before taking a drone to Guyana, obtain the civil aviation authority’s Letter of Importation. Foreign applicants need passport identification and drone specifications. Registration and permission to fly are separate; confirm customs clearance.",
+      "scope": "Visitors, residents and commercial importers of drones; advance authorization specifically covers visitors.",
+      "type": "Scoped official guidance",
+      "authority": "Guyana Civil Aviation Authority",
+      "url": "https://portal.gov.gy/services/uav-importation-authorisation-letter-of-importation",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-195",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Do not import printed or visual material classified as indecent or obscene under Guyana customs rules; check borderline items with the authority.",
+      "scope": "Covered imported articles, not ordinary media or unestablished digital-device rules.",
+      "type": "Scoped official guidance",
+      "authority": "Guyana Revenue Authority",
+      "url": "https://gra.gov.gy/business/customs-and-trade/imports/general-items-prohibited/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-199",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Specified mobile-phone chargers, cables, headphones, repair components, screen protectors and cases are free of customs duty and VAT if correctly tariff-classified. Ask GRA about unlisted accessories.",
+      "scope": "Specified tariff classifications on import; not an additional baggage allowance or all accessories.",
+      "type": "Scoped official guidance",
+      "authority": "Guyana Revenue Authority",
+      "url": "https://gra.gov.gy/exemptions-on-sports-cellphone-accessories/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-198",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Request the Guyana Livestock Development Authority import permit before bringing a dog or cat; submit health and vaccination records and follow the permit conditions based on species, origin and animal-health status.",
+      "scope": "Guyana dog/cat import; authority determines country eligibility and conditions.",
+      "type": "Scoped official guidance",
+      "authority": "Guyana Ministry of Agriculture",
+      "url": "https://agriculture.gov.gy/2016/06/27/procedure-for-the-importation-of-animals-into-guyana/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-197",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Check GCAA drone operating permission before flight. A narrow exemption applies to purely recreational drones of 7 kg or less without data transmission beyond flight control; all other operating rules still apply. Ask GCAA whether your camera, telemetry or visitor status qualifies.",
+      "scope": "Guyana airspace; exemption applies only to operating permit, not import or all registration; visitor eligibility unconfirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Guyana / Guyana Civil Aviation Authority",
+      "url": "https://portal.gov.gy/services/droneuav-registration-and-operating-permit",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0056",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Guyana Revenue Authority’s published inbound passenger customs form C14B asks whether you are carrying currency or monetary instruments exceeding US$10,000 or equivalent. Disclose covered funds as requested and confirm current filing arrangements with Customs.",
+      "scope": "Guyana inbound form C14B; no claim about outbound thresholds or exact current submission channel.",
+      "type": "Scoped official guidance",
+      "authority": "Guyana Revenue Authority",
+      "url": "https://www.gra.gov.gy/wp-content/uploads/2019/10/Customs_Declaration_Passenger-C14B.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0057",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Guyana Revenue Authority’s published inbound passenger customs form C14B asks passengers to declare pharmaceuticals. Check the exact medicine and any necessary authorization before packing, and confirm current declaration arrangements with Customs.",
+      "scope": "Guyana inbound passenger customs form C14B; no personal-use or controlled-medicine permission inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Guyana Revenue Authority",
+      "url": "https://www.gra.gov.gy/wp-content/uploads/2019/10/Customs_Declaration_Passenger-C14B.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0058",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On JetBlue-operated flights, carry at most two power banks rated up to 100 Wh each in cabin baggage, not checked baggage. Protect each against short circuits, store under the seat and never charge or use them to charge devices onboard. Confirm other operating carriers separately.",
+      "scope": "JetBlue-operated Guyana routes only; not Guyanese national law.",
+      "type": "Scoped official guidance",
+      "authority": "JetBlue",
+      "url": "https://www.jetblue.com/help/prohibited-items",
+      "checked": "2026-12-18"
     }
   ],
   "HN": [
@@ -1481,6 +1954,50 @@
       "authority": "Honduras Customs",
       "url": "https://www.aduanas.gob.hn/wp-content/uploads/2019/03/DARA-DTA-108-2019-vigente.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-205",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If entering Honduras with three or more dogs or cats, arrange the zoosanitary import permit under the SENASA pet procedure. The one- or two-pet permit exemption has separate veterinary certificate, vaccination and border inspection conditions.",
+      "scope": "Honduras; groups of three or more dogs/cats, other species excluded from this procedure.",
+      "type": "Scoped official guidance",
+      "authority": "Honduras SENASA",
+      "url": "https://senasa.gob.hn/wp-content/uploads/2023/08/INSTRUCTIVO-PARA-TRAMITES-DE-IMPORTACION-DE-MASCOTAS.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0061",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Before travel, ask Honduras INM or your carrier whether the immigration precheck applies to your nationality and crossing. INM announced on 9 December 2026 that it is working towards removal of the digital QR precheck process; confirm the procedure actually in force for your trip.",
+      "scope": "Immigration precheck only; not the customs declaration or a nationality-specific requirement.",
+      "type": "Scoped official advisory",
+      "authority": "Honduras National Migration Institute (INM)",
+      "url": "https://inm.gob.hn/noticias/migracion-honduras-anuncia-implementacion-de-tuneles-multibiometricos-para-2027",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0062",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Honduras Customs declaration instructions require travelers entering or leaving through air, land or sea customs to declare cash and immediately convertible instruments totaling US$10,000 or more, or the equivalent in other currency.",
+      "scope": "Entering or leaving Honduras through air, land or sea customs; cash and covered instruments.",
+      "type": "Scoped official guidance",
+      "authority": "Honduras Customs Administration",
+      "url": "https://www.aduanas.gob.hn/wp-content/uploads/2018/11/Declaraci%C3%B3n-de-Viajero-Final-CA-4-revisado-por-DARA-mayo-2018-version-1.0.pdf#page=2",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0063",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Honduras Customs’ published baggage declaration instructions list medicine among personal baggage items in quantities appropriate to the traveler’s circumstances. The published 2018 form asks about pharmaceuticals; check the current declaration question and medicine-specific permissions before packing.",
+      "scope": "Personal baggage; no blanket medicine import permission or current digital form claim.",
+      "type": "Scoped official advisory",
+      "authority": "Honduras Customs Administration",
+      "url": "https://www.aduanas.gob.hn/wp-content/uploads/2018/11/Declaraci%C3%B3n-de-Viajero-Final-CA-4-revisado-por-DARA-mayo-2018-version-1.0.pdf#page=2",
+      "checked": "2026-12-18"
     }
   ],
   "HU": [
@@ -1830,6 +2347,28 @@
       "authority": "gov.je",
       "url": "https://www.gov.je/Industry/PetsAndLivestock/PetMovements/Pages/CITES.aspx",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-221",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "If carrying indecent or obscene material into Jersey, check whether a valid customs licence or permit can be obtained before travel.",
+      "scope": "Goods imported into Jersey and subject to licence/permit; no blanket media ban.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Jersey",
+      "url": "https://www.gov.je/Travel/InformationAdvice/ImportsExports/pages/imports.aspx",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-224",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before bringing radio transmitting apparatus in the specified 26.1–29 MHz bands or a cordless base-and-handset telephone system, check the specific import restriction in Jersey’s Radio Equipment Order.",
+      "scope": "Only apparatus meeting statutory Schedule technical definitions; no general consumer electronics ban.",
+      "type": "Scoped official guidance",
+      "authority": "Jersey Legal Information Board",
+      "url": "https://www.jerseylaw.je/laws/current/ro_9409",
+      "checked": "2026-12-17"
     }
   ],
   "JO": [
@@ -1878,6 +2417,17 @@
       "authority": "Communications Authority of Kenya, importation and type-approval regulations, sections 16 and 17",
       "url": "https://www.ca.go.ke/sites/default/files/2023-06/Importation-Type-Approval-And-Distribution-Of-Communications-Equipment-Regulations-2010-1.pdf#page=7",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s18-specialist-229",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Kenya Customs lists pornographic material and indecent or obscene articles among prohibited import/export goods. Before carrying material of uncertain classification, ask Customs about that item.",
+      "scope": "Passenger customs import/export; exact statutory item classification, no distinct digital-only search rule.",
+      "type": "Scoped official guidance",
+      "authority": "Kenya Revenue Authority",
+      "url": "https://www.kra.go.ke/helping-tax-payers/faqs/passenger-terminal-clearance-in-kenya",
+      "checked": "2026-12-18"
     }
   ],
   "KM": [
@@ -2001,6 +2551,28 @@
       "authority": "Union of the Comoros Ministry of Justice",
       "url": "https://justice.gouv.km/wp-content/uploads/2025/03/loi-n-17-011au-du-6-juin-2017-portant-interdiction-de-la-production-de-limportation-de-la-commercialisation-et-de-la-distribution-des-emballages-et-sachets-plastiques-non-biodegradables.pdf#page=2",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-232",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Article 55 of the civil aviation code restricts pilotless aircraft overflight without special authorization. Ask the relevant Comoros authority for the current authorization process before flying a drone.",
+      "scope": "General pilotless aircraft overflight in Comoros; recreational drone or foreign visitor-specific permit and exemptions not established.",
+      "type": "Scoped official guidance",
+      "authority": "Union des Comores, Ministère de la Justice",
+      "url": "https://justice.gouv.km/wp-content/uploads/2025/03/code_aviation_civile_comores_2017.pdf#page=43",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0576",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Canadian travel guidance advises visitors to Comoros to have a confirmed onward or return ticket ready to show at the point of entry. Check the precise immigration and airline documentation requirements for your nationality and route before departure.",
+      "scope": "Canada's consular guidance for Canadian visitors; onward ticket evidence rather than pre-arrival form.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/comoros",
+      "checked": "2026-12-18"
     }
   ],
   "KZ": [
@@ -2168,6 +2740,28 @@
       "authority": "gov.kz",
       "url": "https://www.gov.kz/org/kgd-zko/press/news/details/1038243?lang=en",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-246",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For new personal electronics brought across Kazakhstan’s EAEU external customs border, classification criteria include two phones, two tablets and one laptop per person. Used goods generally fall outside these quantity criteria. The personal-use criteria also limit frequency to once monthly; check separate duty-free thresholds.",
+      "scope": "New accompanied/unaccompanied personal baggage at Kazakhstan segment of EAEU external customs border.",
+      "type": "Scoped official guidance",
+      "authority": "Kazakhstan State Revenue Committee",
+      "url": "https://www.gov.kz/org/kgd/press/news/details/1324105?lang=en",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-245",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For up to two personal dogs or cats, Kazakhstan’s veterinary regulations provide a veterinary-certificate exception when the international animal passport records an examination by the competent authority within five days before dispatch. Check other origin and veterinary requirements separately.",
+      "scope": "Kazakhstan personal dogs/cats up to two; certificate exception not a waiver of all health rules.",
+      "type": "Scoped official guidance",
+      "authority": "Kazakhstan regional veterinary authority, published national veterinary regulations",
+      "url": "https://www.gov.kz/org/karaganda-veterinaria/documents/details/28929?lang=ru",
+      "checked": "2026-12-17"
     }
   ],
   "LI": [
@@ -2326,6 +2920,50 @@
       "authority": "Sri Lanka Government Gazette, Extraordinary No. 2402/23",
       "url": "https://documents.gov.lk/view/extra-gazettes/2024/9/2402-23_E.pdf",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s18-specialist-251",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Visiting tourists bringing a drone temporarily to Sri Lanka need not follow CAASL's permanent-import procedure. If intending to fly, request approval through the authority's online portal; check any separate Customs or baggage formalities before arrival.",
+      "scope": "Visiting tourists' temporary drone use; not permanent import, commercial import, sale or general customs exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Authority of Sri Lanka",
+      "url": "https://www.caa.lk/en/licenses-certificates-approvals/approvals/drone-approvals",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-252",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If claiming Sri Lanka’s passenger baggage concession for eligible residents or citizens, be aware that televisions over 65 inches are outside that allowance. Check separate customs treatment before carrying one.",
+      "scope": "Passenger baggage concession applicable to eligible residents/citizens, not ordinary tourist personal effects or an outright import prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Sri Lanka Customs",
+      "url": "https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0094",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Sri Lanka Customs' April 2026 import-control list marks specified single-use plastic drinking straws, stirrers, plates, cups other than yoghurt cups, cutlery and string-hopper trays as banned imports. Avoid packing covered goods unless Customs confirms how the controls apply to your baggage.",
+      "scope": "Sri Lanka general listed import-control categories; passenger-baggage application not specifically stated.",
+      "type": "Scoped official advisory",
+      "authority": "Sri Lanka Customs",
+      "url": "https://www.customs.gov.lk/wp-content/uploads/2026/09/Conslidate-List-2025-Updated-01.04.2026.xlsx.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0589",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not pack fresh fruit in personal air baggage into Sri Lanka; Customs says it is not permitted and may be destroyed at Bandaranaike International Airport. Other covered plant material, including dried fruit, seeds, leaves and roots, requires prior approval; exotic plants also require a Plant Quarantine permit and phytosanitary certificate from the exporting country. If unsure, contact Plant Quarantine before packing and confirm item-specific restrictions.",
+      "scope": "Passenger plant material and plant parts, not an all-processed-food prohibition or animal/pet permit replacement.",
+      "type": "Scoped official guidance",
+      "authority": "Sri Lanka Customs, Passenger Services Directorate",
+      "url": "https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate/",
+      "checked": "2026-12-18"
     }
   ],
   "LR": [
@@ -2471,6 +3109,39 @@
       "authority": "lla.gov.lr",
       "url": "https://lla.gov.lr/index.php/downloadable-resources/policies-laws-regulations-repository?download=70%3Aforestry-reform-law-of-2006&start=20",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-254",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a companion animal to Liberia, consult the ministry’s permit procedure and arrange the applicable permit and signed or stamped veterinary certificate with vaccination details. Confirm species and origin-specific conditions.",
+      "scope": "Liberia covered companion-animal imports; import distinct from wildlife export.",
+      "type": "Scoped official guidance",
+      "authority": "Liberia Ministry of Agriculture",
+      "url": "https://www.moa.gov.lr/general/sps-national-enquiry-pointnational-notification-authority",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0096",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before bringing plants or animal species or products to Liberia, check with the Ministry of Agriculture which permits or certificates your items require. Its regulations direct import requests to the Minister and require the Minister to authorize covered import permits and phytosanitary certifications.",
+      "scope": "Liberia agriculture import authorization for covered plants, animal species and products; the specific commodity and passenger exemption rules are not established.",
+      "type": "Scoped official guidance",
+      "authority": "Liberia Ministry of Agriculture",
+      "url": "https://www.moa.gov.lr/sites/default/files/documents/MOA%2527S%2520REGULATIONS%2520GOBVERNING%2520IMPORT%2520AND%2520EXPORT%2520OF%2520PLANTS%2520AND%2520ANIMAL%2520SPECIES%2520AND%2520PRODUCTS.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0591",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "UK travel advice reports that Liberia announced enhanced Ebola-related border screening on 25 May 2026. Be prepared to provide health information if asked upon arrival, and confirm the screening currently in use for your route.",
+      "scope": "Liberia outbreak-related border screening described in UK travel advice; conditional, not a routine universal arrival form.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "MA": [
@@ -2495,6 +3166,17 @@
       "authority": "UK Foreign, Commonwealth & Development Office, Morocco regional risks",
       "url": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s19-prioritized-0595",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Morocco’s food safety authority announced restrictions on travelers carrying plants, ornamental plants and seeds in June 2022. Leave these items unpacked unless ONSSA confirms that the exact item can currently be brought in.",
+      "scope": "Morocco traveler-carried plants, ornamental plants and seeds only; dated 2022 announcement and current-confirmation advice.",
+      "type": "Scoped official advisory",
+      "authority": "Moroccan National Office of Food Safety (ONSSA)",
+      "url": "https://www.onssa.gov.ma/wp-content/uploads/2022/11/CP_Xylella_fastidiosa_FR-21-06-22.pdf#page=1",
+      "checked": "2026-12-18"
     }
   ],
   "MN": [
@@ -2640,6 +3322,28 @@
       "authority": "Mongolia Ministry of Environment and Climate Change",
       "url": "https://mecc.gov.mn/en/posts/irgen-ta-tusgai-xamgaalalttai-gazar-nutagt-zorcixdoo-daraax-zuilsiig-anxaarna-uu",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0116",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Mongolia’s Customs reports passenger duty-free limits of 200 cigarettes, 50 cigars and 250 g loose tobacco in its personal-use regulation; confirm combination rules; it excludes under-18s and travelers returning within 24 hours of leaving. Ask Customs about vaping products separately.",
+      "scope": "Passenger personal-use conventional tobacco relief only; exclusions age and rapid return.",
+      "type": "Scoped official guidance",
+      "authority": "Mongolia Customs General Administration",
+      "url": "https://customs.gov.mn/wp-content/uploads/2025/08/%D0%A5%D0%A5-%D0%B4%D0%B0%D1%80%D0%B3%D0%B0-%D0%A7.%D0%A2%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D0%B0-2024-%D1%85%D0%B0%D0%B3%D0%B0%D1%81-%D0%B6%D0%B8%D0%BB.pdf#page=58",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0610",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For air travel to Mongolia, its published aeronautical information distinguishes the customs and border-control forms. Eligible green-channel baggage may not need a passenger customs declaration; the published border-control procedure separately calls for the Entry Card and travel documents. Confirm current implementation with your airline.",
+      "scope": "Air route covered by Mongolia AIP GEN 1.3; green-channel customs relief not a waiver of immigration entry-card procedure.",
+      "type": "Scoped official guidance",
+      "authority": "Mongolia Aeronautical Information Service",
+      "url": "https://ais.mn/files/aip/eAIP/2025-03-06/html/eAIP/ZM-GEN-1.3-en-MN.html",
+      "checked": "2026-12-18"
     }
   ],
   "NA": [
@@ -2774,6 +3478,28 @@
       "authority": "fic.na",
       "url": "https://www.fic.na/wp-content/uploads/2026/03/Determination-No-3-of-2016-cross-border-declaration-of-cash-and-BNIs.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-319",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For qualifying pets moving between South Africa and Namibia (origin or residency of three months or more), obtain the interterritorial movement permit and bring the vaccination record for inspection. For pets from the EU or US, obtain the separate veterinary import permit and follow its vaccination and test requirements.",
+      "scope": "Namibia pet imports; South Africa/Namibia qualifying origin/residency route versus separate EU/US route only.",
+      "type": "Scoped official guidance",
+      "authority": "Namibia Ministry of Agriculture, Water and Land Reform",
+      "url": "https://mawlr.gov.na/documents/268157/1135193/Veterinary%2BImport%2BApplication%2BForm.pdf/9dd72915-4638-8733-46c2-3033dc0c7407?download=true&t=1668609133482&version=1.0",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0622",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Namibia Revenue Agency’s traveler guide lists plants, plant products, animals and animal products as restricted goods. Declare covered items on arrival and arrange any required certificate or permit before packing; check the particular food and origin with the responsible authorities.",
+      "scope": "Namibia incoming passenger goods listed in traveler customs guide; product-specific admissibility and any exceptions require confirmation.",
+      "type": "Scoped official guidance",
+      "authority": "Namibia Revenue Agency",
+      "url": "https://www.namra.org.na/documents/cms/uploaded/customs-procedure-travellers-guide-information-1579b9600b.pdf#page=12",
+      "checked": "2026-12-18"
     }
   ],
   "NE": [
@@ -2875,6 +3601,50 @@
       "authority": "Niger Official Gazette via EITI Niger",
       "url": "https://itieniger.ne/wp-content/uploads/2025/04/Charte-de-la-Refondation-2025.pdf#page=4",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0127",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Niger’s plant protection law requires a phytosanitary certificate from origin authorities for covered plants, plant products, soil and related materials entering the country. Confirm with the plant protection authority before carrying seeds, fresh plants or other plant materials in your baggage.",
+      "scope": "Covered plant material imports under Law 2015-35 Art 6, no general personal food exception or animal rule.",
+      "type": "Scoped official guidance",
+      "authority": "Niger government / UN Convention on Biological Diversity Clearing-House",
+      "url": "https://absch.cbd.int/api/v2013/documents/3C83D388-BA2C-E054-D59D-61D7AB631C60/attachments/Loi-n%C2%B02015-35-du-26-mai-2015.pdf#page=4",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0129",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Niger restricts ordinary low-density flexible plastic bags and packaging under Law 2014-63 and its implementing decree, including restrictions on final holders. Certified biodegradable or conforming medium/high-density products and specified sector uses have exceptions. Confirm compliance before packing.",
+      "scope": "Low-density flexible bags/packaging, defined certification or use exceptions, not all plastic goods.",
+      "type": "Scoped official guidance",
+      "authority": "Niger Customs / official legislation compendium",
+      "url": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf#page=1533",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0130",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Ethiopian Airlines-operated flights, carry no more than two power banks in cabin baggage, stored under the seat rather than overhead. Do not use or charge them on board. Confirm current maximum capacity with the airline, as its published pages differ.",
+      "scope": "Ethiopian Airlines flights only; capacity unresolved, no Niger import or other carrier rule.",
+      "type": "Scoped official advisory",
+      "authority": "Ethiopian Airlines",
+      "url": "https://www.ethiopianairlines.com/ne/information/baggage-information/restricted-items",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0624",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If traveling on a U.S. passport, the Nigerien Embassy in Washington announced it suspended issuing entry visas to American citizens from 28 August 2025 until further notice. Confirm directly with the embassy before arranging travel rather than assuming another visa route is available.",
+      "scope": "American citizens and specifically the Niger Embassy in Washington issuance notice; not a universal nationality decision or ban on existing visas.",
+      "type": "Scoped official advisory",
+      "authority": "Embassy of Niger in Washington",
+      "url": "https://embassyofniger-usa.org/visa-dentree/",
+      "checked": "2026-12-18"
     }
   ],
   "NL": [
@@ -3068,6 +3838,39 @@
       "authority": "doc.govt.nz",
       "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/endangered-species/permits/importing-protected-items/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-337",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before importing a drone into Niue, ask the Director of Civil Aviation if your aircraft is notifiable under an ordinary rule. The Civil Aviation Reform Act requires notification for imports covered by such a rule. Confirm whether this applies to your specific model and temporary baggage.",
+      "scope": "Only remotely piloted aircraft imports designated notifiable by ordinary rule under s46(1)(a); no universal notification or customs clearance rule.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Niue, Civil Aviation Reform Act 2026 No.387 §104",
+      "url": "https://gov.nu/media/pages/information/f451ef6042-1784587261/act-387-civil-aviation-reform-act-2026-corrected.pdf#page=76",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-338",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Niue’s Civil Aviation Reform Act 2026 contains prohibitions on careless or reckless drone operation and on violations of applicable safety requirements or aviation directives. Confirm current implementing rules and site requirements with civil aviation before flying.",
+      "scope": "Niue RPA safety offences under ss106–107; no specific permit, weight threshold or implementation-date claim.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Niue",
+      "url": "https://gov.nu/media/pages/information/f451ef6042-1784587261/act-387-civil-aviation-reform-act-2026-corrected.pdf#page=77",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0139",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Niue Tourism lists duty-free passenger limits for adults 18 and over: 50 cigarettes or 50 g tobacco; three bottles of spirits totaling up to 3.5 L or up to 3 L wine; canned beer up to 8 L. Glass beer bottles are not accepted. Confirm current customs requirements before packing.",
+      "scope": "Niue passenger arrival; published alcohol/tobacco allowances for persons 18+ only.",
+      "type": "Scoped official guidance",
+      "authority": "Niue Tourism",
+      "url": "https://www.niueisland.com/discover-niue/travelling-to-niue",
+      "checked": "2026-12-18"
     }
   ],
   "NZ": [
@@ -3193,6 +3996,50 @@
       "authority": "gov.om",
       "url": "https://gov.om/en/w/get-permit-to-import-export-or-re-export-of-endangered-wildlife-species-listed-in-the-cites-appendices",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-341",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For a dog or cat entering Oman, obtain the prior veterinary permit through Bayan and prepare the microchip, rabies records, accredited blood-test results and government veterinary certificate. The published minimum age is over four months; check the detailed waiting periods and prohibited dog breeds before booking.",
+      "scope": "Dogs/cats; breed restriction for dogs; includes passengers at listed ports.",
+      "type": "Scoped official guidance",
+      "authority": "Oman Customs / Veterinary Quarantine Department",
+      "url": "https://www.customs.gov.om/en/business-services/permit/veterinary-permit-to-import-dogs-and-cats",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-342",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Personal electronics and household appliances in noncommercial quantities may qualify for Oman’s traveler customs exemption. Check the published passenger conditions and separate requirements for restricted devices.",
+      "scope": "Noncommercial passenger goods within published relief conditions; not blanket permit exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Oman Customs",
+      "url": "https://www.customs.gov.om/en/traveller-services/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-340",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "UK government travel advice says not to bring pornographic images or videos into Oman, including private material. Check the current treatment of any specific publication or digital content before traveling.",
+      "scope": "Foreign-government advisory on import of images/videos, not independent classification of all personal files or assertion of a separate device-search rule.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/safety-and-security",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0140",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Submit a customs declaration when importing, exporting or transiting with money or covered valuables totaling OMR 6,000 or more (or equivalent). The Royal Oman Police service includes jewellery and precious stones; confirm classification and aggregation with Customs.",
+      "scope": "Royal Oman Police declaration for Oman entry, exit or transit, inclusive reporting threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Royal Oman Police",
+      "url": "https://gov.om/en/w/submit-customs-declaration-request-",
+      "checked": "2026-12-18"
     }
   ],
   "PE": [
@@ -3377,6 +4224,39 @@
       "authority": "senacsa.gov.py",
       "url": "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/viajar-con-mascotas/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-367",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For accompanied noncommercial baggage in Paraguay, personal cameras, mobile phones, computers and portable audio equipment are among listed duty-exempt items. Confirm additional, new or commercial devices separately.",
+      "scope": "Paraguay noncommercial accompanied personal effects; not all electronics.",
+      "type": "Scoped official guidance",
+      "authority": "Paraguay DNIT",
+      "url": "https://www.dnit.gov.py/en/web/portal-institucional/softwares-y-sistemas/-/asset_publisher/aere/content/%C2%BFqu%C3%A9-es-equipaje-y-que-requisitos-deben-cumplir-los-bienes-considerados-equipaje-del-viajero-",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-366",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For up to five domestic dogs or cats entering Paraguay, obtain the international veterinary certificate and present it for documentation and health inspection by SENACSA at entry. Six or more are treated as a commercial animal shipment.",
+      "scope": "Paraguay inbound domestic dogs/cats; threshold five, commercial above.",
+      "type": "Scoped official guidance",
+      "authority": "Paraguay SENACSA",
+      "url": "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/viajar-con-mascotas/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0641",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Adults entering Paraguay should bring a valid passport or other eligible travel document under the applicable regional agreement, and obtain a visa if required. Complete immigration entry registration at an authorized border checkpoint and retain the proof of registration for departure.",
+      "scope": "Adult Paraguay entry and exit; regional document alternatives depend on eligibility and citizenship, no nationality list or visa determination.",
+      "type": "Scoped official guidance",
+      "authority": "Paraguay National Directorate of Migration",
+      "url": "https://migraciones.gov.py/wp-content/uploads/2025/07/Requerimientos_de_Ingreso_y_Salida_-_Mayores_-_07-25.pdf#page=1",
+      "checked": "2026-12-18"
     }
   ],
   "SA": [
@@ -3590,6 +4470,61 @@
       "authority": "toll.no",
       "url": "https://www.toll.no/en/goods/travelling-with-endangered-animal-and-plant-species",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-394",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not bring a pet to Svalbard without checking eligibility. Most live mammals and birds cannot be imported; narrow species-and-origin exceptions apply. Dogs require Food Safety Authority permission; submit the application at least four weeks before departure for a timely response.",
+      "scope": "Svalbard; exemptions depend on species and origin, and cats do not appear in the listed eligible categories. Jan Mayen separate.",
+      "type": "Scoped official guidance",
+      "authority": "Governor of Svalbard",
+      "url": "https://www.sysselmesteren.no/en/dogs-and-pets/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-395",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If traveling independently outside Svalbard’s designated travel area, carry equipment for emergency notification and two-way communication. Check separate procedures if joining an organized tour.",
+      "scope": "Svalbard nonresident independent visitor activity outside the travel area; not Jan Mayen, organized tours or permanent residents.",
+      "type": "Scoped official guidance",
+      "authority": "Governor of Svalbard",
+      "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/application-and-registration-requirement-for-trips-to-svalbard/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-393",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a drone to Svalbard, confirm the device and route with Norwegian Customs. Svalbard Customs controls movement of goods even though the authority says no customs/import duties apply in Svalbard itself.",
+      "scope": "Svalbard customs territory only; mainland transit and Jan Mayen separate; drone-specific clearance not established.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Customs",
+      "url": "https://www.toll.no/en/corporate/import/norwegian-customs-in-svalbard/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0155",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If your Svalbard itinerary crosses an international border into or out of mainland Norway, declare covered currency or means of payment worth more than NOK 25,000 to Norwegian Customs. Confirm reporting obligations for the separate Svalbard leg directly with Customs.",
+      "scope": "International mainland Norway border leg of Svalbard itinerary only; separate Svalbard movement not assigned mainland threshold.",
+      "type": "Scoped official advisory",
+      "authority": "Norwegian Customs",
+      "url": "https://www.toll.no/en/goods/currency/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0156",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If your trip crosses an international border into mainland Norway on the way to Svalbard or Jan Mayen, carry proof that your medicines are for your own use, ideally with original packaging. Narcotic medicines have separate limits and must be declared through the red channel where available. Confirm island-specific conditions separately.",
+      "scope": "International entry into mainland Norway on Svalbard or Jan Mayen itinerary; separate island movement rules not inferred.",
+      "type": "Scoped official advisory",
+      "authority": "Norwegian Medical Products Agency",
+      "url": "https://www.dmp.no/en/manufacturing-import-and-retailing-of-medicines/importing-medicines-for-personal-use/bringing-medicines-into-norway-by-travel",
+      "checked": "2026-12-18"
     }
   ],
   "SO": [
@@ -3836,6 +4771,39 @@
       "authority": "South Sudan Ministry of Finance and Planning, Transitional Constitution",
       "url": "https://www.mofp.gov.ss/laws/Constitution.pdf#page=19",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-415",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before traveling to South Sudan with a satellite phone or other controlled communications equipment, confirm the required import permission and government registration in advance. U.S. consular guidance warns that satellite phones must be registered and unauthorized controlled goods can be seized.",
+      "scope": "Covered communications devices, especially satellite phones, and border controls; no blanket restriction on personal electronics or type-approval exemption.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/south-sudan.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-414",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "U.S. consular guidance warns that imports of dual-use equipment, including commercial drones, undergo strict checks in South Sudan. Confirm with Customs whether clearance is needed for your exact drone before packing.",
+      "scope": "South Sudan; foreign consular advisory on commercial/dual-use equipment, hobby-drone applicability and local permit process unverified.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/south-sudan.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0162",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before carrying a large amount of cash across South Sudan’s border, confirm current declaration and prior written authorization requirements with the Bank of South Sudan. Its September 2025 directive also applies to individuals; the exact authorization threshold needs confirmation.",
+      "scope": "South Sudan cross-border cash movements; threshold for prior authorization not established.",
+      "type": "Scoped official advisory",
+      "authority": "Bank of South Sudan",
+      "url": "https://boss.gov.ss/wp-content/uploads/2025/09/All-financial-institutions-and-corporate-entities-Republic-of-South-Sudan-Subject-Directive-on-the-movement-of-cash-17092025.pdf#page=1",
+      "checked": "2026-12-18"
     }
   ],
   "ST": [
@@ -4159,6 +5127,17 @@
       "authority": "agc.gov.tc",
       "url": "https://agc.gov.tc/decr/regulations/forms-fees",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-431",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Do not bring publications classified as obscene into or out of the Turks and Caicos Islands. Ask Border Force about any uncertain item before traveling.",
+      "scope": "Turks and Caicos Islands import/export of specified publications, not ordinary books or all media.",
+      "type": "Scoped official guidance",
+      "authority": "Turks and Caicos Border Force",
+      "url": "https://borderforce.gov.tc/prohibitions-restrictions",
+      "checked": "2026-12-17"
     }
   ],
   "TJ": [
@@ -4372,6 +5351,50 @@
       "authority": "mygov.gov.ws",
       "url": "https://mygov.gov.ws/service/duty-free-goods/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0185",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Before taking restricted items or a motor vehicle to Tokelau, check with Tokelau Affairs which prohibitions and import permits apply. The published Tokelau Customs Rules distinguish prohibited goods from permit-controlled goods; confirm current local and transit procedures with the authorities.",
+      "scope": "Tokelau local customs rules, 2016 consolidation; not a personal cargo exemption or confirmed current declaration form.",
+      "type": "Scoped official advisory",
+      "authority": "Tokelau Customs Rules 1991 (2016 consolidation)",
+      "url": "https://www.paclii.org/tk/legis/consol_act_2016/cr1991173.pdf#page=15",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0186",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "NaTHNaC reports no yellow fever vaccination certificate requirement under the International Health Regulations for Tokelau itself. Check current health requirements for your full route, including transit, and arrange pre-travel medical advice.",
+      "scope": "Tokelau yellow fever certificate guidance only under IHR, not all health requirements.",
+      "type": "Scoped official advisory",
+      "authority": "UK National Travel Health Network and Centre (NaTHNaC)",
+      "url": "https://travelhealthpro.org.uk/countries/cook-islands-niue-tokelau",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0187",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Ask Tokelau Affairs before packing a controlled or psychotropic medicine. Tokelau’s published Customs Rules include a medical-supply exception subject to separate prohibitions and permit controls, so a prescription by itself should not be taken as clearance.",
+      "scope": "Tokelau controlled/psychotropic medicines, subject to current notices; no unrestricted authorization.",
+      "type": "Scoped official advisory",
+      "authority": "Tokelau Customs Rules 1991 (2016 consolidation)",
+      "url": "https://www.paclii.org/tk/legis/consol_act_2016/cr1991173.pdf#page=13",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0188",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Tokelau’s published consolidated Customs Rules identify imported tobacco and alcoholic drinks as dutiable categories. Check current quantities, rates, restrictions and any separate vaping rule with Tokelau affairs and your transit authorities before packing.",
+      "scope": "Published 2016 consolidated Tokelau customs rules; ordinary tobacco/alcohol only, not vaping permission or current numerical concession.",
+      "type": "Scoped official advisory",
+      "authority": "Tokelau legislation (2016 consolidation, PacLII)",
+      "url": "https://www.paclii.org/tk/legis/consol_act_2016/cr1991173.pdf#page=6",
+      "checked": "2026-12-18"
     }
   ],
   "TL": [
@@ -4484,6 +5507,28 @@
       "authority": "Timor-Leste Ministry of Justice",
       "url": "https://mj.gov.tl/jornal/lawsTL/RDTL-Law/RDTL-Decree-Laws/Decree-Law-2004-6.pdf#page=28",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0189",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Timor-Leste Customs lists certain kinds of plastics among restricted goods. Check whether any plastic products you intend to pack require prior authorization; the traveler page does not identify all affected types.",
+      "scope": "Customs traveler advisory, unspecified types of plastics only; no blanket bag ban.",
+      "type": "Scoped official advisory",
+      "authority": "Timor-Leste Customs Authority",
+      "url": "https://customs.gov.tl/travelers/prohibited-or-restricted-goods/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0190",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Timor-Leste Customs lists duty-free tobacco alternatives for travelers aged 17 or over: 200 cigarettes, 100 cigarillos, 75 cigars or 30 g of cut tobacco. The wine allowance listed is 5 L. Under-17s may not bring tobacco or alcohol. Confirm spirits and any vaping products separately with Customs.",
+      "scope": "Adult traveler duty relief, noncommercial baggage; spirits and vaping unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Timor-Leste Customs Authority",
+      "url": "https://customs.gov.tl/travelers/duty-free-allowances/",
+      "checked": "2026-12-18"
     }
   ],
   "TV": [
@@ -4785,6 +5830,50 @@
       "authority": "Verkhovna Rada of Ukraine",
       "url": "https://zakon.rada.gov.ua/laws/show/2320-20#Text",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-469",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Do not launch a private or recreational drone in Ukraine while martial-law airspace restrictions remain in force. Official local government guidance says these flights are prohibited; confirm current restrictions with Ukrainian authorities before any other operation.",
+      "scope": "Ukraine current martial-law private/amateur flight restrictions based on official local government nationwide-regime explanation; not import rule or permanent ban.",
+      "type": "Scoped official guidance",
+      "authority": "Dmytrivska Territorial Community, Ukraine",
+      "url": "https://dtg.gov.ua/news/347158-informaciia-shhodo-reguliuvannia-obmezen-ta-pravil-vikoristannia-bezpilotnix-litalnix-aparativ-bpla-civilnimi-osobami-pi",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0196",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not bring food of animal origin for personal consumption into Ukraine without the manufacturer’s packaging. Personal-consumption food is also subject to customs value and quantity conditions; declare the food and confirm your exact product and current restrictions.",
+      "scope": "Food imported by individual travellers for their own consumption, specific animal-food packaging prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Ukraine State Customs Service (Zakarpattia Customs)",
+      "url": "https://zk.customs.gov.ua/Vvezennia_produktiv_kharchuvannia",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0197",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Confirm that belongings carried across Ukraine’s border meet the Customs Code definition of personal effects rather than goods for sale or transfer. Be prepared to declare items orally or in writing if requested, and check applicable relief and restrictions with Customs.",
+      "scope": "Ukraine traveler baggage and qualifying personal effects, not all goods.",
+      "type": "Scoped official advisory",
+      "authority": "Ukraine State Customs Service",
+      "url": "https://customs.gov.ua/en/informatsiia-dlia-gromadian",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0198",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Ukraine Customs lists duty-free accompanied baggage limits for travelers 18 or older: 200 cigarettes or 50 cigars or 250 g tobacco (or a mix up to 250 g), and 5 L beer or 2 L wine or 1 L spirits. Relief does not apply to those absent from Ukraine less than 24 hours. Ask Customs separately about vaping devices and liquids.",
+      "scope": "Conventional tobacco and alcohol only, adult passenger duty relief; no e-liquid allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Zakarpattia Customs, Ukraine State Customs Service",
+      "url": "https://zk.customs.gov.ua/Poriadok_vvezennia_alkohol_ta_tiutiun",
+      "checked": "2026-12-18"
     }
   ],
   "UG": [
@@ -5077,6 +6166,28 @@
       "authority": "Vietnam National Assembly, Law 22/2018/QH14 on National Defence, Article 22",
       "url": "https://vanban.chinhphu.vn/?docid=206112&pageid=27160",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s18-specialist-492",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Under Vietnam’s current publishing law, noncommercial publications for personal use within travelers’ baggage and duty-free allowance do not require a separate publication import licence, but customs procedures still apply. Above the duty-free allowance a licence is required, and prohibited content remains barred. Recheck the rules for trips on or after March 1, 2027.",
+      "scope": "Publication import under Law 19/2012 Article 42, not all media/devices or commercial import; future amending law effective March 1, 2027, which needs separate review.",
+      "type": "Scoped official guidance",
+      "authority": "Vietnam National Assembly, via Government legal portal",
+      "url": "https://vanban.chinhphu.vn/default.aspx?docid=164963&pageid=27160",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0207",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "When visiting Cô Tô, leave single-use plastic items and disposable plastic bags out of your luggage for the island trip. Local authorities publish controls and ask carriers and tour operators to instruct visitors before boarding; confirm the current screening and any exceptions with your operator.",
+      "scope": "Cô Tô island special zone, Quang Ninh visitor-only local measure. Not all Viet Nam.",
+      "type": "Scoped official advisory",
+      "authority": "Quang Ninh Department of Tourism and Co To Special Zone People’s Committee",
+      "url": "https://www.quangninh.gov.vn/donvi/coto/Trang/ChiTietTinTuc.aspx?nid=2915",
+      "checked": "2026-12-18"
     }
   ],
   "X-ASC": [
@@ -5277,6 +6388,28 @@
       "authority": "sainthelena.gov.sh",
       "url": "https://www.sainthelena.gov.sh/documents/Control-of-Trade-in-End-Species-Ordinance.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-511",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Check ASSI small-unmanned-aircraft guidance and the Ascension Island direction restricting drone use near Wideawake Airfield. Contact ASSI about required permission for the exact flight and do not assume a government operator exemption applies to visitors.",
+      "scope": "Ascension small unmanned aircraft operations; exact airspace boundary, site and special permissions must be confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Air Safety Support International",
+      "url": "https://www.airsafety.aero/aircraft/small-unmanned-aircraft",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0219",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For a narcotic or psychotropic prescription medicine, contact Ascension’s health authority and Customs in advance to confirm current limits and permissions. The published competent-authority guidance calls for a valid prescription and a covering letter from the prescribing doctor; confirm that these remain sufficient.",
+      "scope": "Ascension Island controlled medicines only; no current quantity or clearance claim.",
+      "type": "Scoped official advisory",
+      "authority": "Ascension Island competent-authority return to INCB",
+      "url": "https://www.incb.org/incb/uploads/documents/Travellers/files/ASC_ENG_2016.pdf#page=1",
+      "checked": "2026-12-18"
     }
   ],
   "X-HAINAN": [
@@ -5499,6 +6632,39 @@
       "authority": "safe.gov.cn",
       "url": "https://www.safe.gov.cn/tianjin/2024/0430/2466.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-547",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before operating a civil drone in Hainan, complete the real-name registration required under China’s civil UAV rules and check activation, airspace and any operation-specific approvals. Confirm how foreign travelers may register before travel.",
+      "scope": "Hainan under national PRC aviation framework; no foreign-visitor eligibility or local-site exemption presumed.",
+      "type": "Scoped official guidance",
+      "authority": "China Ministry of Transport / Civil Aviation Administration",
+      "url": "https://xxgk.mot.gov.cn/2020/gz/202401/t20240103_3980656.html",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-549",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing a Starlink Mini or similar satellite terminal into China for later travel to Hainan, check its restricted radio-transceiver classification and obtain approval from the competent radio authority before packing; even temporary carriage for later use outside Chinese waters is not automatically exempt.",
+      "scope": "China international passenger import; cited scenario personally owned Starlink Mini carried for re-export; analogous models require authority classification; not domestic Hainan transfers.",
+      "type": "Scoped official guidance",
+      "authority": "Shanghai Municipal Government / China Customs Q&A",
+      "url": "https://english.shanghai.gov.cn/en-ImmigrationCustoms/20261123/786f11535d994b758e750e6da48b6bda.html",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-548",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For international entry into China, only one dog or cat per traveler is allowed. Arrange an official quarantine certificate, rabies vaccination certificate and microchip before departure, and verify origin-based testing or quarantine requirements and port eligibility.",
+      "scope": "International entry to China including Hainan, not domestic transport or universal quarantine exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Hainan Provincial Government",
+      "url": "https://en.hainan.gov.cn/englishsite/qli/202508/a56d0b8530fb47039455b57be1a248be.shtml",
+      "checked": "2026-12-18"
     }
   ],
   "X-SAB": [
@@ -5644,6 +6810,50 @@
       "authority": "elp.sarawakforestry.com",
       "url": "https://elp.sarawakforestry.com/login/license_info.php",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-576",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Apply to the authority of the receiving state before bringing a cat or dog into Sabah or Sarawak; these states handle applications separately. Confirm the applicable health certificate and permit for your specific route, including travel between the states.",
+      "scope": "Import into Sabah or Sarawak, dogs and cats; specific interstate requirements not enumerated.",
+      "type": "Scoped official guidance",
+      "authority": "High Commission of Malaysia, Ministry of Foreign Affairs",
+      "url": "https://www.kln.gov.my/web/aus_canberra/post/import-of-animal-cats-and-dogs-to-malaysia",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-574",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before packing a drone for Malaysia, ask Customs and SIRIM whether your exact model and accompanied-baggage route require SIRIM approval. The Customs import schedule lists specified drone tariff codes, including recreational devices, with approval and compliance requirements.",
+      "scope": "Malaysia national import schedule for listed tariff headings, including Sabah route; temporary tourist baggage or already-approved-device exceptions not established.",
+      "type": "Scoped official guidance",
+      "authority": "Royal Malaysian Customs Department",
+      "url": "https://ezhs.customs.gov.my/public-prob-import",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0262",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "If entering Malaysia for Sabah or Sarawak from a country with yellow-fever transmission risk, check the applicable certificate and carry a valid certificate where required. Malaysia’s Ministry of Health also identifies airport transit longer than 12 hours in risk countries as a trigger. Confirm your exact itinerary and current risk list.",
+      "scope": "International entry into Malaysia including Sabah/Sarawak itinerary; origin and airport transit risk only.",
+      "type": "Scoped official guidance",
+      "authority": "Malaysia Ministry of Health",
+      "url": "https://www.moh.gov.my/images/perkhidmatan-utama/info-kesihatan/yellow-fever/Yellow_Fever_Travel_Advisory_updated_12_October_2022.pdf#page=3",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0263",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For international arrival in Malaysia on a Sabah or Sarawak itinerary, Malaysia’s health ministry advises that personal-use medicines should not exceed a reasonable one-month supply; keep the dosage label and check controlled ingredients and declaration requirements before departure.",
+      "scope": "Malaysia international personal baggage; own use or accompanying immediate family; special rules for dangerous drugs and controlled substances. No independent state permission claim.",
+      "type": "Scoped official guidance",
+      "authority": "Malaysia Ministry of Health, Pharmacy Enforcement Division",
+      "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/travellers-guide-bringing-medication-malaysia-personal-use-edited-16012019.pdf#page=1",
+      "checked": "2026-12-18"
     }
   ],
   "X-SHT": [
@@ -5822,6 +7032,61 @@
       "authority": "sainthelena.gov.sh",
       "url": "https://www.sainthelena.gov.sh/app/uploads/2026/09/Environmental-Protection-Ordinance-2016.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-583",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Saint Helena customs lists covered obscene or pornographic articles, including electronic media, as prohibited or restricted goods to declare. Ask Customs about specific items before packing.",
+      "scope": "Saint Helena island passenger imports; not other islands or all electronic devices.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Helena Government",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-585",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Keep drone flights at or below 120 m above ground and check St Helena’s current restricted-area map, including airport, sensitive sites and protected wildlife habitat. Obtain applicable commercial permission from ASSI before commercial flight.",
+      "scope": "St Helena operation altitude and restricted-area rules; separate recording privacy and harbour guidance remain applicable.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government",
+      "url": "https://www.sainthelena.gov.sh/drone-usage-in-st-helena/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-586",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Obtain an animal import licence from the Saint Helena Agricultural Authority in advance and bring the veterinary certificate showing compliance with the health standards. Check current origin-specific dog/cat and quarantine conditions. Parrots and monkeys cannot be imported.",
+      "scope": "Saint Helena island only, not Ascension or Tristan; current species/origin conditions require confirmation.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Helena Government",
+      "url": "https://www.sainthelena.gov.sh/documents/Animals-Diseases-Ordinance.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-584",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Ask Saint Helena Customs before bringing a drone whether it qualifies for temporary importation of personal baggage. Published visitor guidance provides for temporary importation for six months for qualifying baggage intended to leave with the traveler; it does not establish eligibility of your drone or authorize flight.",
+      "scope": "St Helena island visitor baggage framework only; no drone-specific duty or radio authorization established.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf#page=53",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-587",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before bringing specialist radio or satellite transmitting equipment for use on Saint Helena, check with the communications regulator whether its operation needs a radiocommunications license or qualifies for an exemption. Check import clearance separately.",
+      "scope": "Saint Helena operation of specialist transmitting apparatus; no blanket prohibition or customs requirement established.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Helena Government",
+      "url": "https://www.sainthelena.gov.sh/documents/20260307_Communications-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-18"
     }
   ],
   "X-TDC": [
@@ -5945,6 +7210,50 @@
       "authority": "sainthelena.gov.sh",
       "url": "https://www.sainthelena.gov.sh/documents/Prohibited-Substances-TdC-Ordinance.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-601",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If visiting Tristan da Cunha by vessel, do not bring a pet ashore for import without obtaining the required permit. Confirm advance arrangements with the Administration and your vessel operator.",
+      "scope": "Tristan da Cunha visiting vessels; import of live animals, no inference about remaining aboard.",
+      "type": "Scoped official guidance",
+      "authority": "Tristan da Cunha Administration",
+      "url": "https://tristandc.com/shipping/visiting-vessel-information-2026-04.php",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-602",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Inspect and brush out or vacuum camera bags, tripods and other kit before going ashore to remove soil, seeds or organic material. Reinspect luggage and equipment between Tristan and outer-island landings.",
+      "scope": "All visitors and visiting-vessel landings to Tristan and outer islands; biological contamination control, not an electronics import licensing requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Tristan da Cunha",
+      "url": "https://tristandc.com/wildlife/biosecurityrules-2025-10-02.php",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-600",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "For small unmanned aircraft flights in Tristan da Cunha, check the Article 73 operating rules and contact Air Safety Support International about any required permission. Confirm separate island, protected-site and project permissions.",
+      "scope": "Tristan da Cunha small unmanned aircraft operation; no import or island project permission implied.",
+      "type": "Scoped official guidance",
+      "authority": "Air Safety Support International",
+      "url": "https://www.airsafety.aero/aircraft/small-unmanned-aircraft",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0280",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Bring enough lawful prescription medicine for the planned Tristan da Cunha trip, including contingencies discussed with your clinician and ship operator. UK travel guidance warns that evacuation for serious cases may require waiting for a ship. Verify any controlled-ingredient import permissions with the island administration and transit authorities.",
+      "scope": "Tristan da Cunha visitor medication planning, not permission to import controlled medicines.",
+      "type": "Scoped official advisory",
+      "authority": "UK FCDO",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha/health",
+      "checked": "2026-12-18"
     }
   ],
   "X-TIB": [
@@ -6090,6 +7399,50 @@
       "authority": "safe.gov.cn",
       "url": "https://www.safe.gov.cn/tianjin/2024/0430/2466.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-603",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "In Tibet’s designated border-management areas, avoid carrying or distributing material that authorities classify as damaging national security or ethnic unity. Professional audiovisual filming there is subject to separate procedures. Check your exact destination and material.",
+      "scope": "Designated Tibet border-management areas only; not a blanket restriction on ordinary publications throughout Tibet.",
+      "type": "Scoped official guidance",
+      "authority": "Tibet regional border-management regulation, published by China Ministry of Foreign Affairs",
+      "url": "https://www.fmprc.gov.cn/wjb_673085/zzjg_673183/bjhysws_674671/bhflfg/ldbjglxgfl/202303/P020230313587391750753.pdf#page=3",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-605",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Do not operate a drone in the designated Lhasa Gonggar International Airport controlled airspace without approval from air traffic authorities and required reporting to civil aviation and police. Check the current official boundary before launch.",
+      "scope": "Specific designated controlled airspace in Tibet, not all Tibet; separate national registration and site rules apply.",
+      "type": "Scoped official guidance",
+      "authority": "Lhasa Municipal People’s Government",
+      "url": "https://www.lasa.gov.cn/lasa/tggs/202604/9bd6ff1127c246c68b70bfcc9d07ca18.shtml",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-607",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing a Starlink Mini or comparable satellite communications terminal through China’s international border before traveling to Tibet, confirm its radio-transceiver classification and obtain required radio-authority approval before departure. Check Tibet-specific use separately.",
+      "scope": "National Chinese international entry of restricted radio transceivers; cited personal Starlink Mini temporary import; not Tibet domestic travel or a local operation authorization.",
+      "type": "Scoped official guidance",
+      "authority": "Shanghai Municipal Government / China Customs Q&A",
+      "url": "https://english.shanghai.gov.cn/en-ImmigrationCustoms/20261123/786f11535d994b758e750e6da48b6bda.html",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-606",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If your Tibet itinerary begins with international entry into China, arrange quarantine and rabies vaccination certificates and microchip for your one accompanying dog or cat. Confirm origin-based quarantine requirements and whether your onward Tibet itinerary permits the animal.",
+      "scope": "Chinese international entry only; not a separate Tibet permission or onward transport guarantee.",
+      "type": "Scoped official guidance",
+      "authority": "General Administration of Customs of China (via Beijing Municipal Government)",
+      "url": "https://english.beijing.gov.cn/livinginbeijing/lawsandpolicies/202104/t20210414_2355600.html",
+      "checked": "2026-12-18"
     }
   ],
   "ZA": [
@@ -6270,6 +7623,28 @@
       "authority": "zambiatradeportal.gov.zm",
       "url": "https://www.zambiatradeportal.gov.zm/index.php?r=searchProcedure/view1&id=106",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-629",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "According to U.S. official trade guidance, Zambia prohibits importing pornographic, indecent, obscene or objectionable material. Ask Zambia Customs about your specific item.",
+      "scope": "Covered prohibited imported material; pirated goods, exceptions and ordinary digital content not independently established.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/zambia-prohibited-restricted-items",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-632",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Obtain the Zambia veterinary import permit before bringing a dog into the country. Prepare the veterinary health certificate and vaccination records from the country of origin. Confirm other species separately.",
+      "scope": "Dog import permit only; requirements for other animals not inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Zambia Trade Information Portal / Department of Veterinary Services",
+      "url": "https://www.zambiatradeportal.gov.zm/index.php?id=102&r=searchProcedure%2Fview1",
+      "checked": "2026-12-18"
     }
   ],
   "NP": [
@@ -6505,6 +7880,50 @@
       "authority": "intercom.tg",
       "url": "https://www.intercom.tg/ressources/glossaire-certificat-sanitaire",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-442",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Obtain the Ministry of Security and Civil Protection's drone import authorization before bringing a civil drone to Togo. The customs procedure lists the declaration, device documentation and import authorization; confirm your passenger baggage process with OTR. Flight approval is separate.",
+      "scope": "Civil drone import procedure in Togo, including customs clearance; short-term visitor and transit exceptions not established.",
+      "type": "Scoped official guidance",
+      "authority": "Togo public services / ANAC",
+      "url": "https://service-public.gouv.tg/service/66b16f2177009817c7075599/habitat-transport/services-de-drones-civils",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-443",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before drone flights in Togo, check registration and the applicable ANAC declaration, authorization or operator-certificate process. Verify and obtain the separate armed-forces authorization for drone use as applicable.",
+      "scope": "Civil drone operating procedures; no import permission or universal flight category presumed.",
+      "type": "Scoped official guidance",
+      "authority": "Togo Public Service / National Civil Aviation Agency",
+      "url": "https://service-public.gouv.tg/service/66b16f2177009817c7075599/habitat-transport/services-de-drones-civils",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-445",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "At Lomé airport, the listed passenger allowance includes one personal laptop. Declare goods exceeding the applicable allowances and clarify the treatment of specialist or additional equipment before travel.",
+      "scope": "Lomé international airport passenger customs, personal laptop allowance and excess declarations; no walkie-talkie permit assertion.",
+      "type": "Scoped official guidance",
+      "authority": "Togo InterCom / Office Togolais des Recettes",
+      "url": "https://intercom.tg/procedures/fiche/dedouanement-bagages-voyageurs-aeroport",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0183",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing nonbiodegradable plastic bags or packaging into Togo. Decree 2011-003 prohibits importing those products, with separate provisions for biodegradable packaging and specified medical, agricultural and non-toxic food uses. Ask Customs whether your specific packaging qualifies.",
+      "scope": "Nonbiodegradable bags and packaging under decree; not all plastic articles or universal baggage waiver.",
+      "type": "Scoped official guidance",
+      "authority": "Togo Government; UNEP/FAOLEX",
+      "url": "https://jo.gouv.tg/sites/default/files/JO/JOS_22_06_2023%20-%2068%20E%20ANNEE%20N%C2%B0%2047%20BIS.pdf#page=5",
+      "checked": "2026-12-18"
     }
   ],
   "MG": [
@@ -6617,6 +8036,17 @@
       "authority": "douanes.gov.mg",
       "url": "https://www.douanes.gov.mg/particulier/guide-de-passage-en-douane/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-281",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before drone flights in Madagascar, confirm the current exceptional operating authorization process with ACM and obtain the required approval for your activity. Allow time for the application.",
+      "scope": "Civil flight authorization process; no import rules, specific timing or current exemptions inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Aviation Civile de Madagascar",
+      "url": "https://www.acm.mg/wp-content/uploads/2024/09/fomulaire_demande_d_utilisation_aeronef_telepilote_ed_02_amdt_01.pdf",
+      "checked": "2026-12-17"
     }
   ],
   "CF": [
@@ -6685,6 +8115,28 @@
       "authority": "faolex.fao.org",
       "url": "https://faolex.fao.org/docs/pdf/caf207260.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0021",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before packing live plants, seeds or other plant material for the Central African Republic, ask the national Directorate of Plant Protection listed by the IPPC whether your item and port of entry require documentation or inspection.",
+      "scope": "Plant material entering the Central African Republic; authority referral only, no specific passenger certificate or allowance verified.",
+      "type": "Scoped official advisory",
+      "authority": "IPPC / Central African Republic Directorate of Plant Protection",
+      "url": "https://www.ippc.int/en/countries/central-african-republic/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0425",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "The United States advises against travel to the Central African Republic. If you nevertheless have to travel, carry necessary prescription medicines in their original packaging with your doctor’s prescription, and check their legal status and any import authorization with the CAR Ministry of Health and Population before departure.",
+      "scope": "U.S. consular medicine preparedness guidance; no blanket drug legality, specific quantity or permit exemption.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/central-african-republic.html?os=vb",
+      "checked": "2026-12-18"
     }
   ],
   "SK": [
@@ -6742,6 +8194,17 @@
       "authority": "Slov-Lex official legal portal",
       "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1992/460/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-397",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing a specialist radio bought outside Europe, check that it meets EU-market technical requirements and the applicable general or individual authorization before transmitting in Slovakia.",
+      "scope": "Radio operation, technical compliance and authorization; no personal baggage ban or general electronics exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Slovak Regulatory Authority for Electronic Communications and Postal Services",
+      "url": "https://www.teleoff.gov.sk/zivotne-situacie/obcan/podnety-riesenie-sporov-informacie/kupil-som-si-radiove-zariadenie-ktore-je-vyrobene-usa-resp-japonsku-mozem-ho-pouzivat-slovensku/",
+      "checked": "2026-12-18"
     }
   ],
   "SN": [
@@ -6876,6 +8339,39 @@
       "authority": "Senegal legislation via Lexenegal",
       "url": "https://www.lexenegal.sn/code/loi-2020-04-produits-plastiques/art-37",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-406",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If applying for Senegal drone identification, clarify whether an import authorization or attestation is required for your aircraft and obtain it when applicable. The identification dossier also lists a residence certificate for non-UEMOA nationals. Confirm eligibility and passenger-baggage clearance before packing.",
+      "scope": "ANACIM drone identification dossier, conditional import document and non-UEMOA residence evidence; not a general border rule or guarantee of visitor eligibility.",
+      "type": "Scoped official guidance",
+      "authority": "ANACIM, RAS06 Annex 5 Appendix 1",
+      "url": "https://www.anacim.sn/IMG/pdf/a05-ras06.pdf#page=64",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-407",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs/cats from the United States to Senegal, obtain an import permit, health certificate issued within 21 days before travel, and current rabies certificate; primary rabies vaccination must precede travel by at least 21 days.",
+      "scope": "US-origin dogs/cats only; current APHIS instructions include certificate form and endorsement conditions.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-senegal",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0160",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing disposable plastic cups, lids, plates, cutlery, straws or stirrers for Senegal. Law 2020-04 restricts import and use of specified single-use products and prohibits plastic checkout bags. Specific food packaging has separate conditions; check how Customs applies the rules to your personal items.",
+      "scope": "Senegal named disposable plastic products and checkout bags under Articles 4–5; current passenger implementation and exceptions unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Republic of Senegal, official gazette",
+      "url": "https://www.vie-publique.sn/docs/d1421bba-ad4d-4097-9778-a84eb45b0d82/JO-7259-du-20-janvier-2020.pdf#page=13",
+      "checked": "2026-12-18"
     }
   ],
   "AW": [
@@ -6988,6 +8484,39 @@
       "authority": "Aruba Tourism Authority",
       "url": "https://www.aruba.com/uk/plan-your-visit-today/tips-for-visitors/aruba-code-of-conduct",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-024",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Aruba Customs lists drones among electronic equipment requiring an import permit from the Department of Telecommunications Business. Confirm whether your particular model and temporary visit are covered before packing. This does not authorize flights.",
+      "scope": "Aruba electronic equipment import, including covered drones; model and temporary-visitor exceptions not specified.",
+      "type": "Scoped official guidance",
+      "authority": "Aruba Customs",
+      "url": "https://www.douane.aw/en/important-information-regarding-import-permit-of-certain-goods/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-025",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before bringing specialist, non-drone telecommunications equipment, ask Aruba’s Department of Telecommunications Business whether the model is among the devices requiring an import permit, and obtain any required permit.",
+      "scope": "Certain telecommunications equipment brought into Aruba; does not establish a general phone/laptop permit.",
+      "type": "Scoped official guidance",
+      "authority": "Aruba Customs",
+      "url": "https://www.douane.aw/en/important-information-regarding-import-permit-of-certain-goods/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0326",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "For airside airport transit in Aruba, NetherlandsWorldwide states no visa is needed between 07:00 and 23:00 if you hold an onward ticket and remain within the international transit area. Check other entry or visa rules if your itinerary leaves that area or falls outside the stated window.",
+      "scope": "Aruba airport transit only, onward ticket and international transit zone, stated time window.",
+      "type": "Scoped official guidance",
+      "authority": "NetherlandsWorldwide, Dutch government",
+      "url": "https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean",
+      "checked": "2026-12-18"
     }
   ],
   "RS": [
@@ -7089,6 +8618,28 @@
       "authority": "carina.rs",
       "url": "https://www.carina.rs/en/passengers/passenger-custom-clerance/useful-information-for-passengers.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-371",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For noncommercial dog, cat or ferret travel into Serbia, check the Veterinary Directorate’s origin-specific microchip, rabies, passport or certificate rules; non-listed origins generally also require rabies antibody titre testing. Check the special rules for young animals and other pets.",
+      "scope": "Noncommercial dogs/cats/ferrets; origin-specific exceptions and young-animal conditions preserved.",
+      "type": "Scoped official guidance",
+      "authority": "Serbian Veterinary Directorate",
+      "url": "https://www.vet.minpolj.gov.rs/movement-of-pets/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0151",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "For restricted zones in Tara National Park, arrange access with the park office in advance. Its published visitor tariffs list organized restricted-zone access for groups of up to eight; separate tickets apply to some visitor sites.",
+      "scope": "Tara National Park restricted zones and specific paid visitor sites; no general Serbia park entry permit.",
+      "type": "Scoped official guidance",
+      "authority": "Tara National Park administration",
+      "url": "https://nptara.rs/za-posetioce/opste-informacije/cenovnik.html",
+      "checked": "2026-12-18"
     }
   ],
   "JM": [
@@ -7212,6 +8763,61 @@
       "authority": "jnht.gov.jm",
       "url": "https://www.jnht.gov.jm/legal.php",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-225",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Jamaica prohibits covered obscene materials and certain publications about supernatural practices from de Laurence Scott and Company or Red Star Publishing Company. Check the official list for a particular title.",
+      "scope": "Passenger baggage containing covered materials; not all supernatural or spiritual literature.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica Customs Agency",
+      "url": "https://jca.gov.jm/individual/passenger/prohibited-items/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-226",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "For hobby flying, follow JCAA recreational operating guidelines. Paid or unpaid professional drone operations require a Special Aerial Work Permit. Check location restrictions separately.",
+      "scope": "Jamaica recreational/professional flight permit distinction; not import clearance.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica Civil Aviation Authority",
+      "url": "https://www.jcaa.gov.jm/unmanned-aircraft/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-227",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a pet to Jamaica, obtain the Veterinary Import Permit. The published Veterinary Services guidance states restrictions and eligibility vary by species and country of origin; apply before making travel arrangements.",
+      "scope": "Jamaica, live animals including domestic pets; approval depends on species and origin.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica Ministry of Agriculture and Fisheries, Veterinary Services Division",
+      "url": "https://www.moa.gov.jm/sites/default/files/DECEMBER%202%202025%20update%20DOMESTIC%20IMPORT%20OF%20ANIMAL%20and%20animal%20products%20document%20for%20NMIA%20and%20MBJ.pdf#page=4",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-228",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Check that specialist radio communications equipment is type approved by Jamaica’s Spectrum Management Authority before importing or using it. Ask about your exact model and any temporary-use exception.",
+      "scope": "Radio communications equipment type conformity, not individual traveller permit for every electronic device.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica Spectrum Management Authority",
+      "url": "https://sma.gov.jm/type-approval/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0075",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Jamaica’s 2024 plastic packaging order exempts single-use plastic bags used to pack personal belongings inside travelers’ luggage when entering or leaving Jamaica from the commercial-use restriction. This exception does not cover every single-use plastic product.",
+      "scope": "Personal-effects packaging bags in passenger luggage only; not commercial quantities or blanket plastics import permission.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica National Environment and Planning Agency",
+      "url": "https://www.nepa.gov.jm/sites/default/files/2024-10/Plastic_Pkging_Mtrls_Prohibition_Order_2024.pdf#page=2",
+      "checked": "2026-12-18"
     }
   ],
   "SR": [
@@ -7324,6 +8930,39 @@
       "authority": "gov.sr",
       "url": "https://gov.sr/ministeries/ministerie-van-grondbeleid-en-bosbeheer/de-dienst-s-lands-bosbeheer-lbb/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-411",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Do not operate a drone in Suriname, including for recreation, until you have obtained the applicable conditional exemption from the minister responsible for air transport. Verify the current recreational or professional conditions with CASAS.",
+      "scope": "Suriname civil drone operation under DDC UAS No.1/2019; no visitor or hobby circumvention implied.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Safety Authority Suriname",
+      "url": "https://www.casas.sr/wp-content/uploads/2020/02/DDC-UAS-No.1-2019.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-413",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Obtain a TAS permit before importing or possessing a VSAT satellite communications terminal in Suriname. Confirm conditions before packing and check separate installation or network permissions if relevant.",
+      "scope": "VSAT equipment import/possession; not all satellite phones or low-power consumer devices.",
+      "type": "Scoped official guidance",
+      "authority": "Telecommunication Authority Suriname",
+      "url": "https://www.tas.sr/veelgestelde-vragen/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-412",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a dog or cat to Suriname, obtain the Veterinary Service import permit and a Dutch- or English-language health certificate from the competent authority. Arrange the required veterinary exam, rabies conditions and parasite treatment with your veterinarian well ahead of departure.",
+      "scope": "Dogs and cats only; current detailed health certificate conditions; other species separate.",
+      "type": "Scoped official guidance",
+      "authority": "Suriname Ministry of Agriculture, Animal Husbandry and Fisheries",
+      "url": "https://gov.sr/wp-content/uploads/2026/11/Veterinaire-voorwaarden-honden-en-katten-naar-Suriname-Veterinary-requirements-cats-and-dogs-to-Suriname.pdf",
+      "checked": "2026-12-18"
     }
   ],
   "RE": [
@@ -7480,6 +9119,28 @@
       "authority": "douane.gouv.fr",
       "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-specimens-proteges-cites",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-369",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "In the core of Réunion National Park, use the park’s drone-flight map: daytime, visual line of sight from trails and other site conditions apply. Avoid prohibited sectors and viewpoints; apply for any exceptional permission at least 15 days ahead.",
+      "scope": "National Park core only; not all Réunion, separate aviation rules apply.",
+      "type": "Scoped official guidance",
+      "authority": "Réunion National Park",
+      "url": "https://reunion-parcnational.fr/survol-en-drone-en-coeur-de-parc",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0644",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Réunion is outside the Schengen Area. If your nationality and documents require a visa to visit Réunion, check that the visa is valid there rather than relying on a Schengen short-stay visa. Any European-France leg may have separate requirements.",
+      "scope": "Réunion French overseas short-stay rules; qualification varies by nationality, residence and documents.",
+      "type": "Scoped official guidance",
+      "authority": "France-Visas, French government",
+      "url": "https://www.france-visas.gouv.fr/en/web/france-visas/visa-de-court-sejour",
+      "checked": "2026-12-18"
     }
   ],
   "SZ": [
@@ -7658,6 +9319,28 @@
       "authority": "travel.gc.ca",
       "url": "https://travel.gc.ca/destinations/eswatini#laws",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-429",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Use ESWACAA’s flight-operations forms to apply for drone operating approval before flying in Eswatini. Confirm any supporting agency or site approvals with ESWACAA.",
+      "scope": "Eswatini RPAS approval application pathway only; exact supporting approvals and visitor eligibility remain unverified.",
+      "type": "Scoped official guidance",
+      "authority": "Eswatini Civil Aviation Authority",
+      "url": "https://www.eswacaa.co.sz/flight-operations-forms/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0174",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If bringing plants or plant products into Eswatini, check the applicable NaPHIS commodity and origin conditions and any required import permit or phytosanitary certificate before travel. Ask the authority whether the rules apply to your specific personal items.",
+      "scope": "Plants and plant products, product/origin-specific; not all passenger food or baggage.",
+      "type": "Scoped official advisory",
+      "authority": "Eswatini National Phytosanitary Information System (NaPHIS)",
+      "url": "https://naphis.gov.sz/ViewConditionsList.aspx",
+      "checked": "2026-12-18"
     }
   ],
   "NI": [
@@ -7803,6 +9486,28 @@
       "authority": "marena.gob.ni",
       "url": "https://www.marena.gob.ni/requisitos/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-334",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a household dog or cat to Nicaragua temporarily or permanently, obtain the veterinary health certificate issued by the competent authority in the country of origin, signed and sealed as required. Confirm full vaccination, treatment and inspection requirements.",
+      "scope": "Nicaragua household dogs/cats temporary or permanent import.",
+      "type": "Scoped official guidance",
+      "authority": "Nicaragua Instituto de Protección y Sanidad Agropecuaria",
+      "url": "https://www.ipsa.gob.ni/Portals/0/5%20Cuarentena%20Agropecuaria/Requisitos%20importacion/cuarentena%20animal/requisitos%20generales/No.%20DE%20DOC.%20025%20RSI%20de%20Perros%20y%20Gatos%20referencia%2003.pdf#page=1",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0138",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash, negotiable securities and/or precious metals totaling US$10,000 or more (or equivalent) on entry to or departure from Nicaragua using the customs form.",
+      "scope": "Nicaragua border crossings by air, land or sea; covered cash, securities and precious metals.",
+      "type": "Scoped official guidance",
+      "authority": "Nicaraguan Superintendency of Banks and Other Financial Institutions, official gazette",
+      "url": "https://www.siboif.gob.ni/sites/default/files/documentos/leyes/ley_1175_digesto_juridico_banca_y_finanzas.pdf#page=461",
+      "checked": "2026-12-18"
     }
   ],
   "VA": [
@@ -7992,6 +9697,28 @@
       "authority": "environmental-data.ec.europa.eu",
       "url": "https://environmental-data.ec.europa.eu/cites/reference-guide/chapters/04_4_personal_effects_household_goods_and_hunting_trophies.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-478",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Do not use a drone at the Vatican Museums unless the Museums and Cultural Heritage Directorate authorizes it. The Sistine Chapel’s separate photography/filming prohibition still applies.",
+      "scope": "Vatican Museums site policy only, not all Vatican City airspace.",
+      "type": "Scoped official guidance",
+      "authority": "Vatican Museums",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-480",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Set your phone to silent in the Vatican Museums and avoid using it in exhibition spaces. Do not use phones in the Sistine Chapel or amplified microphones in the Museums.",
+      "scope": "Vatican Museums venue-specific visitor conduct; no customs rule.",
+      "type": "Scoped official guidance",
+      "authority": "Vatican Museums",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html",
+      "checked": "2026-12-17"
     }
   ],
   "LT": [
@@ -8038,6 +9765,17 @@
       "authority": "Lithuania Department of Cultural Heritage",
       "url": "https://kpd.lrv.lt/en/about-us/institution-our-mission-and-objectives/the-system-for-protecting-cultural-heritage-objects-in-lithuania/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-261",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If planning amateur-radio operation in Lithuania, check your authorization with RRT before packing equipment. If applying for a Lithuanian permit using an equivalent foreign Class A exam, provide a HAREC certificate.",
+      "scope": "Amateur-radio operations and local permit application based on foreign examination; confirm any temporary reciprocal authorization; not an import restriction.",
+      "type": "Scoped official guidance",
+      "authority": "Lithuanian Communications Regulatory Authority",
+      "url": "https://rrt.lt/paslaugos/gauti/leidima/leidimas-uzsiimti-radijo-megeju-veikla",
+      "checked": "2026-12-18"
     }
   ],
   "SY": [
@@ -8139,6 +9877,50 @@
       "authority": "eaip.gaca.gov.sy",
       "url": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/section/40",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-427",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For air travel to Syria, do not pack Starlink equipment without prior approval from the competent authority named in aviation guidance. Ask the authority about the approval process before departure.",
+      "scope": "Passenger air baggage and Starlink equipment; not general electronics or all land crossings.",
+      "type": "Scoped official guidance",
+      "authority": "Syrian General Authority of Civil Aviation and Air Transport",
+      "url": "https://www.gaca.gov.sy/en/individuals/baggage",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-425",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "For air travel to Syria, do not pack a drone or remote-control device unless you have obtained prior approval from the competent authority. Ask the aviation authority about the approval procedure before departure.",
+      "scope": "Passenger aviation baggage guidance only; not a land-border rule, flight permission or determination of customs formalities.",
+      "type": "Scoped official guidance",
+      "authority": "General Authority of Civil Aviation and Air Transport of Syria",
+      "url": "https://www.gaca.gov.sy/en/individuals/baggage",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0172",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Syria’s aviation authority lists power banks and spare lithium batteries as prohibited in checked baggage; lithium batteries over 160 Wh are listed as prohibited in both checked and cabin baggage. Confirm your airline’s specific limits before travel.",
+      "scope": "Syrian authority general air baggage guidance, not a border import allowance or permission at 160 Wh.",
+      "type": "Scoped official guidance",
+      "authority": "Syrian General Authority of Civil Aviation and Air Transport",
+      "url": "https://gaca.gov.sy/en/individuals/baggage",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0173",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not put e-cigarettes or vaping devices in checked baggage on flights covered by Syria’s aviation guidance. Ask your carrier and Customs whether carriage in the cabin or import is permitted.",
+      "scope": "Air carriage checked-baggage restriction only; no vaping import permission.",
+      "type": "Scoped official guidance",
+      "authority": "Syrian General Authority of Civil Aviation and Air Transport",
+      "url": "https://gaca.gov.sy/en/individuals/baggage",
+      "checked": "2026-12-18"
     }
   ],
   "BH": [
@@ -8442,6 +10224,39 @@
       "authority": "Maputo National Park",
       "url": "https://parquemaputo.gov.mz/en/explore/code-of-conduct/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-317",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a dog or cat from the United States to Mozambique, arrange the veterinary health certificate with a USDA-accredited veterinarian, signed by the USDA veterinarian, and confirm rabies vaccination and other certificates required for your animal. The published model certificate is valid for 30 days from issuance.",
+      "scope": "US-origin dogs and cats; local licence and actual crossing requirements need confirmation.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/sites/default/files/mozambique-dog-cat.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0124",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Mozambique’s passenger duty relief for occasional noncommercial personal baggage includes 20 cigarettes, 10 cigarillos, 10 cigars or 250 g smoking tobacco per traveler on a monthly basis; no tobacco relief for under-18s. Confirm vaping products separately.",
+      "scope": "Inbound personal noncommercial baggage, conventional tobacco alternatives, monthly frequency and age only.",
+      "type": "Scoped official guidance",
+      "authority": "Mozambique Ministry of Economy and Finance / Tax Authority",
+      "url": "https://www.mef.gov.mz/index.php/publicacoes/legislacao-dngrh/1825-pauta-aduaneira-e-ice/file#page=4",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0621",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK travel advice says to carry a yellow fever vaccination certificate for Mozambique if arriving from a transmission-risk country, and that a polio certificate is required in some circumstances. Confirm the current conditions for your exact origins, transit and age with a travel-health professional before departure.",
+      "scope": "Mozambique journey-dependent vaccine documents; no universal vaccine rule or unverified polio criteria.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/mozambique/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "MT": [
@@ -8499,6 +10314,28 @@
       "authority": "Maltese official legislation portal",
       "url": "https://legislation.mt/eli/const/20260728/eng/pdf#page=19",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-306",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Malta’s Seditious Publications Ordinance prohibits imports of material meeting its legal definition of seditious matter. Check the specific item and statutory definition with Maltese Customs before carrying potentially affected material.",
+      "scope": "Malta imports of legally defined seditious matter, not all political publications or personal media.",
+      "type": "Scoped official guidance",
+      "authority": "Malta Legislation (Cap. 71)",
+      "url": "https://legislation.mt/eli/cap/71/eng/pdf#page=2",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-308",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Do not plan to use GMRS or FRS radios in Malta: MCA lists these as equipment not allowed for operation. Before packing other specialist radios, check technical conformity and the relevant operating authorization.",
+      "scope": "Operation in Malta of specified radio-device classes; not a general import ban or ordinary phone requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Malta Communications Authority",
+      "url": "https://www.mca.org.mt/consumer/faqs",
+      "checked": "2026-12-18"
     }
   ],
   "EE": [
@@ -8567,6 +10404,28 @@
       "authority": "Estonian State Gazette",
       "url": "https://www.riigiteataja.ee/akt/523042025002",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-142",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Estonia customs lists sexual exploitation material involving minors among prohibited goods. Consult Customs for any other item-specific media restriction.",
+      "scope": "Crossing Estonia’s external EU customs border carrying this specific prohibited category, not ordinary media.",
+      "type": "Scoped official guidance",
+      "authority": "Estonian Tax and Customs Board",
+      "url": "https://www.emta.ee/en/private-client/consignments-travel-moving/travel/prohibited-and-restricted-goods",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-144",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For newly acquired noncommercial electronics arriving in Estonia from outside the EU, check the general €300 allowance, or €430 by air or sea. Use the red channel if over the relevant limit, if a special permit is required, or if unsure.",
+      "scope": "Non-EU arrivals and imported noncommercial goods; not an assertion that previously owned temporary effects are taxable or a radio-specific permit.",
+      "type": "Scoped official guidance",
+      "authority": "Estonian Tax and Customs Board",
+      "url": "https://www.emta.ee/en/private-client/consignments-travel-moving/travel/third-country-estonia",
+      "checked": "2026-12-17"
     }
   ],
   "GA": [
@@ -8635,6 +10494,17 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/gabon.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0516",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare taxable and restricted goods carried in your baggage to Gabon Customs. The Customs traveler guide describes an officer assessing declared goods and says a verbal statement can constitute a declaration; have supporting receipts and check required permits.",
+      "scope": "Gabon traveler baggage goods declaration; not currency declaration threshold or unlimited duty-free admission.",
+      "type": "Scoped official guidance",
+      "authority": "Gabon Directorate-General of Customs and Indirect Taxes",
+      "url": "https://douanes.ga/particuliers/guide-du-?lng=FR",
+      "checked": "2026-12-18"
     }
   ],
   "UY": [
@@ -8791,6 +10661,28 @@
       "authority": "gub.uy",
       "url": "https://www.gub.uy/ministerio-salud-publica/institucional/normativa/decreto-n-125025-se-sustituye-articulo-1o-del-decreto-534009",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-474",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Uruguay’s trade portal includes drones among radio equipment potentially requiring URSEC import authorization. Check your model and any exemption with URSEC or Customs, and obtain authorization in advance where required.",
+      "scope": "Uruguay; equipment using radio spectrum, import authorization and exemptions; no universal passenger or flying rule.",
+      "type": "Scoped official guidance",
+      "authority": "Uruguay Foreign Trade Single Window (VUCE) / URSEC",
+      "url": "https://vuce.gub.uy/equipos-controlados-por-ursec/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-475",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking dogs or cats to Uruguay, obtain the official veterinary certificate or an appropriately endorsed pet passport with applicable identification, exam, vaccination and treatment information. Check country-of-origin exceptions and additional dog-specific tests before boarding.",
+      "scope": "Accompanied dogs and cats; other species and unaccompanied imports have different procedures.",
+      "type": "Scoped official guidance",
+      "authority": "Uruguay Ministry of Livestock, Agriculture and Fisheries",
+      "url": "https://www.gub.uy/tramites/solicitud-ingreso-mascotas-uruguay",
+      "checked": "2026-12-18"
     }
   ],
   "MO": [
@@ -9004,6 +10896,17 @@
       "authority": "rra.gov.rw",
       "url": "https://www.rra.gov.rw/fileadmin/img/prohibited-and-restricted-goods.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-374",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Avoid importing material that falls within Rwanda’s customs prohibitions on pornographic media and obscene articles; clarify uncertain items with RRA.",
+      "scope": "Covered imported articles and media, not inferred digital-only restrictions.",
+      "type": "Scoped official guidance",
+      "authority": "Rwanda Revenue Authority",
+      "url": "https://www.rra.gov.rw/fileadmin/user_upload/prohibited_and_restricted_goods.pdf#page=1",
+      "checked": "2026-12-17"
     }
   ],
   "BG": [
@@ -9232,6 +11135,50 @@
       "authority": "Ghana government constitutional publication",
       "url": "https://juada.gov.gh/wp-content/uploads/2025/08/THE-CONSTITUTION-OF-THE-REPUBLIC-OF-GHANA.pdf#page=21",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-172",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Ghana prohibits obscene or indecent imports and certain publications formally classified as restricted by the customs authority. Check specific publications before packing.",
+      "scope": "Covered imported articles and print, not all publications or electronic files.",
+      "type": "Scoped official guidance",
+      "authority": "Ghana Revenue Authority",
+      "url": "https://gra.gov.gh/customs/import-prohibitions-and-restrictions/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-173",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Get written Ghana Civil Aviation Authority clearance before importing a drone or its covered parts. Apply at least five working days ahead as the authority recommends; approval depends on completeness and proposed use. Arrange customs clearance separately.",
+      "scope": "RPAS imports and parts, including personal or recreational use; clearance does not guarantee operation permission.",
+      "type": "Scoped official guidance",
+      "authority": "Ghana Civil Aviation Authority",
+      "url": "https://www.gcaa.com.gh/web/wp-content/uploads/2025/RPAS/AC%2028-12%20-%20RPAS%20IMPORTATION%20PROCESS%20-%20Clean.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-174",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "For small/light drones, obtain GCAA registration and a valid operating permit before flying in Ghana. Verify renewal status and the exact weight-category, activity, airspace and visitor requirements with GCAA.",
+      "scope": "Small/light drone registration and permit framework; other classes or foreign eligibility unverified.",
+      "type": "Scoped official guidance",
+      "authority": "Ghana Civil Aviation Authority",
+      "url": "https://www.gcaa.com.gh/web/wp-content/uploads/2025/RPAS/AC%2028-13%20RPAS%20Remote%20Registration%20Renewal%20-%20Clean.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-175",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a dog or cat to Ghana, arrange the animal import permit and competent-authority health certificate. Check the species-specific vaccination, health-test and application requirements before departure.",
+      "scope": "Ghana, dog and cat import; species-specific protocols.",
+      "type": "Scoped official guidance",
+      "authority": "Ghana Veterinary Services Directorate",
+      "url": "https://vsd.gov.gh/255-2/",
+      "checked": "2026-12-17"
     }
   ],
   "MW": [
@@ -9322,6 +11269,28 @@
       "authority": "portal.trade.gov.mw",
       "url": "https://portal.trade.gov.mw/en-gb/search-procedure/view/159",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0123",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Malawi Revenue Authority lists thin plastics below 60 micrometers as prohibited imports. Avoid packing thin plastic bags or film unless Customs confirms that the item qualifies for an exception.",
+      "scope": "Thin plastics/film less than 60 micrometers, subject to exact item and statutory exception; no all-plastics ban.",
+      "type": "Scoped official guidance",
+      "authority": "Malawi Revenue Authority",
+      "url": "https://www.mra.mw/assets/upload/downloads/List_of_Prohibited_Goods.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0618",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete Malawi’s Traveller Health Check before arrival or follow the arrival QR-code instructions. Its Ministry of Health portal gives you a QR health pass to show at the airport or land border, and the official service is free.",
+      "scope": "Malawi health declaration for anyone entering at airports/land borders; not an immigration visa or separate quarantine determination.",
+      "type": "Scoped official guidance",
+      "authority": "Malawi Ministry of Health",
+      "url": "https://poe.health.gov.mw/welcome/",
+      "checked": "2026-12-18"
     }
   ],
   "CW": [
@@ -9467,6 +11436,61 @@
       "authority": "curacao-airport.com",
       "url": "https://curacao-airport.com/passenger-facility-charge/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-115",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs, cats or ferrets traveling to Curaçao, the tourism authority lists an official veterinary certificate, rabies vaccination, ISO microchip and parasite treatment. Pets under 15 weeks and pit-bull-type dogs are not admitted under its guidance; dogs/cats from Central and South America except Suriname are also excluded. Confirm your actual origin and routing with veterinary authorities.",
+      "scope": "Dogs, cats and ferrets; origin exclusions for dogs and cats and pit-bull type dogs specifically.",
+      "type": "Scoped official guidance",
+      "authority": "Curaçao Tourist Board",
+      "url": "https://www.curacao.com/en/questions/customs-and-immigration/what-certificates-must-i-have-before-bringing-my-pet-to-curacao",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-113",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before importing a drone to Curaçao, apply to RAC for the relevant Declaration of Admission or Authorization and carry the issued document. Most drones need only the declaration, subject to radio conformity. This permission is not authorization to fly.",
+      "scope": "Curaçao radio frequency conformity/import approval, model-dependent; no short visitor/transit exception stated.",
+      "type": "Scoped official guidance",
+      "authority": "Regulatory Authority of Curaçao",
+      "url": "https://rac.cw/sectors/telecommunications/drone-registration/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-116",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before importing a drone into Curaçao, obtain and carry the applicable RAC Declaration of Admission or Authorization for the model; frequency compliance is separate from permission to fly.",
+      "scope": "Drone import timing and documentation; existing flight authorization note remains unchanged.",
+      "type": "Scoped official guidance",
+      "authority": "Regulatory Authority of Curaçao",
+      "url": "https://rac.cw/sectors/telecommunications/drone-registration/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0459",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If traveling to Curaçao without a visa, carry a passport issued within the last ten years and valid for your stay, proof of return or onward admissibility, a reason for your stay, sufficient funds and medical/travel insurance. NetherlandsWorldwide lists additional island-specific requirements, so confirm them before departure.",
+      "scope": "Curaçao visa-exempt visitors under NetherlandsWorldwide Caribbean Kingdom guidance; not a universal visa exemption or guaranteed admission.",
+      "type": "Scoped official guidance",
+      "authority": "Netherlands Ministry of Foreign Affairs / NetherlandsWorldwide",
+      "url": "https://www.netherlandsworldwide.nl/caribbean-visa/travel-without-visa",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0460",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For personal medicines carried to Curaçao, Customs advises bringing a medicine passport or medical declaration from your doctor. Contact the Curaçao medicines inspectorate before departure to confirm the exact product, quantity and any authorization.",
+      "scope": "Curaçao personal medicines for traveler or child; no blanket controlled-drug exception.",
+      "type": "Scoped official guidance",
+      "authority": "Curaçao Customs",
+      "url": "https://douane.cw/sp_faq/mag-ik-mijn-medicijnen-meenemen/",
+      "checked": "2026-12-18"
     }
   ],
   "PF": [
@@ -9612,6 +11636,39 @@
       "authority": "service-public.pf",
       "url": "https://service-public.pf/art/wp-content/uploads/sites/55/2025/01/WEB-GUIDE-DES-ESPECES-PROTEGEES-PF-VF.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-347",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Check the exact model of your drone and its controller against French Polynesia Customs' published radio equipment import-authorization exemption list. If not listed, ask ANFR before travel about obtaining the applicable authorization. Flying permission is separate.",
+      "scope": "French Polynesia radio import authorization framework; model-specific listed exemptions, not blanket drone/carriage/flight exemption.",
+      "type": "Scoped official guidance",
+      "authority": "French Polynesia Customs / ANFR",
+      "url": "https://www.service-public.pf/douane/wp-content/uploads/sites/18/2025/05/Liste-des-materiels-radioelectriques-dispenses-dAAI-en-Polynesie-francaise-au-30-12-2024.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-348",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Retain purchase or customs receipts for cameras and radios; residents traveling abroad can obtain a free circulation card for already-owned items to facilitate re-importation.",
+      "scope": "Customs-status documentation, particularly re-importation; not a permit or mandatory receipt for every device.",
+      "type": "Scoped official guidance",
+      "authority": "French Polynesia Customs",
+      "url": "https://www.service-public.pf/douane/particuliers/je-voyage/les-franchises/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0633",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "When arriving in French Polynesia by private pleasure vessel, use the territory’s single pleasure-craft declaration procedure and check its current arrival formalities before sailing. This is separate from ordinary air passenger forms.",
+      "scope": "Private pleasure vessels arriving in French Polynesia; not a universal passenger form or commercial-vessel procedure.",
+      "type": "Scoped official guidance",
+      "authority": "French Polynesia Customs",
+      "url": "https://www.service-public.pf/douane/faq/",
+      "checked": "2026-12-18"
     }
   ],
   "BD": [
@@ -9724,6 +11781,50 @@
       "authority": "bangladeshtradeportal.gov.bd",
       "url": "https://bangladeshtradeportal.gov.bd/kcfinder/upload/files/Legal_1756180440.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-036",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For a dog or cat arriving at or departing from Dhaka’s HSIA terminal, obtain the livestock authority’s NOC and email the required documents, including veterinary health certificate, vaccination card and animal photos, to airport quarantine at least seven days before travel.",
+      "scope": "Passenger dog/cat movement through Dhaka HSIA terminal, arrival or departure; other crossings not verified.",
+      "type": "Scoped official guidance",
+      "authority": "HSIA Livestock Quarantine Station",
+      "url": "https://www.hsia.gov.bd/content-details/12/Livestock-Quarantine-Station",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-033",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Avoid bringing in or taking out material specifically prohibited as obscene under Bangladesh customs rules, including covered publications, images and recordings.",
+      "scope": "Cross-border import/export of covered goods; no inferred routine device searches.",
+      "type": "Scoped official guidance",
+      "authority": "Bangladesh Customs",
+      "url": "https://hub.bangladeshcustoms.gov.bd/storage/resource/1740219569_Import%20and%20Export%20Prohibited%20Goods%20List_Customs%20Act%202023.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-034",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "U.S. consular guidance warns that bringing a drone into Bangladesh without the required import permission can lead to confiscation or detention. Confirm the import procedure with Bangladesh Customs before packing; flight approval is separate.",
+      "scope": "Bangladesh; U.S. consular advisory concerning accompanied drones and import permission, domestic permit process unverified.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/bangladesh.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0350",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Bangladesh’s Drugs and Cosmetics Act 2023 provides for small quantities of personal-use medicine to be excepted from the general import provisions subject to prescribed conditions. Ask the Directorate General of Drug Administration which conditions, quantity and separate controlled-medicine authorizations apply to your prescription before traveling.",
+      "scope": "Bangladesh small-quantity personal medicine import; conditional statutory exception, not automatic clearance.",
+      "type": "Scoped official advisory",
+      "authority": "Bangladesh Legislative and Parliamentary Affairs Division",
+      "url": "https://bdlaws.minlaw.gov.bd/act-1447/chapter-details-2396.html?lang=en",
+      "checked": "2026-12-18"
     }
   ],
   "X-NCY": [
@@ -9858,6 +11959,50 @@
       "authority": "gov.uk",
       "url": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-563",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "If arranging professional media filming in northern Cyprus, send the accreditation application to the Public Information Office at least seven working days before the filming date. Confirm any additional permission separately.",
+      "scope": "Professional filming accreditation under northern Cyprus de facto administration; not a rule for ordinary tourist photos.",
+      "type": "Scoped official guidance",
+      "authority": "Northern Cyprus de facto Public Information Office",
+      "url": "https://pio.mfa.gov.ct.tr/en/media-accreditation-form/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-567",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "When using a local mobile SIM in northern Cyprus, register the device’s IMEI before exceeding 90 active days in a calendar year or the unregistered device may be disconnected.",
+      "scope": "Local mobile network use; foreign-SIM roaming and actual customs liability not established.",
+      "type": "Scoped official guidance",
+      "authority": "Information Technologies and Communications Authority (BTHK)",
+      "url": "https://www.bthk.org/mcks/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-566",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If crossing from northern Cyprus into the Republic of Cyprus government-controlled areas, do not take an owner-accompanied pet across the Green Line. Confirm onward or reverse-direction arrangements separately.",
+      "scope": "Northern Cyprus to government-controlled areas across Green Line; not ordinary entry to northern Cyprus or reverse crossing.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Cyprus Customs and Excise Department",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-565",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "For media-member or media-organization camera-drone operations in northern Cyprus, contact the local civil aviation department about the registration and flight-permission process. Its flight-safety permission does not replace police, security or other statutory approvals.",
+      "scope": "2022 local media-only form; tourist hobby route unconfirmed; no permission implied for other Cyprus jurisdictions, UN buffer or base areas.",
+      "type": "Scoped official guidance",
+      "authority": "Public Information Office / Department of Civil Aviation, northern Cyprus de facto administration",
+      "url": "https://pio.mfa.gov.ct.tr/wp-content/uploads/2022/04/19/20220419_DroneRegistrationForm_EN.pdf#page=2",
+      "checked": "2026-12-18"
     }
   ],
   "AL": [
@@ -9959,6 +12104,28 @@
       "authority": "dogana.gov.al",
       "url": "https://dogana.gov.al/english/c/177/238/endangered-wild-fauna-and-flora-cites",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-016",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For U.S.-origin dogs, cats or ferrets traveling to Albania, arrange a USDA-accredited veterinarian’s certificate endorsed by APHIS within 10 days of travel. A current rabies vaccine suffices instead of a titer test only on direct routes or qualifying EU/Annex II transits. Verify the model certificate for your itinerary.",
+      "scope": "US-origin dogs, cats and ferrets; route-specific conditions only.",
+      "type": "Scoped official guidance",
+      "authority": "USDA APHIS",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-albania",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0304",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "For international arrivals by air into Albania, its aeronautical publication says certain plants or plant products require phytosanitary documentation. Small quantities of plant products carried for personal consumption can use a simplified procedure without a phytosanitary certificate. Confirm whether your particular item qualifies and avoid assuming other products are exempt.",
+      "scope": "Air arrivals at international airports; regulated plants/plant products and limited personal consumption exception.",
+      "type": "Scoped official guidance",
+      "authority": "Albcontrol Aeronautical Information Publication",
+      "url": "https://albcontrol.al/al/aip/26-NOV-2026-A/2026-11-26-AIRAC/html/eAIP/LA-GEN-1.4-en-GB.html",
+      "checked": "2026-12-18"
     }
   ],
   "X-GAL": [
@@ -10137,6 +12304,50 @@
       "authority": "cites.org",
       "url": "https://cites.org/sites/default/files/notifications/E-Notif-2025-063.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-543",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not take an ordinary pet into Galápagos from mainland Ecuador or another country. Ask the Galápagos biosecurity authority before travel if a specifically authorized exception could apply.",
+      "scope": "Galápagos arrival from mainland Ecuador or abroad; not mainland Ecuador or inter-island animal travel.",
+      "type": "Scoped official guidance",
+      "authority": "Ecuador government, Galápagos introduced species control regulation",
+      "url": "https://www.gob.ec/sites/default/files/regulations/2024-09/RCTEI.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-544",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "At regulated Galápagos protected visitor sites, do not bring noise-producing generators or audio equipment that disturb the natural site. Check site and campground rules before packing specialist equipment.",
+      "scope": "Protected visitor sites under park rules only; not international import restrictions.",
+      "type": "Scoped official guidance",
+      "authority": "Ecuador Official Gazette (published by Constitutional Court)",
+      "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzNhOWNkZWMtYmY3My00MjZlLTllODgtODFmN2EyYWE4M2QyLnBkZiJ9#page=23",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-540",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "For professional filming or photography inside Galápagos protected areas, submit the project authorization application to National Park Directorate at least 30 working days before the start.",
+      "scope": "Professional production in Galápagos protected areas, not ordinary tourist cameras or urban locations.",
+      "type": "Scoped official guidance",
+      "authority": "Galápagos National Park Directorate",
+      "url": "https://galapagos.gob.ec/2025/files/MANUAL-REGULACION-PROYECTOS-FILMACION-Y-FOTOGRAFIA-EN-GALAPAGOS.pdf#page=20",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-541",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "On international air arrival into Ecuador, one noncommercial new or used drone worth up to US$1,000 can qualify as a personal effect for the traveler or eligible family group. Confirm onward Galápagos carriage and site restrictions separately.",
+      "scope": "Ecuador international airport passenger baggage; one unit per passenger or qualifying family group, valuation and noncommercial conditions; no onward Galápagos or flight authorization.",
+      "type": "Scoped official guidance",
+      "authority": "Servicio Nacional de Aduana del Ecuador (SENAE)",
+      "url": "https://www.aduana.gob.ec/gacnorm/data/2025/08/14/16/SENAE-SENAE-2017-0345-RE-CDA.pdf#page=16",
+      "checked": "2026-12-18"
     }
   ],
   "BL": [
@@ -10260,6 +12471,61 @@
       "authority": "agencedelenvironnement.fr",
       "url": "https://www.agencedelenvironnement.fr/en/page/on-the-beach",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-054",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a cat to Saint-Barthélemy, arrange sterilization before arrival. The territorial environmental agency also describes a separate permit for animal species other than dogs and cats; confirm the applicable veterinary paperwork and proof.",
+      "scope": "Saint-Barthélemy; cat sterilization, other animal permit separately.",
+      "type": "Scoped official guidance",
+      "authority": "Saint-Barthélemy Territorial Environmental Agency",
+      "url": "https://www.agencedelenvironnement.fr/en/page/at-home",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-053",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "In Saint-Barthélemy marine reserve simple and strengthened protection zones, obtain reserve authorization before operating a drone below 300 metres. Confirm applicable airspace limits and permissions separately.",
+      "scope": "Specified marine reserve zones; no island-wide permission or inference that higher flight is permissible.",
+      "type": "Scoped official guidance",
+      "authority": "Agence Territoriale de l’Environnement, Saint-Barthélemy",
+      "url": "https://www.agencedelenvironnement.fr/fr/page/zones-reglementation",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0007",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "US travel advice for Saint Barthélemy recommends bringing personal prescription medicine in its original packaging with a copy of the prescription and only enough for the intended stay. Check the exact ingredient and any necessary controlled-medicine paperwork with the French authorities before packing.",
+      "scope": "Saint Barthélemy prescription medicine, attributed consular advice; specific controlled-drug limits and certificates unconfirmed.",
+      "type": "Scoped official advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.blm.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0368",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If you are the captain of a pleasure vessel arriving by sea in Saint-Barthélemy, complete the mandatory French Antilles clearance procedure online or at an approved clearance point. Retain the official customs-stamped clearance certificate. Other passenger arrival modes follow separate procedures.",
+      "scope": "Captains of pleasure vessels arriving by sea; not an air passenger form or universal ferry passenger declaration.",
+      "type": "Scoped official guidance",
+      "authority": "French Customs and maritime authorities",
+      "url": "https://demarche.numerique.gouv.fr/commencer/declaration-clearance-antilles",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0370",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Saint-Barthélemy has a customs framework separate from the EU customs territory. Ask the local customs office about baggage declarations, goods purchased abroad and applicable dock dues for your itinerary and particular goods.",
+      "scope": "Saint-Barthélemy local customs framework; no claim that a particular traveler item attracts dock dues.",
+      "type": "Scoped official advisory",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/cas-particuliers-de-lile-de-saint-martin-et-de-lile-de-saint-barthelemy",
+      "checked": "2026-12-18"
     }
   ],
   "SC": [
@@ -10328,6 +12594,39 @@
       "authority": "Seychelles Islands Foundation",
       "url": "https://www.sif.sc/aldabra",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-381",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before importing a dog or cat to Seychelles, obtain the veterinary import permit. The authority’s protocol specifies a minimum age of 16 weeks and origin/health-dependent quarantine arrangements; verify the breed-specific sterilization and additional import documentation requirements.",
+      "scope": "Seychelles dog/cat import; origin, health status, age and breed-specific criteria.",
+      "type": "Scoped official guidance",
+      "authority": "Seychelles Ministry of Agriculture, Climate Change and Environment",
+      "url": "https://environment.gov.sc/wp-content/uploads/2024/02/IMPORTATION-OF-CATS-AND-DOGS.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-382",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "The Seychelles passenger allowance schedule lists one electronic item per passenger: a telephone, tablet or laptop. Check whether additional items need declaration or duty.",
+      "scope": "Passenger allowance under amended schedules, not a ban on additional personal devices or separate radio approval.",
+      "type": "Scoped official guidance",
+      "authority": "Seychelles Revenue Commission / Official Gazette",
+      "url": "https://src.gov.sc/wp-content/uploads/2024/12/SI-94-2024-Customs-Management-Passenger-Allowance-Amendment-Regulations-2024.pdf#page=1",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-380",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "The November 2026 restricted-import schedule includes specified radio equipment associated with drones. Check your controller and device classification; if covered, obtain regulator approval and the required import permit before packing.",
+      "scope": "Seychelles; listed UAS-associated radio equipment, not universal complete-drone clearance; temporary passenger baggage treatment unconfirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Seychelles Gazette; Seychelles Communications Regulatory Authority",
+      "url": "https://www.gazette.sc/sites/default/files/2026-11/SI%2074%202026%20-%20Customs%20Management%20%28Import%20Permit%29%20Regulations%202026.pdf#page=20",
+      "checked": "2026-12-18"
     }
   ],
   "SV": [
@@ -10462,6 +12761,61 @@
       "authority": "ambiente.gob.sv",
       "url": "https://www.ambiente.gob.sv/servicios/permiso-para-exportacion-importacion-y-reexportacion-de-especies-de-vida-silvestre/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-420",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before traveling with a dog, cat or rabbit, arrange the applicable animal import authorization and vaccination records and the official zoosanitary certificate from the origin country. The ministry’s process checks origin-specific sanitary eligibility; the authorization is for a single entry.",
+      "scope": "El Salvador entry with covered pets (dog/cat/rabbit); origin-specific review.",
+      "type": "Scoped official guidance",
+      "authority": "El Salvador Ministry of Agriculture and Livestock",
+      "url": "https://www.mag.gob.sv/autorizaciones-de-importacion-de-mascotas/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-418",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If you intend to bring a foreign recreational drone weighing under 200 g, ask AAC whether its customs entry/exit letter applies. The rules describe separate requirements for drone imports in the 200 g–150 kg class; check your exact weight and purpose.",
+      "scope": "Foreign recreational sub-200 g conditional customs letter; separate 200 g–150 kg applicability; no unconditional baggage clearance.",
+      "type": "Scoped official guidance",
+      "authority": "El Salvador Civil Aviation Authority",
+      "url": "https://www.aac.gob.sv/wp-content/uploads/download-manager-files/RAC-RPAS-Edicion-00.pdf#page=88",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-419",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "AAC’s RAC-RPAS applies general operational safety rules even to recreational drones below 200 g. For open-category recreational drones at 200 g through 25 kg, check the aircraft and operator registration requirements; confirm foreign operator and site conditions before flying.",
+      "scope": "RAC-RPAS general and open-category recreational rules only; aerial work, other categories, site restrictions and foreign operators separately.",
+      "type": "Scoped official guidance",
+      "authority": "Autoridad de Aviación Civil, El Salvador",
+      "url": "https://www.aac.gob.sv/wp-content/uploads/2023/11/RAC-RPAS-Edicion-00.pdf#page=23",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0165",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "For a visit to El Imposible National Park, arrange your reservation with the environmental ministry, prepare the entry form and names of all visitors, and register at the park control booth. Confirm current booking procedure and availability before departure.",
+      "scope": "El Imposible National Park only.",
+      "type": "Scoped official guidance",
+      "authority": "El Salvador MARN",
+      "url": "https://www.marn.gob.sv/wp-content/uploads/2021/01/ingreso_El_Imposible.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0167",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Avianca-operated flights, take at most two power banks, each no more than 100 Wh, in the cabin. Protect terminals separately and keep them out of overhead compartments; do not charge them from aircraft power. Confirm rules for connecting carriers.",
+      "scope": "Avianca-operated flights only, not El Salvador generally.",
+      "type": "Scoped official guidance",
+      "authority": "Avianca",
+      "url": "https://ayuda.avianca.com/hc/en-us/articles/13522878045467-What-items-should-I-carry-in-my-carry-on-baggage",
+      "checked": "2026-12-18"
     }
   ],
   "TW": [
@@ -10598,6 +12952,50 @@
       "authority": "UK FCDO",
       "url": "https://www.gov.uk/government/speeches/human-rights-situation-in-belarus-joint-statement-to-the-osce-ministerial-council-2026",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-073",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "If traveling to Belarus to work as a foreign journalist, obtain Ministry of Foreign Affairs accreditation and confirm the applicable press visa or permitted entry basis before departure. Accreditation is required even when eligible for visa-free entry.",
+      "scope": "Foreign media representatives traveling for professional assignments, not ordinary personal media use.",
+      "type": "Scoped official guidance",
+      "authority": "Belarus Ministry of Foreign Affairs",
+      "url": "https://mfa.gov.by/en/press/accreditation/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0017",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK travel advice says that British citizen passport holders traveling from the UK who choose to travel to Belarus must show documentary medical insurance worth €10,000 when applying for a visa or on arrival. Ask the Belarusian embassy about accepted insurers and exceptions.",
+      "scope": "British citizen passport holders traveling from the UK; consular guidance, not generalized to other passports. FCDO advises against all travel.",
+      "type": "Scoped official advisory",
+      "authority": "UK FCDO",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0402",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "The UK advises against all travel to Belarus. If nevertheless planning to import charitable goods, consult the Belarusian embassy in advance about the local procedure and tariffs. Obtain written embassy confirmation before relying on a claimed Belarusian tax exemption.",
+      "scope": "UK consular advice for relief/charity goods imports only; not regular tourist baggage or a legal duty exemption.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0403",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "The U.S. Department of State advises against travel to Belarus. Its entry guidance says ordinary U.S. passport holders may apply for a single-entry e-visa for eligible tourism and other listed purposes for up to 30 days, counting both arrival and departure days. Confirm eligible entry and exit checkpoints, routes and supporting documents with Belarus’s issuing authority before making arrangements.",
+      "scope": "U.S. ordinary passport holders, single-entry Belarus e-visa eligibility; no general exemption or precise eligible checkpoint claim.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/belarus.html",
+      "checked": "2026-12-18"
     }
   ],
   "TT": [
@@ -10778,6 +13176,17 @@
       "authority": "TAAG Angola Airlines",
       "url": "https://flytaag.com/en/Plan/Legal-formalities/Importing-goods",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0308",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "UK travel guidance for British passport holders traveling from the UK says to declare goods that may be prohibited or taxable or dutiable when entering Angola. Check permission for restricted items and the current procedure with Angola Customs before packing.",
+      "scope": "Attributed UK consular advice for travelers from UK on British passports; inbound customs declaration, not authorization to bring prohibited goods.",
+      "type": "Scoped official advisory",
+      "authority": "UK FCDO",
+      "url": "https://www.gov.uk/foreign-travel-advice/angola/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "PM": [
@@ -10890,6 +13299,39 @@
       "authority": "airsaintpierre.com",
       "url": "https://www.airsaintpierre.com/travel-informations/dangerous-goods",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-355",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If a single noncommercial item bought outside Saint-Pierre-et-Miquelon exceeds your passenger allowance, customs assesses duty and tax on its entire pretax value, not merely the excess.",
+      "scope": "Noncommercial passenger imports, single article above age-specific local concession; valuation only, with existing allowance note retained.",
+      "type": "Scoped official guidance",
+      "authority": "Saint-Pierre-et-Miquelon Customs",
+      "url": "https://www.douane975.fr/dedouanement/informations-aux-voyageurs/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0142",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before arranging a boat or wildlife excursion near the Sud de Saint-Pierre reserve or Grand Barachois, ask the biodiversity office or your operator about permitted activities and access for the intended site. These are protected wildlife areas; hunting is restricted at Sud de Saint-Pierre.",
+      "scope": "Named marine wildlife reserves; no universal visitor prohibition or permit asserted.",
+      "type": "Scoped official advisory",
+      "authority": "Office français de la biodiversité",
+      "url": "https://ofb.gouv.fr/la-reserve-de-chasse-et-de-faune-sauvage-sud-de-saint-pierre",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0634",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Saint-Pierre-et-Miquelon is outside the Schengen Area. If your nationality and documents require a visa there, check that the visa is valid specifically for Saint-Pierre-et-Miquelon rather than assuming a Schengen short-stay visa suffices.",
+      "scope": "Non-European foreign visitors and conditional territorial visa requirement; Saint-Pierre-et-Miquelon only, not a nationality-specific visa determination.",
+      "type": "Scoped official guidance",
+      "authority": "French government Service Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10610",
+      "checked": "2026-12-18"
     }
   ],
   "AI": [
@@ -10958,6 +13400,39 @@
       "authority": "UK legislation portal, Anguilla Constitution Order",
       "url": "https://www.legislation.gov.uk/uksi/1982/334/pdfs/uksi_19820334_en.pdf#page=15",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-011",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Anguilla classifies indecent or obscene material as a restricted import. Ask Customs about any necessary authorization before bringing potentially affected items.",
+      "scope": "Anguilla imports of specifically classified material; no absolute import ban asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Anguilla Customs Department",
+      "url": "https://customs.gov.ai/wp-content/uploads/2020/01/C169-Customs-Act.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-013",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "For small unmanned aircraft flights in Anguilla, check the Article 73 operating rules and apply to Air Safety Support International for any required permission. Ask about restrictions for your exact location.",
+      "scope": "Anguilla small unmanned aircraft operation only; no import clearance or marine-park authorization implied.",
+      "type": "Scoped official guidance",
+      "authority": "Air Safety Support International",
+      "url": "https://www.airsafety.aero/aircraft/small-unmanned-aircraft",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0303",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If your nationality requires Anguilla entry clearance, check the government’s visa requirements and use its official eVisa application route where eligible. Approval does not guarantee admission; confirm requirements for your particular travel document and any exemption.",
+      "scope": "Visitors requiring Anguilla visa; official nationality list and document-specific exemptions.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Anguilla",
+      "url": "https://www.gov.ai/index.php/resources/immigration-labour/immigration-labour-visas-travel",
+      "checked": "2026-12-18"
     }
   ],
   "X-KUR": [
@@ -11048,6 +13523,28 @@
       "authority": "visit.gov.krd",
       "url": "https://visit.gov.krd/travel-to-kri",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-559",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "When reporting or posting about security incidents in the Kurdistan Region, follow the current KRG media guidelines and avoid publishing precise affected-site locations or sensitive live footage.",
+      "scope": "Regional security-incident reporting and social-media sharing only; not media baggage.",
+      "type": "Scoped official guidance",
+      "authority": "Kurdistan Regional Government Department of Media and Information",
+      "url": "https://gov.krd/dmi-en/activities/news-and-press-releases/2026/march/krg-department-of-media-and-information-issues-new-guidelines-on-media-coverage/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0249",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "When entering Iraq on a Kurdistan Region itinerary, the U.S. State Department warns that narcotics, psychotropics and stimulants may be prohibited and that other medications can require authorization. Carry ordinary lawful prescriptions in their original containers with your prescription and verify each active ingredient with the relevant regional and border authorities before packing.",
+      "scope": "Iraq border leg of Kurdistan Region itinerary; attributed consular guidance, no claim of region-specific exemption or authorization.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html",
+      "checked": "2026-12-18"
     }
   ],
   "TN": [
@@ -11228,6 +13725,39 @@
       "authority": "Ethiopian Council of Ministers via UNEP",
       "url": "https://leap.unep.org/en/countries/et/national-legislation/wildlife-development-conservation-and-utilization-council",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-150",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before importing or exporting satellite phones or binoculars, UK government advice says to obtain prior approval from Ethiopian Customs and the Information Network and Security Agency. Unapproved items can be confiscated.",
+      "scope": "Satellite phones and binoculars carried into/out of Ethiopia; not ordinary phone/laptop allowances or drone-flight authorization.",
+      "type": "Scoped official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-149",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs or cats traveling from the United States to Ethiopia, consult the APHIS-listed international health certificate and accredited veterinarian before departure. Confirm the Ethiopian permit and origin-specific requirements separately.",
+      "scope": "US-origin dogs/cats only.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-ethopia",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0498",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "When connecting from an international flight to an Ethiopian domestic destination via Addis Ababa on Ethiopian Airlines, collect baggage at Addis Ababa and clear Customs, even if bags are tagged to the final airport. Drop them at the domestic check-in counter and confirm connection instructions with your carrier.",
+      "scope": "Ethiopian Airlines published international-to-domestic Addis Ababa transfer procedure only; not all transit or airport rules.",
+      "type": "Scoped official guidance",
+      "authority": "Ethiopian Airlines",
+      "url": "https://www.ethiopianairlines.com/travel-update/ethiopian-customs-regulation",
+      "checked": "2026-12-18"
     }
   ],
   "MR": [
@@ -11307,6 +13837,61 @@
       "authority": "douanes.mr",
       "url": "https://www.douanes.mr/view/9YnAzN0/bDYrylLAd34",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-299",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If planning to fly an imported drone in Mauritania, the ANAC identification file includes an import authorization or attestation. File the identification application at least 30 calendar days before intended operation. Foreign applicants are asked for a residence certificate; confirm whether short-term visitors qualify.",
+      "scope": "ANAC drone identification procedure for planned use, not a general customs restriction on mere passenger carriage.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritania ANAC",
+      "url": "https://www.anac.mr/wp-content/uploads/2025/08/RTA-Drone-2022.pdf#page=51",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-301",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a pet into Mauritania or taking one out, arrange the special veterinary health certificate and relevant import or export permit identified by customs. Confirm species, origin and inspection conditions.",
+      "scope": "Mauritania, pet entry or departure; applicable permits and health certificate.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritania Customs",
+      "url": "https://www.douanes.mr/view/9YnAzN0/ZxPAjKZrnGv",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-302",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before packing specialist wireless communications equipment, ask Mauritania Customs whether your exact device requires telecom regulator clearance.",
+      "scope": "Specialist equipment at entry; device list and actual approval trigger not established.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritania Customs",
+      "url": "https://www.douanes.mr/view/9YnAzN0/ZxPAjKZrnGv",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-300",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Obtain ANAC authorization before using a drone in Mauritania. The RTA-RPA rule also requires leisure and sport flights to take place within ANAC-recognized registered clubs. Confirm whether a short-term visitor qualifies before arranging a flight.",
+      "scope": "Mauritanian RTA-RPA covered operations, recreational and sports club rule; foreign visitor eligibility unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Agence Nationale de l’Aviation Civile, Mauritania",
+      "url": "https://www.anac.mr/wp-content/uploads/2025/08/RTA-Drone-2022.pdf#page=30",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0121",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing or using ordinary flexible plastic carry bags in Mauritania. Law 2018-019 restricts import and noncommercial use; limited exceptions apply to qualifying marked packaging for manufactured products. Ask Customs about special packing needs.",
+      "scope": "Flexible bags/sachets for carrying or packaging products; manufactured-product packaging exception subject to conditions.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritania Official Gazette",
+      "url": "https://www.msgg.gov.mr/sites/default/files/2020-11/J.O.%201415F%20DU%2030.06.2018.pdf#page=4",
+      "checked": "2026-12-18"
     }
   ],
   "SH": [
@@ -11386,6 +13971,28 @@
       "authority": "sainthelena.gov.sh",
       "url": "https://www.sainthelena.gov.sh/st-helena/government/portfolios/environment-natural-resources-planning/agriculture-and-natural-resources-division/biosecurity-st-helena/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-388",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Before entering St Helena, avoid obscene or pornographic material in prohibited forms, including electronic media. Check with Customs and declare restricted goods as directed.",
+      "scope": "St Helena island only, no claim applicable to Ascension or Tristan da Cunha or to ordinary electronics.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Customs and Excise Ordinance, consolidated July 2026",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-390",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not bring live parrots or monkeys to St Helena. Other live animals, including pets, require prior permission from the Director of Agriculture and Natural Resources or an authorized representative; confirm conditions and transport before departure.",
+      "scope": "St Helena island; no extension to Ascension or Tristan da Cunha.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf#page=21",
+      "checked": "2026-12-18"
     }
   ],
   "LV": [
@@ -11432,6 +14039,17 @@
       "authority": "Latvian official legislation portal, heritage authority instructions",
       "url": "https://likumi.lv/ta/id/348142-valsts-nozimes-arheologiska-pieminekla-izmantosanas-un-saglabasanas-noradijumi",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-265",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing purchased or temporary electronic equipment into Latvia from outside the EU, check the personal-baggage allowance. Temporarily imported or reimported baggage value is excluded from that calculation; sanctions on goods from Russia or Belarus can still apply.",
+      "scope": "Non-EU entry, baggage value calculation and applicable sanctions only; not an electronics or radio import exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Latvian State Revenue Service",
+      "url": "https://www.vid.gov.lv/en/goods-personal-luggage",
+      "checked": "2026-12-18"
     }
   ],
   "GE": [
@@ -11557,6 +14175,39 @@
       "authority": "afdb.congo-annualmeetings.cg",
       "url": "https://afdb.congo-annualmeetings.cg/formalites-douanieres/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-091",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For a dog or cat traveling from the US to the Republic of Congo (Brazzaville), arrange the veterinary health certificate specified by APHIS. Confirm all current country-specific import conditions before departure.",
+      "scope": "US-origin dogs/cats; Republic of Congo, not Democratic Republic of Congo.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-republic-congo-brazzaville",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-090",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "French consular guidance advises against flying drones in the Republic of Congo because use is closely controlled, even for equipment authorized to enter the country. Check local aviation permissions before planning any flight.",
+      "scope": "Republic of Congo (Brazzaville); official consular advisory, not a verified legal prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "French Ministry for Europe and Foreign Affairs",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/congo/conseils-aux-voyageurs-informations-utiles",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0428",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "For people traveling on a full British citizen passport from the UK to the Republic of Congo (Brazzaville), FCDO says the passport must be valid throughout the stay and a visa must be arranged before travel. Check current requirements and the applicable consular process with the embassy.",
+      "scope": "British citizen passport holders traveling from UK; not nationality-wide visa rule.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "GQ": [
@@ -11614,6 +14265,17 @@
       "authority": "U.S. Department of State",
       "url": "https://2021-2025.state.gov/reports/2022-report-on-international-religious-freedom/equatorial-guinea/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0047",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If packing plants, seeds or fresh plant products for Equatorial Guinea, ask the Plant Health Section in Malabo which import documents apply to your item and origin; the IPPC lists its official contact.",
+      "scope": "Equatorial Guinea, traveler baggage containing plant material; advisory to contact authority, not a verified permit rule.",
+      "type": "Scoped official advisory",
+      "authority": "International Plant Protection Convention / Equatorial Guinea Plant Health Section",
+      "url": "https://www.ippc.int/es/countries/equatorial-guinea/",
+      "checked": "2026-12-18"
     }
   ],
   "LY": [
@@ -11693,6 +14355,39 @@
       "authority": "Libya Ministry of Environment",
       "url": "https://environment.gov.ly/law-no-15/",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-266",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Canada’s travel advice warns that Libyan import and export prohibitions include specified religious material and pornographic content. Ask Libyan Customs about your specific publication or other material before carrying it.",
+      "scope": "Foreign-government consular advice, Libya import/export; exact legal content classes, media formats and route not independently established.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/libya",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0102",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For Libyan Wings-operated flights, carry spare lithium batteries in cabin baggage with terminals protected. Keep power banks in cabin baggage and confirm current power-bank capacity and quantity limits with the operating carrier before flying.",
+      "scope": "Libyan Wings-operated flights; cabin carriage only, not destination customs.",
+      "type": "Scoped official advisory",
+      "authority": "Libyan Wings Airlines",
+      "url": "https://libyanwings.aero/telojir/uploads/2025/09/LWA-Conditions-of-Carriage-%E2%80%93-Passengers-and-Baggage-compressed.pdf#page=11",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0594",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "UK travel advice recommends declaring any potentially prohibited, taxable or dutiable goods when arriving in or leaving Libya. Check the exact item with the authorities before packing.",
+      "scope": "Libya passenger customs declaration guidance attributed to FCDO; not an exhaustive prohibited-goods list.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "KH": [
@@ -11961,6 +14656,17 @@
       "authority": "Government of the Republic of Cyprus",
       "url": "https://www.gov.cy/media/sites/287/2026/03/annexespdf.pdf",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-123",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If resident outside the EU customs territory and temporarily carrying a drone for personal use into the Republic of Cyprus, ask Customs whether it qualifies for temporary admission. Cyprus Customs lists drones as possible personal effects, but some may be classed as means of transport. For qualifying personal effects, re-export them when leaving the EU; confirm any declaration required.",
+      "scope": "Republic of Cyprus Customs; non-EU-customs-territory resident, reasonable personal-use quantities and re-export; subject to classification, not blanket permission to fly or treatment in other jurisdictions.",
+      "type": "Scoped official guidance",
+      "authority": "Cyprus Customs and Excise Department, Article 219 DA personal-effects Appendix 3",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/all/B5A660C537A0874AC22587E600324841/%24file/4.TA-personal%20effects-article219DA-%CE%95%CE%9D.pdf?openelement=#page=3",
+      "checked": "2026-12-17"
     }
   ],
   "SD": [
@@ -12084,6 +14790,39 @@
       "authority": "cbos.gov.sd",
       "url": "https://cbos.gov.sd/ar/node/23788/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-386",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If planning to use a satellite communication device in Sudan, contact TPRA before packing to confirm the required usage licence, eligibility and supporting approvals. Its published service includes applications from individuals.",
+      "scope": "Satellite mobile communication equipment usage only; visitor eligibility, import process, and other electronic devices not established.",
+      "type": "Scoped official guidance",
+      "authority": "Sudan TPRA",
+      "url": "https://tpra.gov.sd/en/services/telecom-licensing/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-383",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Canada’s travel advice says possession of pornographic material is illegal in Sudan. Avoid bringing it on your trip and seek current guidance about particular content before travel.",
+      "scope": "Foreign-government advice about possession in Sudan; no current specific device/import/search classification confirmed.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/sudan",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-384",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Canadian travel advice warns that importing a drone into Sudan during the conflict may lead to arrest, detention or equipment seizure. Avoid bringing one; Canada also advises against all travel to Sudan.",
+      "scope": "Sudan; consular warning during armed conflict, lawful permit process unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/sudan",
+      "checked": "2026-12-18"
     }
   ],
   "BN": [
@@ -12174,6 +14913,50 @@
       "authority": "Brunei Attorney General’s Chambers",
       "url": "https://www.agc.gov.bn/AGC%20Images/LOB/pdf/Cap.30.pdf#page=9",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-059",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Brunei DCA’s commercial drone flying permit is not required for recreational flights that comply with basic safety rules. Check registration, airspace and site restrictions separately.",
+      "scope": "DCA commercial permit exemption only; not general authorization or import permission.",
+      "type": "Scoped official guidance",
+      "authority": "Brunei Department of Civil Aviation",
+      "url": "https://www.dca.gov.bn/wp-content/uploads/2026/11/DCA-Brunei-Drone-Permit-Application-Guide.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-060",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If importing a pet to Brunei or transferring it between conveyances there, arrange a Director-issued animal import or transhipment licence unless an applicable section 6 exception provides otherwise. Confirm the species, origin, certificate, and inspection requirements for your route.",
+      "scope": "Brunei covered animals imported or transhipped as defined by law; not all airside transit.",
+      "type": "Scoped official guidance",
+      "authority": "Brunei Darussalam Government Gazette, Animal (Diseases and Quarantine) Order 2021",
+      "url": "https://www.agc.gov.bn/wp-content/uploads/2026/07/S-52_2021_E-ANIMAL-DISEASES-AND-QUARANTINE-ORDER-2021.pdf#page=1",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0379",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Brunei grants no personal duty concession for cigarettes: declare them for excise. The alcohol concession is only for non-Muslim travelers aged 17 or older; declare any such alcohol, retain it for personal use, and observe the private-residence and repeat-import conditions. Check current quantities before travel.",
+      "scope": "Brunei inbound passenger tobacco and alcohol customs declaration; not vaping treatment.",
+      "type": "Scoped official guidance",
+      "authority": "Royal Customs and Excise Department, Brunei",
+      "url": "https://www.customs.gov.bn/ref-rced-passenger-concession/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0380",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Brunei’s embassy in Washington says visitors over one year of age coming from yellow-fever-infected areas need a yellow fever vaccination certificate. Check current route, age, transit and exemption conditions with the embassy or health authority before departure.",
+      "scope": "Attributed destination embassy route-dependent health requirement; no universal vaccine requirement or transit threshold.",
+      "type": "Scoped official advisory",
+      "authority": "Embassy of Brunei Darussalam, Washington DC",
+      "url": "https://www.mfa.gov.bn/usa-washington/SitePages/Visa%20Application.aspx",
+      "checked": "2026-12-18"
     }
   ],
   "NR": [
@@ -12253,6 +15036,17 @@
       "authority": "ronlaw.gov.nr",
       "url": "https://ronlaw.gov.nr/assets/docs%2Flaws%2F2026%2FCoastal%20Fisheries%20and%20Aquaculture%20Regulations%202026_serv5%20%281%29.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0627",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Nauru’s 2023 government risk assessment describes arrival and departure cards completed by travelers, including border reporting questions. Ask your airline or the border authorities how to obtain and complete the current cards before travel.",
+      "scope": "Nauru border cards as documented in the government 2023 assessment; current paper/electronic delivery not established.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Nauru",
+      "url": "https://www.nauru.gov.nr/media/194561/national_risk_assessment_2023__1_.pdf#page=22",
+      "checked": "2026-12-18"
     }
   ],
   "VU": [
@@ -12332,6 +15126,17 @@
       "authority": "depc.gov.vu",
       "url": "https://depc.gov.vu/index.php/forms-and-fees/cites",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-493",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Apply for a TRBR import permit before bringing a drone to Vanuatu. For temporary travel of no more than one month, request the temporary import permit with your equipment list. A separate CAAV permit is needed if planning to fly.",
+      "scope": "Drone imports to Vanuatu; TRBR temporary device import procedure for visits up to one month; CAAV flight permission separate.",
+      "type": "Scoped official guidance",
+      "authority": "Vanuatu Tourism Office",
+      "url": "https://www.vanuatu.travel/en/things-to-know/travel-tips/photography-drones",
+      "checked": "2026-12-17"
     }
   ],
   "LU": [
@@ -12389,6 +15194,17 @@
       "authority": "Luxembourg official gazette",
       "url": "https://inpa.public.lu/content/dam/ssmn/legislation/loi-patrimoine-culturel-consolidee.pdf#page=9",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-263",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If planning amateur-radio operation in Luxembourg, confirm the recognized operator certificate and licence with ILR before packing your radio.",
+      "scope": "Amateur radio operation, separate from carriage, customs or general spectrum exemptions; verify foreign reciprocal licenses.",
+      "type": "Scoped official guidance",
+      "authority": "Luxembourg Institut Luxembourgeois de Régulation",
+      "url": "https://www.ilr.lu/secteurs-activites/frequences-radioelectriques/nouvelle-demande-de-licence/demander-licence-radioamateur/",
+      "checked": "2026-12-18"
     }
   ],
   "AQ": [
@@ -12512,6 +15328,17 @@
       "authority": "documents.ats.aq",
       "url": "https://documents.ats.aq/cep/handbook/Annex_V_e.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0312",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Before Antarctic travel, prepare for severe cold, strong winds and reflected sunlight. CDC identifies these as health hazards; check routine vaccines and any gateway-country travel vaccines with a clinician, and confirm expedition medical screening and evacuation cover with your operator.",
+      "scope": "Antarctica travel health advisory; cold/wind and UV risk, gateway vaccines separate; no universal medical-clearance legal claim.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/antarctica",
+      "checked": "2026-12-18"
     }
   ],
   "BW": [
@@ -12648,6 +15475,17 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/maldives.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0617",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If packing plants or plant products for the Maldives, check the exact item with the Plant Protection Section before travel. Its importer notice specifies advance phytosanitary permits and reporting for inspection of regulated plant imports. For air passengers, the Maldives CAA separately identifies CITES-listed plants and animals as requiring a valid permit or licence.",
+      "scope": "Maldives plant import notice covers regulated imports; specific CITES passenger restriction confirmed for international air passengers, no blanket baggage exemption or all-food requirement.",
+      "type": "Scoped official advisory",
+      "authority": "Maldives Ministry of Agriculture and Animal Welfare",
+      "url": "https://agriculture.gov.mv/en/announcements/important-notice-for-plant-importers",
+      "checked": "2026-12-18"
     }
   ],
   "MU": [
@@ -12738,6 +15576,39 @@
       "authority": "mauritiusfilm.govmu.org",
       "url": "https://mauritiusfilm.govmu.org/mfdc/?page_id=2648",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-310",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Register the drone and operator with DCA or provide accepted foreign registration evidence and required identity/remote-ID documents. Recreational flights are limited to private property with owner permission and other operating restrictions; do not assume public beaches or parks are permitted.",
+      "scope": "Mauritius recreational drone operations and visitor registration/evidence; no import or universal commercial conditions inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritius Department of Civil Aviation",
+      "url": "https://civil-aviation.govmu.org/Documents/Drone/FAQ%20%20drone%202026%20-%20UAS%28Unmanned%20Aircraft%20System%29.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-311",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before bringing a dog or cat into Mauritius, apply to the veterinary authority for the animal import permit and check the current dog- or cat-specific import criteria.",
+      "scope": "Mauritius dog and cat import, origin-specific veterinary criteria.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritius Division of Veterinary Services",
+      "url": "https://agriculture.govmu.org/Pages/Departments/Departments/Division%20of%20Veterinary%20Services/Veterinary-services.aspx",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-309",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a drone with radio equipment, check whether its model requires ICTA type approval or import clearance. ICTA has an online clearance process for noncommercial ICT importers; ask whether temporary baggage is covered.",
+      "scope": "Mauritius; equipment within ICT clearance categories, noncommercial import procedure; no general passenger exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritius Information and Communication Technologies Authority",
+      "url": "https://www.icta.mu/eclearance-guidelines/",
+      "checked": "2026-12-18"
     }
   ],
   "RU": [
@@ -12850,6 +15721,17 @@
       "authority": "tokyo.mid.ru",
       "url": "https://tokyo.mid.ru/upload/frl/425/20250123/015/39l8l4xisiqag4l8i0h2geycpafdr0z5.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0646",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "For eligible noncommercial personal-use goods entering the Eurasian Economic Union customs territory in baggage by air, the EEC sets a general duty-free ceiling of EUR 10,000 in value and 50 kg in weight. Both limits apply; alcohol and other specially regulated goods have separate rules.",
+      "scope": "Russia when entering EAEU customs territory from outside it by air, accompanied or unaccompanied baggage; excludes ethanol and alcoholic beverages over 0.5% alcohol and does not waive special item limits or prohibitions.",
+      "type": "Scoped official guidance",
+      "authority": "Eurasian Economic Commission",
+      "url": "https://eec.eaeunion.org/upload/medialibrary/f10/20q0ib40qipuw2rqxux3giq629afbkij/Prilozhenie-1_107.pdf#page=1",
+      "checked": "2026-12-18"
     }
   ],
   "DZ": [
@@ -12962,6 +15844,50 @@
       "authority": "diplomatie.belgium.be",
       "url": "https://diplomatie.belgium.be/fr/pays/algerie/voyager-en-algerie-conseils-aux-voyageurs/legislation-locale-en-algerie",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-136",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "When entering Algeria accompanied by a pet, Customs lists a veterinarian-signed health certificate less than eight days old and a valid rabies vaccination record. Confirm the applicable species-specific vaccination and documentation rules before travel.",
+      "scope": "Algeria inbound accompanied pets, customs health paperwork; vaccination applicability depends on species.",
+      "type": "Scoped official guidance",
+      "authority": "Algerian Customs",
+      "url": "https://www.douane.gov.dz/IMG/pdf/depliant_se_2024_infos_fr.pdf#page=2",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0032",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Algeria Customs lists duty- and tax-free traveler allowances of 200 cigarettes, 100 cigarillos, 50 cigars or 250 grams of tobacco, and either two liters of wine or one liter of spirits. Ask Customs separately about a vaping device or liquid before packing it.",
+      "scope": "Traveler goods entering Algeria; conventional tobacco and alcohol thresholds only, no vaping treatment inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Algerian Customs",
+      "url": "https://www.douane.gov.dz/IMG/pdf/depliant_se_effets_2025_fr.pdf#page=2",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0482",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For covered currencies, bearer instruments, precious metals or gemstones entering or leaving Algeria, use Customs’ current currency and valuables declaration if applicable. Complete and sign the specified form, preferably electronically before reaching Customs or in writing at the relevant office. Verify which thresholds and supporting documents apply.",
+      "scope": "Currency and valuables declaration only under May 2026 amendment, not a universal immigration arrival form.",
+      "type": "Scoped official guidance",
+      "authority": "Algeria Ministry of Finance, Official Gazette No. 51 of 19 July 2026",
+      "url": "https://www.douane.gov.dz/IMG/pdf/jo51_declaration_devises_fr.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0483",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "At Algerian Customs, use the green lane only if your accompanied goods are within permitted duty-free quantity/value limits and are neither prohibited nor restricted. Declare other goods to Customs; accompanied goods can be declared verbally, while commercially appearing goods may require written or simplified declarations.",
+      "scope": "General accompanied traveler goods under Customs Code Articles 198 and 198 ter; distinct from currency and permit-specific requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Algeria Customs, 2017 amendment to Customs Code",
+      "url": "https://www.douane.gov.dz/IMG/pdf/loi_no_17-04_du_16_fevrier_2017_code_des_douanes.pdf#page=23",
+      "checked": "2026-12-18"
     }
   ],
   "KG": [
@@ -13109,6 +16035,72 @@
       "authority": "Israel Ministry of Environmental Protection",
       "url": "https://www.gov.il/en/pages/national_parks_nature_reserves_law",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-212",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange an import licence before taking a dog or cat to Israel, or apply for a formal exemption. Up to two pets traveling with their owner on the same flight may qualify, subject to 90 days of prior personal care, health and breed conditions and remaining with the owner. Do not assume exemption is automatic.",
+      "scope": "Israel; dogs and cats; exemption subject to all conditions, not automatic; other pets separate.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Ministry of Agriculture and Food Security",
+      "url": "https://www.gov.il/en/service/import_pets_cats_dogs",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-211",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If packing a RADIOMASTER drone controller for Israel, check its exact radio frequencies and approval status with the Ministry of Communications before departure; the Ministry warns that controllers of this brand use some frequencies not approved for civilian use in Israel.",
+      "scope": "Radio controllers of the specified brand; personal/commercial wireless equipment import approval service; temporary tourist baggage and flight approval not established.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Ministry of Communications",
+      "url": "https://www.gov.il/he/service/approval_of_wireless_equipment_imported",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0064",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Arrange an advance reservation for each En Gedi Nature Reserve site you intend to visit. The park authority reports flood-related trail changes, so check current access and route conditions before departing.",
+      "scope": "En Gedi Nature Reserve only; reservation and trail access, not a general entry permit.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Nature and Parks Authority",
+      "url": "https://en.parks.org.il/reserve-park/en-gedi-nature-reserve",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0067",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving Israel, plan to declare covered funds at ILS 50,000 or more, or ILS 12,000 or more at the Nizana, Jordan River, Yitzhak Rabin or Taba crossing. Allenby follows a separate reporting procedure; check its applicable threshold and process directly.",
+      "scope": "Cash and specified financial instruments; named land crossings only for ILS 12,000 threshold; Allenby separate.",
+      "type": "Scoped official advisory",
+      "authority": "Israel Tax Authority",
+      "url": "https://www.gov.il/en/service/customs-84",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0068",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "At the Yitzhak Rabin land crossing into Israel, follow the customs red/green channel instructions according to the goods you declare. If entering by car, declare the vehicle to the customs clerk.",
+      "scope": "Incoming passengers at Yitzhak Rabin land crossing only.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Airports Authority",
+      "url": "https://www.iaa.gov.il/en/land-border-crossings/yitzhak-rabin/passengers-entering-israel/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0566",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "At Ben Gurion Airport, the airport authority says arriving foreign passport holders should use staffed passport-control counters, where arriving passengers receive a blue entry card. Check your visa or ETA-IL requirements separately before travel.",
+      "scope": "Ben Gurion airport passport control only; not a pre-arrival application or rule for every Israeli land border.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Airports Authority",
+      "url": "https://www.iaa.gov.il/en/companies/government-offices/population-and-immigration-authority-%D7%A8%D7%A9%D7%95%D7%AA-%D7%94%D7%90%D7%95%D7%9B%D7%9C%D7%95%D7%A1%D7%99%D7%9F-%D7%95%D7%94%D7%94%D7%92%D7%99%D7%A8%D7%94/",
+      "checked": "2026-12-18"
     }
   ],
   "PK": [
@@ -13232,6 +16224,50 @@
       "authority": "nhmp.gov.pk",
       "url": "https://www.nhmp.gov.pk/public/travel-advisory",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-352",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If using a local SIM in Pakistan during a short visit, eligible foreign visitors and overseas Pakistanis can temporarily register one handset through DIRBS with passport, arrival/departure and local SIM details. The registered IMEI loses local network access after 120 days; confirm current procedure.",
+      "scope": "Pakistan local network use; one handset for eligible short-term visitors or overseas Pakistanis; not a border import restriction.",
+      "type": "Scoped official guidance",
+      "authority": "Pakistan Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/20243221135610629CGO-01-2024.pdf#page=3",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-350",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Pakistan passenger customs rules prohibit covered obscene material, certain anti-Islamic or subversive literature, and specified Quran translations without Arabic text. Ask customs about specific items.",
+      "scope": "Passenger baggage/import; item-specific scope, not general book seizure or device inspections.",
+      "type": "Scoped official guidance",
+      "authority": "Pakistan Trade Information Portal",
+      "url": "https://www.tipp.gov.pk/site/display/273",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-351",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before importing a drone classified under Pakistan commodity code 880621000000, check whether the HD-camera/high-speed-Wi-Fi air vehicle restriction applies to your model. Covered imports require prior Ministry of Defence NOC. Confirm with Customs whether this procedure applies to your temporary passenger baggage.",
+      "scope": "Pakistan commodity 880621000000, specified HD-camera/high-speed-Wi-Fi air vehicle import licensing; no universal tourist drone requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Pakistan Trade Information Portal / Ministry of Defence",
+      "url": "https://www.tipp.gov.pk/site/commodity/880621000000",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0141",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Pakistan’s baggage rules list a conditional duty-free allowance of 200 cigarettes, 50 cigars or 500 g manufactured tobacco for Pakistani nationals returning after more than seven days abroad. Ask Customs separately about applicable vaping-device or e-liquid rules and any later amendments.",
+      "scope": "Pakistani nationals as defined by Rule 2(e), returning after more than seven days abroad, ordinary tobacco only; no vaping allowance or general foreign tourist allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Pakistan Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/SROs/2024129141213475172006sro666.pdf#page=1",
+      "checked": "2026-12-18"
     }
   ],
   "CM": [
@@ -13300,6 +16336,61 @@
       "authority": "Presidency of the Republic of Cameroon, Law 2024/008",
       "url": "https://www.prc.cm/files/da/a6/b3/6cd7f707ce070b5ba5e2a14dcaa69444.pdf#page=36",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-106",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "A mobile phone and listed personal photographic and portable radio/video equipment can qualify for temporary duty-free admission as tourist belongings. Ask customs about extra or professional equipment.",
+      "scope": "Temporary admission for tourists’ listed personal articles; not a blanket licence exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Cameroon Ministry of Tourism and Leisure",
+      "url": "https://mintoul.gov.cm/venir-au-cameroun/douanes/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-105",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a dog or cat to Cameroon from the United States, consult the Cameroon-specific veterinary health certificate listed by APHIS and use an accredited veterinarian. Confirm any additional destination conditions.",
+      "scope": "US-origin dogs/cats to Cameroon, not worldwide pet guidance.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-cameroon",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0024",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If arriving in Cameroon by air, confirm with your airline or Customs how to complete the passenger customs declaration for your baggage. The 2025 airport facilitation decree allows declarations supplied during the flight or on arrival and permits an online declaration.",
+      "scope": "Air arrivals; customs baggage declaration, not a general immigration landing card or all-mode form. Confirm the currently accepted channel.",
+      "type": "Scoped official guidance",
+      "authority": "Cameroon Customs / National Civil Aviation Facilitation Programme",
+      "url": "https://www.douanes.cm/douanes-cameroun/wp-content/uploads/2025/05/decret_n_2025_172_du_02.05.2025-1.pdf#page=46",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0449",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "UK travel guidance for Cameroon advises declaring goods that may be prohibited, taxable or subject to duty when entering or leaving. Ask Cameroon Customs about the specific goods in your baggage.",
+      "scope": "UK consular guidance for Cameroon entry/departure customs, not item-specific permission or numeric allowance.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0450",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "France’s travel health advice for Cameroon recommends carrying only necessary medicines, in original packaging with original labels and a prescription listing international nonproprietary names. Verify legal import of each medicine before packing.",
+      "scope": "French consular packing guidance; no Cameroon statutory allowance or controlled-medication exemption.",
+      "type": "Scoped official advisory",
+      "authority": "France Ministry for Europe and Foreign Affairs",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-sante",
+      "checked": "2026-12-18"
     }
   ],
   "PW": [
@@ -13401,6 +16492,17 @@
       "authority": "sherloc.unodc.org",
       "url": "https://sherloc.unodc.org/cld/en/legislation/plw/palau_national_code_-_title_27_fishing/chapter_12/section_1204-1205/section_1204-1205.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-365",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "U.S. consular guidance advises declaring any drone you bring to Palau to customs when you arrive at the airport. Check any advance import clearance and separate flight authorization before travel.",
+      "scope": "Palau airport arrivals; official foreign consular declaration advice, not verified local customs law.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/palau.html",
+      "checked": "2026-12-18"
     }
   ],
   "BS": [
@@ -13480,6 +16582,28 @@
       "authority": "laws.bahamas.gov.bs",
       "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2004/2004-0026/2004-0026_1.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-067",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Register your drone with the Bahamas civil aviation authority before recreational operation. For a drone over 249 g, provide the certificate or equivalent registration from your home country. Allow time for authorization and check separate customs and flight-location conditions.",
+      "scope": "Recreational flying in The Bahamas; no automatic customs allowance implied.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Authority Bahamas",
+      "url": "https://caabahamas.com/drone-faqs/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0396",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "When arriving in The Bahamas, declare your baggage and articles to Customs. Under the baggage declaration regulation, Customs may accept an oral, electronic or written Form C17 declaration. The government recommends the digital arrival card; confirm the accepted method for your arrival route and pay any duty due.",
+      "scope": "Bahamas incoming accompanied baggage declaration; no exclusive online filing or universal duty-free threshold inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Bahamas Customs and Excise Department",
+      "url": "https://www.bahamascustoms.gov.bs/wp-content/uploads/2016/04/Customs-Management-Regulations-2013.pdf#page=17",
+      "checked": "2026-12-18"
     }
   ],
   "AG": [
@@ -13581,6 +16705,28 @@
       "authority": "ondcp.gov.ag",
       "url": "https://ondcp.gov.ag/files/forms/Requirement-to-complete-declaration-forms-for-travellers-A.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-010",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Traveling from the U.S. to Antigua and Barbuda with a dog or cat? Obtain a veterinary import licence, microchip and rabies vaccination and titer documentation. Arrange the required parasite treatment within seven days of departure and an APHIS-endorsed certificate. Check the species-specific tests and the restriction on pitbulls and mixes.",
+      "scope": "US-origin cats/dogs only; other origins or species may have different rules.",
+      "type": "Scoped official guidance",
+      "authority": "USDA APHIS",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-antigua-barbuda",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0297",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before packing plants or fresh agricultural products for Antigua and Barbuda, check the Plant Protection Unit’s item- and origin-specific list. Regulated categories such as seeds for planting, live plants and specified unprocessed plant products can require an import permit and phytosanitary documentation. Verify the rules for the particular item in passenger baggage.",
+      "scope": "Regulated plant commodities from specified origins; no blanket traveler permit claim.",
+      "type": "Scoped official guidance",
+      "authority": "Antigua and Barbuda Plant Protection Unit",
+      "url": "https://agriculture.gov.ag/wp-content/uploads/2022/06/Import-Status-of-Plant-Commodities-and-Regulated-Items-PLANT-PROTECTION-ANTIGUA-AND-BARBUDA-ver.-27082020.pdf",
+      "checked": "2026-12-18"
     }
   ],
   "BQ": [
@@ -13660,6 +16806,28 @@
       "authority": "lokaleregelgeving.overheid.nl",
       "url": "https://lokaleregelgeving.overheid.nl/CVDR740384",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-066",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Do not fly a drone on Sint Eustatius. The island authorities say the prohibition covers the entire island. Confirm any exceptional authorization with the aviation authority.",
+      "scope": "Sint Eustatius only, including residents and visitors; not Bonaire or Saba.",
+      "type": "Scoped official guidance",
+      "authority": "Public Entity of Sint Eustatius",
+      "url": "https://www.statiagovernment.com/nl/nieuwsoverzicht/artikel/drone-flying-prohibited-on-sint-eustatius",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0390",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For travel to Bonaire, Sint Eustatius or Saba, bring a reasonable personal-use quantity of medicines and carry proof such as a medical passport. An official declaration is required for medicines covered by the Opiumwet BES; arrange the documentation with your physician or departure-country authorities before travel.",
+      "scope": "Caribbean Netherlands BES islands, accompanied personal-use medicines; not Aruba, Curaçao or Sint Maarten.",
+      "type": "Scoped official guidance",
+      "authority": "Belastingdienst Caribisch Nederland",
+      "url": "https://english.belastingdienst-cn.nl/topics/customs-individuals/traveller-luggage/medication-for-travellers",
+      "checked": "2026-12-18"
     }
   ],
   "SI": [
@@ -13796,6 +16964,17 @@
       "authority": "Kiribati Ministry of Environment, Lands and Agricultural Development",
       "url": "https://www.melad.gov.ki/images/ald/applications/application_1.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0079",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If your flight to Kiribati departs from Fiji, Fiji’s aviation authority advises carrying no more than two power banks in cabin baggage, individually protected from short circuits. Do not recharge the power bank in flight; confirm capacity and any stricter rules with your operating airline.",
+      "scope": "Conditional Fiji-origin flight segment only, not Kiribati customs or other routes.",
+      "type": "Scoped official advisory",
+      "authority": "Civil Aviation Authority of Fiji",
+      "url": "https://www.caaf.org.fj/wp-content/uploads/2026/07/Aviation-Safety-Bulletin-Qtr-2-2026.pdf#page=17",
+      "checked": "2026-12-18"
     }
   ],
   "AD": [
@@ -13875,6 +17054,39 @@
       "authority": "govern.ad",
       "url": "https://www.govern.ad/ca/tematiques/medi-ambient-i-sostenibilitat/medi-natural-i-biodiversitat/fauna/tinenca-transport-importacio-i-exportacio-de-la-fauna",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-003",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For noncommercial travel with fewer than five dogs, cats or ferrets into Andorra, arrange a microchip or qualifying pre-July 2011 tattoo, current rabies vaccination (allow 21 days after the initial vaccination), and the applicable pet passport or official veterinary health certificate. Confirm your France or Spain crossing.",
+      "scope": "Noncommercial travel with fewer than five dogs, cats or ferrets.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Andorra",
+      "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-d-afers-exteriors/viatjar-a-andorra",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-002",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Keep open-category flights within visual sight and at or below 120 m, away from crowds. Drones above 250 g need identification and liability insurance; check pilot competency and local flight-zone requirements before flying.",
+      "scope": "Andorra civil open-category operation; no import or protected-area permission implied.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Andorra, air transport",
+      "url": "https://www.govern.ad/documents/d/guest/faq_drons_andorra_2025?download=true#page=1",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0290",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Andorra is outside Schengen and is reached through France or Spain. If you require a Schengen visa, check that it permits at least two entries for a single visit to Andorra and subsequent Schengen re-entry, or multiple entries for repeat crossings. Verify your itinerary with the competent neighboring authority.",
+      "scope": "Visa-required third-country visitors through France or Spain; number of crossings matters.",
+      "type": "Scoped official guidance",
+      "authority": "Andorra official tourism authority",
+      "url": "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/",
+      "checked": "2026-12-18"
     }
   ],
   "CL": [
@@ -13943,6 +17155,28 @@
       "authority": "sag.gob.cl",
       "url": "https://www.sag.gob.cl/guia-de-tramite/autorizacion-sanitaria-para-salir-de-chile-con-perros-gatos-y-hurones",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-102",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For noncommercial dogs, cats or ferrets entering Chile, arrange the origin authority’s international veterinary certificate. EU-origin dogs and cats may use an EU pet passport. Ferrets need additional SAG authorization. Review the species-specific identification, vaccine and parasite-treatment conditions before travel.",
+      "scope": "Noncommercial pet dogs, cats and ferrets; EU passport exception applies only to EU-origin dogs/cats.",
+      "type": "Scoped official guidance",
+      "authority": "Chile SAG",
+      "url": "https://www.sag.gob.cl/ambitos-de-accion/ingreso-de-perros-gatos-y-hurones-mascotas-animales-de-compania-tradicionales",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0447",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "If bringing noncommercial belongings outside Chile’s ordinary baggage definition, ask Customs about its temporary admission declaration (DATET). Apply online or at Customs, with your passport and item details. Approved temporary admission is normally up to 90 days, with justified extensions possible; bring a printed copy of the application for Customs.",
+      "scope": "Noncommercial temporary admission of tourist belongings outside the baggage definition; not a blanket exemption or permit for controlled goods.",
+      "type": "Scoped official guidance",
+      "authority": "Chile National Customs Service through ChileAtiende",
+      "url": "https://www.chileatiende.gob.cl/fichas/139/1/pdf#page=1",
+      "checked": "2026-12-18"
     }
   ],
   "LS": [
@@ -14044,6 +17278,17 @@
       "authority": "travel.gc.ca",
       "url": "https://travel.gc.ca/destinations/lesotho",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0592",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If flying into Lesotho, be ready to complete the customs declaration. Its government passenger-service page also lists port health screening and a return air ticket for non-resident passengers. Ask your carrier about the actual arrival process before travel.",
+      "scope": "Airport arrivals only; customs declaration and port health screening, not a separate immigration form or land-border procedure.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Lesotho, Arriving Passenger Service",
+      "url": "https://www.gov.ls/eservice/3-passenger-service-arriving-passengers/",
+      "checked": "2026-12-18"
     }
   ],
   "PN": [
@@ -14167,6 +17412,28 @@
       "authority": "static1.squarespace.com",
       "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/655853003a72a15e2d5ff09b/1700287239469/Cap%2B48%2B-%2BPitcairn%2BIslands%2BMarine%2BProtected%2BArea%2B2017%2BRev%2BEd.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-357",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Researchers using the Marine Science Base must agree drone use in advance during the application, provide a risk assessment in the health and safety plan, and check whether the intended location requires a permit.",
+      "scope": "Marine Science Base research users only; not a general recreational or visitor drone prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Pitcairn Islands",
+      "url": "https://www.government.pn/marine-science-base",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0144",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "UK travel advice reports that alcohol cannot be imported without a licence. Contact the Pitcairn Islands government before bringing alcohol and ask separately about vaping devices and e-liquids.",
+      "scope": "Pitcairn Islands inbound alcohol, official UK travel advisory; no vaping rule established.",
+      "type": "Scoped official advisory",
+      "authority": "United Kingdom Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/pitcairn-island/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "NF": [
@@ -14279,6 +17546,50 @@
       "authority": "legislation.gov.au",
       "url": "https://www.legislation.gov.au/C2004A00485/2026-02-20/2026-02-20/text/original/pdf/2",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-328",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs or cats moved from mainland Australia to Norfolk Island, follow species-specific veterinary preparation and obtain the health certificate within five days before export. Notify the department at least three days before arrival and email the certificate copy at least 24 hours before arrival.",
+      "scope": "Mainland Australia to Norfolk Island dogs/cats; not New Zealand or international route.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Department of Agriculture, Fisheries and Forestry",
+      "url": "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs/norfolk-island-from-mainland-australia",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0132",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If planning to drive, check whether your licence is recognized locally. The Australian government describes a three-month recognised full-licence scheme; provisional drivers have additional local conditions. Confirm current eligibility and rental requirements before travel.",
+      "scope": "Norfolk Island, recognised full or provisional licence scheme only; attributed guidance pending any later amendment.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/migrated/territories/norfolk_island/files/fact-sheet-changes-to-the-traffic-act-2010-20210217.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0133",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Take your Medicare or applicable health cards with you if eligible; visitors without Medicare should arrange private travel insurance that addresses evacuation. The island hospital cannot perform emergency surgery and may need to transfer serious cases to mainland Australia.",
+      "scope": "Norfolk Island visiting travelers; health and evacuation planning, not an entry requirement.",
+      "type": "Scoped official advisory",
+      "authority": "Norfolk Island Health and Residential Aged Care Service",
+      "url": "https://norfolkislandhealth.gov.nf/visiting-norfolk-island/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0134",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Before leaving, arrange enough permitted medicine for your stay and check whether the island pharmacy stocks your prescription; the health service warns that not all medicines are available. Confirm any controlled-medicine and import limits for your specific route.",
+      "scope": "Norfolk Island visiting travelers; local supply planning not a universal import exemption.",
+      "type": "Scoped official advisory",
+      "authority": "Norfolk Island Health and Residential Aged Care Service",
+      "url": "https://norfolkislandhealth.gov.nf/visiting-norfolk-island/",
+      "checked": "2026-12-18"
     }
   ],
   "WF": [
@@ -14424,6 +17735,17 @@
       "authority": "wallis-futuna.travel",
       "url": "https://wallis-futuna.travel/en/maps/25-a-voir-a-faire/infos-pratiques",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-495",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Ask Customs whether your drone qualifies for temporary personal-effects admission. Used, nonprohibited personal items may qualify if re-exported unchanged within six months, whereas professional equipment is excluded from that simplified relief.",
+      "scope": "Wallis and Futuna; temporary visitor personal effects regime, not categorical drone clearance.",
+      "type": "Scoped official guidance",
+      "authority": "Wallis and Futuna Customs",
+      "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/728/4880/file/Reglementation_douaniere.pdf#page=8",
+      "checked": "2026-12-18"
     }
   ],
   "HK": [
@@ -14591,6 +17913,17 @@
       "authority": "info.gov.hk",
       "url": "https://www.info.gov.hk/gia/general/202610/21/P2026102100405.htm",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-200",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a drone and controller to Hong Kong, check whether the radio equipment is exempt from licensing. If it qualifies and is carried in a reasonable quantity for personal use, OFCA's published exemption removes the radio import permit requirement. Otherwise confirm any permit with OFCA before travel.",
+      "scope": "Radio equipment satisfying the statutory licensing exemption, reasonable personal use and commensurate quantity; no blanket exemption for every drone or permission to fly.",
+      "type": "Scoped official guidance",
+      "authority": "Hong Kong Communications Authority",
+      "url": "https://www.coms-auth.hk/filemanager/common/licensing/i187e.pdf#page=2",
+      "checked": "2026-12-17"
     }
   ],
   "BM": [
@@ -14736,6 +18069,39 @@
       "authority": "www3.gov.bm",
       "url": "https://www3.gov.bm/online-services/movement-endangered-species-items",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-056",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Avoid carrying imported media that Bermuda customs classifies as indecent or obscene, including covered printed and audiovisual material and software.",
+      "scope": "Covered imported materials; no general media or device ban.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Bermuda",
+      "url": "https://www.gov.bm/articles/prohibited-and-restricted-goods",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-058",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Prepare a separate Bermuda Customs Declaration for electronics carried for business, on commission or for another person. Check and obtain the applicable permit before importing CB or VHF radios.",
+      "scope": "Declared business/commission/third-party goods and permitted specialist radios; personal baggage remains separate.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Bermuda / Customs",
+      "url": "https://www.gov.bm/articles/customsready",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0376",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "UK travel advice says full British citizen passport holders traveling from the UK may visit Bermuda without a visa for up to 180 days in any 12-month period. Their passport must remain valid throughout the stay with space for entry and exit stamps. Check any transit requirements separately.",
+      "scope": "British citizen passport holders traveling from the UK for ordinary visits only; not all passports.",
+      "type": "Scoped official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bermuda/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "BB": [
@@ -14837,6 +18203,28 @@
       "authority": "agriculture.gov.bb",
       "url": "https://agriculture.gov.bb/attachments/CITES%20Act_1.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-031",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Avoid importing material Barbados customs classifies as indecent or obscene, including covered publications and pictures; ask Customs about a specific item.",
+      "scope": "Specified goods entering Barbados, no blanket ordinary publication or device restrictions.",
+      "type": "Scoped official guidance",
+      "authority": "Barbados Office of Attorney General",
+      "url": "https://oag.gov.bb/attachments/Customs%20%28List%20of%20Prohibited%20and%20Restricted%20Imports%20and%20Exports%29%20Order%2C%202009-SI%20No.%20127.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-032",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs or cats entering Barbados from the United States, obtain a veterinary services import permit before departure, have the animal microchipped before or at rabies vaccination, and follow the veterinary certificate and route-specific requirements.",
+      "scope": "US-origin dogs and cats; sea voyages are categorized differently from ordinary low-risk origin air arrivals.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-barbados",
+      "checked": "2026-12-18"
     }
   ],
   "NG": [
@@ -14971,6 +18359,50 @@
       "authority": "naqs.gov.ng",
       "url": "https://naqs.gov.ng/wp-content/uploads/2020/07/NAQS_SOP.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-332",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a dog, cat or pet bird into Nigeria, check the relevant livestock import permit and international veterinary certificate. The animal quarantine service verifies permits and veterinary certificates and carries out inspection.",
+      "scope": "Nigeria covered companion animals subject to applicable quarantine import controls.",
+      "type": "Scoped official guidance",
+      "authority": "Nigeria Agricultural Quarantine Service",
+      "url": "https://naqs.gov.ng/animal/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-331",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Obtain NCAA authorization before flying a drone in controlled airspace in Nigeria. Confirm operating and registration requirements for your planned flight before traveling.",
+      "scope": "Nigeria controlled airspace only; recreational operator registration/eligibility not established by this notice.",
+      "type": "Scoped official guidance",
+      "authority": "Nigeria Civil Aviation Authority",
+      "url": "https://www.ncaa.gov.ng/documents/all-operators-letter-aol/prohibition-of-rpas-flying-in-controlled-airspace-without-authorization/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-330",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before packing a drone, check whether an End-User Certificate is required for your import. Nigeria lists a controlled remotely piloted aircraft procurement process involving NCAA documentation; confirm the procedure for temporary personal baggage.",
+      "scope": "Nigeria; controlled RPAS procurement/import, not proven universal tourist permit.",
+      "type": "Scoped official guidance",
+      "authority": "Nigeria Office of the National Security Adviser",
+      "url": "https://euc.nsa.gov.ng/remotely-piloted-aircraft/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0136",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry your prescribed medicine in its labeled original packaging with your prescription. Check with the Nigerian health authorities that the specific medicine is legal and whether prior authorization is needed.",
+      "scope": "Nigeria-bound travelers carrying personal prescription medication; U.S. consular advisory, no import quantity/permission established.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html",
+      "checked": "2026-12-18"
     }
   ],
   "GM": [
@@ -15050,6 +18482,17 @@
       "authority": "meccnar.gov.gm",
       "url": "https://meccnar.gov.gm/information-protected-areas-gambia",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-181",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a camera drone into The Gambia, obtain the clearance specified by the Ministry of Information and Digital Economy. Confirm passenger baggage and temporary entry details with Customs separately from any civil aviation flight approval.",
+      "scope": "Camera drones, national import restriction reported by The Gambia to WTO; not an assertion that all non-camera drones are covered.",
+      "type": "Scoped official guidance",
+      "authority": "The Gambia (WTO quantitative restriction notification)",
+      "url": "https://qr.wto.org/en/qrs/9134",
+      "checked": "2026-12-17"
     }
   ],
   "X-CLP": [
@@ -15096,6 +18539,39 @@
       "authority": "legifrance.gouv.fr",
       "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048568177",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0233",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For an expedition access application for Clipperton, prepare the written access request, detailed expedition plan, vessel identification, names of participants and crew, and the required scientific/environmental impact dossier. Additional scientific-mission approvals may apply; confirm the complete submission with the Overseas Ministry.",
+      "scope": "Clipperton expedition authorization dossier only, not tourist arrival card.",
+      "type": "Scoped official guidance",
+      "authority": "French Ministry for Overseas Territories / Legifrance",
+      "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000052499013",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0238",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Arrange access authorization from the French Overseas Minister before anchoring in Clipperton’s internal waters, landing, staying or undertaking activities on the island. Limited force-majeure exceptions are described in the underlying law; this expedition approval is not a visa.",
+      "scope": "Clipperton ministerial access authorization under Article 13 and Decree 2023-1182; not visa clearance.",
+      "type": "Scoped official guidance",
+      "authority": "French Ministry for Overseas Territories",
+      "url": "https://www.outre-mer.gouv.fr/territoires/ile-de-la-passion-clipperton",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0235",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Check with the expedition organizer before packing official uniforms, decorations or insignia for public use. French Penal Code Article 433-14 restricts unauthorized public wearing of regulated official dress or decorations and use of regulated insignia; French laws apply on Clipperton.",
+      "scope": "Clipperton, French public-use official dress/insignia only; not generic camouflage or luggage ban.",
+      "type": "Scoped official guidance",
+      "authority": "France, Penal Code / Légifrance",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027811338/2026-06-01",
+      "checked": "2026-12-18"
     }
   ],
   "UM": [
@@ -15208,6 +18684,39 @@
       "authority": "fws.gov",
       "url": "https://www.fws.gov/rivers/rivers/rivers/sites/default/files/documents/Palmyra%20Boating%20Compatibility-Determination-PANWR%20draft%20July%2012%202023.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-471",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Where your itinerary includes a U.S. national wildlife refuge, do not launch or land a drone there or disturb wildlife with it. Confirm the refuge boundary and any authorized special activity with its manager.",
+      "scope": "U.S. Minor Outlying Islands national wildlife refuge lands/waters where applicable; not blanket overflight ban or rule for every island.",
+      "type": "Scoped official guidance",
+      "authority": "United States Fish and Wildlife Service",
+      "url": "https://www.fws.gov/faq/may-i-fly-drone-national-wildlife-refuge",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-473",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For Personal Radio Service equipment, FCC operating locations include the listed US outlying islands, but specific coordination or restrictions can apply. Check the exact island and its administering agency before planning to operate the radio.",
+      "scope": "Personal Radio Service operation in §95.307 listed territories; not general access permission, import approval, satellite terminals or all devices.",
+      "type": "Scoped official guidance",
+      "authority": "US FCC / eCFR",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95/subpart-A/section-95.307",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0199",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "For a permitted boat visit to Palmyra Atoll, plan to retain plastic packaging and other waste on board until it can be disposed of at an authorized place. Refuge rules prohibit unauthorized dumping and require compliance with permit sanitation conditions; confirm disposal arrangements in advance.",
+      "scope": "Palmyra permitted vessel visit; national wildlife refuge waste rule, not plastic import ban or all minor outlying islands.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Fish & Wildlife Service, Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-C/part-27/subpart-I/section-27.94",
+      "checked": "2026-12-18"
     }
   ],
   "MH": [
@@ -15388,6 +18897,39 @@
       "authority": "naturefoundationsxm.org",
       "url": "https://naturefoundationsxm.org/marine-park/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-423",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Consult the official no-fly-zone map before launch. Apply to SMCAA for prior authorization for flights in designated zones or outside the general safe-flying rules, with a map, date/time and altitude. Standard processing takes 3–5 working days; wait for approval.",
+      "scope": "Dutch-side Sint Maarten civil flight authorization; visitors, residents and commercial operators; not French-side rules.",
+      "type": "Scoped official guidance",
+      "authority": "Sint Maarten Civil Aviation Authority",
+      "url": "https://www.sintmaartengov.org/news/Pages/Civil-Aviation-Authority-outlines-procedure-for-drone-operations-in-No-Fly-Zones.aspx",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-424",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before carrying wireless signal boosters or cellular repeaters to Dutch Sint Maarten, check the exact device with BTP. Its published equipment list identifies these categories as noncompliant for import or sale.",
+      "scope": "Dutch Sint Maarten, specific wireless equipment categories; personal temporary import exemptions and French-side rules not established.",
+      "type": "Scoped official guidance",
+      "authority": "Sint Maarten Bureau Telecommunications and Post",
+      "url": "https://btp.sx/dash/files/Telecommunications/Technical-Requirements/10t98466434723___TGVnYWwgYW5kIGlsbGVnYWwgd2lyZWxlc3MgY29tbXVuaWNhdGlvbiBkZXZpY2Vzb_64.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0169",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "On the Sint Maarten entry form, answer yes if carrying money or monetary instruments at or above the thresholds shown on the form (it currently lists NaF 20,000 or USD 10,000, or foreign equivalent). The form still uses the former NaF denomination although the Caribbean guilder replaced it in 2025; ask Customs to confirm the current denomination/amount and separate MOT declaration procedure before travel.",
+      "scope": "Official entry form only; no exit threshold or conversion inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Sint Maarten Immigration and Border Protection",
+      "url": "https://www.entry.sx/customs-immigration",
+      "checked": "2026-12-18"
     }
   ],
   "DM": [
@@ -15445,6 +18987,28 @@
       "authority": "Government of Dominica laws portal",
       "url": "https://www.dominica.gov.dm/laws/chapters/chap1-01-sch1.pdf#page=23",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-130",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "If conducting regulated aerial work with a drone in Dominica, apply to the aviation authority before operations and meet its applicable certification and flight requirements. Ask whether your recreational use has separate conditions.",
+      "scope": "Remotely piloted aircraft aerial work; ordinary recreational drone eligibility not confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Commonwealth of Dominica",
+      "url": "https://dominica.gov.dm/laws/2024/civil_aviation_flight_safety_regulations_sro_no_7_of_2024.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-131",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before traveling to Dominica with a dog or cat, obtain the Veterinary Department import permit and arrange an official veterinary health certificate. Ask the department about the current vaccination, rabies antibody testing and other health requirements before departure.",
+      "scope": "Accompanying dogs/cats on international entry; exact current origin, testing, vaccination and carrier conditions to verify, not returning-residence concession.",
+      "type": "Scoped official guidance",
+      "authority": "Consulate General of the Commonwealth of Dominica in Ho Chi Minh City",
+      "url": "https://dominicaconsulateinvietnam.org/visitors/how-to-import-animals-to-dominica/",
+      "checked": "2026-12-18"
     }
   ],
   "BV": [
@@ -15502,6 +19066,50 @@
       "authority": "lovdata.no",
       "url": "https://lovdata.no/dokument/SF/forskrift/2005-06-24-687",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-071",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Do not install antennas, monitoring stations or other equipment that disturbs terrain in Bouvetøya Nature Reserve without confirming authorization with the Norwegian Polar Institute.",
+      "scope": "Terrain-disturbing expedition installations, not ordinary portable electronics; permitted management activities separate.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Polar Institute",
+      "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0012",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If your Bouvet Island expedition enters or leaves South Africa, submit the SARS traveler declaration and declare currency or bearer negotiable instruments above the applicable threshold. Confirm the threshold and any approval requirement with SARS before taking substantial funds.",
+      "scope": "Conditional South African international border crossing only; no rule established for Bouvet Island or other ports.",
+      "type": "Scoped official guidance",
+      "authority": "South African Revenue Service",
+      "url": "https://www.sars.gov.za/travellerdeclaration/faqs-for-the-required-online-traveller-declarations-from-1-july-2026/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0398",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If an expedition to Bouvetøya requires landing by helicopter, arrange a special landing permit from the Norwegian Polar Institute before travel. Its official guidance provides an online application and application by letter or email. Ask the Institute about any separate seasonal access restrictions on the planned landing area.",
+      "scope": "Bouvetøya expedition helicopter landing permission; not a routine immigration arrival declaration.",
+      "type": "Scoped official advisory",
+      "authority": "Norwegian Polar Institute",
+      "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0400",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Bouvetøya has no local rescue service, and the Norwegian Polar Institute requires expedition visitors to be self-sufficient in logistics and emergency preparedness. Confirm rescue and medical evacuation arrangements with your expedition operator before departure.",
+      "scope": "Bouvetøya expedition health and safety planning; not a verified medical certificate, insurance or vaccine requirement.",
+      "type": "Scoped official advisory",
+      "authority": "Norwegian Polar Institute",
+      "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+      "checked": "2026-12-18"
     }
   ],
   "YT": [
@@ -15570,6 +19178,28 @@
       "authority": "Légifrance",
       "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000819767/2025-01-11",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-627",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For electronics bought or received as gifts before arrival from metropolitan France or another EU country, Mayotte’s value allowance is €1,000. For arrivals from outside the EU, travelers cannot pool their allowances for one item; an article over its allowance is taxed on its entire value.",
+      "scope": "Acquired or gifted goods on entry to Mayotte; does not impose a blanket tax on previously owned personal devices.",
+      "type": "Scoped official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-mayotte",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-626",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before bringing a dog, cat or ferret into Mayotte, follow the DAAF pet entry table for your origin. Arrange identification and required documents; rabies vaccination and antibody testing depend on the route.",
+      "scope": "Noncommercial entry into Mayotte for dogs, cats and ferrets; not rules for other species or commercial consignments.",
+      "type": "Scoped official guidance",
+      "authority": "DAAF Mayotte",
+      "url": "https://daaf.mayotte.agriculture.gouv.fr/IMG/pdf/ficheimportanimauxcompagnie_v2-revpm_eq.pdf",
+      "checked": "2026-12-18"
     }
   ],
   "MK": [
@@ -15704,6 +19334,39 @@
       "authority": "customs.gov.mk",
       "url": "https://customs.gov.mk/en-GB/pocetna/za-nas/carinska-regulativa/zagrozeni-zivotni-i-rastenija.nspx",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-286",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Foreign recreational drone operators must register online and report every flight. For drones above 250 g, check pilot certification; above 500 g, liability insurance valid in North Macedonia is required. Commercial flights require separate authorization.",
+      "scope": "Foreign recreational and commercial operation; exact threshold-boundary interpretation and local airspace should be verified.",
+      "type": "Scoped official guidance",
+      "authority": "North Macedonia Civil Aviation Agency",
+      "url": "https://drone.gov.mk/upload/HOW%20TO%20OPERATE%20A%20DRONE%20IN%20MACEDONIA%20AS%20A%20FOREIGNER%20IN%20RECREATIONAL%20AND%20COMMERCIAL%20PURPOSES1.pdf#page=1",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-287",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "When bringing a noncommercial dog, cat or ferret to North Macedonia, carry the departure-country veterinary passport and arrange the veterinary border examination and inspector approval. Check requirements for other species separately.",
+      "scope": "North Macedonia noncommercial dogs/cats/ferrets; veterinary border examination.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of North Macedonia Customs Administration",
+      "url": "https://www.customs.gov.mk/en-GB/pocetna/fizicki-lica/patnici/zivotni.nspx",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0604",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "North Macedonia’s foreign ministry lists a short-visit exemption for qualifying third-country nationals holding a valid multiple-entry Schengen C visa, valid at least five days beyond their planned stay. The limit is 15 days per entry and 90 days in any 180. Check separate rules for other visas before travel.",
+      "scope": "North Macedonia third-country holders of eligible multiple-entry Schengen C visas only; temporary UK/US/Canada decision not carried forward.",
+      "type": "Scoped official guidance",
+      "authority": "North Macedonia Ministry of Foreign Affairs and Foreign Trade",
+      "url": "https://mfa.gov.mk/mk-MK/konzularni-uslugi/informacii-za-vlez-vo-rsm",
+      "checked": "2026-12-18"
     }
   ],
   "ER": [
@@ -15862,6 +19525,28 @@
       "authority": "ais.gov.mm",
       "url": "https://ais.gov.mm/wp-content/uploads/2025/07/GEN-1.3.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-292",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "When arriving by air in Myanmar with covered printed or recorded material considered against public interest, obtain the required Police Special Branch clearance; pornographic imports are prohibited.",
+      "scope": "International air passenger imports covered by AIP baggage rules only.",
+      "type": "Scoped official guidance",
+      "authority": "Myanmar Aeronautical Information Service",
+      "url": "https://ais.gov.mm/wp-content/uploads/2025/07/GEN-1.3.pdf#page=1",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-293",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "UK travel advice warns against entering Myanmar with a drone unless you already have all required permits. Confirm the necessary entry permissions in advance or leave the drone at home.",
+      "scope": "Myanmar; consular advice on drone carriage/entry, not a verified destination permit process, separate flight limits.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security#taking-photos-and-using-drones",
+      "checked": "2026-12-18"
     }
   ],
   "FM": [
@@ -16154,6 +19839,28 @@
       "authority": "customs.gov.md",
       "url": "https://customs.gov.md/ro/articles/introducerea-si-scoaterea-marfurilor",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-272",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For noncommercial entry to Moldova with pets, choose a customs point served by the ANSA veterinary authority and arrange the applicable veterinary documentation before travel. The customs guidance limits a single accompanied noncommercial movement to five animals.",
+      "scope": "Moldova accompanied noncommercial pet movements; eligible ANSA border points.",
+      "type": "Scoped official guidance",
+      "authority": "Moldova Customs Service",
+      "url": "https://customs.gov.md/ro/articles/e-bine-sa-stim-regulile-si-conditiile-de-traversare-a-frontierei-cu-animale-de-companie-2165-ro",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0105",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Moldova Customs lists duty-free passenger baggage limits of 200 cigarettes and a separately listed quantity of 200 tobacco refills for heated-tobacco devices. Check the applicable combination rules and other categories. Do not treat these as e-liquid or vaping-device allowances; ask Customs about those separately.",
+      "scope": "Passenger baggage; conventional tobacco and heated-tobacco refills, not vapor devices or liquid.",
+      "type": "Scoped official guidance",
+      "authority": "Moldova Customs Service",
+      "url": "https://customs.gov.md/ro/articles/introducerea-si-scoaterea-marfurilor",
+      "checked": "2026-12-18"
     }
   ],
   "IQ": [
@@ -16244,6 +19951,17 @@
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/iraq",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0572",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK travel guidance warns that British citizen passport holders travelling from the UK to Iraq on a visa other than a visit visa must arrange HIV and hepatitis blood tests within 10 days after arrival and again every 90 days while staying. Confirm your visa category and test procedure with the Iraqi authorities before departure.",
+      "scope": "Attributed UK consular advice for non-visit visa holders from UK; tests after arrival, not an airport vaccination requirement.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "ME": [
@@ -16356,6 +20074,50 @@
       "authority": "gov.me",
       "url": "https://www.gov.me/en/documents/08dbd813-a578-4e88-86c7-1ff29ad0d01d",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-273",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For U.S.-origin dogs or cats entering Montenegro, ask your accredited veterinarian to use the current APHIS-linked noncommercial pet health certificate. Confirm the latest rabies documentation and any origin-specific exceptions with Montenegro’s veterinary authority.",
+      "scope": "US-origin noncommercial dog/cat movement; no generalized titre exemption; other origins/species not covered.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-montenegro",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-274",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "When traveling with personal or newly purchased electronic equipment, check the baggage allowance before arrival. Montenegro excludes the value of temporarily imported or reimported personal baggage when calculating the general allowance.",
+      "scope": "Noncommercial passenger baggage, customs relief valuation under arts 6–7; no specialist radio exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montenegro",
+      "url": "https://wapi.gov.me/download/cf87f50a-fe16-4bcd-a845-92085fd6434f?version=1.0",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0106",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Montenegro’s 2025 duty-relief regulation distinguishes tobacco carried by air (up to 200 cigarettes) from other passenger transport (up to 40 cigarettes), with separate alternative or proportional mixed allowances for other tobacco. Confirm vaping products separately.",
+      "scope": "Incoming noncommercial personal baggage, tobacco duty relief by mode only; no vaping permission.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montenegro",
+      "url": "https://wapi.gov.me/download/cf87f50a-fe16-4bcd-a845-92085fd6434f?version=1.0#page=3",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0600",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If traveling on a full British citizen passport from the UK for tourism or another eligible short visit, UK travel advice states that Montenegro allows up to 90 days in 180 without a visa. Count prior Montenegro stays separately from stays in the Schengen Area.",
+      "scope": "Full British citizen passport from UK, eligible listed short-stay purposes only; not a universal visa determination.",
+      "type": "Scoped official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/montenegro/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "BO": [
@@ -16479,6 +20241,72 @@
       "authority": "sernap.gob.bo",
       "url": "https://www.sernap.gob.bo/wp-content/uploads/2025/09/Compendio_InstrumentosRegulacionGestionBiodi-1.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-064",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Bolivian Customs lists one used camera, laptop, video camera and mobile phone among personal baggage items. New or commercial equipment is subject to separate conditions; declare goods subject to duty.",
+      "scope": "International travelers arriving in Bolivia with accompanied personal baggage; used personal units versus new or commercial merchandise.",
+      "type": "Scoped official guidance",
+      "authority": "Bolivia National Customs",
+      "url": "https://www.aduana.gob.bo/regimen-aduanero",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-062",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Consult Bolivia DGAC’s BR-108-2026 drone rules and official registration or aerial-work authorization forms before flying; check the requirements for your aircraft, intended activity and foreign-operator status.",
+      "scope": "National and foreign operators; conditional registration and aerial-work procedure, no unverified weight threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Bolivia Directorate General of Civil Aviation",
+      "url": "https://www.dgac.gob.bo/drones/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-063",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a dog or cat from the US to Bolivia, obtain the APHIS Form 7001 from a USDA-accredited veterinarian, issued within three months of arrival. Arrange APHIS endorsement and Bolivian consular legalization before travel; confirm any separate SENASAG import permit requirements.",
+      "scope": "US-origin dogs/cats to Bolivia only; certificate and legalization; other origins not established.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bolivia",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0383",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Bolivia Customs says every international traveler presents Form 250 on entry or departure for baggage and currency reporting. Complete it electronically via Customs’ website, QR code or AN Viajero app; a paper form is accepted exceptionally if no suitable device is available or the system fails.",
+      "scope": "International entry and departure customs form; not immigration card or visa application.",
+      "type": "Scoped official guidance",
+      "authority": "Bolivia National Customs",
+      "url": "https://www.aduana.gob.bo/sites/default/files/orientacionAduanera/RegimenViajeros.pdf#page=2",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0384",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If carrying agricultural products, plants or seeds into Bolivia, submit covered goods to SENASAG controls and obtain any necessary approval. Confirm the required certificates and admissibility for your specific items before packing.",
+      "scope": "Bolivia incoming accompanied baggage containing covered agricultural or plant products; no general food allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Bolivia National Customs",
+      "url": "https://www.aduana.gob.bo/sites/default/files/orientacionAduanera/RegimenViajeros.pdf#page=2",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0387",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Bolivia Customs’ personal-use accompanied-baggage guidance lists up to three boxes or bottles of medicines. Controlled substances are excluded from the ordinary provision. Ask Customs or the relevant medicines authority about your exact ingredient, documentation and any larger quantity before departure.",
+      "scope": "Bolivia accompanying traveler personal medicines; ordinary baggage provision, not blanket controlled-medicine admission.",
+      "type": "Scoped official guidance",
+      "authority": "Bolivia National Customs",
+      "url": "https://www.aduana.gob.bo/sites/default/files/orientacionAduanera/RegimenViajeros.pdf#page=2",
+      "checked": "2026-12-18"
     }
   ],
   "DJ": [
@@ -16547,6 +20375,39 @@
       "authority": "UK FCDO",
       "url": "https://www.gov.uk/foreign-travel-advice/djibouti",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-125",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "The U.S. State Department advises journalists to obtain Djibouti Ministry of Communication and Culture accreditation before traveling. U.S. journalists or staff of U.S.-based outlets should contact the U.S. Embassy at least two weeks before travel for assistance.",
+      "scope": "Professional journalism assignment; embassy assistance limited to eligible U.S. journalists/outlets, not ordinary tourist baggage.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/djibouti.html",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-127",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before packing a handheld satellite messenger or satellite phone for Djibouti, contact the authorities about advance government approval. US travel advice warns unauthorized satellite communications equipment can be confiscated. Do not assume this approval process applies to Starlink or drones.",
+      "scope": "Specialist satellite communications devices such as personal satellite messengers and satellite phones; US consular advice, not independently verified Djiboutian licensing law.",
+      "type": "Scoped official advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/djibouti.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0473",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "France’s travel advice for Djibouti recommends packing necessary medicines in original packaging with original labels and a prescription naming the international nonproprietary ingredients. Check whether your exact medicines are permitted before travel.",
+      "scope": "French consular advisory for packing medicines, not a statutory import allowance.",
+      "type": "Scoped official advisory",
+      "authority": "France Ministry for Europe and Foreign Affairs",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/djibouti/conseils-aux-voyageurs-sante",
+      "checked": "2026-12-18"
     }
   ],
   "CD": [
@@ -16782,6 +20643,17 @@
       "authority": "mida.gob.pa",
       "url": "https://mida.gob.pa/2026/11/26/mida-recuerda-requisitos-sanitarios-obligatorios-para-viajes-con-mascotas/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-344",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If entering Panama with a dog, cat or ferret, notify agricultural quarantine 3–5 working days ahead. Obtain the apostilled or consularized origin export veterinary certificate, health certificate and current vaccination record; present originals and copies for inspection.",
+      "scope": "Panama inbound dogs/cats/ferrets; airport, port or land border.",
+      "type": "Scoped official guidance",
+      "authority": "Panama Ministry of Agricultural Development",
+      "url": "https://mida.gob.pa/2026/11/26/mida-recuerda-requisitos-sanitarios-obligatorios-para-viajes-con-mascotas/",
+      "checked": "2026-12-17"
     }
   ],
   "XK": [
@@ -16949,6 +20821,17 @@
       "authority": "cps.rks-gov.net",
       "url": "https://cps.rks-gov.net/wp-content/uploads/2020/08/Law-of-Nature-Protection.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-619",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Apply for required Kosovo drone registration at least five working days before operations; a drone already registered abroad instead needs the documentation requested by CAA. Under Article 8, request flight permission from KANS AIS at least three working days before the intended flight.",
+      "scope": "Kosovo operations under 2026 CAA regulation; not customs clearance. Confirm foreign documentation, category, site and civil-military coordination.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Authority of Kosovo",
+      "url": "https://caa.rks-gov.net/wp-content/uploads/2026/01/RREGULLORE_%28AAC%29_NR._01_2026_MBI_RREGULLAT_DHE_PROCEDURAT_E_OPERIMEVE_T%C3%8B_SISTEMEVE_T%C3%8B_MJETEVE_AJRORE_PA_PILOT.pdf#page=28",
+      "checked": "2026-12-18"
     }
   ],
   "ML": [
@@ -17028,6 +20911,61 @@
       "authority": "douanes.gouv.ml",
       "url": "https://douanes.gouv.ml/quavez-vous-declarer-0",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-289",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before importing an observation drone into Mali, obtain the security ministry's authorization. Ask Customs whether your model and intended use fall in that category before packing. Flight permissions are separate.",
+      "scope": "Only drones classified as observation drones under Mali's conditional import restrictions; not all toys, all recreational models or flight permissions.",
+      "type": "Scoped official guidance",
+      "authority": "Mali Customs",
+      "url": "https://www.douanes.gouv.ml/sites/default/files/1_Liste_des_prohibitions.pdf#page=2",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-290",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a dog, cat or other covered domestic animal noncommercially, ask Mali Customs about the published duty and tax relief, which depends on health documentation and customs approval. This relief is not permission to import the animal.",
+      "scope": "Mali covered noncommercial domestic animal customs duty/tax relief only; not animal-entry clearance.",
+      "type": "Scoped official guidance",
+      "authority": "Mali Official Gazette, 21 March 2025",
+      "url": "https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf#page=37",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-291",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before bringing HF/VHF, ground-to-air UHF, radio-relay or satellite-link communications equipment, check the model and obtain the required defence ministry authorization.",
+      "scope": "Listed specialist communications equipment at import, not ordinary phones.",
+      "type": "Scoped official guidance",
+      "authority": "Mali Customs",
+      "url": "https://www.douanes.gouv.ml/sites/default/files/1_Liste_des_prohibitions.pdf#page=2",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0114",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Mali prohibits importing non-biodegradable plastic bags under Law 2014-024. Avoid bringing this type of bag and ask Customs if you need to carry a specific bag or packaging.",
+      "scope": "Nonbiodegradable plastic bags; no claim on all plastics or specific traveler exemptions.",
+      "type": "Scoped official guidance",
+      "authority": "Mali Official Gazette",
+      "url": "https://sgg-mali.ml/JO/2024/mali-jo-2024-21-sp.pdf#page=109",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0607",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For prescription medicine when visiting Mali, U.S. consular guidance recommends carrying the original labelled packaging and your prescription. Confirm your medicine’s legality with the Malian health authorities before travel.",
+      "scope": "U.S. consular packing guidance for Mali; no claim of a quantified allowance or permission for controlled substances.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/mali.html?os=vb....",
+      "checked": "2026-12-18"
     }
   ],
   "ZW": [
@@ -17085,6 +21023,39 @@
       "authority": "zimparks.org.zw",
       "url": "https://www.zimparks.org.zw/media/2024/04/import-export-1.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-636",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a domestic animal into Zimbabwe, check the required permit or licence with the Department of Veterinary Service before travel. Confirm the applicable species and origin health requirements.",
+      "scope": "Zimbabwe, covered domestic animal imports; species-specific terms not established by Customs list.",
+      "type": "Scoped official guidance",
+      "authority": "Zimbabwe Revenue Authority",
+      "url": "https://www.zimra.co.zw/customs/restricted-and-prohibited-goods",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-637",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Radios and cameras are excluded from Zimbabwe’s total rebate for used personal effects. Ask ZIMRA whether your equipment qualifies for the conditional partial rebate or temporary admission, and declare it as required.",
+      "scope": "Zimbabwe incoming traveler rebates, radios and cameras, not all used electronics.",
+      "type": "Scoped official guidance",
+      "authority": "Zimbabwe Revenue Authority",
+      "url": "https://www.zimra.co.zw/customs/customs-rebates/traveler-s-rebate",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-635",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before operating a drone in Zimbabwe, check CAAZ registration or the applicable foreign-drone temporary authorization procedure. CAAZ publishes an individual registration application; confirm pilot credentials and operating restrictions for your exact activity.",
+      "scope": "Civil drone registration referral; not a finding that all foreign visitors qualify or a customs import clearance.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Authority of Zimbabwe",
+      "url": "https://www.caaz.co.zw/drone-registration/",
+      "checked": "2026-12-18"
     }
   ],
   "AM": [
@@ -17230,6 +21201,17 @@
       "authority": "arlis.am",
       "url": "https://arlis.am/en/acts/229545",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-018",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For personal travel with up to two dogs or cats, the Armenian customs guide specifies an exemption from the special permit when the international animal passport records an authorized clinical examination within 14 days of dispatch. Confirm all vaccination and origin conditions separately.",
+      "scope": "Armenia border; personal dogs/cats, up to two.",
+      "type": "Scoped official guidance",
+      "authority": "Armenia State Revenue Committee",
+      "url": "https://www.src.am/storage/menu_contents_266/tq_sahman_hatogh_fizandz_eng_6666aa46082b1.pdf",
+      "checked": "2026-12-17"
     }
   ],
   "MQ": [
@@ -17342,6 +21324,39 @@
       "authority": "douane.gouv.fr",
       "url": "https://www.douane.gouv.fr/sites/default/files/2023-05/30/affiche-voyageurs-martinique-2023.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0119",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before visiting the Caravelle Peninsula National Nature Reserve in Martinique, check the reserve map and access rules. Motor vehicles are generally prohibited except on designated route sections and other express exceptions; marine protection zones restrict boating, anchoring and underwater activities.",
+      "scope": "Caravelle reserve only; vehicle and marine access under 2025 decree arts 15–16, not island-wide permit.",
+      "type": "Scoped official guidance",
+      "authority": "French government / Légifrance",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000052982893/2026-07-21",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0120",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "When arriving in Martinique from a non-EU country, French Customs lists duty-free allowance of 200 cigarettes, 100 cigarillos, 50 cigars or 250 g smoking tobacco (proportional combinations possible); travelers under 17 do not receive tobacco relief. Ask Customs separately about vaping products.",
+      "scope": "Inbound Martinique from non-EU origin; conventional tobacco passenger duty relief only.",
+      "type": "Scoped official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/en/fiche/traveling-caribbean",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0613",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Martinique is outside the Schengen Area. If your nationality and documents require a visa for Martinique, apply for one valid there rather than relying on a Schengen short-stay visa. Check whether any European-France leg separately requires Schengen permission.",
+      "scope": "Martinique French overseas short-stay jurisdiction; qualification depends on nationality, residence and documents.",
+      "type": "Scoped official guidance",
+      "authority": "France-Visas, French government",
+      "url": "https://www.france-visas.gouv.fr/en/web/france-visas/visa-de-court-sejour",
+      "checked": "2026-12-18"
     }
   ],
   "AF": [
@@ -17421,6 +21436,28 @@
       "authority": "Australian DFAT",
       "url": "https://www.smartraveller.gov.au/destinations/asia/afghanistan",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-007",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "If undertaking a foreign journalism or media assignment in Afghanistan, contact the de facto foreign ministry’s foreign-media accreditation service before travel and confirm authorization requirements.",
+      "scope": "Foreign journalists/media professional assignments only.",
+      "type": "Scoped official guidance",
+      "authority": "Afghanistan de facto Ministry of Foreign Affairs",
+      "url": "https://mfa.gov.af/en/page/36601",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0296",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Before an Afghanistan tourist trip, confirm which embassy or consulate is authorized to issue your visa and the exact documents required. The Afghan Embassy in Abu Dhabi describes a passport, citizenship document, application and photos, and may request evidence of the place, length or purpose of stay. Its tourist-visa guidance also identifies an online route for eligible applicants.",
+      "scope": "Afghan Embassy Abu Dhabi published application instructions, with visa route and nationality/dual citizenship exceptions verified separately.",
+      "type": "Scoped official guidance",
+      "authority": "Afghan Embassy in Abu Dhabi",
+      "url": "https://embassy.mfa.gov.af/en/visa/",
+      "checked": "2026-12-18"
     }
   ],
   "MC": [
@@ -17489,6 +21526,28 @@
       "authority": "journaldemonaco.gouv.mc",
       "url": "https://journaldemonaco.gouv.mc/Journaux/2026/Journal-8816/Arrete-Ministeriel-n-2026-489-du-3-septembre-2026-instituant-une-zone-interdite-temporaire-dans-l-espace-maritime-pour-cause-de-travaux",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-270",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not bring a dog classified under Monaco law as first-category. Confirm the individual dog’s classification under the applicable ministerial list before travel.",
+      "scope": "Monaco, dogs legally classified as first-category; not all dogs or a breed inference.",
+      "type": "Scoped official guidance",
+      "authority": "Legimonaco, Monaco Law no. 1.351 of 28 October 2008",
+      "url": "https://legimonaco.mc/tnc/loi/2008/10-28-1.351/?V=pdf&contentName=loi+n%C2%B0+1.351+%282008-10-28%29.pdf#page=2",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0597",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before carrying meat, milk or food containing them to Monaco from outside the EU, check the French customs rules that apply to your origin. UK advice warns of restrictions and notes exceptions for specified baby foods and medical food or feed.",
+      "scope": "Travel from outside the EU, subject to origin-specific exceptions under French customs; Monaco food only, no blanket intra-EU restriction.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/monaco/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "PG": [
@@ -17557,6 +21616,17 @@
       "authority": "customs.gov.pg",
       "url": "https://www.customs.gov.pg/pdf/info_sheet/passenger_ships%282%29.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-349",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Check with NICTA whether your drone’s communications equipment needs model approval and an import permit before arrival. Limited exemptions exist for some equipment in personal transit; confirm your own-use visitor status.",
+      "scope": "PNG; regulated ICT components, not proven across all drones or all temporary accompanied baggage.",
+      "type": "Scoped official guidance",
+      "authority": "Papua New Guinea NICTA",
+      "url": "https://ta.nicta.gov.pg/faqs/",
+      "checked": "2026-12-18"
     }
   ],
   "KY": [
@@ -17647,6 +21717,17 @@
       "authority": "doe.ky",
       "url": "https://doe.ky/wp-content/uploads/2021/03/Marine-Parks-Brochure-March-18-2021.pdf#page=2",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-243",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Do not bring in obscene materials or publications specifically prohibited by a public-interest order in the Cayman Islands. Check uncertain titles with Customs.",
+      "scope": "Covered imports including traveler baggage; separate from commercial filming.",
+      "type": "Scoped official guidance",
+      "authority": "Cayman Islands Customs and Border Control",
+      "url": "https://gov.ky/web/cbc/trade/trade-restrictions",
+      "checked": "2026-12-17"
     }
   ],
   "VC": [
@@ -17759,6 +21840,17 @@
       "authority": "finance.gov.vc",
       "url": "https://finance.gov.vc/finance/index.php/frequently-asked-questions/248-what-is-the-procedure-in-acquiring-a-temporary-vincentian-drivers-license",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-481",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Do not bring material covered by Saint Vincent and the Grenadines Customs’ prohibition on indecent or obscene publications, visual materials or recordings. Ask Customs about borderline items.",
+      "scope": "Passenger customs/import of specified material, not ordinary media or all digital files.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Vincent and the Grenadines Customs and Excise Department",
+      "url": "https://customs.gov.vc/aia-customs",
+      "checked": "2026-12-17"
     }
   ],
   "NC": [
@@ -17926,6 +22018,61 @@
       "authority": "douane.gouv.nc",
       "url": "https://douane.gouv.nc/node/125",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-320",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a drone or controller into New Caledonia, check ANFR's radio-equipment exemption list. If the equipment is not exempt, obtain its administrative import authorization (AAI) from ANFR before arrival. Check separate flight restrictions.",
+      "scope": "Radio-transmission devices carried into New Caledonia; exact radio equipment models/exemptions and covered import only; not a blanket flight permit.",
+      "type": "Scoped official guidance",
+      "authority": "New Caledonia Tourism",
+      "url": "https://www.newcaledonia.travel/frequently-asked-questions/drone-regulations/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-322",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "ANFR lists computers and tablets as exempt from its import authorization. Personal locator beacons require authorization; VHF/UHF transmitters require an import authorization and OPT usage licence. Check the ANFR table for your model.",
+      "scope": "New Caledonia listed communications equipment; ANFR/OPT requirements, not general baggage duty relief.",
+      "type": "Scoped official guidance",
+      "authority": "Agence nationale des fréquences (ANFR)",
+      "url": "https://www.anfr.fr/outre-mer/nouvelle-caledonie/autorisations-dimportation/quest-ce-quune-autorisation-administrative-dimportation-aai",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-321",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "New Caledonia tourism guidance advises against drone flights over people, near airports, in built-up public areas or above sensitive sites. Confirm current local civil aviation rules and any required authorization before flying.",
+      "scope": "Visitor drone safety advice; verify leisure or professional category, exact location and current operational limits with local aviation authority.",
+      "type": "Scoped official advisory",
+      "authority": "New Caledonia Tourism",
+      "url": "https://www.newcaledonia.travel/frequently-asked-questions/drone-regulations/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0125",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "When flying into New Caledonia, complete the in-flight sanitary/biosecurity declaration for items covered by SIVAP, including animals, food, plant or animal products and minerals. Confirm which additional health, immigration and customs forms apply to your route.",
+      "scope": "Air arrival SIVAP declaration only; not a universal separate human health or maritime form.",
+      "type": "Scoped official guidance",
+      "authority": "New Caledonia Directorate of Veterinary, Food and Rural Affairs",
+      "url": "https://davar.gouv.nc/importations-exportations/propos-de-limportation-en-nouvelle-caledonie",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0126",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "New Caledonia Law 2019-2 restricts import of reusable plastic bags, except insulated bags and bags intended for agriculture or industry. Ask Customs whether the rule covers the particular bag you plan to bring; other plastic products have separate rules.",
+      "scope": "Reusable plastic bags under Art 5 and statutory exceptions; no all-plastics import ban or universal personal baggage permission.",
+      "type": "Scoped official guidance",
+      "authority": "New Caledonia government / Juridoc",
+      "url": "https://mobi-juridoc.gouv.nc/juridoc/jdtextes.nsf/859417E817C845FE4B2583A80017ED2D/%24file/Loi-du-pays_2019-2_du_21-01-2019_ChG.pdf?openelement=#page=4",
+      "checked": "2026-12-18"
     }
   ],
   "LC": [
@@ -18005,6 +22152,50 @@
       "authority": "govt.lc",
       "url": "https://www.govt.lc/services/export-health-certificate",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-248",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Saint Lucia prohibits importing covered obscene or indecent materials and particular publications or items associated with specified occult practices. Check the legal list for unusual items.",
+      "scope": "Goods in statutory prohibited import schedule only; no general religious-media restriction.",
+      "type": "Scoped official guidance",
+      "authority": "Attorney General Chambers of Saint Lucia",
+      "url": "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/customs-control-and-management-act/part-1-prohibited-imports",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-250",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange the veterinary import permit before taking a dog or cat to Saint Lucia. Follow the category-specific health and identification conditions and notify Veterinary Services of port, date, time and flight number at least three days in advance.",
+      "scope": "Saint Lucia dog/cat imports, category and origin-specific requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Lucia Veterinary and Livestock Services Division",
+      "url": "https://moaslu.govt.lc/wp-content/uploads/2023/08/Conditions-for-Dogs-Cats-2018.pdf#page=1",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0093",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before recreationally using a designated marine reserve in Saint Lucia, confirm written permission and applicable conditions with the Chief Fisheries Officer or your authorized operator. Fisheries Regulations require written authorization for use of marine reserves.",
+      "scope": "Saint Lucia designated marine reserves; recreational use, not all coastal waters or a universal permit to enter the island.",
+      "type": "Scoped official guidance",
+      "authority": "Attorney General Chambers, Saint Lucia",
+      "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/fisheries-act/section-1-01",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0587",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If your nationality requires Saint Lucia’s non-immigrant visa, the government's service directs applications to Immigration at least two weeks before departure. Its checklist includes passport, two certified photographs, return ticket, itinerary and proof of accommodation. Confirm passport-specific validity and visa status with Immigration before booking; airport applications are conditional and can be refused.",
+      "scope": "Visa-required foreign visitors applying under the non-immigrant visa process; no universal six-month passport rule or claim of visa on arrival.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Saint Lucia / Royal Saint Lucia Police Force",
+      "url": "https://www.govt.lc/services/apply-for-saint-lucia-Non-immigrant-visa",
+      "checked": "2026-12-18"
     }
   ],
   "GI": [
@@ -18152,6 +22343,17 @@
       "authority": "Tonga Ministry of Revenue and Customs",
       "url": "https://www.revenue.gov.to/duty-%20free-allowances",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-463",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a pet to Tonga, obtain the required written animal import permit before travel and confirm the species-specific conditions. Animals on arriving aircraft or ships must not be landed unless an inspector permits it; some species require prior Cabinet approval.",
+      "scope": "Tonga live-animal import and ship/aircraft landing; species-specific restrictions.",
+      "type": "Scoped official guidance",
+      "authority": "Kingdom of Tonga, Animal Diseases Act (2016 Revised Edition)",
+      "url": "https://tonga.tradeportal.org/media/AnimalDiseasesAct.pdf",
+      "checked": "2026-12-17"
     }
   ],
   "PS": [
@@ -18242,6 +22444,61 @@
       "authority": "moh.gov.ps",
       "url": "https://www.moh.gov.ps/portal/7-1999/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-364",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Palestinian telecommunications law requires a licence or permit to bring in, use or possess a radio station. Check whether your equipment is legally classified as one and confirm the separate entry rules with the relevant crossing authority.",
+      "scope": "Radio stations under Palestinian telecommunications law, not ordinary consumer electronics; actual crossing jurisdiction and territorial enforcement separate.",
+      "type": "Scoped official guidance",
+      "authority": "Palestinian Official Gazette",
+      "url": "https://mjr.ogb.gov.ps/Decrees/ViewText/32027",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0148",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before packing regulated plants, wood, or agricultural gear, confirm inspection, licence and phytosanitary-document requirements for your specific crossing. The Palestinian trade portal says the referenced plant regulations also apply to personal luggage.",
+      "scope": "Plant products and agricultural gear on routes covered by stated portal procedure; Israeli-controlled entry certification may apply, other crossings unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Palestinian Standards Institution / Palestinian trade portal",
+      "url": "https://www.portal.psc.ps/en/import/94.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0638",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For travel between Israel and the Palestinian territories, UK travel advice tells British travelers to keep their passport and Israeli immigration slip if issued and to check the restrictions at the particular crossing before attempting travel.",
+      "scope": "British travelers under UK FCDO advice, crossings between Israel and the Palestinian territories where applicable; no guarantee of authorization or safe passage.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0639",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "At crossings subject to Israeli customs controls, UK travel advice recommends declaring goods that may be prohibited, taxable or dutiable. Check the current Israeli customs rules for your exact item and route before packing.",
+      "scope": "Applicable crossing subject to Israeli customs controls; not a customs regime asserted across the whole Palestinian territory.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0640",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If your journey to the Palestinian territories includes entering Israel, Israeli embassy guidance allows travelers entering Israel to bring up to 90 days of medicines for personal use, except controlled narcotic and psychotropic substances. Check controlled medication requirements separately before packing.",
+      "scope": "Travelers actually entering Israel on an applicable route; no assertion of a Palestinian-wide medicine allowance or permission for controlled drugs.",
+      "type": "Scoped official guidance",
+      "authority": "Embassy of Israel in the Netherlands",
+      "url": "https://embassies.gov.il/netherlands/en/announcements/international-travel-controlled-substances-guidelines-travelers",
+      "checked": "2026-12-18"
     }
   ],
   "SM": [
@@ -18490,6 +22747,28 @@
       "authority": "ag.gov.ws",
       "url": "https://www.ag.gov.ws/wp-content/uploads/2024/02/Samoan-Antiquities-Ordinance-1954.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-499",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If taking a pet covered by the regulated-article definition to Samoa, obtain written biosecurity import permission before travel. Confirm eligibility, origin-specific conditions, notification and possible quarantine with the authority.",
+      "scope": "Samoa regulated animal introduction presenting pest/disease risks; conditions and prohibitions may vary.",
+      "type": "Scoped official guidance",
+      "authority": "Samoa Attorney General, Quarantine (Biosecurity) Act 2005",
+      "url": "https://www.ag.gov.ws/wp-content/uploads/2024/02/Quarantine-Biosecurity-Act-2005.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-498",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Submit Samoa’s drone permit application at least seven working days before the proposed flight; complete applications take at least five working days to process. The published leisure fee is WST100 per drone. Check aerodrome and other category-specific requirements.",
+      "scope": "Samoa recreational permit application lead time and fee; separate radio/import approval and no application-equals-permission claim.",
+      "type": "Scoped official guidance",
+      "authority": "Samoa Ministry of Works, Transport and Infrastructure",
+      "url": "https://www.mwti.gov.ws/wp-content/uploads/2026/03/Samoa-Drone-permit-application-300326-Rev-13.pdf",
+      "checked": "2026-12-17"
     }
   ],
   "YE": [
@@ -18536,6 +22815,17 @@
       "authority": "Yemen Customs Authority",
       "url": "https://www.yemen-customs.net/wp-content/uploads/2025/10/Customs-Law-No.-14-of-1990-and-its-amendments-by-Law-No.-12-of-2010.pdf#page=32",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-621",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Canada advises against travel to Yemen and warns against importing pornographic material. It also advises avoiding religious activities involving material that contradicts or challenges Islamic teachings. Check current travel guidance before considering travel.",
+      "scope": "Foreign-government consular advice on Yemen import and religious activities; no blanket restriction on all books or all religious material or independent statutory determination.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/yemen",
+      "checked": "2026-12-18"
     }
   ],
   "FK": [
@@ -18582,6 +22872,39 @@
       "authority": "legislation.gov.fk",
       "url": "https://legislation.gov.fk/download/pdf/fd20cbb9-28cb-499b-b797-912fcdfd3321/67c8c477-bc85-4456-a3ff-92edfc4e55a1/fiord-2015-13_2017-07-31.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-155",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Contact Stanley and Mount Pleasant airports before flying. Keep at least 150 ft from people, vehicles, vessels and buildings, and do not fly within airport or airfield boundaries. Review current Civil Aviation information before launch.",
+      "scope": "Falkland Islands aviation safety guidance only; separate landowner and wildlife/site permissions may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Falkland Islands Government Civil Aviation Department",
+      "url": "https://www.gov.fk/civilaviation/drones-suas/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0036",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before carrying substantial cash or monetary instruments into or out of the Falkland Islands, contact the Falkland Islands Customs and Immigration Service (+500 27340) to confirm which declaration requirements apply at your chosen crossing.",
+      "scope": "Falkland Islands entry/departure; verified official contact only, no threshold, equivalence, or specific form established.",
+      "type": "Scoped official advisory",
+      "authority": "Falkland Islands Customs and Immigration Service",
+      "url": "https://www.gov.fk/customs/contact-us/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0504",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Falkland Islands visitor permits are normally issued on arrival as a passport stamp for up to one month without senior referral. Apply in advance for longer visits, and check whether your nationality requires a visa before travel. A permit is not work authorization; confirm applicable exceptions and duration.",
+      "scope": "Falkland Islands ordinary visitor permit route; nationality-based visa requirement separate, not a universal visa-on-arrival guarantee.",
+      "type": "Scoped official guidance",
+      "authority": "Falkland Islands Government Customs & Immigration Service",
+      "url": "https://www.gov.fk/customs/visitor-permit/",
+      "checked": "2026-12-18"
     }
   ],
   "LA": [
@@ -18661,6 +22984,17 @@
       "authority": "Lao legislature via UNODC",
       "url": "https://sherloc.unodc.org/cld/en/legislation/lao/wildlife_and_aquatic_law_number_7na/section_v/article_52-53/article_52-53.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0089",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "The U.S. State Department reports that Lao currency may not be brought into or taken out of Laos, and that amounts equivalent to LAK 150,000,000 or more must be declared at both entry and exit. Check the current customs procedure before carrying reportable funds.",
+      "scope": "Laos entry and exit, U.S. consular guidance; foreign-currency equivalent declaration and separate local-currency restriction.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/laos.html",
+      "checked": "2026-12-18"
     }
   ],
   "X-BRG": [
@@ -18806,6 +23140,50 @@
       "authority": "gov.uk",
       "url": "https://www.gov.uk/government/publications/complying-with-sanctions-relating-to-banknotes/complying-with-sanctions-relating-to-banknotes",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-522",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Do not pack a civilian drone for a private trip to Brest or Grodno. Belarus decree 297 prohibits import by private individuals nationwide; permitted professional imports by organizations or individual entrepreneurs require aviation department authorization.",
+      "scope": "Belarus nationwide, including Brest and Grodno; private individual civilian UAV import versus professional import.",
+      "type": "Scoped official guidance",
+      "authority": "President of Belarus",
+      "url": "https://president.gov.by/ru/documents/ukaz-no-297-ot-25-sentyabrya-2023-g",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-523",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Individuals are prohibited from operating civilian drones under Belarus Decree 297, including in the Brest and Grodno regions. Business organizations and individual entrepreneurs are subject to separate regulated procedures.",
+      "scope": "Belarus national civilian drone operation rule applied to Brest/Grodno; no tourist/business exception inferred.",
+      "type": "Scoped official guidance",
+      "authority": "President of the Republic of Belarus",
+      "url": "https://president.gov.by/ru/documents/ukaz-no-297-ot-25-sentyabrya-2023-g",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-524",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For entry at the external EAEU border in Brest or Grodno, up to two dogs or cats for personal use qualify for the import-permit exception with a veterinary passport. Confirm current veterinary-control checkpoints and passport, health and vaccination conditions.",
+      "scope": "Belarus external EAEU border, Brest/Grodno; up to two personal-use dogs or cats.",
+      "type": "Scoped official guidance",
+      "authority": "Eurasian Economic Commission",
+      "url": "https://eec.eaeunion.org/comission/department/depsanmer/veterinarno-sanitarnye-mery/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%96%201.pdf#page=2",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-521",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "UK travel advice warns that Belarusian authorities may require travelers to unlock their phones and that designated media can expose users to legal risk. Check current advice about the material you carry or access before travel to Brest or Grodno.",
+      "scope": "Belarus national consular advice as applicable to Brest/Grodno, not independent legal determination, exact border-only rule or exhaustive media list.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
+      "checked": "2026-12-18"
     }
   ],
   "HR": [
@@ -19041,6 +23419,39 @@
       "authority": "nps.gov",
       "url": "https://www.nps.gov/viis/learn/management/compendium.htm",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-490",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "When importing a radio-equipped drone or controller, confirm that the exact device has a valid FCC equipment authorization or meets another permitted import condition. Check territorial baggage clearance separately.",
+      "scope": "the U.S. Virgin Islands; federally regulated radio-frequency equipment entering from abroad; model-specific status and applicable exemptions, not domestic carriage or flight permission.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Federal Communications Commission",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-K/section-2.1204",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0204",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid wearing U.S. armed forces or Public Health Service uniforms or distinctive uniform parts without legal authorization in the U.S. Virgin Islands. Federal law restricts unauthorized wearing; this does not establish an ordinary camouflage baggage prohibition.",
+      "scope": "U.S. federal law in USVI, unauthorized wearing of specified uniform articles, not ordinary personal baggage.",
+      "type": "Scoped official guidance",
+      "authority": "United States Office of Law Revision Counsel",
+      "url": "https://uscode.house.gov/us/usc/119-136/t18/s702/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0206",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Plan to carry a reusable shopping bag. Virgin Islands Act 7938 restricts businesses from distributing defined plastic checkout bags and non-recyclable paper bags at retail checkout, subject to exceptions. Check retailer policy; this is not a passenger-baggage ban.",
+      "scope": "US Virgin Islands retail checkout bags; defined exemptions; not a general plastics import rule.",
+      "type": "Scoped official guidance",
+      "authority": "Virgin Islands Legislature / Virgin Islands Waste Management Authority",
+      "url": "https://www.viwma.org/images/PDFDOCS/plasticbagban.pdf#page=3",
+      "checked": "2026-12-18"
     }
   ],
   "FJ": [
@@ -19142,6 +23553,28 @@
       "authority": "frcs.org.fj",
       "url": "https://frcs.org.fj/our-services/customs/travellers/departing-the-country/currency-declaration-3-2/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-152",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Do not import goods prohibited by Fiji customs as obscene or indecent; check unclear items with Fiji Customs.",
+      "scope": "Covered goods under customs schedule; digital-only files and routine inspection not established.",
+      "type": "Scoped official guidance",
+      "authority": "Fiji Revenue and Customs Service",
+      "url": "https://www.frcs.org.fj/wp-content/uploads/2012/10/CUSTOMS-PROHIBITED-IMPORTS-AND-EXPORTS-REGULATIONS-1986-REVISED-29.01.pdf#page=4",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-153",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a drone into Fiji, arrange the applicable import licence with the Civil Aviation Authority of Fiji (CAAF): Fiji Revenue and Customs passenger guidance lists drones as restricted imports requiring a CAAF licence. Confirm procedure for temporary visitor baggage and arrange separate flying approval as needed.",
+      "scope": "Fiji passenger import guidance, restricted drones; no blanket exemption for temporarily carried drones, no inference about transit or operation.",
+      "type": "Scoped official guidance",
+      "authority": "Fiji Revenue and Customs Service, SIG 2025-09 paragraphs 51–52",
+      "url": "https://frcs.org.fj/wp-content/uploads/2025/04/SIG-2025-09-Code-218-218A-219-and-291A.pdf",
+      "checked": "2026-12-17"
     }
   ],
   "X-SAL": [
@@ -19353,6 +23786,50 @@
       "authority": "minambiente.gov.co",
       "url": "https://www.minambiente.gov.co/tramites-y-servicios/mas-informacion-permisos-cites/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-582",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For an international arrival into Colombia, the DIAN passenger guidance allows up to three mobile phones as personal effects, subject to customs allowances. Declare their IMEI and value in Form 530. Confirm your actual route, particularly if traveling onward from San Andrés.",
+      "scope": "External arrivals into Colombia, including relevant San Andrés itineraries; not domestic flights or separate island-departure customs rules.",
+      "type": "Scoped official guidance",
+      "authority": "Colombia DIAN",
+      "url": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Modalidad-viajeros.aspx",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-579",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "For an international arrival at San Andrés or Leticia, do not carry a drone covered by DIAN's restricted import rules. DIAN restricts entry/import of these goods to Bogotá El Dorado and Cartagena jurisdiction ports, with ordinary import formalities rather than traveler import. Ask DIAN about your specific item and any documented reimport before packing.",
+      "scope": "Covered Colombian drone imports at external customs arrivals (including San Andrés/Leticia), not domestic travel or blanket guidance for documented Colombian reimport.",
+      "type": "Scoped official guidance",
+      "authority": "Colombia DIAN",
+      "url": "https://www.dian.gov.co/Prensa/Paginas/NG-DIAN-actualiza-disposiciones-y-fortalece-el-control-aduanero-para-el-ingreso-e-importacion-de-drones-al-pais.aspx",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-580",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Obtain prior authorization from Colombia’s national parks authority before drone use in Amacayacu National Natural Park.",
+      "scope": "Amacayacu National Natural Park only, for relevant Leticia itineraries; no rule inferred for San Andrés.",
+      "type": "Scoped official guidance",
+      "authority": "Parques Nacionales Naturales de Colombia",
+      "url": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-amacayacu/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-581",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For domestic travel within Colombia with a dog or cat, ICA says its Sanitary Inspection Certificate (CIS) is not required. Confirm your carrier and local rules; international arrival into Colombia is a separate process.",
+      "scope": "Domestic Colombian routes only, including applicable domestic onward travel, not foreign entry or international transit.",
+      "type": "Scoped official guidance",
+      "authority": "Instituto Colombiano Agropecuario (ICA)",
+      "url": "https://www.ica.gov.co/areas/proteccion-fronteriza/cuarentena/importacion-y-exportacion/requisitos-para-importar-mascotas/movilizacion-a-nivel-nacional-de-perros-y-gatos",
+      "checked": "2026-12-18"
     }
   ],
   "IO": [
@@ -19399,6 +23876,83 @@
       "authority": "biot.gov.io",
       "url": "https://www.biot.gov.io/news/new-protection-for-biots-heritage-sites/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-217",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "If permitted to travel to the British Indian Ocean Territory, avoid bringing prohibited drug-promoting or obscene materials unless specifically permitted by a Customs and Immigration Officer. Check current territorial rules and access in advance.",
+      "scope": "Authorized BIOT arrivals under the published 2024 order; verify current territorial administration and access before travel.",
+      "type": "Scoped official guidance",
+      "authority": "BIOT Official Gazette, Prohibited Imports and Exports Control Order 2024",
+      "url": "https://www.biot.gov.io/wp-content/uploads/2024-BIOT-Gazette-Vol-LVI-Issue-VI.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-218",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Do not bring a drone into the British Indian Ocean Territory without express permission from a Customs and Immigration Officer. The territory's 2024 control order lists all UAV types among prohibited imports; a visiting vessel permit alone does not establish an import exception.",
+      "scope": "BIOT territorial prohibited import schedule and express customs permission; only authorized access, not a statement about operation or other jurisdictions.",
+      "type": "Scoped official guidance",
+      "authority": "BIOT official gazette",
+      "url": "https://www.biot.gov.io/wp-content/uploads/2024-BIOT-Gazette-Vol-LVI-Issue-VI.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-219",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Under BIOT’s general visiting permit conditions, keep drones appropriately stowed and do not operate them while in BIOT waters. A vessel permit does not itself authorize drone imports.",
+      "scope": "BIOT visiting vessel permit conditions in territorial waters; not a statement about other jurisdictions or general entry eligibility.",
+      "type": "Scoped official guidance",
+      "authority": "British Indian Ocean Territory Administration",
+      "url": "https://www.biot.gov.io/visiting/permits/general-permit-conditions/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-220",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For an authorized visiting vessel in BIOT, household pets may remain aboard, but are not allowed to leave the vessel even where permission to moor has been granted. Confirm the current permit regime and applicability before sailing.",
+      "scope": "BIOT authorized visiting vessel permit conditions, household pets onboard; no assumption of general territorial entry.",
+      "type": "Scoped official guidance",
+      "authority": "British Indian Ocean Territory Administration",
+      "url": "https://www.biot.gov.io/visiting/permits/general-permit-conditions/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0569",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "BIOT is not a tourist destination. If safe passage across the Indian Ocean requires a permitted Outer Islands yacht stop, submit the visitor and visiting-vessel application at least eight weeks ahead. Include passport copies valid at least six months from planned entry and required insurance evidence. Approval is discretionary and Diego Garcia access is separately restricted.",
+      "scope": "Authorized yacht mooring for safe passage only, not tourism or universal entry filing.",
+      "type": "Scoped official guidance",
+      "authority": "British Indian Ocean Territory Administration",
+      "url": "https://www.biot.gov.io/visiting/permits/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0570",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "For permitted BIOT yacht visits, clean the hull before arrival, inspect containers and wash produce, store food in rodent-proof containers, and check equipment and clothing before landing. Do not introduce non-native plants or animals or carry fresh food ashore. Pets must remain aboard.",
+      "scope": "Approved BIOT yachts only; invasion-prevention rules rather than broad commercial import clearance.",
+      "type": "Scoped official guidance",
+      "authority": "British Indian Ocean Territory Administration",
+      "url": "https://www.biot.gov.io/wp-content/uploads/20240531-BIOT-Guidance-For-Yachts-1.pdf#page=8",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0571",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "For an authorized BIOT yacht mooring application, arrange medical evacuation insurance of at least US$100,000 per person and separate wreck recovery, clean-up and removal insurance covering BIOT. Supply documentary proof in English in advance, as required by the permit process.",
+      "scope": "Approved yacht safe-passage mooring applications only; distinct policy types, not ordinary tourist entry insurance.",
+      "type": "Scoped official guidance",
+      "authority": "British Indian Ocean Territory Administration",
+      "url": "https://www.biot.gov.io/visiting/permits/",
+      "checked": "2026-12-18"
     }
   ],
   "EC": [
@@ -19544,6 +24098,50 @@
       "authority": "gob.ec",
       "url": "https://www.gob.ec/mae/tramites/emision-permiso-exportacion-especimenes-vida-silvestre-elementos-constitutivos-muestras-biologicas-fines-comerciales-listados-convencion-comercio-internacional-especies-amenazadas-flora-fauna-silvestre",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-140",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Review Ecuador DGAC’s RDAC 101 and CA-101A to identify registration, flight category and any special flight authorization for your intended flight. Check site and foreign-operator eligibility separately.",
+      "scope": "Civil drone operations in Ecuador; conditional procedures, not blanket registration/permission or park access.",
+      "type": "Scoped official guidance",
+      "authority": "Ecuador Directorate General of Civil Aviation",
+      "url": "https://www.aviacioncivil.gob.ec/normativa-uas-drones/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-141",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For a dog or cat entering continental Ecuador, obtain the origin-country official or endorsed export veterinary certificate issued within ten calendar days before entry, in Spanish or English. Check current vaccination, identification, age and treatment conditions.",
+      "scope": "Continental Ecuador; conventional pets, not Galápagos.",
+      "type": "Scoped official guidance",
+      "authority": "Agrocalidad, Ecuador",
+      "url": "https://www.agrocalidad.gob.ec/wp-content/uploads/2024/06/5-6-2024-resolucion-150-SCC-final.pdf#page=3",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-138",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "When arriving with ordinary personal books, magazines or printed documents, they are treated as personal effects if quantity and value are noncommercial. Consult Customs for unusually large quantities or items subject to specific restrictions.",
+      "scope": "Ecuador accompanying passenger/family personal effects, quantity and value noncommercial.",
+      "type": "Scoped official guidance",
+      "authority": "Ecuador National Customs Service (SENAE)",
+      "url": "https://www.aduana.gob.ec/gacnorm/data/2026/05/04/10/SENAE-SENAE-2026-0041-RE.pdf#page=9",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0487",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "If arriving in Ecuador by air with taxable goods beyond the personal-effects allowance, complete the electronic Customs Registration Form (FRA) and present your QR code or PDF and passport at Customs. Follow directions for inspection and payment; goods subject to restrictions need separate confirmation.",
+      "scope": "International air passenger goods taxable under SENAE personal-effects rules; not currency threshold or advance submission timing.",
+      "type": "Scoped official guidance",
+      "authority": "Ecuador National Customs Service (SENAE)",
+      "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
+      "checked": "2026-12-18"
     }
   ],
   "SB": [
@@ -19612,6 +24210,28 @@
       "authority": "parliament.gov.sb",
       "url": "https://parliament.gov.sb/files/legislation/Acts/2017/Wildlife%20Protection%20and%20Management%20(Amendment)%20Act%202017.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-378",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Check Solomon Islands CAASI Part 101 operating rules and applicable aircraft-registration requirements. Drones above 25 kg fall under the separate Part 102 certification process.",
+      "scope": "Civil drone rules/registration pathways; no foreign eligibility or universal registration claim.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Authority of Solomon Islands",
+      "url": "https://caasi.gov.sb/services/flight-standard/unmanned-aerial-vehicles",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-379",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a dog or cat into the Solomon Islands, obtain the Biosecurity import permit and have its veterinary certificate completed and endorsed by an official veterinarian in the exporting country. Confirm the origin-specific conditions and quarantine arrangements.",
+      "scope": "Solomon Islands dog/cat imports; origin-specific requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Biosecurity Solomon Islands",
+      "url": "https://www.biosecurity.gov.sb/Importers/faq-importers-and-arrivals",
+      "checked": "2026-12-17"
     }
   ],
   "LB": [
@@ -19702,6 +24322,50 @@
       "authority": "travel.gc.ca",
       "url": "https://travel.gc.ca/destinations/lebanon",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-247",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs/cats traveling from the United States to Lebanon, arrange microchip, required rabies and other vaccinations, and a veterinary certificate within the ten days before travel. The Lebanese embassy advises obtaining the import permit from customs upon arrival.",
+      "scope": "US-to-Lebanon dogs/cats only; verify endorsement/carrier rules; no universal origin or species claim.",
+      "type": "Scoped official guidance",
+      "authority": "Embassy of Lebanon in Washington DC",
+      "url": "https://www.lebanonembassyus.org/consular-services/other/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0091",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Lebanese Customs provides an arrival declaration form for people bringing covered cash or negotiable instruments worth more than US$15,000 or the equivalent in other currencies. Complete the required declaration when arriving with covered funds above that amount.",
+      "scope": "Lebanon arrival only; declaration of covered currency and negotiable instruments; outbound procedures not established.",
+      "type": "Scoped official guidance",
+      "authority": "Lebanese Customs",
+      "url": "https://www.customs.gov.lb/files/Traveler_Guide/DeclarationOfMoney_Ar.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0585",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If visiting Lebanon as a tourist under General Security’s Article 2, Section 1 visa provision, communicate your current address to General Security and notify them if it changes. Check with your arrival authority how to supply it; the guidance does not identify a universal arrival card.",
+      "scope": "Foreign tourists from nationalities listed in Article 2 Section 1, including the UK, USA, Canada and Australia; nationality and status exceptions apply.",
+      "type": "Scoped official guidance",
+      "authority": "Lebanese General Security",
+      "url": "https://general-security.gov.lb/en/posts/38",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0586",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Lebanon's tourist visa procedures differ by nationality. For travelers applying under General Security Article 8's tourist provision, the checklist includes round-trip air travel, a hotel booking or residential address and contact number, and US$2,000 or a certified check of that value. Confirm with General Security whether Article 8 applies to your passport or you qualify for a separate provision before travel.",
+      "scope": "Article 8 tourist visa route for listed nationalities (e.g. Morocco, Tunisia, Egypt, Comoros); holders of visas granted abroad by a Lebanese mission or by General Security exempt per source; not all travelers' entry-funds rule.",
+      "type": "Scoped official guidance",
+      "authority": "Lebanese General Security",
+      "url": "https://general-security.gov.lb/en/posts/38",
+      "checked": "2026-12-18"
     }
   ],
   "KP": [
@@ -19759,6 +24423,39 @@
       "authority": "iata.org",
       "url": "https://www.iata.org/batteries",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-235",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Australia advises against travel to North Korea. Its consular guidance warns against carrying South Korean content, religious, political or pornographic items and says all published material and electronic devices must be declared on arrival.",
+      "scope": "Australian consular advice for arrivals into North Korea; no independent North Korean legal classification or media format determination.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Foreign Affairs and Trade, Smartraveller",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/north-korea-democratic-peoples-republic-korea",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0083",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "U.S. passports are not valid for travel to, within or through North Korea without a special validation. The U.S. State Department issues these only in limited national-interest cases; most allow one round trip within 365 days. Validation is not North Korean entry permission.",
+      "scope": "U.S. passport holders traveling to, within or through North Korea; separate from DPRK entry authorization.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Department of State, Passport Services",
+      "url": "https://travel.state.gov/en/passports/apply/unique-needs/special-validation.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0084",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "The U.S. State Department recommends carrying prescription medicines in their original packaging with the doctor's prescription. It reports that North Korean customs generally permit most prescription medicines, but does not identify exceptions; verify whether your specific medicines can enter before travel.",
+      "scope": "US consular guidance on personal prescription medicines for a proposed North Korea visit; does not establish permission for a specific substance.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/north-korea.html",
+      "checked": "2026-12-18"
     }
   ],
   "AZ": [
@@ -19882,6 +24579,17 @@
       "authority": "eco.gov.az",
       "url": "https://www.eco.gov.az/az/biomuxteliflik/cites-icaze-sertifikatinin-alinmasi-ucun-lazim-olan-senedlerin-siyahisi",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0340",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Azerbaijan Customs lists up to 30 kg of assorted food products under its adult traveler concessions. That figure does not settle plant-health or animal-health restrictions on specific foods, so confirm admissibility with the relevant food-safety authorities before packing.",
+      "scope": "Azerbaijan adult traveler customs concession on food quantity; not universal sanitary clearance.",
+      "type": "Scoped official advisory",
+      "authority": "Azerbaijan State Customs Committee",
+      "url": "https://customs.gov.az/en/ferdler-ucun/fiziki-sexsler-ucun-melumat",
+      "checked": "2026-12-18"
     }
   ],
   "HT": [
@@ -19961,6 +24669,28 @@
       "authority": "mde.gouv.ht",
       "url": "https://www.mde.gouv.ht/index.php/fr/agence-nationale-des-aires-protegees",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-206",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Ask Haiti Customs whether your drone can qualify for temporary admission as personal baggage. The customs code allows conditional temporary duty relief for travelers’ personal effects, but prohibited goods are excluded.",
+      "scope": "Temporary personal baggage into Haiti; no drone-specific clearance established; separate aircraft operating permission.",
+      "type": "Scoped official guidance",
+      "authority": "Haiti Customs Administration",
+      "url": "https://www.douane.gouv.ht/wp-content/uploads/2025/01/decret_portant_code_des_douanes-2023.pdf#page=54",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-207",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "French government travel advice for Haiti directs travelers with a pet to carry its identity papers, up-to-date rabies vaccination record and the rabies antibody test result. Confirm pet import permit, certification and inspection arrangements with Haiti’s veterinary quarantine authority.",
+      "scope": "France travel advisory to French travelers; quarantine exceptions, health certificate timing and other origins not asserted.",
+      "type": "Scoped official guidance",
+      "authority": "French Ministry for Europe and Foreign Affairs",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/haiti/conseils-aux-voyageurs-entree-sejour",
+      "checked": "2026-12-18"
     }
   ],
   "GW": [
@@ -20007,6 +24737,50 @@
       "authority": "alfandegas.mef.gw",
       "url": "https://alfandegas.mef.gw/sobre/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-194",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before importing specialist transmitter-receiver apparatus, ask Guinea-Bissau Customs whether your model falls within the listed equipment requiring Ministry of Interior authorization and obtain it if required.",
+      "scope": "Listed transmitter-receiver imports; temporary accompanied applicability to be confirmed, no ordinary personal handset rule.",
+      "type": "Scoped official guidance",
+      "authority": "Guinea-Bissau Customs",
+      "url": "https://alfandegas.mef.gw/requisitos-especiais-para-alguns-produtos/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-193",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Guinea-Bissau Customs lists sanitary certificates for live-animal imports. Before taking your pet, ask the veterinary/customs authority which certificate, permits and vaccinations apply to your species and route.",
+      "scope": "General live-animal customs procedure; pet-specific vaccination, accompaniment, exemptions not confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Guinea-Bissau Customs",
+      "url": "https://alfandegas.mef.gw/requisitos-especiais-para-alguns-produtos/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0051",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "IBAP publishes visitor and activity fees for its covered protected areas and lists its Bissau headquarters as a place to ask about or pay fees. Confirm the current fee, access conditions and required permissions for your park and activity before leaving.",
+      "scope": "Guinea-Bissau protected areas covered by IBAP management arrangements; no current fee amount or general permit rule verified.",
+      "type": "Scoped official advisory",
+      "authority": "Institute for Biodiversity and Protected Areas (IBAP)",
+      "url": "https://ecoturismo.ibapgbissau.org/documentos/home/PAGAMENTO%20DAS%20TAXAS.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0055",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For TAP-operated flights, pack no more than two lithium power banks, each rated at most 100 Wh, in cabin baggage. Store under the seat in front or in the seat pocket; use protective packaging and insulate exposed terminals. Do not charge or use them in flight. Confirm other operators separately.",
+      "scope": "TAP-operated legs of a Guinea-Bissau itinerary only; not Guinea-Bissau national law.",
+      "type": "Scoped official guidance",
+      "authority": "TAP Air Portugal",
+      "url": "https://www.flytap.com/en-ru/information/baggage/dangerous-items",
+      "checked": "2026-12-18"
     }
   ],
   "BJ": [
@@ -20200,6 +24974,28 @@
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-specimens-proteges-cites",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-167",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If traveling from the United States to French Guiana with a dog or cat, APHIS describes valid rabies vaccination documentation signed by a licensed veterinarian and vaccination timing based on the vaccination history. Confirm all current certificate and import conditions with the destination veterinary service before departure.",
+      "scope": "US-origin dogs and cats; only the supported rabies documentation requirement, not an exemption from additional France/EU certificates.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-french-guyana",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0520",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "French Guiana is outside the Schengen area. If a visa is required for your nationality and status, obtain the applicable overseas-territory visa and separately check Schengen entry or transit requirements for any connection in European France.",
+      "scope": "French Guiana overseas visa jurisdiction; nationality/status-specific exemptions remain applicable.",
+      "type": "Scoped official guidance",
+      "authority": "France-Visas",
+      "url": "https://www.france-visas.gouv.fr/en/la-france-dans-l-espace-schengen",
+      "checked": "2026-12-18"
     }
   ],
   "KW": [
@@ -20268,6 +25064,50 @@
       "authority": "Kuwait General Administration of Customs",
       "url": "https://www.customs.gov.kw/Currency",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s18-specialist-239",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Kuwait prohibits importing pornographic materials, according to U.S. official trade guidance; consult Kuwait Customs for an item-specific decision.",
+      "scope": "Covered imported goods; broader publication classes and digital scope deferred.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/kuwait-prohibited-and-restricted-imports",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-240",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a drone or covered parts into Kuwait, obtain the required civil aviation authority permit and Interior Ministry approval. Verify current procedure with the authorities before packing.",
+      "scope": "Kuwait civil drones and components covered by decree-law 89/2026; no passenger or visitor exception established.",
+      "type": "Scoped official guidance",
+      "authority": "Kuwait Ministry of Justice institute legal bulletin",
+      "url": "https://www.kijls.moj.gov.kw/ar/sections/section4/sub3_section4/Releases/Issues/%D8%A7%D9%83%D8%AA%D9%88%D8%A8%D8%B12026.pdf#page=44",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-241",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Obtain the required prior approval before operating a drone in Kuwait, including aerial photography or filming. Confirm the current local licensing, operator eligibility and location rules with Kuwaiti authorities.",
+      "scope": "Kuwait operating approval based on official foreign travel advisory; import clearance and local implementing law details not established here.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Department of Foreign Affairs and Trade (Smartraveller)",
+      "url": "https://www.smartraveller.gov.au/destinations/middle-east/kuwait",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-242",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before packing specialist communications equipment, check its type approval status with CITRA and ask what clearance is needed for your personal-use device.",
+      "scope": "Telecommunications model approval and noncommercial clearance; no blanket approval requirement for ordinary personal phones or commercial invoice requirements for all travelers.",
+      "type": "Scoped official guidance",
+      "authority": "Kuwait CITRA",
+      "url": "https://www.citra.gov.kw/sites/en/Pages/CategoriesParagraphs/AdoptingQuality.aspx",
+      "checked": "2026-12-18"
     }
   ],
   "MS": [
@@ -20369,6 +25209,50 @@
       "authority": "gov.ms",
       "url": "https://www.gov.ms/wp-content/uploads/2020/06/Conservation-and-Environmental-Management-Act-1.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-304",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Contact John A. Osborne Airport before operating a drone in Montserrat. Follow ASSI operating and airspace rules; avoid crowded areas and keep clear of people and buildings.",
+      "scope": "Montserrat civil drone operation; airport contact does not itself authorize flight or entry to restricted areas.",
+      "type": "Scoped official guidance",
+      "authority": "Montserrat Tourism Authority",
+      "url": "https://www.visitmontserrat.com/drones/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-305",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For amateur, citizen-band or family-radio operation in Montserrat, ask the communications authority about the applicable operating licence before packing. Its published rules contain an application procedure and request relevant qualifications and existing licences where applicable.",
+      "scope": "Radio operation in Montserrat, land-based personal radio services; not all consumer devices or customs carriage. Confirm any current exemptions.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montserrat",
+      "url": "https://www.gov.ms/wp-content/uploads/2020/06/Info-communications-Act.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0614",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Before arriving in Montserrat, complete the online immigration and customs form during the 72-hour window before travel and keep the saved or printed confirmation for officials. Check the current portal and alternative arrangements with the immigration authorities if you cannot access it.",
+      "scope": "Montserrat arriving passenger immigration/customs process; not a visa determination or guarantee kiosks are currently available.",
+      "type": "Scoped official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/montserrat/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0616",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "For a visit on a full British citizen passport from the UK, UK travel advice says Montserrat permits up to 180 days without a visa and requires a passport valid throughout the stay. Check the separate entry rules of countries through which you travel.",
+      "scope": "Full British citizen passport holders traveling from UK for eligible short visits; passport-specific, not work or transit-country permission.",
+      "type": "Scoped official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/montserrat/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "KN": [
@@ -20448,6 +25332,17 @@
       "authority": "brimstonehillfortress.org",
       "url": "https://www.brimstonehillfortress.org/visit/hours-admission/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-234",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a dog or cat to Saint Kitts and Nevis, apply for import permission and arrange identification and applicable veterinary certification. The protocol distinguishes rabies-endemic origin from rabies-free origin; check rabies tests, vaccination, quarantine and new-entry conditions for the actual route.",
+      "scope": "Saint Kitts and Nevis dogs/cats; origin and entry-status categories within protocol.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Kitts and Nevis Veterinary Services, protocol via USDA APHIS",
+      "url": "https://www.aphis.usda.gov/sites/default/files/st-kitts-nevis-dog-cat-protocol.pdf",
+      "checked": "2026-12-17"
     }
   ],
   "X-ASH": [
@@ -20516,6 +25411,61 @@
       "authority": "abf.gov.au",
       "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2024-38.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-516",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Avoid taking pets into the Ashmore Reef reserve, consistent with Australian Government biosecurity visitor guidance. If planning to remain aboard a vessel in an authorized area, confirm the specific animal and access arrangements with Parks Australia before traveling.",
+      "scope": "Ashmore reserve visitor guidance, not a blanket statutory animal import ban for every vessel or permit outcome and not Cartier access permission.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Climate Change, Energy, the Environment and Water",
+      "url": "https://www.dcceew.gov.au/sites/default/files/documents/ashmore-reserves.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0220",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "For an authorized tourism or general-use activity in Ashmore Reef Marine Park, ask the operator for the required island biosecurity briefing and prepare equipment as instructed before embarking. Check any requirements for a private visit separately with Parks Australia.",
+      "scope": "Authorized activities covered by island-access guideline at Ashmore Reef Marine Park; not blanket entry permission or universal private visitor requirements.",
+      "type": "Scoped official advisory",
+      "authority": "Parks Australia",
+      "url": "https://australianmarineparks.gov.au/static/2ea34f9e9eab525d42b187b163cd4801/amp-document-amp-guideline-tourism-and-general-use-island-access.pdf#page=6",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0222",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If your itinerary crosses Australia’s international border, declare cash totaling A$10,000 or more, including equivalent foreign currency. Ask AUSTRAC about other monetary instruments and how an itinerary with only Ashmore or Cartier offshore stops is handled.",
+      "scope": "Australian international border only, not every voyage to Ashmore and Cartier.",
+      "type": "Scoped official guidance",
+      "authority": "AUSTRAC",
+      "url": "https://www.austrac.gov.au/general-public/moving-money-overseas",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0225",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Plan to keep disposable plastic, packaging and other waste aboard until it can be disposed of lawfully at an appropriate facility. Australian Government Ashmore visitor guidance says not to release waste or pollutant liquids; confirm current park and vessel rules for your itinerary.",
+      "scope": "Ashmore reserve visitor waste guidance; not a general possession/import ban or Cartier landing permission.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Climate Change, Energy, the Environment and Water",
+      "url": "https://www.dcceew.gov.au/sites/default/files/documents/ashmore-reserves.pdf#page=3",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0226",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "If your trip enters mainland Australia from overseas by ship or aircraft, check the TGA traveller exemption for vaping goods. Ordinary eligible travellers may bring for personal use up to two vapes, 20 cartridges/capsules/pods and 200 mL of vape liquid. Confirm all conditions and any separate prescription exception or vessel rules before packing.",
+      "scope": "Actual mainland Australian international entry leg; personal-use traveller exemption; not offshore-only voyaging or retail permission.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Therapeutic Goods Administration",
+      "url": "https://www.tga.gov.au/resources/guidance/possession-and-supply-exemptions-vaping-goods",
+      "checked": "2026-12-18"
     }
   ],
   "CI": [
@@ -20595,6 +25545,61 @@
       "authority": "eauxetforets.gouv.ci",
       "url": "https://eauxetforets.gouv.ci/sites/default/files/communique/rapport_risque_secteur_eaux_et_forets_2019.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-095",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Obtain formal ANAC authorization before operating a covered civil drone in Côte d’Ivoire. Nonresident visitors should confirm their registration and operator eligibility with ANAC before planning a flight.",
+      "scope": "RACI 3009 civil RPA covered operations; visitor approval pathway not established; not customs import.",
+      "type": "Scoped official guidance",
+      "authority": "Autorité Nationale de l’Aviation Civile, Côte d’Ivoire",
+      "url": "https://cms21.anac.ci/uploads/2023-05-17/RACI_3009_Ed03_Amd02.pdf#page=45",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-096",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs and cats from the United States to Côte d’Ivoire, obtain a veterinary import permit, a current rabies certificate and the health certificate issued by an accredited vet and endorsed by APHIS within 10 days of travel. First rabies doses or overdue boosters require at least 21 days before travel.",
+      "scope": "US-origin dog/cat entry only.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ivory-coast",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0434",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Current UK travel guidance reports that during Ebola-related controls, travellers going to or through Côte d’Ivoire from another African country must complete the online Destination Côte d’Ivoire health declaration before arrival and present the generated QR code. Check current risk-based screening and route requirements again before departure.",
+      "scope": "Travel into or transit through Côte d’Ivoire from another African country during current outbreak controls; not universal arrival form.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office; Côte d’Ivoire INHP health portal",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0435",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If packing animal-origin food or other animal products for Côte d’Ivoire, consult its veterinary services in advance about the required authorization. Customs circular 2212 states that covered imports require prior veterinary-service approval. Check the application to your specific passenger baggage item and any exemptions before bringing it.",
+      "scope": "Covered import categories; passenger-use exceptions and quantities not established.",
+      "type": "Scoped official advisory",
+      "authority": "Côte d’Ivoire Customs",
+      "url": "https://www.douanes.ci/sites/default/files/base_documentaire/c_2212.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0436",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "At Customs in Côte d’Ivoire, take baggage to the designated inspection area, open it as required and wait for Customs clearance before removing it. Check declaration and import controls for any restricted or dutiable goods.",
+      "scope": "Traveler baggage inspection/clearance under Customs Code article 161; not a duty allowance or travel-document rule.",
+      "type": "Scoped official guidance",
+      "authority": "Côte d’Ivoire Customs, Law No. 2022-975",
+      "url": "https://www.douanes.ci/sites/default/files/code_de_douanes/Code_des_Douanes_Partie_Partie_Legis.pdf#page=25",
+      "checked": "2026-12-18"
     }
   ],
   "VE": [
@@ -20751,6 +25756,50 @@
       "authority": "faolex.fao.org",
       "url": "https://faolex.fao.org/docs/pdf/ven168026.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-485",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If traveling from France to Venezuela with a pet, arrange the listed original and copy of current international health and vaccination certificates, rabies and parasite-treatment documentation and microchip identification. Check the consulate’s restricted-dog-breed rules before departure.",
+      "scope": "France-origin consular pet guidance only; do not assume other origins or species.",
+      "type": "Scoped official guidance",
+      "authority": "Venezuelan Embassy in France",
+      "url": "https://francia.consuladovenezuela.org/?page_id=162",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-483",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Venezuela’s INAC operates a notification system for incoming and outgoing remotely piloted aircraft. Contact INAC to confirm whether and how to notify entry of your drone before travel.",
+      "scope": "Venezuela; specific INAC notification portal, not blanket mandatory clearance or permission to fly.",
+      "type": "Scoped official guidance",
+      "authority": "Venezuela National Institute of Civil Aeronautics (INAC)",
+      "url": "https://aplt.inac.gob.ve/sirpa/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-484",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "For academic drone filming in parks covered by INPARQUES, obtain the National Civil Aviation Institute (INAC) permission required by the park filming application. Confirm applicable park approval and project conditions.",
+      "scope": "Academic protected-area filming only, not recreational drone flights or general filming permit.",
+      "type": "Scoped official guidance",
+      "authority": "Instituto Nacional de Parques, Venezuela",
+      "url": "https://www.inparques.gob.ve/wp-content/uploads/2019/01/ACADEMICOS.pdf#page=2",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0201",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If using a private recreational boat within Morrocoy National Park’s marine areas, arrange the INPARQUES navigation permit; the published procedure lists the vessel owner’s ID, valid navigation license and conservation payment. For high-mountain expeditions to glaciated Sierra Nevada peaks, confirm the required registration, equipment inspection and itinerary with the park.",
+      "scope": "Named parks and recreational activities only; not Canaima ordinary entry or commercial filming, not visa.",
+      "type": "Scoped official guidance",
+      "authority": "Venezuela National Parks Institute (INPARQUES)",
+      "url": "https://www.inparques.gob.ve/tramites.html",
+      "checked": "2026-12-18"
     }
   ],
   "GG": [
@@ -20885,6 +25934,72 @@
       "authority": "faolex.fao.org",
       "url": "https://faolex.fao.org/docs/pdf/gue221862.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-169",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Check Guernsey’s drone code and operating site before flying; maintain visual sight, observe camera-drone distance rules, and obtain any required air traffic control, harbour or commercial aerial-work permission.",
+      "scope": "Guernsey Island, not a substitution for Alderney or Sark rules; airport and maritime restrictions separate.",
+      "type": "Scoped official guidance",
+      "authority": "Guernsey Ports / Guernsey Airport",
+      "url": "https://www.airport.gg/sites/default/files/uploads/Campaign%20Poster%20Drones%20-%20Guernsey%20c%20Guernsey%20Ports.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-171",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For portable maritime VHF, ensure your ship or portable radio licence and operator credentials cover the equipment and use it aboard a vessel or tender except in an emergency.",
+      "scope": "Maritime VHF operation in Guernsey waters under relevant Ofcom licence, not import.",
+      "type": "Scoped official guidance",
+      "authority": "Ofcom",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/manage-your-licence/ships/ship-licence-terms-and-conditions-earth-station.pdf?v=328750#page=7",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-170",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Guernsey tourism guidance indicates pets arriving from the UK, other Channel Islands or Isle of Man generally do not need a pet passport, except dangerous or endangered-species animals. Confirm the exact route, species and carrier before travel.",
+      "scope": "Direct arrivals from listed areas; do not infer eligibility for indirect routes, other origins or restricted animals.",
+      "type": "Scoped official guidance",
+      "authority": "States of Guernsey / VisitGuernsey",
+      "url": "https://www.visitguernsey.com/planning/useful-information/visiting-with-your-pet/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0040",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "A 2024 MONEYVAL assessment reports that travelers arriving in the Bailiwick of Guernsey carrying cash or covered bearer negotiable instruments above £10,000 must declare them to the Guernsey Border Agency. Confirm the current threshold, required form and approved port for your route before traveling.",
+      "scope": "Accompanied cash or bearer negotiable instruments arriving in the Bailiwick; attributed 2024 official assessment, current form and legal amendment not independently confirmed.",
+      "type": "Scoped official advisory",
+      "authority": "Council of Europe MONEYVAL",
+      "url": "https://rm.coe.int/moneyval-2024-30-mer-guernsey/1680b42784#page=106",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0523",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For a private pleasure vessel arriving in the Bailiwick of Guernsey, the vessel master should complete the GC27 arrival report and submit it on arrival before going ashore. Confirm the approved first port and current declaration instructions with the Border Agency before sailing.",
+      "scope": "Private pleasure vessels only, not ordinary ferry or air passengers.",
+      "type": "Scoped official guidance",
+      "authority": "Guernsey Marinas",
+      "url": "https://www.guernseymarinas.gg/getting-here-and-navigation/customs-immigration/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0526",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "If ordinarily resident in the UK and visiting Guernsey for up to six months, bring your GHIC, UK-issued EHIC or proof of UK residence. Reciprocal cover applies to medically necessary care at eligible providers, not travel for the purpose of treatment. Arrange insurance for other expenses, including private treatment and repatriation.",
+      "scope": "UK-eligible visitors only, temporary stays up to six months; no mandatory entry-health rule.",
+      "type": "Scoped official guidance",
+      "authority": "UK Department of Health and Social Care",
+      "url": "https://www.gov.uk/guidance/uk-reciprocal-healthcare-agreements-with-non-eu-countries",
+      "checked": "2026-12-18"
     }
   ],
   "EH": [
@@ -20931,6 +26046,50 @@
       "authority": "diplomatie.gouv.fr",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/mauritanie/conseils-aux-voyageurs-entree-sejour",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-147",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If traveling to Moroccan-administered Western Sahara via Morocco with a satellite phone, obtain advance confirmation of the required Moroccan import and use authorization. U.S. consular guidance warns of strict controls.",
+      "scope": "Satellite phones when entering through Morocco; no assertion for other border authorities or ordinary devices.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/morocco.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0494",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For travel on a full British citizen passport from the UK into Moroccan-administered Western Sahara, UK guidance says to ensure your passport is stamped by Moroccan border control on first arriving in Morocco or Western Sahara. Independent travelers may be turned back; confirm your itinerary and the current process before departure.",
+      "scope": "UK passport guidance for first arrival via Moroccan administration; not a universal landing form or advice applying to other Western Sahara territory.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/western-sahara/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0495",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "UK travel advice directs visitors to Moroccan customs rules in the Moroccan-administered parts of Western Sahara. Declare goods that may be restricted, prohibited or dutiable and confirm permission for your exact goods and crossings.",
+      "scope": "Moroccan-administered Western Sahara customs only; not a region-wide import policy.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/western-sahara/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0496",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "UK travel advice says holders of a full British citizen passport traveling from the UK can visit Moroccan-administered Western Sahara without a visa for up to 90 days, with passports valid for the proposed stay. Confirm restrictions on access before departure; independent travelers may be turned back.",
+      "scope": "British citizen passport travelers from UK, ordinary visits in Moroccan-administered areas only. No entitlement for other nationalities or territory.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/western-sahara/entry-requirements",
+      "checked": "2026-12-18"
     }
   ],
   "VG": [
@@ -21054,6 +26213,17 @@
       "authority": "laws.gov.vg",
       "url": "https://laws.gov.vg/sites/default/files/2025-10/National%20Parks%20Act%20No.%204%20of%202006.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-487",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before flying in the British Virgin Islands, consult ASSI’s small unmanned aircraft guidance under the Air Navigation (Overseas Territories) Order. Check whether the intended flight requires authorization and use ASSI’s application route when applicable.",
+      "scope": "BVI small-aircraft operational rules; no automatic approval, exact numerical limits or photography permissions implied.",
+      "type": "Scoped official guidance",
+      "authority": "Air Safety Support International",
+      "url": "https://www.airsafety.aero/aircraft/small-unmanned-aircraft",
+      "checked": "2026-12-17"
     }
   ],
   "TD": [
@@ -21166,6 +26336,28 @@
       "authority": "faolex.fao.org",
       "url": "https://faolex.fao.org/docs/pdf/cha117920.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-435",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing specialist radios or VSAT equipment covered by Chad’s communications procedure, arrange the required import approval through ARCEP and the relevant ministry before importing. Confirm separate installation and frequency licences.",
+      "scope": "Covered radios and VSAT communications equipment subject to formal import/installation procedure; personal phones/laptops not established.",
+      "type": "Scoped official guidance",
+      "authority": "Chad ARCEP",
+      "url": "https://arcep.td/procedures.html",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0176",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Ethiopian Airlines-operated flights, carry no more than two power banks, in cabin baggage only, stored under the seat or with you. Do not charge them or use them during flight. Confirm the applicable capacity limit with the airline: its published pages differ.",
+      "scope": "Ethiopian Airlines-operated flights only; exact power bank Wh limit unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Ethiopian Airlines",
+      "url": "https://www.ethiopianairlines.com/td/fr/information/baggage-information/restricted-items",
+      "checked": "2026-12-18"
     }
   ],
   "GU": [
@@ -21322,6 +26514,94 @@
       "authority": "doag.guam.gov",
       "url": "https://doag.guam.gov/wp-doag-content/uploads/2019/06/Fishing-Regulations.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-189",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Do not bring printed material or pictures into Guam if Customs classifies them as prohibited under the territorial import law. Ask Guam Customs if the classification is uncertain.",
+      "scope": "Guam territorial import law, specified printed materials and pictures; no blanket digital-device search or possession restriction.",
+      "type": "Scoped official guidance",
+      "authority": "Guam Compiler of Laws, 5 GCA Chapter 73",
+      "url": "https://col.guamcourts.gov/sites/default/files/05gc073_2026-10-26.pdf#page=3",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-190",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "When importing a radio-equipped drone or controller, confirm that the exact device has a valid FCC equipment authorization or meets another permitted import condition. Check territorial baggage clearance separately.",
+      "scope": "Guam; federally regulated radio-frequency equipment entering from abroad; model-specific status and applicable exemptions, not domestic carriage or flight permission.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Federal Communications Commission",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-K/section-2.1204",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-191",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing a specialist personal radio to Guam, check that the intended service and operating location comply with FCC rules before transmitting. Confirm import requirements separately.",
+      "scope": "Guam, FCC Personal Radio Services authorized station locations and conditions; not a customs exemption or general satellite-phone authorization.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Federal Communications Commission",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95/subpart-A/section-95.307",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0048",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Do not plan to wear, use, copy or imitate the standard Guam police uniform or badge unless you are a police officer. Check with Guam Police before using a police-style costume or badge.",
+      "scope": "Guam standard police uniform and badge; conduct rule, not a general camouflage or baggage prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Guam Compiler of Laws",
+      "url": "https://www.guamcourts.org/CompilerofLaws/GCA/10gca/10gc077.PDF#page=9",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0049",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving the United States internationally through Guam, report currency and covered monetary instruments exceeding US$10,000 or equivalent. Guam Customs and Quarantine Agency says the report can be filed with it. Confirm reporting arrangements for jointly traveling parties.",
+      "scope": "Guam international entry/exit under federal reporting rules; not domestic movements.",
+      "type": "Scoped official guidance",
+      "authority": "Guam Customs and Quarantine Agency",
+      "url": "https://cqa.guam.gov/wp-cqa-content/uploads/2024/11/20241118-PRESS-RELEASE-Phishing-Scams-Fraudulent-Certificates-and-Notices-Not-Sanctioned-by-Guam-Customs.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0050",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For international arrival through Guam subject to U.S. customs clearance, CBP advises carrying needed medication in its original container and declaring medicines containing potentially addictive or narcotic ingredients. Check eligibility and controlled-substance requirements for your exact product with U.S. and Guam authorities.",
+      "scope": "International U.S. entry subject to federal customs controls; not domestic travel or separate Guam-specific permission.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Customs and Border Protection",
+      "url": "https://www.cbp.gov/sites/default/files/documents/WelcomeToTheUS.pdf#page=25",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0550",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete Guam's electronic declaration in English, available from 72 hours before arrival; one responsible member can submit for qualifying family members in the same household. Airport kiosks are available if needed. If using the Guam–CNMI Visa Waiver Program, also confirm a nonrefundable, nontransferable round-trip ticket with departure no more than 45 days after admission.",
+      "scope": "All Guam arriving passengers per Guam visitor bureau; ticket requirement applies only to Guam–CNMI Visa Waiver Program, not separate CNMI EVS-TAP.",
+      "type": "Scoped official guidance",
+      "authority": "Guam Visitors Bureau / U.S. Department of Homeland Security",
+      "url": "https://www.visitguam.com/planning/guam-electronic-declaration-form/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0551",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Guam is outside the federal U.S. customs territory. Check Guam's local declarations for your arrival and applicable federal goods declarations when continuing to the mainland United States, District of Columbia or Puerto Rico; do not assume the same duty and baggage treatment for both legs.",
+      "scope": "Customs territory classification only; not a change to U.S. immigration status or permission to bring goods.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Code of Federal Regulations",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol1/pdf/CFR-2025-title19-vol1-part101.pdf#page=2",
+      "checked": "2026-12-18"
     }
   ],
   "HM": [
@@ -21335,6 +26615,50 @@
       "authority": "odc.gov.au",
       "url": "https://www.odc.gov.au/importers/importing-vaping-goods-australia",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-202",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Drone activity in Heard Island and McDonald Islands requires prior environmental authorization. Confirm with AAD that your intended flights are covered before travel and operation.",
+      "scope": "HIMI environmental authorization; no visitor exemption or aviation approval inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Antarctic Division",
+      "url": "https://www.antarctica.gov.au/site/assets/files/67745/drone_use_in_the_antarctic_and_sub_antarctic_-_course_content_2024.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-203",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not bring a pet into Heard Island and McDonald Islands without specific environmental authorization. The environmental ordinance requires a permit for introducing organisms, except specified emergency circumstances, and separately prohibits diseased organisms and live poultry.",
+      "scope": "Heard Island and McDonald Islands Territory, introduction of organisms; permit law, not a routine pet admission route.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation, Environment Protection and Management Ordinance 1987",
+      "url": "https://www.legislation.gov.au/F2007B00567/2024-10-14/2024-10-14/text/original/pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0556",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If planning a visit or activity in Heard Island and McDonald Islands, contact the Australian Antarctic Division and submit the environmental permit application at least five months before departure, allowing up to seven months for more complex activities. This is an expedition access approval, not an ordinary passenger arrival card.",
+      "scope": "HIMI expedition permit including territorial sea; exceptional emergency and official inspector provisions separate.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Antarctic Division",
+      "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0561",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Visitors on authorized Heard Island and McDonald Islands expeditions must be self-sufficient and indemnify the Commonwealth against accident liability; suitable public liability insurance is required where appropriate. Confirm separate medical provision, evacuation and rescue arrangements with your expedition operator.",
+      "scope": "HIMI expedition visitors; public liability is not medical or evacuation insurance and no vaccine certificate is inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Antarctic Division",
+      "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+      "checked": "2026-12-18"
     }
   ],
   "IM": [
@@ -21414,6 +26738,61 @@
       "authority": "consult.gov.im",
       "url": "https://consult.gov.im/communications-commission/future-use-of-spectrum/results/response-to-future-use-of-spectrum-consultation.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-213",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "For direct imports into the Isle of Man from outside the UK, avoid media classified as obscene under applicable customs controls. Goods properly imported through the UK follow a different customs route; check your item and route.",
+      "scope": "Direct non-UK imports; route-sensitive, no ordinary-device claim.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man Government Customs and Excise",
+      "url": "https://www.gov.im/categories/tax-vat-and-your-money/customs-and-excise/imports-and-exports/import-controls",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-215",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Ordinary electronics carried for personal use into or out of the Isle of Man generally do not require a formal electronic customs declaration; use the appropriate green or red channel or oral declaration. Check restricted or commercial equipment separately.",
+      "scope": "Accompanied personal-use goods; conduct and oral declarations remain legal declarations; not blanket import permit exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man Government / Customs and Excise",
+      "url": "https://www.gov.im/categories/tax-vat-and-your-money/customs-and-excise/imports-and-exports/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0070",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid packing police uniform items or official-looking police badges for an Isle of Man visit unless you can establish lawful acquisition and a lawful purpose. The Police Act also prohibits non-constables wearing uniform in circumstances calculated to deceive.",
+      "scope": "Isle of Man; possession and deceptive use of police uniform items, not a blanket clothing import ban.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man Government legislation database",
+      "url": "https://legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1993/1993-0011/1993-0011_3.pdf#page=16",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0567",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "For Isle of Man arrivals directly from outside the UK, check the island’s personal duty-free allowance and declare excess, commercial or restricted goods as appropriate. Customs lists £390 for most travelers’ other personal goods, or £270 for private pleasure aircraft or vessels. UK arrivals follow separate rules and prohibited goods restrictions still apply; ask Customs if unsure.",
+      "scope": "Isle of Man passenger customs, monetary allowance only on outside-UK routes and personal goods; no implied permit exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man Customs and Excise",
+      "url": "https://www.gov.im/categories/tax-vat-and-your-money/customs-and-excise/arriving-and-leaving-the-island/travelling-from-outside-the-uk",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0568",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If carrying prescribed cannabis-based medicinal products to or from the Isle of Man, Customs advises carrying them yourself, with proof of lawful prescription and clear medication labelling, and no more than a 28-day supply. Confirm current authorization and exact product with Customs and all transit authorities before travel.",
+      "scope": "Prescribed cannabis-based medicinal products only; no general cannabis permission, no visitor licensing exemption inferred.",
+      "type": "Scoped official advisory",
+      "authority": "Isle of Man Customs and Excise",
+      "url": "https://www.gov.im/categories/tax-vat-and-your-money/customs-and-excise/arriving-and-leaving-the-island/",
+      "checked": "2026-12-18"
     }
   ],
   "IN": [
@@ -21427,6 +26806,17 @@
       "authority": "mumbaicustomszone3.gov.in",
       "url": "https://mumbaicustomszone3.gov.in/Content/images/pdf/Notification-15-2026.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-216",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before flying a drone in India, check DigitalSky airspace restrictions and obtain required permission for yellow or red zones. Confirm pilot-certificate and registration requirements for your exact drone and visitor status.",
+      "scope": "India civil airspace; separate import, restricted-site permission and foreign visitor eligibility; no exemption inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Directorate General of Civil Aviation, India",
+      "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/topHeader/drone/SOP%20for%20legal%20operation%20of%20drone.pdf",
+      "checked": "2026-12-18"
     }
   ],
   "MF": [
@@ -21561,6 +26951,17 @@
       "authority": "environmental-data.ec.europa.eu",
       "url": "https://environmental-data.ec.europa.eu/cites/reference-guide/chapters/annexes_v.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0107",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before carrying plants into French Saint-Martin, check Annex I of the 30 November 2020 invasive-plant order. Entry or transport of listed living specimens is prohibited unless authorized by the competent authority.",
+      "scope": "French Saint-Martin territory, living specimens listed in Annex I; not Sint Maarten or blanket food ban.",
+      "type": "Scoped official guidance",
+      "authority": "French government / Légifrance",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000042749864",
+      "checked": "2026-12-18"
     }
   ],
   "MP": [
@@ -21651,6 +27052,39 @@
       "authority": "dlnr.cnmi.gov",
       "url": "https://dlnr.cnmi.gov/dfw-laws-and-regulations.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-295",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "For organized sales or distribution of printed matter or free distribution of other message-bearing items at American Memorial Park, confirm the designated area and permit requirement with the superintendent. A conditional small-group exemption may apply.",
+      "scope": "Saipan American Memorial Park distribution/sale; not personal carriage. Federal exemption qualifications verified alongside site policy.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. National Park Service / eCFR",
+      "url": "https://www.ecfr.gov/current/title-36/chapter-I/part-2/section-2.52",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-296",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "When importing a radio-equipped drone or controller, confirm that the exact device has a valid FCC equipment authorization or meets another permitted import condition. Check territorial baggage clearance separately.",
+      "scope": "the Northern Mariana Islands; federally regulated radio-frequency equipment entering from abroad; model-specific status and applicable exemptions, not domestic carriage or flight permission.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Federal Communications Commission",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-K/section-2.1204",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0117",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If bringing prescribed medicine to the Northern Mariana Islands, confirm its ingredient and quantity with CNMI Customs and Quarantine before departure, especially for controlled medicines. Carry prescription paperwork and original packaging; do not assume a prescription authorizes import.",
+      "scope": "CNMI inbound medicine; confirm-only advisory for controlled substances, no automatic permission.",
+      "type": "Scoped official advisory",
+      "authority": "CNMI Department of Finance, Customs and Quarantine",
+      "url": "https://dof.gov.mp/cus-import-requirements.php",
+      "checked": "2026-12-18"
     }
   ],
   "PR": [
@@ -21785,6 +27219,83 @@
       "authority": "ecfr.gov",
       "url": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-14",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-358",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "When arriving in Puerto Rico from abroad, avoid importing material specifically prohibited as obscene under U.S. customs law; ask CBP about classification and any exceptions.",
+      "scope": "International arrivals from foreign countries only; no domestic U.S. movement or general device claim.",
+      "type": "Scoped official guidance",
+      "authority": "Office of the Law Revision Counsel, U.S. House of Representatives",
+      "url": "https://uscode.house.gov/us/usc/t19/s1305/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-360",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Entering Puerto Rico from abroad with specialist radio-frequency equipment? Check FCC conditions: the personal-use import provision permits up to three qualifying devices not for resale; some satellite devices have additional conditions.",
+      "scope": "US international customs entry into Puerto Rico, qualifying RF devices; not routine Puerto Rico–mainland travel or a duty-free allowance.",
+      "type": "Scoped official guidance",
+      "authority": "US Federal Communications Commission / eCFR",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-K/section-2.1204",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-359",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "When importing a radio-equipped drone or controller, confirm that the exact device has a valid FCC equipment authorization or meets another permitted import condition. Check territorial baggage clearance separately.",
+      "scope": "Puerto Rico; federally regulated radio-frequency equipment entering from abroad; model-specific status and applicable exemptions, not domestic carriage or flight permission.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Federal Communications Commission",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-2/subpart-K/section-2.1204",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0145",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When crossing the U.S. international border via Puerto Rico, report covered currency and monetary instruments totaling more than US$10,000 using FinCEN Form 105. Confirm how the rule applies to combined amounts and your itinerary with CBP.",
+      "scope": "Puerto Rico international entry or exit subject to U.S. federal reporting; domestic legs not asserted.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Treasury Financial Crimes Enforcement Network",
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-C/section-1010.340",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0146",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Carry your valid driving licence and verify that Puerto Rico recognizes it. Article 3.05 of its traffic law limits the applicable licence exemption to 90 days from arrival for foreign-country residents and 180 days for residents of U.S. states or territories; foreign licence reciprocity and other conditions apply.",
+      "scope": "Puerto Rico qualifying licences under Article 3.05; residence, validity and reciprocity conditions.",
+      "type": "Scoped official guidance",
+      "authority": "Puerto Rico Office of Management and Budget",
+      "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Veh%C3%ADculos%20y%20Tr%C3%A1nsito/22-2000/22-2000.pdf#page=75",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0147",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "When entering Puerto Rico internationally, check U.S. FDA and CBP restrictions for your medicine before packing. Carry permitted medication in original containers and declare medicines containing potentially addictive or narcotic ingredients to CBP.",
+      "scope": "International U.S. customs entry via Puerto Rico; no blanket medication allowance or domestic movement rule asserted.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Customs and Border Protection",
+      "url": "https://www.cbp.gov/sites/default/files/documents/WelcomeToTheUS.pdf#page=25",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0636",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Puerto Rico is part of the U.S. customs territory, but travelers returning to the U.S. mainland from Puerto Rico are subject to a separate agricultural baggage inspection. Check USDA restrictions on the particular agricultural products you plan to carry.",
+      "scope": "U.S. customs territory and Puerto Rico-to-mainland agricultural inspection only; international arrivals separately follow U.S. Customs requirements.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/news/program-update/reminder-dont-carry-prohibited-plant-animal-products-back-mainland",
+      "checked": "2026-12-18"
     }
   ],
   "SL": [
@@ -21897,6 +27408,61 @@
       "authority": "epa.gov.sl",
       "url": "https://epa.gov.sl/wp-content/uploads/2024/04/Flora-and-Fauna-Regulation-2024.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-398",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Sierra Leone prohibits bringing pornographic materials in traveler baggage according to U.S. official travel trade guidance. Check specific items with customs.",
+      "scope": "Visitor personal baggage/covered imports only; wider content categories not independently established.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/sierra-leone-business-travel",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-399",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Declare any drone on arrival at a Sierra Leone port of entry. Customs release requires proof that you notified the civil aviation authority; registration and permission to fly are separate.",
+      "scope": "All UAS on entry to Sierra Leone under Part 6D §14.1; independent of whether recreational, commercial or research use.",
+      "type": "Scoped official guidance",
+      "authority": "Sierra Leone Civil Aviation Authority",
+      "url": "https://slcaa.gov.sl/wp-content/uploads/2025/10/SLCAR-Part-6D-1.pdf#page=28",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-400",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Register your aircraft with Sierra Leone’s aviation authority unless exempt. Foreign operators must register through an approved local agent. Confirm the applicable flight category and required approvals before launch.",
+      "scope": "Sierra Leone civil UAS operation; registration exemptions and foreign agent route, not customs release or flight permission by itself.",
+      "type": "Scoped official guidance",
+      "authority": "Sierra Leone Civil Aviation Authority",
+      "url": "https://slcaa.gov.sl/wp-content/uploads/2025/10/SLCAR-Part-6D-1.pdf#page=28",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-401",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before bringing specialist communications equipment, confirm the model is type approved and ask NATCA whether your personal import needs any additional licence. The regulations permit type-approved terminals for solely personal use subject to other conditions; prohibited devices remain excluded.",
+      "scope": "Sierra Leone, regulations §§17–19 and §21; strictly personal terminal equipment, no blanket customs or licence exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Sierra Leone NATCA",
+      "url": "https://natca.gov.sl/wp-content/uploads/2026/03/NATCOM-Telecommunications-Electronic-Communication-Equipment-Type-Approval-Regulations-2020.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0157",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If planning to visit Bumbuna Conservation Area, confirm access restrictions and any permit with its management authority before traveling. The reserve was designated under the 2008 Bumbuna Act, which provides for restrictions on entry and stay.",
+      "scope": "Bumbuna Conservation Area only; confirm actual implementing restrictions, not blanket nationwide permit.",
+      "type": "Scoped official advisory",
+      "authority": "Parliament of Sierra Leone",
+      "url": "https://www.parliament.gov.sl/uploads/acts/The%20Bumbuna%20Watershed%20Management%20Authority%20and%20The%20Bumbuna%20Conservation%20Area%20Act%2C%202008..pdf#page=8",
+      "checked": "2026-12-18"
     }
   ],
   "TF": [
@@ -21976,6 +27542,50 @@
       "authority": "taaf.fr",
       "url": "https://taaf.fr/content/uploads/2024/06/Guide-hivernant-2024.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-437",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Do not pack a recreational drone for the southern districts within the French Southern Territories national nature reserve. The published reserve charter prohibits recreational use and says imports in luggage or supply trunks are not permitted.",
+      "scope": "Southern district missions/visits in the national nature reserve; recreational drone imports; not an assertion for all TAAF territories or specially authorized missions.",
+      "type": "Scoped official guidance",
+      "authority": "French Southern and Antarctic Lands national reserve administration",
+      "url": "https://taaf.fr/content/uploads/2019/09/6.-Charte-de-lenvironnement-R%C3%A9serve-Naturelle-2019.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-436",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "On a TAAF wintering assignment, follow current mission instructions and declare technical books and other covered equipment in the customs declaration and packing list for each trunk before departure.",
+      "scope": "Wintering mission personnel and trunks transported by ship; not tourism or ordinary books.",
+      "type": "Scoped official guidance",
+      "authority": "French Southern and Antarctic Lands administration (TAAF)",
+      "url": "https://taaf.fr/content/uploads/2022/07/Guide-hivernant-2022.pdf#page=15",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-438",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Recreational drone use is prohibited inside the French Southern Territories national nature reserve. For a non-recreational mission, confirm the relevant derogation and written permission with TAAF before any operation.",
+      "scope": "Southern districts within national nature reserve only; no general blanket all-TAAF rule or recreational exception.",
+      "type": "Scoped official guidance",
+      "authority": "French Southern and Antarctic Lands (TAAF)",
+      "url": "https://taaf.fr/content/uploads/2019/09/6.-Charte-de-lenvironnement-R%C3%A9serve-Naturelle-2019.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-439",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not bring pets into the French Southern Lands national nature reserve. Its environmental charter prohibits deliberately introducing or moving animals within the reserve. Check any mission-specific procedures with TAAF before arranging travel.",
+      "scope": "Reserve districts and covered areas only; not all French overseas territories.",
+      "type": "Scoped official guidance",
+      "authority": "Terres australes et antarctiques françaises (TAAF)",
+      "url": "https://taaf.fr/content/uploads/2019/09/6.-Charte-de-lenvironnement-R%C3%A9serve-Naturelle-2019.pdf",
+      "checked": "2026-12-18"
     }
   ],
   "TM": [
@@ -22077,6 +27687,61 @@
       "authority": "mineco.gov.tm",
       "url": "https://mineco.gov.tm/?page=habar&habar=592",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-455",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Avoid carrying printed or recorded media classed as prohibited by Turkmenistan Customs, including specified pornographic or harmful content. The listed restriction also applies in transit; confirm classification before you depart.",
+      "scope": "Passenger import or transit within Turkmenistan; no general blanket ban on ordinary media.",
+      "type": "Scoped official guidance",
+      "authority": "State Customs Service of Turkmenistan",
+      "url": "https://www.customs.gov.tm/en/customs-info/for-individuals",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-458",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If leaving Turkmenistan with an animal, consult Customs before departure: export permits apply to listed animals including specified dog breeds and hunting or singing birds, and domestic birds are listed as prohibited for export.",
+      "scope": "Turkmenistan departure, listed controlled animal exports and domestic bird export prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Turkmenistan Customs Service",
+      "url": "https://www.customs.gov.tm/en/customs-info/for-individuals",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-459",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before bringing or taking out specialist radio microphones, radio stations, radiophones or terrestrial or satellite transceivers, check the required permit from Turkmenistan’s Interdepartmental Commission for Radio Frequencies.",
+      "scope": "Specified controlled radio and high-frequency devices; not ordinary phone/laptop declarations.",
+      "type": "Scoped official guidance",
+      "authority": "Turkmenistan State Customs Service",
+      "url": "https://www.customs.gov.tm/en/customs-info/for-individuals",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-456",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Malaysia’s embassy warns that tourists should not bring drones into Turkmenistan. Leave yours at home unless the relevant authorities confirm admissibility before travel.",
+      "scope": "Turkmenistan tourist arrivals; foreign government consular warning, local statutory scope or exceptions not independently confirmed.",
+      "type": "Scoped official advisory",
+      "authority": "Embassy of Malaysia in Ashgabat, Ministry of Foreign Affairs",
+      "url": "https://www.kln.gov.my/web/tkm_ashgabat/travel_advisory",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0191",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid packing or wearing clothing bearing military or law-enforcement insignia unless you have the required entitlement. Article 367 addresses unauthorized wearing of such uniforms; it does not establish a ban on all camouflage clothing.",
+      "scope": "Article 367 unauthorized wearing, not ordinary camouflage or baggage import rule.",
+      "type": "Scoped official guidance",
+      "authority": "Turkmenistan Ministry of Justice",
+      "url": "https://minjust.gov.tm/assets/files/law_documents/hukuknama_667_ru.pdf#page=157",
+      "checked": "2026-12-18"
     }
   ],
   "TZ": [
@@ -22178,6 +27843,50 @@
       "authority": "tumemadini.go.tz",
       "url": "https://www.tumemadini.go.tz/pages/procedures-for-exportation-of-minerals/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-466",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "When entering Tanzania, avoid bringing material classed as pornography or indecent or obscene under the EAC customs prohibited-import list. Ask Customs about questionable media before packing.",
+      "scope": "Tanzania entry; EAC customs prohibited imports, only defined material. Not a general ban on books or electronics.",
+      "type": "Scoped official guidance",
+      "authority": "Tanzania Trade Portal / East African Community Customs Management Act",
+      "url": "https://trade.tanzania.go.tz/media/East%20African%20Community%20Customs%20Management%20Act%2C%202004%20%28Revised%2030th%20%20June%202019%29%20%282%29.pdf#page=138",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-467",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For a dog or cat traveling to Tanzania, consult the mission’s animal import permit, veterinary health and vaccination certificate guidance, and confirm current port and origin-specific conditions with the competent veterinary authority before departure.",
+      "scope": "Tanzania dogs/cats only; mission guidance, confirm current conditions.",
+      "type": "Scoped official guidance",
+      "authority": "United Republic of Tanzania Permanent Mission",
+      "url": "https://un.tzembassy.go.tz/services/import-permit-food-plants-pets-and-animal-products",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0194",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare plants, plant products and other regulated plant-health items to the inspector at the point of entry in mainland Tanzania. Check any product-specific permit and phytosanitary certificate in advance with TPHPA. Confirm Zanzibar and transit requirements separately.",
+      "scope": "Mainland Tanzania plant-health regulated articles; not all food or Zanzibar.",
+      "type": "Scoped official guidance",
+      "authority": "Tanzania Plant Health and Pesticides Authority",
+      "url": "https://www.tphpa.go.tz/uploads/documents/sw-1699362552-The%20Plant%20Health%20Act%2C%202020.pdf#page=22",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0195",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Leave Defence Forces uniforms, close uniform lookalikes and military decorations out of your intended civilian outfits unless you have lawful authority. Tanzania’s National Defence Act restricts unauthorized wearing; it does not prove a general import ban on camouflage luggage.",
+      "scope": "Tanzania Defence Forces uniforms and distinctive military marks under section 107, not all camouflage or mere baggage packing.",
+      "type": "Scoped official guidance",
+      "authority": "Tanzania Office of Solicitor General",
+      "url": "https://elibrary.osg.go.tz/server/api/core/bitstreams/65958a45-4f4f-4276-b859-2834fade097c/content#page=60",
+      "checked": "2026-12-18"
     }
   ],
   "X-ABK": [
@@ -22268,6 +27977,39 @@
       "authority": "matsne.gov.ge",
       "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-500",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Professional foreign correspondents should arrange accreditation with Abkhazia’s de facto foreign affairs press service. Prepare the editorial request, application, passport, relevant entry documentation, press credentials and equipment inventory; allow time for the decision.",
+      "scope": "De facto authority’s foreign correspondent accreditation only; not ordinary tourists, general photography or approval of the entry route.",
+      "type": "Scoped official guidance",
+      "authority": "Abkhazia de facto foreign affairs press service",
+      "url": "https://mid.apsny.land/en/consular-service/accreditation/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-503",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If your lawful itinerary includes entry through a Georgian customs checkpoint with up to five noncommercial pets, arrange the veterinary certificate or pet passport and required health measures. Confirm any regional access and animal rules separately.",
+      "scope": "Only recognized Georgian customs entry, not authorization to enter Abkhazia or its local pet admission.",
+      "type": "Scoped official guidance",
+      "authority": "Georgia Revenue Service",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Benefits%20and%20Prohibitions%20during%20Phytosanitary%20and%20veterinary%20control.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0208",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Check with Georgian authorities before arranging travel to Abkhazia: Article 4 of Georgia’s Law on Occupied Territories restricts entry by foreign citizens and stateless persons to the Zugdidi municipality direction, with limited special-permission exceptions. Separately confirm any applicable documents required by the de facto authorities; do not assume that a de facto approval makes the crossing lawful.",
+      "scope": "Foreign citizens and stateless persons, Georgian legal access route to Abkhazia; de facto form process unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Legislative Herald of Georgia",
+      "url": "https://www.matsne.gov.ge/ru/document/view/19132?publication=10",
+      "checked": "2026-12-18"
     }
   ],
   "X-AKD": [
@@ -22281,6 +28023,105 @@
       "authority": "icao.int",
       "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-506",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If bringing a drone intended for use in the Sovereign Base Areas, confirm Republic of Cyprus Customs requirements for your device and route. The SBA protocol places goods in the EU customs framework with relevant customs procedures administered by Cyprus.",
+      "scope": "Akrotiri and Dhekelia; goods intended for SBA use, treaty customs framework and exceptions; drone classification and local flight permissions separate.",
+      "type": "Scoped official guidance",
+      "authority": "UK–EU Withdrawal Agreement Protocol on the Sovereign Base Areas",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/862064/TS3202_2.PDF#page=143",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-508",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Cyprus Customs prohibits taking live animals across the regulated Green Line, including pets accompanying their owners. Check the exact crossing with the relevant authority before arranging pet travel.",
+      "scope": "Only the regulated Green Line crossing into the government-controlled areas or applicable Eastern SBA boundary, not all movement around either SBA.",
+      "type": "Scoped official guidance",
+      "authority": "Cyprus Customs and Excise Department",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0212",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "At an authorized entry or exit point of the Sovereign Base Areas, be prepared to show your travel document and complete any forms or provide information requested by an immigration officer. Confirm your route and any advance procedure with the SBA Administration.",
+      "scope": "Sovereign Base Areas of Akrotiri and Dhekelia, authorized entry/exit point; not universal pre-clearance form.",
+      "type": "Scoped official guidance",
+      "authority": "Sovereign Base Areas Administration",
+      "url": "https://www.sbaadministration.org/home/legislation/01_02_09_04_INCON/I/20250613_AGLA_ImmigrationOrdinance_2020_CONSOL.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0216",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Before entering the Sovereign Base Areas, check any current public-health measures. Immigration officers may require health questions, temperature screening or a medical examination to prevent the spread of dangerous infectious disease.",
+      "scope": "Sovereign Base Areas, conditional immigration officer public-health measures.",
+      "type": "Scoped official guidance",
+      "authority": "Sovereign Base Areas Administration",
+      "url": "https://www.sbaadministration.org/home/legislation/01_02_09_04_INCON/I/20250613_AGLA_ImmigrationOrdinance_2020_CONSOL.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0217",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If carrying a controlled medicine into or out of the Sovereign Base Areas, confirm whether an exemption or licence applies to your exact medicine and route before departure. Do not rely solely on having a prescription.",
+      "scope": "SBA controlled drugs; confirm current exemptions/licensing, not ordinary medicines.",
+      "type": "Scoped official advisory",
+      "authority": "Sovereign Base Areas Gazette",
+      "url": "https://sbaadministration.org/home/legislation/01_02_09_05_ORDINANCES/01_02_09_05_47_ORD_2006/20060101_Ord-16_G1431_u.pdf#page=1",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0211",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check with the Area Officer before pitching a tent or placing a caravan or other movable structure on an SBA seashore or adjacent land. The Seashore Protection Ordinance restricts placement; a designated area and a licence may be necessary.",
+      "scope": "Akrotiri and Dhekelia seashore or abutting land, temporary or movable structures; not general access permission.",
+      "type": "Scoped official guidance",
+      "authority": "Sovereign Base Areas Administration",
+      "url": "https://www.sbaadministration.org/home/legislation/01_02_09_04_INCON/S/20250414_AGLA_Seashore-Protection-Ordinance-2013_CONSOL.pdf#page=6",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0214",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before an international journey entering or leaving the Sovereign Base Areas other than from or to Cyprus, ask SBA Customs about the declaration procedure for cash instruments or qualifying gold worth €10,000 or more. Ordinance 28/2009 specifies that threshold and excludes movement to/from Cyprus, including its north; verify any subsequent amendments and separate rules for your route.",
+      "scope": "SBA external entry or departure, excluding travel to/from any part of Cyprus; historical ordinance attributed, current route verification required.",
+      "type": "Scoped official advisory",
+      "authority": "Sovereign Base Areas Administration",
+      "url": "https://www.sbaadministration.org/home/legislation/01_02_09_05_ORDINANCES/01_02_09_05_50_ORD_2009/20090101-Ord-28_G1557_u.pdf#page=2",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0215",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Before driving in the Sovereign Base Areas, check that your licence is valid and recognized for the intended vehicle and that your third-party vehicle insurance covers the Areas. The official consolidated fixed-penalty schedule identifies driving with expired licence and without third-party insurance as offences.",
+      "scope": "SBA driving, licence and third-party insurance; specific foreign-licence recognition requires separate confirmation.",
+      "type": "Scoped official advisory",
+      "authority": "Sovereign Base Areas Administration",
+      "url": "https://www.sbaadministration.org/home/legislation/01_02_09_04_INCON/F/20240913_AGLA_Fixed-Penalty-Ordinance-2010_CONSOL.pdf#page=15",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0218",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "For covered Green Line crossings into the Eastern Sovereign Base Area from northern Cyprus, Cyprus Customs describes relief for up to 40 cigarettes and one litre of spirits for personal consumption for travelers aged 17 or older. Loose smoking tobacco is separately prohibited. Ask Customs about vaping products; the guidance is not a vaping allowance.",
+      "scope": "Green Line covered Eastern SBA crossings; age ≥17 cigarette and spirits relief and separate loose tobacco restriction; not general imports or vape permission.",
+      "type": "Scoped official guidance",
+      "authority": "Cyprus Customs & Excise",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-18"
     }
   ],
   "X-ATH": [
@@ -22426,6 +28267,61 @@
       "authority": "agioritikiestia.gr",
       "url": "https://www.agioritikiestia.gr/en/visit-mount-athos",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-519",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not take a hunting dog to Mount Athos. For another pet or assistance animal, check with the Pilgrims’ Bureau before travel; the published restriction concerns hunting dogs.",
+      "scope": "Mount Athos visitors; hunting dogs specifically.",
+      "type": "Scoped official guidance",
+      "authority": "Mount Athos Center",
+      "url": "https://www.agioritikiestia.gr/en/visit-mount-athos",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-518",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before flying a drone on Mount Athos, check current restrictions for the intended location using Greece’s DAGR airspace platform and obtain any required aviation approval. Confirm local monastery and filming permissions separately.",
+      "scope": "Greek aviation rules applied to Mount Athos; no explicit local drone authorization or permission to film inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Hellenic Civil Aviation Authority",
+      "url": "https://hcaa.gov.gr/en/where-you-are-allowed-fly-uas-greece",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-520",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Leave dedicated video cameras at home: Mount Athos visitor guidance says pilgrims cannot bring them. Ask the Pilgrims’ Bureau before packing any multifunction recording device whose status is unclear.",
+      "scope": "Pilgrimage packing guidance for dedicated video cameras, not a restriction on ordinary phones or all cameras.",
+      "type": "Scoped official advisory",
+      "authority": "Municipal tourism visitor guidance, Mount Athos Area",
+      "url": "https://axtada.gr/en/mount-athos/how-to-visit/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0227",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Mount Athos is part of the EU customs territory but is outside EU VAT scope. If taking purchases or other goods between Mount Athos and mainland Greece, ask Greek Customs about the applicable fiscal and baggage rules; do not assume every item is tax-free.",
+      "scope": "Mount Athos territory fiscal distinction; not specific baggage allowances.",
+      "type": "Scoped official advisory",
+      "authority": "European Commission, Taxation and Customs Union",
+      "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/how-does-vat-work/territorial-scope_en?prefLang=pt",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0229",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "If your itinerary enters Greece from outside the EU, Greek Customs lists a personal-use e-cigarette liquid excise-relief quantity of 20 mL (or two 10 mL bottles), subject to eligibility and personal-use assessment. Check the treatment of any additional quantity and the monastery’s own smoking rules before packing.",
+      "scope": "Greece international arrival from third country on Mount Athos itinerary; personal-use excise relief, not a Mount Athos-specific import or permission rule.",
+      "type": "Scoped official guidance",
+      "authority": "Independent Authority for Public Revenue (AADE), Greece",
+      "url": "https://aade.gr/sites/default/files/2026-09/egxeiridio_telwn_aug_2026.pdf#page=23",
+      "checked": "2026-12-18"
     }
   ],
   "X-CBZ": [
@@ -22604,6 +28500,39 @@
       "authority": "mof.gov.cy",
       "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/all/735E8D607051B4FFC2258ABA003C91D4/%24file/LIST%20OF%20GOODS%20THAT%20ARE%20ALLOWED%20OR%20PROHIBITED.pdf?openelement=",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-529",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not take an owner-accompanied pet across the Green Line from northern Cyprus into Republic of Cyprus government-controlled areas: Cyprus Customs lists such pets among prohibited live animal movements.",
+      "scope": "Green Line, north to government-controlled Republic of Cyprus only.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Cyprus Customs and Excise Department",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-530",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before crossing from northern Cyprus into Republic of Cyprus-controlled areas with radio equipment intended for radio activity, obtain the relevant frequency-use authorization from the Department of Electronic Communications.",
+      "scope": "Radio equipment moved at approved Green Line crossings into government-controlled areas for radio use; not blanket personal electronics restrictions or CP5 professional-equipment procedure.",
+      "type": "Scoped official guidance",
+      "authority": "Cyprus Customs and Excise Department",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0232",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For a crossing of the Green Line between government-controlled and non-government-controlled areas of Cyprus, carry identification and use an authorized crossing point. Non-EU nationals must meet the applicable Cypriot residence or travel-document and visa conditions. Check any current forms and separate Eastern Sovereign Base Area procedures before travel.",
+      "scope": "Regulation 866/2004 Article 2 persons crossing Green Line; separate Eastern SBA procedures.",
+      "type": "Scoped official guidance",
+      "authority": "Council of the European Union / Republic of Cyprus",
+      "url": "https://www.gov.cy/media/sites/21/2024/11/Regulation-EC-No-866-2004-consolidated-version-2.pdf#page=4",
+      "checked": "2026-12-18"
     }
   ],
   "X-DMZ": [
@@ -22760,6 +28689,28 @@
       "authority": "english.visitkorea.or.kr",
       "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=177&vcontsId=140628",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-539",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Do not photograph, record or survey military installations in protected military areas. Confirm site-specific rules with your approved tour operator before taking recording equipment.",
+      "scope": "South Korean military installations in protected zones; no general electronics possession/import prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Korea National Law Information Center",
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1029622721",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-538",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If flying into South Korea via Incheon with a pet, declare the animal and present the required official quarantine certificate from the country of departure. Ask your DMZ tour operator whether pets are permitted at your specific site.",
+      "scope": "South Korea international entry via Incheon; no DMZ-specific or DPRK admission claim.",
+      "type": "Scoped official guidance",
+      "authority": "Incheon International Airport",
+      "url": "https://airport.kr/ap_en/1443/subview.do",
+      "checked": "2026-12-18"
     }
   ],
   "X-JAN": [
@@ -22894,6 +28845,39 @@
       "authority": "lovdata.no",
       "url": "https://lovdata.no/dokument/SFE/forskrift/2018-06-15-889",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-552",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before any drone or airborne sensor use on Jan Mayen, consult the station’s prohibited-area guidance and Norwegian security authority map. Do not operate in restricted areas without the applicable authorization.",
+      "scope": "Jan Mayen prohibited sensor/drone areas only; no island-wide prohibition or permission inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Jan Mayen station / Norwegian Armed Forces",
+      "url": "https://jan.mayen.no/prohibited-areas-for-drones/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-553",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Satellite reception on Jan Mayen does not require an individual Nkom license. Before using transmitting satellite equipment, check whether your service and frequencies are covered by a general authorization or need an individual license. Check carriage separately.",
+      "scope": "Jan Mayen satellite radio operation; not an electronics import exemption or universal transmission authorization.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Communications Authority (Nkom)",
+      "url": "https://nkom.no/english/satellite/satellite-communication",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0246",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If your Jan Mayen itinerary includes entering mainland Norway with medicines, carry proof that they are for personal use. Norway’s medical-products agency says narcotic medicines need additional documentation and non-residents normally have a 30-day quantity limit; check permission for longer stays. Confirm Jan Mayen separately with your operator and the authorities.",
+      "scope": "Mainland Norwegian border leg only; Jan Mayen not in mainland customs area. Personal prescription medication; narcotic medicines subject to special rules.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Medical Products Agency",
+      "url": "https://www.dmp.no/en/manufacturing-import-and-retailing-of-medicines/importing-medicines-for-personal-use/bringing-medicines-into-norway-by-travel",
+      "checked": "2026-12-18"
     }
   ],
   "X-JEJ": [
@@ -23127,6 +29111,61 @@
       "authority": "customs.go.kr",
       "url": "https://www.customs.go.kr/incheon/cm/cntnts/cntntsView.do?cntntsId=2360&mi=3579",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-554",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "For international arrival in South Korea, including Jeju, Customs lists publications or recorded material violating the constitution, public security or social customs among items to declare. Ask Korea Customs whether questionable material is admissible.",
+      "scope": "International Korean passenger arrival incl. Jeju, not travel within Korea; no blanket ban on ordinary reading materials.",
+      "type": "Scoped official guidance",
+      "authority": "Korea Customs Service",
+      "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743&mi=10803",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-556",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before flying a drone on Jeju, use South Korea’s Drone One-Stop service to check whether the intended site requires flight approval, including airport controlled airspace. Apply for flight or special-flight approval as required; ask about aerial filming separately.",
+      "scope": "Jeju under national Korean drone aviation process; no island-wide prohibition, registration threshold or aerial filming permission assumed.",
+      "type": "Scoped official guidance",
+      "authority": "South Korea Ministry of Land, Infrastructure and Transport / Drone One-Stop",
+      "url": "https://drone.onestop.go.kr/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-558",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "When entering Jeju internationally for a temporary visit with personal or work equipment intended for re-export, declare the covered items to Korea Customs on arrival. Nonresident occupational tools may qualify as traveler effects, subject to customs conditions.",
+      "scope": "Temporary international passenger imports in Korea, including nonresident occupational articles; ordinary ownership or duty-free classification not an exemption from declaration.",
+      "type": "Scoped official guidance",
+      "authority": "Jeju Customs / Korea Customs Service",
+      "url": "https://www.customs.go.kr/jeju/cm/cntnts/cntntsView.do?cntntsId=829&mi=4916",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-557",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before entering South Korea internationally with a dog or cat, arrange the applicable origin-certified quarantine documentation, microchip and rabies evidence. Ask Korean quarantine authorities whether your intended Jeju arrival point can process the animal, and confirm origin-specific exemptions.",
+      "scope": "South Korea international entry only; no claim all Jeju ports process pets or domestic transport uses same rules.",
+      "type": "Scoped official guidance",
+      "authority": "Korea Tourism Organization",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=201440",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-555",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before entering Jeju from abroad with a drone, check Korean conformity requirements for its controller and radio equipment. A personal-use import exemption may apply to one unit per model imported in the individual’s name; confirm whether your equipment and temporary visit qualify.",
+      "scope": "South Korea international import and electronic conformity; personal-use unit exemption for covered equipment, not general drone permission or flight approval.",
+      "type": "Scoped official guidance",
+      "authority": "South Korea National Radio Research Agency",
+      "url": "https://www.rra.go.kr/ko/license/qnaList_view.do?cpage=16&nb_type=0&req_seq=460&searchCon=&searchTxt=&sortOrder=",
+      "checked": "2026-12-18"
     }
   ],
   "X-PAP": [
@@ -23239,6 +29278,83 @@
       "authority": "sherloc.unodc.org",
       "url": "https://sherloc.unodc.org/cld/en/legislation/ind/antiquities_and_art_treasures_act_of_1972/articles_3_4_5/antiquities_act.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-572",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Obtain the required Indian telecommunications licence before bringing a satellite phone into India and declare it to customs on arrival.",
+      "scope": "Indian international entry for itineraries to this region; satellite phones alone, not all radios.",
+      "type": "Scoped official guidance",
+      "authority": "Embassy of India",
+      "url": "https://www.indembassy-tokyo.gov.in/eoityo_pages/Njcz",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-570",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before planning a drone flight, check India’s current official drone airspace map for your exact location. Yellow-zone flights need relevant air traffic authority permission; red-zone flights need central government permission. Confirm whether regional or foreign-operator restrictions apply.",
+      "scope": "Indian national airspace regime for itinerary to this region; no claim of a specific local zone or right for a foreign visitor to fly.",
+      "type": "Scoped official guidance",
+      "authority": "India Ministry of Civil Aviation / Press Information Bureau",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=225084",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-571",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For temporary importation of a pet into India, obtain DGFT import authorization rather than assuming ordinary tourist baggage admission. DGFT recommends starting at least two months before travel. Check its application and animal-health requirements.",
+      "scope": "Temporary import into India, including applicable itineraries to X-PAP, not transfer-of-residence baggage provisions or destination-specific permission.",
+      "type": "Scoped official guidance",
+      "authority": "Directorate General of Foreign Trade, India",
+      "url": "https://content.dgft.gov.in/Website/FAQ_IMPORT_PET.pdf#page=2",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-569",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Do not pack a drone for India unless Customs and DGFT confirm lawful admission for your device and specific itinerary. India’s national import policy prohibits fully assembled and specified kit-form drones, with narrowly defined authorized research, defence or security exceptions. Temporary personal-baggage admission is not established by the notice.",
+      "scope": "Indian national customs regime before onward travel to protected/restricted areas; not a local flight rule or an assertion of universal baggage ban.",
+      "type": "Scoped official guidance",
+      "authority": "India Directorate General of Foreign Trade",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/7d5fd1eb-ad39-4c99-b760-014223657469/Eng-Notification%2054%20dated%209%20Feb%202022%20ITC%28HS%29%202022%20_with%20Annexures.pdf#page=2",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0253",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If arriving in India on a protected-area itinerary, Indian Immigration provides an online e-Arrival card for foreign nationals and OCI cardholders in the 72 hours before arrival. It supplies arrival information, not a visa or a protected-area permit. Verify your applicable submission procedure.",
+      "scope": "International entry into India, including onward protected-area itinerary; foreign nationals/OCI holders; no statement concerning domestic regional access.",
+      "type": "Scoped official guidance",
+      "authority": "Government of India, Indian Immigration",
+      "url": "https://indianvisaonline.gov.in/evisa/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0257",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Before entering a designated Indian protected or restricted area, obtain the applicable PAP or RAP if required for your nationality and itinerary, separately from the Indian visa. The Immigration and Foreigners Order 2025 provides an electronic application route and includes specified exemptions and prior-approval conditions. Verify your exact area and eligibility with the competent authority.",
+      "scope": "Foreign visitors to areas covered by India’s PAP/RAP regime; exact area, nationality, exemptions and dates vary.",
+      "type": "Scoped official guidance",
+      "authority": "India Ministry of Home Affairs, Immigration and Foreigners Order 2025",
+      "url": "https://www.mha.gov.in/files/notice_document/AnnexureImmigrationFroeignersOrder_2025.pdf#page=57",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0258",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "If entering India from a yellow-fever-endemic country on a protected-area itinerary, carry a valid yellow fever certificate from an authorized vaccination centre. Indian health authorities also specify a certificate for passengers who leave the airport transit area in endemic countries. Check your route with border health authorities before departure.",
+      "scope": "International entry into India; endemic-country origin and transit outside airport transit area, not an additional domestic PAP health rule.",
+      "type": "Scoped official guidance",
+      "authority": "India Ministry of Health and Family Welfare, DGHS",
+      "url": "https://www.ihpoe.mohfw.gov.in/vaccination.php",
+      "checked": "2026-12-18"
     }
   ],
   "X-SOM": [
@@ -23318,6 +29434,39 @@
       "authority": "gov.uk",
       "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-589",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Do not pack a remotely controlled drone for Somaliland until local Customs confirms that it is legally admissible. The government-hosted English translation of Customs Regulation 386 (2019) lists radio or remote-controlled model aircraft as prohibited imports; the classification of a particular modern drone needs confirmation.",
+      "scope": "De facto Somaliland only, 2019 published unofficial English translation of Somali law; no claim of all modern drones or traveler exception.",
+      "type": "Scoped official guidance",
+      "authority": "Somaliland Ministry of Finance / Customs Department",
+      "url": "https://customselfservice.slmof.org/uploads/Customs%20Regulations%202019%20English%20final.pdf#page=198",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0270",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not pack pork or live swine for Somaliland without confirming admissibility with local Customs. The published 2019 customs regulations list swine and their meat as prohibited imports; they do not establish the rules for all other animal or plant products.",
+      "scope": "Somaliland customs jurisdiction; listed live swine and meat only, no general food allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Somaliland Ministry of Finance, Customs Regulations 2019",
+      "url": "https://somalilandcustoms.com/new/uploads/Customs%20Regulations%202019%20English%20final.pdf#page=198",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0274",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Check any controlled ingredients in your prescription with Somaliland Customs before travel. The published 2019 customs regulations list internationally controlled narcotics as prohibited imports; do not assume an overseas prescription establishes permission for an exception.",
+      "scope": "Somaliland local customs entry; narcotic drugs under international control, traveler exceptions unknown.",
+      "type": "Scoped official guidance",
+      "authority": "Somaliland Ministry of Finance, Customs Regulations 2019",
+      "url": "https://somalilandcustoms.com/new/uploads/Customs%20Regulations%202019%20English%20final.pdf#page=198",
+      "checked": "2026-12-18"
     }
   ],
   "X-SOS": [
@@ -23441,6 +29590,28 @@
       "authority": "matsne.gov.ge",
       "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-593",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "If working as a foreign correspondent in South Ossetia, check the de facto authorities’ MFA accreditation procedure and resulting professional status before reporting; do not assume ordinary visitor status provides journalistic privileges.",
+      "scope": "Foreign correspondents undertaking professional reporting in territory under de facto administration; no personal media or admission claim.",
+      "type": "Scoped official guidance",
+      "authority": "De facto South Ossetian presidential administration",
+      "url": "https://south-ossetia.info/zakon-respubliki-yuzhnaya-osetiya-o-sredstvax-massovoj-informacii/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-596",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If your lawful itinerary includes entry through a Georgian customs checkpoint with up to five noncommercial pets, arrange the veterinary certificate or pet passport and required health measures. Confirm regional access and animal rules separately.",
+      "scope": "Only recognized Georgian customs entry, not de facto South Ossetia entry or regional pet permission.",
+      "type": "Scoped official guidance",
+      "authority": "Georgia Revenue Service",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Benefits%20and%20Prohibitions%20during%20Phytosanitary%20and%20veterinary%20control.pdf",
+      "checked": "2026-12-18"
     }
   ],
   "X-TRN": [
@@ -23564,6 +29735,50 @@
       "authority": "customs.gov.md",
       "url": "https://customs.gov.md/ro/articles/introducerea-si-scoaterea-marfurilor",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-611",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "When entering through a recognized Moldovan frontier with pets, use an authorized veterinary inspection point and arrange applicable veterinary documentation; the noncommercial maximum is five pets. Check itinerary-specific arrangements before travel.",
+      "scope": "Recognized Moldovan frontier only, not Transnistria local admission or unrecognized crossing authorization.",
+      "type": "Scoped official guidance",
+      "authority": "Customs Service of the Republic of Moldova",
+      "url": "https://customs.gov.md/en/articles/e-bine-sa-stim-regulile-si-conditiile-de-traversare-a-frontierei-cu-animale-de-companie-2165-ro",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-608",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "A Moldovan government statement issued in March 2024 warns journalists against reporting trips to Transnistria and says accreditation demanded by de facto authorities does not ensure recognized status or safety. Consult current authorities and your organization before any assignment.",
+      "scope": "Dated reporting-specific Moldovan advisory, no general tourist media or border import rule.",
+      "type": "Scoped official advisory",
+      "authority": "Moldova Bureau for Reintegration Policies",
+      "url": "https://gov.md/en/comunicate-de-presa-bpr/remark-possible-intentions-media-representatives-visit-transnistrian-region",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-609",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If your itinerary passes through Moldova’s recognized international border, ask Moldovan Customs whether any specialist drone parts you carry fall within strategic controls and what declaration or permission is required. Customs reported a passenger-baggage enforcement case involving controlled drone components.",
+      "scope": "Moldovan international border only; specific controlled drone parts, no universal consumer-drone restriction and no statement about de facto Transnistria crossings.",
+      "type": "Scoped official guidance",
+      "authority": "Customs Service of the Republic of Moldova",
+      "url": "https://customs.gov.md/en/articles/bunuri-cu-regim-special-de-transportare-dispozitive-electronice-si-telefoane-mobile-nedeclarate-depistate-la-vama-aeroport-3829-ro",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-612",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If carrying specialist thermal-imaging equipment through a recognized Moldovan international border on your route, ask Moldovan Customs whether the exact model is controlled and whether a declaration or authorization is necessary.",
+      "scope": "Moldovan recognized international border only; specific strategic device classification not confirmed for ordinary electronics, all thermal-imaging devices or local checkpoints.",
+      "type": "Scoped official guidance",
+      "authority": "Moldova Customs Service",
+      "url": "https://customs.gov.md/en/articles/bunuri-cu-regim-special-de-transportare-dispozitive-electronice-si-telefoane-mobile-nedeclarate-depistate-la-vama-aeroport-3829-ro",
+      "checked": "2026-12-18"
     }
   ],
   "X-UND": [
@@ -23643,6 +29858,17 @@
       "authority": "iaa.org.il",
       "url": "https://www.iaa.org.il/page_asfanim/page/export",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-615",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If your itinerary involves entering Israel internationally with a dog or cat, obtain an import licence or apply for exemption if all official requirements are met, including the maximum two pets accompanying their owner. This does not establish permission to enter the UNDOF Zone or Ghajar.",
+      "scope": "Israeli international veterinary clearance only; local access and pet movement not verified.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Ministry of Agriculture and Food Security",
+      "url": "https://www.gov.il/en/service/import_pets_cats_dogs",
+      "checked": "2026-12-18"
     }
   ],
   "BF": [
@@ -23689,6 +29915,72 @@
       "authority": "an.bf",
       "url": "https://www.an.bf/storage/Loi/EIjWjSwMcKbF0RuBgRVry0haFGhblKNmLe9enUMY.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-038",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a civil drone into Burkina Faso, arrange any necessary prior authorization and declare it to the competent authorities. ANAC warns that an unauthorized drone may be seized. Confirm applicable permit requirements with the authorities in advance.",
+      "scope": "ANAC public drone import guidance; declaration and applicability of prior authorization; not a claim that any personal or temporary model is exempt.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso ANAC",
+      "url": "https://anac.bf/drones/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-040",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If taking a dog or cat from the United States to Burkina Faso, consult the APHIS-listed international health certificate with your accredited veterinarian; confirm additional import conditions with Burkina Faso authorities.",
+      "scope": "US-origin dogs and cats only.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-burkina-faso",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-039",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "ANAC guidance requires drone declaration and authorization before use, including recreational and photography drones. Confirm the applicable flight area and any site restrictions before flying.",
+      "scope": "Drone operation in Burkina Faso; separate from import and protected-area entry.",
+      "type": "Scoped official guidance",
+      "authority": "Agence Nationale de l’Aviation Civile, Burkina Faso",
+      "url": "https://anac.bf/drones/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s18-specialist-041",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing specialist radio or satellite communications equipment, check whether the model is approved by ARCEP before traveling. Ask about any separate import or operating permission.",
+      "scope": "Specialist radio equipment model approval; no assertion that personal phones or GPS receivers need individual approval.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso ARCEP",
+      "url": "https://www.arcep.bf/sp_faq/quel-type-dequipements-radioelectriques-sont-soumis-a-lhomologation-de-larcep/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0353",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare even small quantities of regulated plants or plant materials when entering Burkina Faso. Under Decree 2019-0748, travelers present them to customs and apply for an import permit pending plant-health inspection; cut flowers accompanied by a phytosanitary certificate are treated separately. Check whether the exact item is covered before packing.",
+      "scope": "Burkina Faso inbound travelers carrying plant materials covered by article 3; article 19 certificate exception for cut flowers.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso Presidency, Decree 2019-0748 (official scan at German Federal Research Centre for Cultivated Plants)",
+      "url": "https://pflanzengesundheit.julius-kuehn.de/dokumente/upload/bf_2019-748_pqreg_fr.pdf#page=7",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0355",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "France’s travel advisory for Burkina Faso recommends packing only needed medicines in their original labelled packaging and carrying a prescription listing the international nonproprietary medicine names. Confirm before travel whether each product is permitted.",
+      "scope": "Attributed French consular packing recommendation for Burkina Faso; no statutory allowance or guarantee of admission.",
+      "type": "Scoped official advisory",
+      "authority": "France Ministry for Europe and Foreign Affairs",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/burkina-faso/conseils-aux-voyageurs-sante",
+      "checked": "2026-12-18"
     }
   ],
   "BI": [
@@ -23735,6 +30027,83 @@
       "authority": "diplomatie.belgium.be",
       "url": "https://diplomatie.belgium.be/fr/pays/burundi/voyager-au-burundi-conseils-aux-voyageurs/legislation-locale-au-burundi",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-045",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Avoid importing goods listed in the EAC customs schedule as pornographic or obscene; check specific material with customs.",
+      "scope": "Burundi imports under published EAC schedule, conditional on covered item; ordinary devices not established.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Revenue Authority (EAC Customs Management Act)",
+      "url": "https://obr.bi/images/stories/communiques/EAC%20Customs%20Management%20Act%202004.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-046",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Arrange civil aviation authority authorization before importing a drone system or component into Burundi. The rules also restrict eligibility to possess a system to Burundian nationals, residents, registered local companies or state services. Confirm whether a short-term visitor can qualify before packing.",
+      "scope": "Burundi RPAS and components; possession eligibility and import authorization under arts 5–6; no general nonresident visitor or transit exemption established.",
+      "type": "Scoped official guidance",
+      "authority": "Bulletin Officiel du Burundi",
+      "url": "https://amategeko.gov.bi/wp-content/uploads/2019/11/BOB_No5BIS-2018.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-048",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before traveling to Burundi with an animal covered by the national animal health law, confirm import authorization and official veterinary certification from the place of origin, plus arrival health inspection. Ask veterinary authorities whether your pet qualifies for any noncommercial exception.",
+      "scope": "Burundi animal imports covered by law; pet-specific exemptions not established.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Law No. 1/28 of 24 December 2009, national biodiversity clearing-house",
+      "url": "https://bi.chm-cbd.net/sites/bi/files/2019-10/loi-poli-sanit-anim.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-047",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before flying in Burundi, obtain the civil aviation authority’s operating authorization for your intended use. Private and commercial use have separate procedures; confirm visitor eligibility and required registration before making plans.",
+      "scope": "Burundi RPAS operations under 2018 regulation art.18; no nonresident authorization presumed, import and possession are separate.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Official Bulletin / Civil Aviation Authority",
+      "url": "https://amategeko.gov.bi/wp-content/uploads/2019/11/BOB_No5BIS-2018.pdf#page=9",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-049",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If importing specialist radio equipment for private communications, confirm the ARCT authorization procedure before packing. The published process calls for prior type approval and equipment make, model and serial details. Ask whether temporary accompanied carriage is covered.",
+      "scope": "ARCT private-use communications equipment import procedure, especially specialist equipment; no general handset/laptop baggage requirement established.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi ARCT",
+      "url": "https://arct.gov.bi/wp-content/uploads/2022/10/proimportation.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0360",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before importing regulated plants, plant material or seeds for propagation into Burundi, arrange the appropriate import permit with the plant protection authority and declare items for inspection at an authorized entry point. Check whether a phytosanitary certificate is needed for the species and origin.",
+      "scope": "Burundi regulated plants, plant products and articles under Law 1/23; no all-food baggage rule.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Presidency / IPPC national reporting archive",
+      "url": "https://assets.ippc.int/static/media/files/reportingobligation/2022/02/25/Loi_N0_1_23_du_23_nov_2017_portant_prot_vegetaux_au_Bndi.pdf#page=13",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0362",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Canadian travel advice for Burundi recommends taking prescribed medicines in original containers with copies of prescriptions. Verify each medicine’s legal status before packing and confirm any separate permission or documentation required.",
+      "scope": "Attributed Canadian consular packing guidance; no quantified Burundi prescription allowance.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/burundi",
+      "checked": "2026-12-18"
     }
   ],
   "BZ": [
@@ -23825,6 +30194,83 @@
       "authority": "forest.gov.bz",
       "url": "https://forest.gov.bz/international-conventions/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-074",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Leave your recreational drone at home for Belize: the civil aviation department currently prohibits temporary personal or recreational drone imports. Foreign operators commissioned for approved local work must arrange the prescribed authorization before arrival.",
+      "scope": "Temporary personal/recreational drone import or commissioned international work; other routes not determined.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Department of Civil Aviation",
+      "url": "https://www.civilaviation.gov.bz/drones/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-075",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before operating a drone in Belize, obtain the civil aviation department’s authorization. Foreign operators may apply for commissioned work from an approved local organization; Belizean operators have a separate process. Confirm permitted locations.",
+      "scope": "Belizean drone operators and foreign commissioned operators; no general recreational visitor permission inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Department of Civil Aviation",
+      "url": "https://www.civilaviation.gov.bz/drones/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-076",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If bringing a dog or cat, arrange a veterinary certificate issued within two weeks of travel by a registered veterinarian in the country of origin. Check BAHA permit, rabies vaccination requirements, parasite treatment, arrival notification and inspection before departure.",
+      "scope": "Belize inbound dogs/cats; origin and transit-specific disease controls may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Agricultural Health Authority",
+      "url": "https://baha.org.bz/wp-content/uploads/2025/07/Import-conditions-DOGS-AND-CATS-SEPTEMBER-2023.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-077",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Portable electronics reasonably carried for your ordinary private use may fall within Belize’s passenger personal-effects duty exemption. Ask Customs about additional or professional equipment and declare goods acquired abroad as required.",
+      "scope": "Accompanied portable articles for regular private use, not commercial gear or prohibited recreational drones.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Customs",
+      "url": "https://www.customs.gov.bz/PDF/49s.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0405",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "When traveling through Philip Goldson International Airport, complete Belize’s immigration and customs declaration. Use the official Immigration website’s E-embarkation/iDeclare service in advance. Confirm the accepted paper alternative, if needed, and procedures for other border crossings before travel.",
+      "scope": "Philip Goldson International Airport; digital declaration and prefiling guidance only, other ports not established.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Ministry of E-Governance / UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.pressoffice.gov.bz/wp-content/uploads/2025/12/Ministry-of-E-Governance-Annual-Technical-Report_2025.pdf#page=7",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0408",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "UK travel guidance for Belize advises declaring goods that may be prohibited, restricted or subject to customs duty or tax. Review the current customs declaration and ask Belize Customs about uncertain items before packing.",
+      "scope": "Attributed UK advice for Belize passenger customs declarations; no numeric duty allowance or automatic clearance.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/belize/entry-requirements",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0409",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC’s Yellow Book reports that Belize does not require yellow fever vaccination for entry. Check current Belize requirements shortly before departure and separately check transit or onward countries, including Guatemala.",
+      "scope": "Belize yellow fever entry requirement according to CDC; no inference about other vaccines or transit countries.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Centers for Disease Control and Prevention (CDC)",
+      "url": "https://www.cdc.gov/yellow-book/hcp/americas-caribbean/guatemala-and-belize.html",
+      "checked": "2026-12-18"
     }
   ],
   "CC": [
@@ -23904,6 +30350,83 @@
       "authority": "dcceew.gov.au",
       "url": "https://www.dcceew.gov.au/environment/biodiversity/threatened/permits/protected-species-permits-commonwealth-territories",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-082",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Noncommercial drone use in Cocos (Keeling) Islands Marine Park needs no additional Director authorization, but aviation and wildlife rules still apply. Keep away from groups of seabirds and nesting sites and land immediately if wildlife shows disturbance.",
+      "scope": "Marine Park waters/zones, noncommercial operations only; not land-based parks or general aviation permission.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Director of National Parks",
+      "url": "https://www.legislation.gov.au/F2025L00071/asmade/2025-02-11/text/original/epub/OEBPS/document_1/document_1.html",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-080",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "For goods imported into Cocos (Keeling) Islands under the territory’s customs rules, ask ABF if a publication or other media item could meet the defined objectionable-goods criteria and require written permission.",
+      "scope": "Covered imports under Cocos territorial legislation, not movements excluded by the ordinance or blanket ordinary media prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/F1996B03651/2026-07-13/2026-07-13/text/original/epub/OEBPS/document_1/document_1.html",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-083",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Check permission with the Shire before taking a cat or dog to the Cocos (Keeling) Islands; it can refuse applications. Assistance dog import may be approved after a written application. Confirm federal biosecurity separately.",
+      "scope": "Cocos (Keeling) Islands only; dog/cat applications, discretionary assistance-dog permission.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/indian-ocean-territories/cocos-keeling-islands/travel-information",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0019",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Before hiring a vehicle on the Cocos (Keeling) Islands, ask the Shire of Cocos (Keeling) Islands and your rental company whether your licence is accepted and whether you need a translation or additional permit.",
+      "scope": "Local vehicle hire and licence recognition; no specific foreign licence validity, duration or translation requirement established.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Infrastructure / Indian Ocean Territories transport services",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/migrated/territories/indian_ocean/sda/files/IOT_SDA_Transport.pdf",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0415",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For noncommercial pleasure craft arriving at Cocos from an international port, have the master notify Home Affairs before arrival, normally 96 hours in advance (ABF lists shorter voyage rules). Prepare the vessel report and passenger cards, and remain aboard until local clearance. Ask ABF about domestic or commercial routes separately.",
+      "scope": "Noncommercial pleasure craft entering Cocos from international port; not all air passengers or a universal visa condition.",
+      "type": "Scoped official guidance",
+      "authority": "Port of Cocos (Keeling) Islands / Australian Border Force",
+      "url": "https://cocoskeelingislands.com.au/app/uploads/2025/05/Vessel-Code-of-Conduct-and-Information-Guide-Cocos-May-2025.pdf#page=3",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0418",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Before visiting the Cocos (Keeling) Islands, confirm medical evacuation and treatment coverage with your insurer and discuss necessary care with the clinician or trip organizer. The Indian Ocean Territories Health Service reports limited inpatient capacity and overnight care pending evacuation to Perth.",
+      "scope": "Cocos health and evacuation preparedness; not compulsory insurance for admission.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts / IOTHS",
+      "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/indian-ocean-territories/health-service",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0419",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If entering mainland Australia internationally before traveling to Cocos, many eligible personal medicines may be brought in under TGA’s traveller exemption in original packaging with a prescription or doctor’s letter and no more than a three-month supply. Check controlled-product exceptions and separate Cocos customs conditions before travel.",
+      "scope": "Mainland Australian international arrival leg only; eligible medicines and conditions, not all controlled substances or direct Cocos arrival.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Therapeutic Goods Administration",
+      "url": "https://www.tga.gov.au/resources/consumer-information-and-resources/travelling-medicines-and-medical-devices",
+      "checked": "2026-12-18"
     }
   ],
   "CK": [
@@ -23994,6 +30517,28 @@
       "authority": "environment.gov.ck",
       "url": "https://environment.gov.ck/marae-moana/eez-and-fishing/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-098",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "When arriving in the Cook Islands by air or sea, declare publications that may be classified as indecent in the Passenger Arrival Card. Verify whether the specific item is prohibited or restricted with Customs before departure.",
+      "scope": "Arrival by air or sea; specific potentially restricted publications only.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands Ministry of Finance and Economic Management / Customs",
+      "url": "https://www.mfem.gov.ck/customs-airport",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0443",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "NaTHNaC reports no yellow fever vaccination certificate requirement under the International Health Regulations for the Cook Islands. Check your full itinerary, including any transit requirements, with a travel-health professional.",
+      "scope": "Cook Islands yellow fever certificate only; separate Niue requirement and all other health measures not inferred.",
+      "type": "Scoped official advisory",
+      "authority": "UK National Travel Health Network and Centre (NaTHNaC)",
+      "url": "https://travelhealthpro.org.uk/countries/cook-islands-niue-tokelau",
+      "checked": "2026-12-18"
     }
   ],
   "CX": [
@@ -24084,6 +30629,61 @@
       "authority": "dcceew.gov.au",
       "url": "https://www.dcceew.gov.au/environment/biodiversity/threatened/permits/protected-species-permits-commonwealth-territories",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-120",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not bring ordinary dogs or cats into Christmas Island. The Territory Administrator may approve an assistance dog on written application; obtain explicit approval in advance.",
+      "scope": "Christmas Island only, cats/dogs; assistance dog discretionary exception.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "url": "https://www.infrastructure.gov.au/territories-regions/territories/indian-ocean-territories-christmas-island-and-cocos-keeling-islands/christmas-island/christmas-island-travel-information",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-119",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Noncommercial flights in Christmas Island Marine Park do not require further Director authorization under the 2025 management plan if applicable aviation and environmental conditions are met. Land immediately if wildlife shows disturbance. Confirm separate rules before flying within the land National Park.",
+      "scope": "Noncommercial Marine Park operations only; comply with wildlife approach limits, CASA, other relevant laws and determinations.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Government, Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/F2025L00070/asmade/2025-02-11/text/original/epub/OEBPS/document_1/document_1.html",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0464",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Even on a flight from mainland Australia to Christmas Island, every passenger, including children, must present photographic identification for Customs and Immigration clearance; a valid passport is preferred. If arriving from outside Australia, carry a passport and check visa requirements. Confirm any required arrival paperwork with your carrier.",
+      "scope": "Christmas Island mainland Australia vs international arrival clearance; no universal passenger form established.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Government Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "url": "https://www.infrastructure.gov.au/territories-regions/territories/indian-ocean-territories-christmas-island-and-cocos-keeling-islands/christmas-island/christmas-island-travel-information",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0467",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Christmas Island has essential health services, but serious illness or injury may require transfer to Perth. Check health and travel insurance before departure, including coverage for medical evacuation.",
+      "scope": "Christmas Island travel health planning, not a mandatory entry-insurance certificate.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Government Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "url": "https://www.infrastructure.gov.au/territories-regions/territories/indian-ocean-territories-christmas-island-and-cocos-keeling-islands/christmas-island/christmas-island-travel-information",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0468",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If entering Australia from overseas on a Christmas Island itinerary, check whether your medicine qualifies for Australia’s traveler exemption. TGA guidance calls for original packaging, a prescription or doctor’s letter, and no more than a three-month supply for qualifying personal or accompanying immediate-family use. Verify restricted ingredients and territorial route separately.",
+      "scope": "International Australian border entry on a Christmas Island itinerary; not clearance for all medicines or a mainland–island-only journey.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Therapeutic Goods Administration",
+      "url": "https://www.tga.gov.au/resources/consumer-information-and-resources/travelling-medicines-and-medical-devices",
+      "checked": "2026-12-18"
     }
   ],
   "FO": [
@@ -24240,6 +30840,72 @@
       "authority": "taks.fo",
       "url": "https://www.taks.fo/en/individuals/duty-free/travel-luggage",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-161",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not take a dog or cat to the Faroe Islands for a short vacation or transit. Customs permits imports only for permanent residents or people relocating there, and excludes stays under three months. Eligible owners should arrange veterinary clearance.",
+      "scope": "Pet dogs and cats: permanent residents or people moving to the islands; stays under three months or transit not allowed. Other animals have separate rules.",
+      "type": "Scoped official guidance",
+      "authority": "Faroe Islands TAKS",
+      "url": "https://www.taks.fo/en/individuals/customs/importation-of-animals",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-160",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Follow European and Faroese-specific drone rules. Before flying, check the geographic drone-zone map, maintain visual line of sight and establish any required certificate and location permission. Small drones are still subject to local operating limits.",
+      "scope": "Faroe Islands civil drone operation; no airspace clearance or import authorization assumed.",
+      "type": "Scoped official guidance",
+      "authority": "Vágar Airport",
+      "url": "https://www.fae.fo/en/about-vagar-airport/information/drone-flying-information",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0037",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "At a Faroese arrival point with customs lanes, take the red lane if your goods are subject to duty or special import rules, or if you are unsure. Ask TAKS or your carrier how to declare goods for your actual arrival route if no lanes are provided.",
+      "scope": "Customs goods declarations at lane-equipped arrival points; not evidence of a universal immigration arrival form or identical air/ferry procedures.",
+      "type": "Scoped official guidance",
+      "authority": "TAKS / Faroe Islands Customs",
+      "url": "https://www.taks.fo/en/individuals/duty-free/it-is-punishable-by-law-not-to-inform-customs-if-you-carry-goods-exceeding-the-permitted-amounts",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0510",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "For other qualifying goods brought into the Faroe Islands, TAKS lists a total duty-free value limit of DKK 2,500 excluding VAT. If the total exceeds this limit, duty applies to the full value; items belonging together cannot be split across trips or passengers to qualify. Ask at the red channel if unsure.",
+      "scope": "Faroese inbound traveler other goods concession; separate quantity rules for alcohol/tobacco/food and controlled products.",
+      "type": "Scoped official guidance",
+      "authority": "TAKS / Faroe Islands Customs",
+      "url": "https://www.taks.fo/en/individuals/customs/duty-free-for-travellers",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0512",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Before visiting the Faroe Islands, confirm your healthcare entitlement and arrange travel-health insurance covering the islands if not otherwise covered. Eligible Nordic visitors and UK residents have healthcare agreements, but check scope of coverage and evacuation costs. EU-only travel insurance may not cover the islands.",
+      "scope": "Short-stay Faroe Islands healthcare/insurance planning only, not legal entry or general EU insurance entitlement.",
+      "type": "Scoped official advisory",
+      "authority": "Visit Faroe Islands (government-linked tourism authority)",
+      "url": "https://visitfaroeislands.com/en/plan-your-stay/staying-safe/health-safety",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0513",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "TAKS advises travelers may bring medicines needed during their visit to the Faroe Islands. Ask the Faroese Pharmacy Service or Customs about your exact ingredient, amount and any required documentation before departure, particularly for controlled medicines.",
+      "scope": "Personal medicines needed during a visit; not commercial imports, controlled-substance exception or vaping permission.",
+      "type": "Scoped official guidance",
+      "authority": "TAKS / Faroe Islands Customs",
+      "url": "https://www.taks.fo/en/individuals/customs/medicine/",
+      "checked": "2026-12-18"
     }
   ],
   "GL": [
@@ -24330,6 +30996,83 @@
       "authority": "multisite.digitalimik.gl",
       "url": "https://multisite.digitalimik.gl/media/t5qpw4bi/executive-order-national-park-in-north-and-east-greenland.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s18-specialist-179",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For travel with a dog or cat over 12 weeks old, consult Greenland’s age-specific rabies, veterinary certificate and parasite-treatment conditions, and obtain the municipal approval and Greenland Representation import permit where required. Check separate rules for sled dog districts and transit.",
+      "scope": "Greenland pet introduction; dogs/cats; age, destination and routing matter.",
+      "type": "Scoped official guidance",
+      "authority": "Greenland Sullissivik public services",
+      "url": "https://www.sullissivik.gl/Emner/Kultur_og_Fritid/Kaeledyr/Rejse-med-kaeledyr_klon?mupid=SharedMunicipality&sc_lang=da",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-180",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For expeditions covered by Greenland’s expedition rules, equip each subgroup with a personal locator beacon, maritime VHF radio and satellite phone. Include a participant’s radio permit in the expedition application.",
+      "scope": "Expedition permit applicants and each separated subgroup; not ordinary tourism.",
+      "type": "Scoped official guidance",
+      "authority": "Expeditions Greenland",
+      "url": "https://expeditionsgreenland.gl/en/additional-permits-required/radio-permit-and-satellite-communications",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-178",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Drone flights in Greenland follow Greenland-specific aviation rules, not the EU drone regime. Check BL 9-4 for aircraft up to 25 kg; heavier drones require an exemption application with risk assessment. Confirm location-specific restrictions.",
+      "scope": "Greenland-specific drone operation only; protected and expedition sites may entail other permissions.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Greenland, Expeditions Greenland",
+      "url": "https://expeditionsgreenland.gl/en/rules-and-regulations/drones",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0044",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If your Greenland itinerary crosses the Danish border, declare covered cash or monetary instruments of EUR 10,000 or more to Danish Customs. Complete its declaration form and contact the customs office at the crossing, including on transit. Ask Greenland’s Tax Agency separately about your Greenland leg.",
+      "scope": "Denmark border crossing or transit on a Greenland itinerary; not a Greenland declaration threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Danish Customs Agency",
+      "url": "https://toldst.dk/en-us/individuals/travel/if-you-are-travelling-with-large-amounts-of-valuables",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0045",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Greenland Representation says a medication passport is not required on arrival, but you must be able to document that your medicines are legal in Greenland. Carry prescription documentation and confirm the exact ingredient and quantity with the relevant authority before departure.",
+      "scope": "Arrival in Greenland; separate medicine eligibility, quantity and transit requirements not established.",
+      "type": "Scoped official guidance",
+      "authority": "Greenland Representation",
+      "url": "https://grl-rep.dk/en/pas/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0533",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check Greenland's own duty-free import limits when arriving from abroad, including Denmark or the Faroe Islands. For travelers aged 18 or older, the order permits 200 cigarettes or specified equivalent tobacco alternatives, 1 litre of spirits over 22% ABV or 2.25 litres of fortified wine 15–22%, 2.25 litres of wine under 15%, and 2 litres of beer. Confirm duty on any excess and separately check food-health controls.",
+      "scope": "Personal arrival in Greenland; tobacco/alcohol age 18+, not all items or biosecurity exemptions.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Greenland",
+      "url": "https://nalunaarutit.gl/groenlandsk-lovgivning/2024/selvstyrets-bekendtgoerelse-nr-48-af-21_11_2024?sc_lang=da",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0535",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "For expeditions that require authorization in designated remote parts of Greenland, the permit application requires an insurance statement; a medical certificate or bank guarantee may be needed depending on the itinerary. Ask the Expedition Office which rescue and evacuation coverage is required and confirm it with the operator.",
+      "scope": "Covered remote expeditions only; ordinary visitors and exempt areas not included. Clothing advice is not a health entry rule.",
+      "type": "Scoped official guidance",
+      "authority": "Greenland Ministry of Nature and Environment",
+      "url": "https://naalakkersuisut.gl/Departementer/Miljoe_Natur_Energi_og_Forskning/Natur?sc_lang=da",
+      "checked": "2026-12-18"
     }
   ],
   "MY": [
@@ -24365,6 +31108,106 @@
       "authority": "wildlife.gov.my",
       "url": "https://www.wildlife.gov.my/en/pelesenan/",
       "checked": "2026-12-16"
+    }
+  ],
+  "TH": [
+    {
+      "id": "s18-specialist-446",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Thai customs prohibits importing or exporting goods classified as obscene, including covered media. Ask Customs about specific items.",
+      "scope": "Traveler import/export of covered goods; no general media or device rule.",
+      "type": "Scoped official guidance",
+      "authority": "Thailand Government Portal",
+      "url": "https://thailand.go.th/public/index.php/issue-focus-detail/002_014",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "s18-specialist-447",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before bringing specialist two-way radios or other regulated telecommunications equipment to Thailand, check whether NBTC permission is required for the exact model and present the permit at customs if required.",
+      "scope": "Covered radio communication devices and telecommunications equipment, Thai border; ordinary phone exemptions and separate drone registration or operation not established.",
+      "type": "Scoped official guidance",
+      "authority": "Thai Customs",
+      "url": "https://www.customs.go.th/en/restricted-prohibited-items",
+      "checked": "2026-12-18"
+    }
+  ],
+  "CH": [
+    {
+      "id": "s18-specialist-092",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Swiss Criminal Code Article 135 restricts bringing in certain legally defined extreme-violence media, including for personal use. It is not a general ban on books, films or games; check the statutory definition if uncertain.",
+      "scope": "Qualified Article 135 physical/electronic representations; consult current authoritative German/French/Italian version for particular classification.",
+      "type": "Scoped official guidance",
+      "authority": "Swiss Confederation (Fedlex)",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20240701/en/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20240701-en-pdf-a-1.pdf#page=69",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0431",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before bringing food or other animal-origin goods to Switzerland, check their country of origin and product category. Swiss Customs generally allows private-use animal products from EU countries, Iceland, Northern Ireland and Norway; products from other states are generally prohibited, with specified food exceptions. Check BLV guidance and separate customs and CITES rules.",
+      "scope": "Switzerland incoming private-use animal-origin products; origin/item exceptions; not universal food or animal permission.",
+      "type": "Scoped official guidance",
+      "authority": "Swiss Federal Office for Customs and Border Security (BAZG)",
+      "url": "https://www.bazg.admin.ch/de/tiere-tierprodukte-artenschutz-cites-schweiz",
+      "checked": "2026-12-18"
+    }
+  ],
+  "CZ": [
+    {
+      "id": "s18-specialist-124",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Do not import, export or transit through Czechia with pornographic works covered by Criminal Code section 191(1). The provision concerns specified harmful material, not a blanket prohibition on adult media.",
+      "scope": "Specified statutory categories of photographic, film, electronic or other works; does not cover all publications or adult media.",
+      "type": "Scoped official guidance",
+      "authority": "Czech Ministry of Agriculture (legislation portal)",
+      "url": "https://mze.gov.cz/public/portal/mze/legislativa/vap68040-54559",
+      "checked": "2026-12-18"
+    }
+  ],
+  "SE": [
+    {
+      "id": "s18-specialist-387",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Swedish law specifically prohibits bringing child sexual abuse imagery into or out of Sweden. This is not a general restriction on ordinary personal reading or media.",
+      "scope": "Swedish import/export of statutory covered imagery; no assertion on remote or digital-access mechanics.",
+      "type": "Scoped official guidance",
+      "authority": "Swedish Parliament (Riksdag)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-19981443-om-forbud-mot-inforsel-och_sfs-1998-1443/",
+      "checked": "2026-12-18"
+    }
+  ],
+  "KR": [
+    {
+      "id": "s19-prioritized-0086",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Incheon Airport Customs lists a separate duty-free allowance of 20 mL of e-cigarette nicotine liquid with a nicotine concentration below 1%. For overseas-purchased liquid at 1% or higher, environmental-ministry approval and customs documents may be required. Travelers under 19 do not qualify for the tobacco duty-free allowance; declare goods above applicable allowances.",
+      "scope": "South Korea passenger personal-use baggage; Incheon Customs guidance. A duty-free allowance is not unrestricted permission to import.",
+      "type": "Scoped official guidance",
+      "authority": "Korea Customs Service, Incheon Airport Customs",
+      "url": "https://www.customs.go.kr/incheon_airport/cm/cntnts/cntntsView.do?cntntsId=6689&mi=12546",
+      "checked": "2026-12-18"
+    }
+  ],
+  "BR": [
+    {
+      "id": "s19-prioritized-0393",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Foreign tourists using participating Brazilian land or maritime border crossings may complete Federal Police migration pre-registration online to speed entry or exit. Use a separate form for each leg and present the generated QR code with your travel document. Check the official list of participating points; ordinary border processing remains available when pre-registration cannot be used.",
+      "scope": "Optional pre-registration at listed land or maritime immigration checkpoints; not a universal air arrival form or mandatory paper card.",
+      "type": "Scoped official advisory",
+      "authority": "Brazilian Federal Police",
+      "url": "https://www.gov.br/pt-br/servicos/pre-cadastro-migratorio?id=10823&origem=servico",
+      "checked": "2026-12-18"
     }
   ]
 };
