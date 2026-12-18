@@ -152,6 +152,9 @@ def exercise(browser, base):
     record.evaluate("e => { for(let p=e.parentElement;p;p=p.parentElement) if(p.tagName==='DETAILS') p.open=true; }")
     expect(record.locator('a')).to_have_attribute('href','https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements')
     visa.goto(base+"VisaBrowser/#country=CI")
+    dialog = visa.get_by_role("dialog",name="Save these requirements before leaving?")
+    if dialog.is_visible():
+        dialog.get_by_role("button",name="Discard",exact=True).click()
     section = visa.locator('details').filter(has=visa.get_by_text('Border and baggage rules',exact=True))
     section.locator('summary').click()
     note = section.locator('li').filter(has_text='during Ebola-related controls')
