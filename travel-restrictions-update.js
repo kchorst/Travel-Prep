@@ -4525,6 +4525,39 @@
       "authority": "Norwegian Medical Products Agency",
       "url": "https://www.dmp.no/en/manufacturing-import-and-retailing-of-medicines/importing-medicines-for-personal-use/bringing-medicines-into-norway-by-travel",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0659",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before bringing live wild plants or animals (including their eggs or roe) to Svalbard, ask the environmental authorities about an import permit. The Governor's published translation of the Environmental Protection Act restricts imports of specimens established or capable of becoming established in the wild.",
+      "scope": "Svalbard; live wild flora and fauna covered by section 26 only; not a general food or Jan Mayen import rule.",
+      "type": "Scoped official advisory",
+      "authority": "Governor of Svalbard",
+      "url": "https://www.sysselmesteren.no/contentassets/45f24e88de42498387da557becffa26f/en-svalbard-environmental-protection-act.pdf",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0660",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Norwegian Customs says goods imported into Svalbard's customs territory are not subject to customs or import duties, but officials can still inspect goods. Confirm whether specific items require permits and whether your mainland Norway transit has separate customs requirements.",
+      "scope": "Svalbard customs territory only; no Jan Mayen or mainland duty exemption asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Customs",
+      "url": "https://www.toll.no/en/corporate/import/norwegian-customs-in-svalbard",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0661",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "For an independent trip outside Svalbard's designated travel area, arrange documented rescue-expense insurance covering the relevant insurance zone. The Governor lists NOK 120,000, 350,000 or 650,000 per search, rescue or medical transport for zones A, B and C respectively; ask your tour operator which insurance applies to organized activities.",
+      "scope": "Independent visitors outside Svalbard travel area; organized tourism and field operators have separate requirements throughout Svalbard; not Jan Mayen.",
+      "type": "Scoped official guidance",
+      "authority": "Governor of Svalbard",
+      "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/application-and-registration-requirement-for-trips-to-svalbard/",
+      "checked": "2026-12-19"
     }
   ],
   "SO": [
@@ -4659,6 +4692,28 @@
       "authority": "moecc.gov.so",
       "url": "https://moecc.gov.so/somalia-announces-ban-on-plastic-bags-to-combat-pollution/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0666",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For entry via an airport applying federal Somalia immigration procedures, obtain the required electronic travel authorization before travel and carry an approved copy. The civil aviation publication distinguishes passengers entering the country from those transferring at the same airport; confirm whether you qualify for transit treatment with the carrier. Check Hargeisa separately, and consider the reported eVisa data breach before submitting personal details.",
+      "scope": "Federal immigration procedures for air passengers entering Somalia; not an assertion that the eVisa is valid for Somaliland entry or that all connections are visa-free.",
+      "type": "Scoped official guidance",
+      "authority": "Somalia Civil Aviation Authority; UK FCDO",
+      "url": "https://aip.scaa.gov.so/eaip/2026-07-09-AIRAC-AMDT-01-2026/eAIP/HC-GEN-1.3-en-GB.html",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0667",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Before travel to Somalia, including Somaliland, check the legality and any permits for your specific medication with the authorities at your arrival point. Canadian consular guidance warns that many prescriptions are unavailable locally and recommends taking a sufficient lawful supply in original packaging with prescription copies.",
+      "scope": "Canadian consular medical-preparation advisory; no authorization, allowed quantities or controlled-substance limits established.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/somalia",
+      "checked": "2026-12-19"
     }
   ],
   "SS": [
@@ -5138,6 +5193,17 @@
       "authority": "Turks and Caicos Border Force",
       "url": "https://borderforce.gov.tc/prohibitions-restrictions",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0673",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Check the passport-validity requirement before visiting Turks and Caicos. Border Force's general rule for international travelers is six months, including children; its same page says holders of US, UK and Canadian passports need validity for their stay. Ask Border Force or the carrier if your document is close to expiry.",
+      "scope": "TCI international visitors; named US/UK/Canadian passport exception only; no change to visa eligibility.",
+      "type": "Scoped official guidance",
+      "authority": "Turks and Caicos Islands Border Force",
+      "url": "https://borderforce.gov.tc/entry-requirements",
+      "checked": "2026-12-19"
     }
   ],
   "TJ": [
@@ -5272,6 +5338,17 @@
       "authority": "Australian Department of Foreign Affairs and Trade",
       "url": "https://www.smartraveller.gov.au/destinations/asia/tajikistan",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0679",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to duty or tax when entering or leaving Tajikistan. UK consular guidance reports customs forms available in Russian and English; ask Customs which form and item-specific restrictions apply.",
+      "scope": "FCDO guidance for full UK citizen passports, general declarations only; no item-specific allowance or cash thresholds.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/entry-requirements",
+      "checked": "2026-12-19"
     }
   ],
   "TK": [
@@ -5874,6 +5951,17 @@
       "authority": "Zakarpattia Customs, Ukraine State Customs Service",
       "url": "https://zk.customs.gov.ua/Poriadok_vvezennia_alkohol_ta_tiutiun",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0689",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Prepare a valid passport and any visa required for your travel to Ukraine, and be ready to document the purpose of your stay. Under Article 8 of the Law on Border Control, proof of adequate funds is also an entry condition for travelers covered by the government’s designated-country list; confirm the applicable requirements for your nationality and current border restrictions.",
+      "scope": "Ordinary foreign-national and stateless-person entry under Article 8, financial evidence only for designated-country/listed residents; no indefinite visa waiver or exception claim.",
+      "type": "Scoped official guidance",
+      "authority": "Verkhovna Rada of Ukraine, Law 1710-VI, Article 8",
+      "url": "https://data.rada.gov.ua/ogd/zak/perv/text/d307636.htm",
+      "checked": "2026-12-19"
     }
   ],
   "UG": [
@@ -6665,6 +6753,17 @@
       "authority": "Hainan Provincial Government",
       "url": "https://en.hainan.gov.cn/englishsite/qli/202508/a56d0b8530fb47039455b57be1a248be.shtml",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0729",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For international entry into China en route to Hainan, keep ordinary personal-use medicines in reasonable quantities and ready for Customs inspection. For prescribed medicines containing controlled narcotic or Category I psychotropic substances, check the Chinese classification in advance and prepare a medical institution’s diagnosis certificate and identity document; the guidance limits eligible quantities to the single-prescription maximum. Ask Customs about Category II medicines and proactively declare medicines as advised.",
+      "scope": "Chinese international traveler customs clearance when entering China for Hainan travel; national regulation referenced by Shanghai Customs; not domestic Hainan transfer or an unconditional authorization of any specific product.",
+      "type": "Scoped official guidance",
+      "authority": "Shanghai Customs / Shanghai Municipal Government",
+      "url": "https://english.shanghai.gov.cn/en-ImmigrationCustoms/20240516/632357dc3fbe483c923a5c296795b618.html",
+      "checked": "2026-12-19"
     }
   ],
   "X-SAB": [
@@ -6854,6 +6953,39 @@
       "authority": "Malaysia Ministry of Health, Pharmacy Enforcement Division",
       "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/travellers-guide-bringing-medication-malaysia-personal-use-edited-16012019.pdf#page=1",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0261",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "For a temporary visit to Sabah or Sarawak, confirm driving-license recognition with Malaysia’s Road Transport Department. JPJ describes treaty-dependent recognition, including a valid domestic licence with an international driving permit for qualifying convention-country licences and separate ASEAN and Maldives recognition arrangements.",
+      "scope": "Malaysia nationwide recognition for temporary foreign visitors under 12 months; issuing country, document language, licence validity and vehicle class matter. Not a state border or rental-vehicle permission.",
+      "type": "Scoped official guidance",
+      "authority": "Malaysia Road Transport Department (JPJ)",
+      "url": "https://www.jpj.gov.my/wp-content/uploads/2025/10/Buku-KPP-Gabungan-Motokar-Dan-Motosikal.pdf#page=23",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0264",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack a reusable shopping bag for Sabah. Malaysia’s environment ministry identifies Sabah as implementing a single-use plastic carrier-bag ban at fixed premises. Check individual park and retailer procedures before travel.",
+      "scope": "Sabah fixed premises, no assertion of statewide passenger import ban, all plastic articles ban, or Sarawak rule.",
+      "type": "Scoped official advisory",
+      "authority": "Malaysia Ministry of Natural Resources and Environmental Sustainability",
+      "url": "https://www.nres.gov.my/parlimen/Lists/papar-Jawapan-Parlimen.aspx?ID=++++3004",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0743",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For an international arrival in Malaysia on a Sabah or Sarawak itinerary, submit the Malaysia Digital Arrival Card (MDAC) through the official portal within three days before arrival unless you fall into a published exemption. Check the exemption list and your first Malaysian immigration checkpoint before departure. This is not a visa.",
+      "scope": "International entry into Malaysia; not domestic transfers or a visa determination.",
+      "type": "Scoped official guidance",
+      "authority": "Malaysia Ministry of Foreign Affairs / Immigration Department",
+      "url": "https://www.kln.gov.my/web/sgp_singapore/requirement_foreigner",
+      "checked": "2026-12-19"
     }
   ],
   "X-SHT": [
@@ -7087,6 +7219,39 @@
       "authority": "Saint Helena Government",
       "url": "https://www.sainthelena.gov.sh/documents/20260307_Communications-Ordinance_CONSOLIDATED.pdf",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0267",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "For St Helena, bring a valid home-country driving licence and an English translation if the licence is not in English. Government licensing guidance allows visitors to use their foreign licence for three months within a year. Check the current age and licence-class conditions and apply for a St Helena licence if staying longer.",
+      "scope": "St Helena island only; not Ascension or Tristan da Cunha. Verify any exceptions or extensions directly with the licensing office.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government, Licensing, Regulation & Registry",
+      "url": "https://www.sainthelena.gov.sh/public-services/driving-licence/",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0269",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "If bringing vape or e-cigarette liquid to St Helena, the customs passenger duty-free schedule lists a maximum of 15 mL for the exemption, with or without nicotine. Ask Customs about permitted products, excess quantities and declaration before packing.",
+      "scope": "St Helena passenger duty-free exemption for liquid in the passenger’s possession; not a device ban, absolute quantity limit, age rule or Ascension/Tristan claim.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government, Customs (Tariffs and Exemptions) Regulations",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf#page=39",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0746",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "For a St Helena short-term entry permit, arrange adequate medical insurance for your stay and dependants, including emergency medical treatment and evacuation. Carry proof of coverage, which may be checked on arrival. Confirm the requirement for any separate Ascension or Tristan da Cunha visit.",
+      "scope": "St Helena short-term entry permit applicants, not Ascension or Tristan da Cunha.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government Immigration Service",
+      "url": "https://www.sainthelena.gov.sh/st-helena/government/portfolios/safety-security-and-home-affairs/immigration/short-term-entry-permit/",
+      "checked": "2026-12-19"
     }
   ],
   "X-TDC": [
@@ -9921,6 +10086,17 @@
       "authority": "Syrian General Authority of Civil Aviation and Air Transport",
       "url": "https://gaca.gov.sy/en/individuals/baggage",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0672",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "For arrival by air in Syria, check with Syrian Customs whether items outside ordinary personal effects or reasonable duty-free quantities need advance authorization or declaration. The October 2026 civil aviation publication lists restricted or prohibited goods, including articles contrary to public order; ask Customs about classification rather than assuming permission.",
+      "scope": "Air passenger customs information in Syrian eAIP GEN 1.3 dated 28 October 2026; not a quantitative allowance or a land/sea baggage rule.",
+      "type": "Scoped official advisory",
+      "authority": "Syrian General Authority of Civil Aviation",
+      "url": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/section/40",
+      "checked": "2026-12-19"
     }
   ],
   "BH": [
@@ -12003,6 +12179,28 @@
       "authority": "Public Information Office / Department of Civil Aviation, northern Cyprus de facto administration",
       "url": "https://pio.mfa.gov.ct.tr/wp-content/uploads/2022/04/19/20220419_DroneRegistrationForm_EN.pdf#page=2",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0250",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "When visiting northern Cyprus, remain on authorized routes. Obtain UNFICYP permission before entering the UN buffer zone outside designated civil-use areas; use designated crossing points for ordinary crossings and do not venture into restricted or mined areas.",
+      "scope": "UN-administered buffer zone bordering northern Cyprus; not a blanket permit for all northern Cyprus or legal recognition of the administration.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/cyprus",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0742",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Avoid bringing soil or soil-containing growing medium into northern Cyprus. The local plant-health law prohibits these imports and transit, and plant products are subject to quarantine requirements. Ask the local agricultural authority before bringing plants or other regulated plant material.",
+      "scope": "Imports into areas administered by Turkish Cypriot authorities; not Republic of Cyprus or Green Line movement rules, and not a claim that all produce is prohibited.",
+      "type": "Scoped official guidance",
+      "authority": "Turkish Cypriot administration, Plant Health Law (Bitki Sağlığı Yasası), Article 9",
+      "url": "https://basimevi.gov.ct.tr/Portals/6/2015/44.pdf?ver=2021-04-03-144848-443#page=13",
+      "checked": "2026-12-19"
     }
   ],
   "AL": [
@@ -12348,6 +12546,17 @@
       "authority": "Servicio Nacional de Aduana del Ecuador (SENAE)",
       "url": "https://www.aduana.gob.ec/gacnorm/data/2025/08/14/16/SENAE-SENAE-2017-0345-RE-CDA.pdf#page=16",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0243",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Plan to bring reusable alternatives instead of disposable straws, carrier bags, polyethylene containers and non-returnable plastic bottles. The Galápagos governing council identifies these single-use plastic products as restricted and calls on visitors to comply. Ask the biosecurity authority about any specific products or exemptions before packing.",
+      "scope": "Galápagos special-regime visitor use restrictions; not a claim that every plastic item is banned in baggage.",
+      "type": "Scoped official guidance",
+      "authority": "Galápagos Special Regime Governing Council",
+      "url": "https://www.gobiernogalapagos.gob.ec/galapagos-sin-plasticos-de-un-solo-uso/",
+      "checked": "2026-12-19"
     }
   ],
   "BL": [
@@ -13545,6 +13754,28 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0737",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For an international arrival at Erbil International Airport, be ready to present your passport and arrival card at immigration. Confirm the current card procedure with the airport before travel; do not assume that all other Kurdistan Region checkpoints use the same form.",
+      "scope": "Erbil International Airport arrival procedure, not a universal regional immigration form, online submission or carrier boarding requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Erbil International Airport",
+      "url": "https://erbilairport.com/english/airport-guide/arrival/immigration",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0739",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "After collecting luggage at Erbil International Airport, proceed to customs. If carrying valuables that require declaration, present them to local customs police; check current regional allowances and restricted items with customs before packing.",
+      "scope": "Erbil International Airport arriving passenger customs procedure only; no regional duty-free allowance, monetary threshold or declaration form asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Erbil International Airport",
+      "url": "https://erbilairport.com/english/airport-guide/arrival/baggage",
+      "checked": "2026-12-19"
     }
   ],
   "TN": [
@@ -13613,6 +13844,17 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/tunisia.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0686",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If applying for a Tunisian tourist visa through the embassy in Washington, check the passport requirement before submitting: the checklist asks for at least six months of validity, a copy of the passport information page, a recent photo and evidence of lawful US status.",
+      "scope": "Tourist visa applicants at the Tunisian embassy in Washington only; no universal arrival passport-validity claim.",
+      "type": "Scoped official guidance",
+      "authority": "Embassy of the Republic of Tunisia in the United States",
+      "url": "https://www.tunisianembassy.org/visa-services/",
+      "checked": "2026-12-19"
     }
   ],
   "ET": [
@@ -23184,6 +23426,28 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0719",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "If entering the Eurasian Economic Union through Brest or Grodno by land or on foot, check whether your goods qualify for the general duty-free personal-baggage allowance (EUR 500 equivalent and 25 kg since 1 April 2024). Special goods and used items needed for the journey have separate treatment; confirm declarations and applicable exceptions before traveling.",
+      "scope": "External EAEU entry to Belarus by non-air transport or on foot; general personal baggage only, not alcohol, prohibited goods, vehicles or a rule for air travel. Used personal items needed for the journey are excluded according to the applicable criteria.",
+      "type": "Scoped official guidance",
+      "authority": "Eurasian Economic Commission Council",
+      "url": "https://eec.eaeunion.org/upload/medialibrary/f10/20q0ib40qipuw2rqxux3giq629afbkij/Prilozhenie-1_107.pdf#page=1",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0720",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For personal treatment medicines containing controlled narcotic or psychotropic substances, check their Belarus classification and permitted amount before packing for Brest or Grodno. Belarus Customs describes limited medical-use carriage, with declaration and physician-certified documentation; a document in another language needs certified translation into Russian or Belarusian. Check your exact substance, quantity and documentation directly with Customs.",
+      "scope": "Belarus external border; medicines containing covered narcotic or psychotropic substances for the traveler’s own medical use, not a general permission for every controlled substance.",
+      "type": "Scoped official advisory",
+      "authority": "Belarus State Customs Committee official channel",
+      "url": "https://t.me/s/customs_bel?after=8218",
+      "checked": "2026-12-19"
     }
   ],
   "HR": [
@@ -23452,6 +23716,39 @@
       "authority": "Virgin Islands Legislature / Virgin Islands Waste Management Authority",
       "url": "https://www.viwma.org/images/PDFDOCS/plasticbagban.pdf#page=3",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0704",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If arriving in the U.S. Virgin Islands by boat from abroad, arrange for the vessel master to immediately report arrival to CBP. This also applies to a foreign vessel arriving from a U.S. port, or a U.S. vessel with foreign merchandise that has not been entered. Check local reporting instructions for your vessel and itinerary.",
+      "scope": "Vessel arrival reporting under 19 CFR §4.2; not a universal airline-passenger arrival form or all domestic voyages.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Customs and Border Protection / eCFR",
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-4/section-4.2",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0705",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before packing food or plant items for your return to the U.S. mainland from the U.S. Virgin Islands, check USDA’s current quarantine list. APHIS reports an active Mediterranean fruit fly outbreak in parts of the islands; restrictions may cover otherwise permitted produce. Present all agricultural items for airport inspection.",
+      "scope": "USVI-to-U.S.-mainland travel only; dynamic quarantine as reported in USDA guidance modified December 9, 2026, not universal import conditions for arrivals into USVI.",
+      "type": "Scoped official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/puerto-rico-usvi",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0706",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Before bringing medicines into the U.S. Virgin Islands from abroad, confirm admissibility under U.S. FDA guidance and check DEA’s separate rules for controlled substances. Do not assume a prescription guarantees admission. Verify territorial controls and requirements for domestic travel separately.",
+      "scope": "Qualifying international medicine imports into USVI under FDA/DEA framework; domestic and territory-specific rules not established.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/industry/import-basics/personal-importation",
+      "checked": "2026-12-19"
     }
   ],
   "FJ": [
@@ -23830,6 +24127,39 @@
       "authority": "Instituto Colombiano Agropecuario (ICA)",
       "url": "https://www.ica.gov.co/areas/proteccion-fronteriza/cuarentena/importacion-y-exportacion/requisitos-para-importar-mascotas/movilizacion-a-nivel-nacional-de-perros-y-gatos",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0265",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid packing uniforms, clothing or insignia that are actually used by, or resemble those reserved for, Colombia’s public forces or state security organizations unless you have authorization. Colombia’s Penal Code specifically covers unauthorized import of such items.",
+      "scope": "Colombia national rule, including San Andrés and Leticia international entry. Not a blanket prohibition on every camouflage pattern or ordinary clothing.",
+      "type": "Scoped official guidance",
+      "authority": "Colombia Departamento Administrativo de la Función Pública / Penal Code Law 599",
+      "url": "https://www.ins.gov.co/Normatividad/Leyes/LEY%200599%20DE%202000.pdf#page=74",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0266",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If driving in Colombia, bring a current valid foreign driving licence. Colombia’s Ministry of Transport says tourists and transit visitors may use their foreign licence during their authorized stay, subject to applicable international provisions. Check local vehicle and rental requirements before driving.",
+      "scope": "Colombia national rule for tourists and transit visitors, including San Andrés/Leticia; no fixed six-month period or entitlement beyond lawful stay asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Colombia Ministry of Transport",
+      "url": "https://mintransporte.gov.co/preguntas-frecuentes/58/transito-licencia-internacional/",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0745",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before carrying food, plants or other agricultural products into San Andrés, check the exact product, origin and intended route with Colombia’s ICA. The agency conducts animal- and plant-health inspection at San Andrés port and airport; confirm item-specific requirements before packing.",
+      "scope": "San Andrés island ports and airport; advisory only, not a prohibition or domestic-travel permit list, and no Leticia-specific rule inferred.",
+      "type": "Scoped official advisory",
+      "authority": "Instituto Colombiano Agropecuario (ICA)",
+      "url": "https://www.ica.gov.co/noticias/ica-blinda-produccion-agropecuaria-sanandresislas",
+      "checked": "2026-12-19"
     }
   ],
   "IO": [
@@ -26224,6 +26554,28 @@
       "authority": "Air Safety Support International",
       "url": "https://www.airsafety.aero/aircraft/small-unmanned-aircraft",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0702",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Use the BVI digital entry/departure card’s customs section for required declarations of goods, currency and restricted or prohibited items. Confirm applicable item-specific allowances or duties with His Majesty’s Customs before packing.",
+      "scope": "British Virgin Islands travelers entering by air or sea; ED card customs declaration, not independent permission to carry restricted goods or numerical duty-free thresholds.",
+      "type": "Scoped official guidance",
+      "authority": "Government of the Virgin Islands, Immigration and His Majesty’s Customs",
+      "url": "https://www.gov.vg/service-details/complete-your-bvi-entry-and-departure-card",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0703",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If you are not a BVIslander or Belonger, carry a passport valid throughout your stay; the Immigration Department accepts a U.S. passport card for U.S. travelers, but verify that your carrier and travel route accept it. The passport-exception procedure is limited to BVIslanders and Belongers; eligible travelers must request permission at least 48 hours before arrival.",
+      "scope": "BVI Immigration Department document reminder effective March 1, 2025 until further notice; U.S. passport card acceptance is destination-side only, not airline or transit authorization.",
+      "type": "Scoped official guidance",
+      "authority": "British Virgin Islands Department of Immigration",
+      "url": "https://gov.vg/news/valid-passport-required-enter-virgin-islands",
+      "checked": "2026-12-19"
     }
   ],
   "TD": [
@@ -26358,6 +26710,17 @@
       "authority": "Ethiopian Airlines",
       "url": "https://www.ethiopianairlines.com/td/fr/information/baggage-information/restricted-items",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0674",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "On arrival in Chad, be ready to submit a signed disembarkation card or, when crossing by land or river, report to the border register. Confirm the current form and procedure with your carrier and border authorities.",
+      "scope": "Foreigners governed by Decree 0128 of 23 July 2024, article 28; arrival procedure, not police registration after arrival.",
+      "type": "Scoped official guidance",
+      "authority": "Chad Ministry of Security, Decree 0128 of 23 July 2024, article 28",
+      "url": "https://securite.gouv.td/wp-content/uploads/2024/09/decret-0128-du-23-juillet-2024-fixant-les-conditions-dadmission-au-sejour-des-etrangers-sur-le-territoire-de-la-Republique-du-Tchad-.pdf#page=7",
+      "checked": "2026-12-19"
     }
   ],
   "GU": [
@@ -27463,6 +27826,17 @@
       "authority": "Parliament of Sierra Leone",
       "url": "https://www.parliament.gov.sl/uploads/acts/The%20Bumbuna%20Watershed%20Management%20Authority%20and%20The%20Bumbuna%20Conservation%20Area%20Act%2C%202008..pdf#page=8",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0663",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete Sierra Leone's online Health Declaration Form no earlier than 72 hours before your intended travel date. The National Public Health Agency's portal provides separate arrival and departure forms; confirm the current procedure at your point of entry and with your carrier.",
+      "scope": "NPHA Health Travel Portal; inbound and outbound health declaration as described by agency; not a visa.",
+      "type": "Scoped official guidance",
+      "authority": "Sierra Leone National Public Health Agency",
+      "url": "https://poep.npha.gov.sl/index.aspx",
+      "checked": "2026-12-19"
     }
   ],
   "TF": [
@@ -27586,6 +27960,17 @@
       "authority": "Terres australes et antarctiques françaises (TAAF)",
       "url": "https://taaf.fr/content/uploads/2019/09/6.-Charte-de-lenvironnement-R%C3%A9serve-Naturelle-2019.pdf",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0675",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Before visiting Crozet, Kerguelen, Saint-Paul or Amsterdam, foreign nationals should arrange the required visa in advance with TAAF. Access and anchoring by pleasure vessels are strictly restricted; ask TAAF about exceptional authorization and landing permission before departure.",
+      "scope": "Named southern islands only; foreign-national visa and pleasure-vessel access procedures, not Antarctica or all French overseas territories.",
+      "type": "Scoped official guidance",
+      "authority": "Terres australes et antarctiques françaises (TAAF)",
+      "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-australes/",
+      "checked": "2026-12-19"
     }
   ],
   "TM": [
@@ -27742,6 +28127,17 @@
       "authority": "Turkmenistan Ministry of Justice",
       "url": "https://minjust.gov.tm/assets/files/law_documents/hukuknama_667_ru.pdf#page=157",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0685",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "If arriving by air in Turkmenistan, prepare for an arrival COVID-19 test. UK and US consular guidance report a US$31 fee payable in cash. Confirm whether testing is still required and the current charge with your Turkmen sponsor before travel.",
+      "scope": "Air arrivals only; foreign government consular reports; no local law, land-border applicability or fixed future fee claimed.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements",
+      "checked": "2026-12-19"
     }
   ],
   "TZ": [
@@ -28122,6 +28518,17 @@
       "authority": "Cyprus Customs & Excise",
       "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0712",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "For the regulated Green Line crossing from northern Cyprus into the Eastern Sovereign Base Area at Pergamos or Strovilia, avoid carrying animal products such as meat or dairy. Cyprus Customs describes a prohibition on animal products crossing the line. Its fresh-fish exception concerns approved commercial shipments at Agios Dometios, not ordinary travelers. Confirm food-specific rules for your route before packing.",
+      "scope": "Covered Green Line goods movement from northern Cyprus into Eastern SBA; passenger baggage, not all travel around either SBA or all food.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Cyprus Customs and Excise Department",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-19"
     }
   ],
   "X-ATH": [
@@ -28322,6 +28729,17 @@
       "authority": "Independent Authority for Public Revenue (AADE), Greece",
       "url": "https://aade.gr/sites/default/files/2026-09/egxeiridio_telwn_aug_2026.pdf#page=23",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0716",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If entering Greece from outside the EU on a Mount Athos itinerary, check the EU personal food-import rules before packing meat or dairy. These products are generally prohibited from most non-EU origins; limited infant or medically required food exceptions have quantity, refrigeration and packaging conditions. Confirm the rules for your origin and product.",
+      "scope": "International entry into the EU via Greece, not domestic Mount Athos access or a monastery-specific food rule; origin-specific exceptions under EU rules.",
+      "type": "Scoped official guidance",
+      "authority": "European Commission, Directorate-General for Health and Food Safety",
+      "url": "https://food.ec.europa.eu/animals/animal-products-movements/personal-imports_en",
+      "checked": "2026-12-19"
     }
   ],
   "X-CBZ": [
@@ -28533,6 +28951,17 @@
       "authority": "Council of the European Union / Republic of Cyprus",
       "url": "https://www.gov.cy/media/sites/21/2024/11/Regulation-EC-No-866-2004-consolidated-version-2.pdf#page=4",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0722",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Before crossing from northern Cyprus to Republic of Cyprus-controlled areas, check your medications with Customs. Controlled pharmaceuticals, doping substances and medicines that are inadequately labeled or not clearly for personal use are prohibited under its Green Line guidance. Reasonable amounts of permitted personal-use medicine for up to one month of treatment may be carried with a signed CP4 declaration; do not assume an ordinary prescription allows controlled medicines.",
+      "scope": "Movement north to government-controlled Republic of Cyprus across the Green Line only; not international airport/port arrival rules or movement in the reverse direction.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Cyprus Customs and Excise Department",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
+      "checked": "2026-12-19"
     }
   ],
   "X-DMZ": [
@@ -28711,6 +29140,17 @@
       "authority": "Incheon International Airport",
       "url": "https://airport.kr/ap_en/1443/subview.do",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0242",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If driving to Goseong Unification Observatory, confirm the site registration and vehicle-entry procedure beforehand. Korea Tourism Organization describes mandatory security briefing, vehicle registration and inspection with an approved entry pass; individual travel to the observatory is not allowed. Your driving licence alone is not site-entry authorization.",
+      "scope": "Goseong Unification Observatory access on the South Korean side of DMZ; check current procedures before departure.",
+      "type": "Scoped official guidance",
+      "authority": "Korea Tourism Organization",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=156588",
+      "checked": "2026-12-19"
     }
   ],
   "X-JAN": [
@@ -28878,6 +29318,39 @@
       "authority": "Norwegian Medical Products Agency",
       "url": "https://www.dmp.no/en/manufacturing-import-and-retailing-of-medicines/importing-medicines-for-personal-use/bringing-medicines-into-norway-by-travel",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0245",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If you carry significant cash on a Jan Mayen expedition, confirm reporting requirements for both the island and the mainland or other departure/transit points with Customs in advance. Norwegian Customs explicitly distinguishes Jan Mayen from ordinary Norwegian customs territory; do not assume one declaration or threshold covers every leg.",
+      "scope": "Jan Mayen expedition cash reporting scope uncertainty; no island threshold or exemption inferred.",
+      "type": "Scoped official advisory",
+      "authority": "Norwegian Customs",
+      "url": "https://www.toll.no/no/verktoy/regelverk/handboker/vareforselshandboken/1-2?requestedLang=en",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0732",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Non-Norwegian citizens must arrange permission before visiting Jan Mayen. The station commander handles visits of up to 24 hours, Nordland’s police chief visits of up to one week, and the Norwegian Ministry of Justice longer visits. Confirm landing arrangements and your separate passport, visa and transit requirements.",
+      "scope": "Jan Mayen visitor permission by nationality and intended duration, not Schengen visa or mainland entry. Landing availability is separate.",
+      "type": "Scoped official guidance",
+      "authority": "Jan Mayen station commander (Norwegian authorities)",
+      "url": "https://jan.mayen.no/nyheter/guidelines-for-ship-calls-and-visitors-to-jan-mayen-2023/",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0733",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Arrange a self-sufficient medical and emergency evacuation plan with your expedition operator before visiting Jan Mayen. The station says medical care is unavailable to visitors and helicopter rescue should not be relied on.",
+      "scope": "Jan Mayen island visitor medical access and emergency planning advisory; does not establish a vaccine certificate or insurance mandate.",
+      "type": "Scoped official advisory",
+      "authority": "Jan Mayen station commander (Norwegian authorities)",
+      "url": "https://jan.mayen.no/nyheter/guidelines-for-ship-calls-and-visitors-to-jan-mayen-2023/",
+      "checked": "2026-12-19"
     }
   ],
   "X-JEJ": [
@@ -29355,6 +29828,61 @@
       "authority": "India Ministry of Health and Family Welfare, DGHS",
       "url": "https://www.ihpoe.mohfw.gov.in/vaccination.php",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0254",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Do not use official military, police or other government uniforms or deceptive imitations to seek access to prohibited places in India. If your protected-area itinerary requires unusual clothing or equipment, clear it with the permit authority.",
+      "scope": "India prohibited-place access or purpose prejudicial to State safety; Official Secrets Act section 6; not generic camouflage possession/import ban.",
+      "type": "Scoped official guidance",
+      "authority": "India Code, Official Secrets Act section 6",
+      "url": "https://indiacode.gov.in/server/api/core/bitstreams/b02ea6d6-6262-4089-a5d9-89436ce79e74/content#page=6",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0255",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For international entry into India on a protected-area itinerary, declare foreign currency notes exceeding USD 5,000 equivalent or total foreign exchange exceeding USD 10,000 equivalent. Use the Customs red channel where declaration is required.",
+      "scope": "International entry into India, not domestic protected-area access or Indian rupee/export rules.",
+      "type": "Scoped official guidance",
+      "authority": "India Central Board of Indirect Taxes and Customs",
+      "url": "https://www.cbic.gov.in/resources/htdocs-cbec/travellerguide_atithi.pdf#page=7",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0256",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If planning to drive a private vehicle into Sikkim’s protected routes, confirm your specific vehicle and visitor eligibility and obtain required route permits before departure. The Home Department specifies permits for private motorcycles above 150 cc in the registered owner’s name and vehicle fees for designated reserve-forest approaches.",
+      "scope": "Sikkim designated checkpoints and reserve forest routes only. Not permission for foreign visitors to self-drive or any route in other Indian protected areas.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Sikkim Home Department",
+      "url": "https://sikkimtourism.gov.in/assets/files/notice/notification-permit-forest.pdf#page=4",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0259",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Do not bring the MOBIKINS MK-PB-04 power bank on any flight to, from or within India. DGCA has issued a model-specific safety advisory against carriage in either cabin or checked baggage. Confirm other power bank restrictions with your operating airline.",
+      "scope": "All flights to, from or within India; not an independent protected-area or land-border restriction.",
+      "type": "Scoped official advisory",
+      "authority": "India Directorate General of Civil Aviation",
+      "url": "https://www.dgca.gov.in/digigov-portal/Upload?attachId=b9or7WY1kaxO7X%2Ff%2Fk%2FI3Q%3D%3D&flag=iframeAttachView#page=1",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0260",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not pack e-cigarettes or their components for entry into India; the national 2019 legislation prohibits import of covered electronic cigarettes, including nicotine-free devices. Products licensed under the Drugs and Cosmetics Act are outside this definition; confirm any such product with Customs.",
+      "scope": "India international entry, including protected-area itineraries. Not a rule for conventional tobacco or a general possession statement.",
+      "type": "Scoped official guidance",
+      "authority": "Parliament of India, Act 42 of 2019",
+      "url": "https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_3_20_00077_201942_1576735296048&type=act",
+      "checked": "2026-12-19"
     }
   ],
   "X-SOM": [
@@ -29467,6 +29995,17 @@
       "authority": "Somaliland Ministry of Finance, Customs Regulations 2019",
       "url": "https://somalilandcustoms.com/new/uploads/Customs%20Regulations%202019%20English%20final.pdf#page=198",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0275",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Do not pack plastic bags for Somaliland without confirming any applicable baggage exception with local Customs. Its published 2019 customs regulations list plastic bags as prohibited imports.",
+      "scope": "De facto Somaliland customs jurisdiction; plastic bags specifically, not all plastic products or use; personal baggage exceptions not established.",
+      "type": "Scoped official guidance",
+      "authority": "Somaliland Ministry of Finance / Customs Department",
+      "url": "https://somalilandcustoms.com/new/uploads/Customs%20Regulations%202019%20English%20final.pdf#page=198",
+      "checked": "2026-12-19"
     }
   ],
   "X-SOS": [
