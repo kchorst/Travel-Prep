@@ -66,6 +66,28 @@
       "authority": "UAE Ministry of Climate Change and Environment",
       "url": "https://www.moccae.gov.ae/ar/services/import-permit-pets",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0293",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "When choosing clothes for the UAE, avoid items likely to be interpreted as political messaging. U.S. consular guidance reports arrests linked to sports shirts or other attire displaying symbols of countries involved in conflicts. Pack modest venue-appropriate garments and check specific dress requirements.",
+      "scope": "UAE public-dress advisory; no asserted clothing import ban or general legal prohibition on flags or sports clothing.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html?ftag=YHF4eb9d17",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0294",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Take a reusable shopping bag for the UAE. Federal market rules restrict the import and sale of defined single-use shopping bags and other disposable products; the rule has specified exemptions. Confirm with Customs if packing covered items, since the source does not spell out the treatment of a traveller’s personal baggage.",
+      "scope": "UAE federal market rules, Ministerial Decision 380/2022, including free zones; not a blanket ban on all plastic items carried by travellers.",
+      "type": "Scoped official advisory",
+      "authority": "UAE Ministry of Climate Change and Environment",
+      "url": "https://www.moccae.gov.ae/Handlers/DownloadPDF.ashx?id=67608#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "AR": [
@@ -90,6 +112,17 @@
       "authority": "Argentina SENASA",
       "url": "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0315",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing an electronic cigarette or related product for Argentina, confirm current personal-baggage requirements with customs and ANMAT. In May 2026 the authorities repealed the former blanket electronic-cigarette import prohibition and introduced a registration and control framework for new-generation nicotine products. This change alone does not establish that every device, liquid or quantity is admissible.",
+      "scope": "Argentina national regulatory transition, May 2026; passenger personal-use import exemptions, exact quantities and product-registration status not established by the announcement.",
+      "type": "Scoped official advisory",
+      "authority": "Argentina ANMAT and Ministry of Health",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-y-el-ministerio-de-salud-de-la-nacion-acuerdan-un-nuevo-marco-para-los-productos-de",
+      "checked": "2026-12-21"
     }
   ],
   "AS": [
@@ -290,6 +323,50 @@
       "authority": "U.S. Centers for Disease Control and Prevention",
       "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/american-samoa/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0316",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "For a visit to the National Park of American Samoa, ordinary park entry does not require a permit. Ask the park ahead of time about permits for managed special activities or group events, and check site closures. Do not assume that ordinary visitor entry authorizes a special activity or grants permission to enter other protected areas.",
+      "scope": "National Park of American Samoa only, not the territory’s other marine or protected areas. No camping permission is implied.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. National Park Service",
+      "url": "https://www.nps.gov/npsa/planyourvisit/know-before-you-go.htm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0318",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When traveling between American Samoa and a foreign country, check federal currency reporting and the local filing procedure before departure. U.S. reporting rules require a report for more than US$10,000 in combined currency or covered monetary instruments transported across the U.S. international boundary.",
+      "scope": "American Samoa to/from a foreign country, under federal 31 CFR Part 1010; not a claim of a federal international reporting requirement on domestic travel between American Samoa and another U.S. jurisdiction. Check any separate territorial customs process.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Treasury / Financial Crimes Enforcement Network",
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-C/section-1010.340",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0320",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If you are a nonresident over age 18, bring a valid driving licence issued by another jurisdiction before driving in American Samoa. The territorial code permits qualifying nonresidents to drive for no more than 30 days. Confirm vehicle category, rental conditions and any longer-stay licensing requirement.",
+      "scope": "American Samoa territorial road driving; nonresident visitor, age over 18 and valid licence, maximum 30 days under ASCA 22.0201(b)(2).",
+      "type": "Scoped official guidance",
+      "authority": "American Samoa Code Annotated, published by official American Samoa Bar Association",
+      "url": "https://asbar.org/code-annotated/22-0201-requirement-exceptions/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0323",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For U.S.-regulated air travel to or from American Samoa, keep spare lithium batteries and power banks in hand baggage, protect them against damage and short circuit, and check the operating airline’s capacity and quantity limits before packing. Do not put them in checked baggage.",
+      "scope": "U.S.-regulated air segment only. Airline-specific rules may be stricter; no local or foreign-carrier allowance or numerical capacity stated.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Federal Aviation Administration",
+      "url": "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
+      "checked": "2026-12-21"
     }
   ],
   "AT": [
@@ -505,6 +582,50 @@
       "authority": "Finnish Medicines Agency (Fimea)",
       "url": "https://fimea.fi/en/pharmacies/schengen_certificates",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0328",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before recreational fishing in Åland, obtain the fishing permit for the waters you intend to use. The government fishing-card scheme offers visitors day, two-day and seven-day cards covering its designated waters for specified hand fishing methods, not trolling. Review the area maps and current seasonal fishing or landing restrictions.",
+      "scope": "Åland Government’s designated fishing-card waters; others may require separate authorization, and protected area rules still apply.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Åland",
+      "url": "https://www.regeringen.ax/sites/default/files/attachments/page/fiskekortsomraden.pdf#page=1",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0331",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When traveling to or from Åland on a journey crossing the EU’s external boundary, make the EU cash declaration for €10,000 or more in covered cash or equivalent monetary instruments at the applicable EU external entry or exit point. Check national rules for other routes, including movements within the EU.",
+      "scope": "Åland is within EU customs territory despite its separate VAT/excise border; EU external-boundary cash requirement, not a claim that the domestic Åland tax boundary triggers that requirement.",
+      "type": "Scoped official guidance",
+      "authority": "European Commission, Taxation and Customs Union",
+      "url": "https://taxation-customs.ec.europa.eu/customs/customs-controls/prohibitions-restrictions/eu-cash-controls_en",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0332",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Before driving in Åland, bring your current driving licence and check its issuer and vehicle category. Valid Nordic and other EU/EEA licences are recognized there; different limited periods and recognition conditions apply to licences from elsewhere. Confirm your particular licence with the Åland authority before renting or driving.",
+      "scope": "Åland, which has its own driving-licence law; issuer-specific recognition, not an assertion that all foreign licences or an IDP alone are sufficient.",
+      "type": "Scoped official guidance",
+      "authority": "Nordic Council of Ministers / Info Norden",
+      "url": "https://www.norden.org/en/info-norden/driving-licences-aland",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0337",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If flying to or from Åland on a Finnair-operated flight, keep power banks in hand baggage. Finnair permits at most two per traveler, each no more than 100 Wh, and says larger power banks are not permitted. Check the rules of any different operating carrier.",
+      "scope": "Finnair-operated flight segment only; not a territory-wide rule or a guarantee on partner carriers.",
+      "type": "Scoped official guidance",
+      "authority": "Finnair",
+      "url": "https://www.finnair.com/fi-en/frequently-asked-questions/baggage/can-i-bring-spare-batteries-or-power-banks-with-me-to-the-airplane--1940670",
+      "checked": "2026-12-21"
     }
   ],
   "BA": [
@@ -709,6 +830,17 @@
       "authority": "Canada Border Services Agency",
       "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d9/d9-1-17-eng.html",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0413",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "For independent visits to Gwaii Haanas, reserve in advance, pay the applicable fees, complete the mandatory orientation and carry proof of reservation; visitors on licensed guided trips should arrange access through their operator.",
+      "scope": "Gwaii Haanas National Park Reserve and Haida Heritage Site; independent versus guided visits.",
+      "type": "Scoped official guidance",
+      "authority": "Parks Canada",
+      "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/visit/planifiez-plan",
+      "checked": "2026-12-21"
     }
   ],
   "CO": [
@@ -746,6 +878,17 @@
       "authority": "Costa Rica Ministerio de Agricultura y Ganadería / Servicio Fitosanitario del Estado",
       "url": "https://mag.go.cr/autoridades-llaman-a-viajeros-a-prevenir-riesgos-para-la-sanidad-vegetal-del-pais-durante-las-vacaciones/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0453",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing synthetic-nicotine vaping products, specified related accessories or cannabinoid vaping liquids for Costa Rica, check current import rules with Customs. The 2025 customs resolution implemented a prohibition on these specified goods pending a technical regulation; confirm current implementation and any personal-baggage exceptions before departure.",
+      "scope": "Specified products under customs resolution only; no general e-cigarette import or possession claim.",
+      "type": "Scoped official advisory",
+      "authority": "Costa Rica Ministry of Finance, General Customs Directorate",
+      "url": "https://www.hacienda.go.cr/docs/MH-DGA-RES-0683-2025.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "CV": [
@@ -913,6 +1056,17 @@
       "authority": "Cabo Verde Ministry of Finance, Customs Code Regulation",
       "url": "https://www.mf.gov.cv/documents/54571/63592/Regulamento%2BC%C3%B3digo%2BAduaneiro.pdf/7dda5bba-c40a-63de-f384-980e663fffb5?download=true&t=1552062827839&version=1.0#page=34",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0454",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When leaving Cabo Verde, the central bank's published limit for taking out local currency is CVE 20,000 per person per trip unless previously authorized by the central bank. Cash declaration rules apply separately; check the relevant direction and residency category.",
+      "scope": "Outbound local-currency export cap only; not a general foreign-exchange or declaration exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Banco de Cabo Verde, foreign exchange FAQ",
+      "url": "https://www.bcv.cv/pt/Supervisao/Consumidores/Servi%C3%A7os%20ao%20P%C3%BAblico/perguntasrespostasfrequentes/mercadocambial/Paginas/MercadoCambial.aspx",
+      "checked": "2026-12-21"
     }
   ],
   "DO": [
@@ -1135,6 +1289,28 @@
       "authority": "Dominican Republic Dirección General de Aduanas",
       "url": "https://www.aduanas.gob.do/manual-del-viajero/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0477",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If carrying money, electronic money or negotiable bearer instruments worth US$10,000 or more (or equivalent) across the Dominican Republic border, report them to Customs. This declaration applies to arrival or departure by air, sea or land.",
+      "scope": "Article 65 declaration threshold at international border, not an amount cap.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic Customs, Law 155-17 on money laundering",
+      "url": "https://www.aduanas.gob.do/media/c12fg0vc/ley_155-17_lavado_de_activo.pdf#page=50",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0481",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On JetBlue-operated flights, bring at most two power banks of up to 100 Wh each. Keep them in the cabin within reach beneath the seat, not in overhead bins or checked baggage. Protect against short circuits; do not charge or use them onboard.",
+      "scope": "JetBlue-operated flights only; other carriers may differ.",
+      "type": "Scoped official guidance",
+      "authority": "JetBlue, Prohibited items",
+      "url": "https://www.jetblue.com/help/prohibited-items",
+      "checked": "2026-12-21"
     }
   ],
   "EG": [
@@ -1148,6 +1324,28 @@
       "authority": "Egypt, Law 89/1960, legislative text archived by UNHCR Refworld",
       "url": "https://www.refworld.org/legal/natleginstr/natlegbod/1960/151132",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "s19-prioritized-0490",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Before bringing military or camouflage clothing into Egypt, check clearance requirements with Customs. Egypt Customs lists military/camouflage clothing among restricted items subject to the approval of competent authorities, including the Ministry of Defense.",
+      "scope": "Military/camouflage clothing customs control only; not ordinary clothing or blanket local dress restrictions.",
+      "type": "Scoped official guidance",
+      "authority": "Egypt Customs Authority, Travel and Tourism guidance",
+      "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0492",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing e-cigarettes for Egypt, check clearance requirements with Customs and the competent regulator. Egypt Customs lists electronic cigarettes among restricted goods subject to regulatory controls.",
+      "scope": "Electronic cigarette import status only; no ordinary tobacco allowance, universal import ban, quantity allowance or permission to vape inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Egypt Customs Authority, Travel and Tourism guidance",
+      "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+      "checked": "2026-12-21"
     }
   ],
   "FI": [
@@ -1295,6 +1493,28 @@
       "authority": "USDA Animal and Plant Health Inspection Service",
       "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-grenada",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0518",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Leave military-style uniforms and camouflage-pattern apparel at home unless you hold the necessary Grenadian authorization. The Military Uniforms Prohibition Act restricts bringing covered military uniforms and material into Grenada; check official definitions and exceptions before packing.",
+      "scope": "Grenadian statutory import restriction for covered uniforms and patterned material, not all clothing; footwear excluded from clothing definition.",
+      "type": "Scoped official guidance",
+      "authority": "Grenada Parliament",
+      "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap194A-MILITARY-UNIFORMS-PROHIBITION-ACT.pdf#page=2",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0519",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing prohibited single-use plastic food-service products into Grenada. Regulations designate plastic food containers, cutlery and straws used in selling or providing food; check whether your items are covered and any authorization before travel.",
+      "scope": "Specified plastic food products defined in 2019 Order and import restriction in Non-Biodegradable Waste Control Act; not a general plastic baggage ban.",
+      "type": "Scoped official guidance",
+      "authority": "Grenada Parliament",
+      "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/S.R.O.-30-of-2019-Non-Biodegradable-Waste-Control-Plastic-Food-Products-Order-2019.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "GP": [
@@ -1543,6 +1763,39 @@
       "authority": "Mexico Secretary of Foreign Affairs",
       "url": "https://portales.sre.gob.mx/guiadeviaje/103-ficha-de-paises/259-guatemala",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0544",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If visiting Tikal National Park, arrange the applicable park entry ticket in advance or at the gate; sunrise, sunset and camping visits have separate charges. Check the current special-access and guide arrangements before booking.",
+      "scope": "Tikal National Park, ordinary entry tickets and specified special activities only.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala Ministry of Culture and Sports",
+      "url": "https://noticias.mcd.gob.gt/2026/05/26/tikal-celebra-71-anos-como-parque-nacional-y-patrimonio-de-la-humanidad/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0545",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If entering or leaving Guatemala carrying cash or monetary documents worth more than USD 10,000 (or its equivalent), declare the amount on the required form. Verify the current form and instructions before travel.",
+      "scope": "Guatemala inbound and outbound movement of money or documents; threshold strictly greater than USD 10,000 or equivalent.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala, Anti-Money Laundering Law, article 25, SENABED official copy",
+      "url": "https://www.senabed.gob.gt/2020/images/Informacion.publica/10.01/Ley_contra_el_lavado_de_dinero_y_otros_activos_actualizada.pdf#page=8",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0548",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For flights operating in Guatemala, carry only up to two power banks, each no more than 100 Wh, in cabin baggage; protect them against short circuits and do not recharge them during flight. Check the airline's further restrictions.",
+      "scope": "DGAC Guatemala guidance for flights operating in the country; must also follow operating-carrier and transit requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala Directorate General of Civil Aviation, 22 April 2026 government announcement",
+      "url": "https://prensa.gob.gt/comunicado/conoce-las-nuevas-reglas-para-el-transporte-de-power-banks-en-vuelos",
+      "checked": "2026-12-21"
     }
   ],
   "GY": [
@@ -2964,6 +3217,17 @@
       "authority": "Sri Lanka Customs, Passenger Services Directorate",
       "url": "https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0590",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For Sri Lanka passenger customs, the published local-currency allowance is up to LKR 20,000. Declare legitimate foreign exchange exceeding USD 15,000 equivalent on arrival and departure; foreign cash notes exceeding USD 10,000 equivalent must be declared on departure and also on arrival if intended for re-export. Check current valuation and procedures.",
+      "scope": "Sri Lanka Passenger Services Directorate Katunayake currency reporting; distinguish total foreign exchange from physical foreign notes and re-export intent.",
+      "type": "Scoped official guidance",
+      "authority": "Sri Lanka Customs Passenger Services Directorate Katunayake",
+      "url": "https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate-katunayake/",
+      "checked": "2026-12-21"
     }
   ],
   "LR": [
@@ -3871,6 +4135,17 @@
       "authority": "Niue Tourism",
       "url": "https://www.niueisland.com/discover-niue/travelling-to-niue",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0629",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If flying to or from Niue on Air New Zealand, pack no more than two power banks in cabin baggage, protect the terminals against short circuit and verify the capacity and other device restrictions with the airline. Check other carriers separately.",
+      "scope": "Air New Zealand-operated flights only, not universal Niue law.",
+      "type": "Scoped official guidance",
+      "authority": "Air New Zealand batteries and devices policy",
+      "url": "https://www.airnewzealand.com/travelling-with-batteries-and-devices-on-planes",
+      "checked": "2026-12-21"
     }
   ],
   "NZ": [
@@ -4040,6 +4315,28 @@
       "authority": "Royal Oman Police",
       "url": "https://gov.om/en/w/submit-customs-declaration-request-",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0631",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack a reusable shopping bag for Oman. The Environment Authority has introduced phased restrictions on single-use plastic shopping bag provision by shops and other business categories; do not rely on receiving disposable bags.",
+      "scope": "Commercial provision/use of shopping bags in phased sectors; no personal baggage import prohibition or visa requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Oman Environment Authority",
+      "url": "https://ea.gov.om/media/5ylpvir4/rafraf-english-magazine-a-3.pdf#page=12",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0632",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If flying with Oman Air, keep power banks out of checked baggage and verify the current airline cabin quantity, capacity and onboard-use rules before packing; confirm separately for other carriers.",
+      "scope": "Oman Air-operated flight baggage policy, not a national blanket rule or verified cabin permission for every device.",
+      "type": "Scoped official guidance",
+      "authority": "Oman Air Conditions of Carriage",
+      "url": "https://services.omanair.com/om/en/conditions-carriage",
+      "checked": "2026-12-21"
     }
   ],
   "PE": [
@@ -4558,6 +4855,17 @@
       "authority": "Governor of Svalbard",
       "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/application-and-registration-requirement-for-trips-to-svalbard/",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0662",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Norwegian-operated flights to or from Longyearbyen, carry no more than two power banks in the cabin. Keep them under the seat in front of you or in the seat pocket, protect the terminals, and do not use them onboard. Confirm capacity and approval requirements with Norwegian before packing.",
+      "scope": "Norwegian-operated flights serving Longyearbyen, Svalbard; not Jan Mayen, other airlines or destination customs.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian",
+      "url": "https://www.norwegian.com/en/travel-info/baggage/restricted-items/",
+      "checked": "2026-12-21"
     }
   ],
   "SO": [
@@ -5026,6 +5334,17 @@
       "authority": "São Tomé and Príncipe legislature via FAOLEX",
       "url": "https://faolex.fao.org/docs/pdf/sao246138.pdf#page=12",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0671",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "São Tomé and Príncipe prohibits importation and free distribution of covered conventional plastic bags under Law 8/2020. Pack a reusable shopping bag, and check Customs about plastic packaging in your personal luggage rather than assuming the rule covers every plastic item.",
+      "scope": "Law 8/2020, conventional polyethylene packaging/shopping bags and covered refuse bags; specified food cling-film excluded; traveller baggage treatment not separately established.",
+      "type": "Scoped official guidance",
+      "authority": "São Tomé and Príncipe National Assembly (official gazette via FAOLEX)",
+      "url": "https://faolex.fao.org/docs/pdf/sao198723.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "TC": [
@@ -5472,6 +5791,28 @@
       "authority": "Tokelau legislation (2016 consolidation, PacLII)",
       "url": "https://www.paclii.org/tk/legis/consol_act_2016/cr1991173.pdf#page=6",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0681",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If you will drive during your stop in Samoa on the way to Tokelau, a visitor with a valid full overseas licence can apply for a Samoan temporary driving licence. Samoa’s Road Code also describes an international driving licence route of up to 90 days in a year, subject to endorsement and exemption from the Land Transport Authority.",
+      "scope": "Driving on Samoa roads during a transit stop before or after Tokelau only; not driving rights in Tokelau.",
+      "type": "Scoped official guidance",
+      "authority": "Samoa Land Transport Authority",
+      "url": "https://lta.gov.ws/wp-content/uploads/2023/12/SAMOA-NATIONAL-ROAD-CODE.pdf#page=5",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0682",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If your journey to Tokelau includes an Air New Zealand-operated flight to Samoa, carry no more than two power banks up to 100 Wh each in cabin baggage. Keep them accessible outside overhead lockers; do not recharge them onboard or use them to power devices during taxi, take-off or landing. Confirm separate restrictions for the onward boat.",
+      "scope": "Air New Zealand-operated Samoa air leg of a Tokelau itinerary only; onward vessel and Tokelau local rules are separate.",
+      "type": "Scoped official guidance",
+      "authority": "Air New Zealand",
+      "url": "https://www.airnewzealand.com/travelling-with-batteries-and-devices-on-planes",
+      "checked": "2026-12-21"
     }
   ],
   "TL": [
@@ -6498,6 +6839,17 @@
       "authority": "Ascension Island competent-authority return to INCB",
       "url": "https://www.incb.org/incb/uploads/documents/Travellers/files/ASC_ENG_2016.pdf#page=1",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0713",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "When arriving by visiting yacht, have the skipper contact the Harbour Master to arrange port and immigration formalities; crew must wait for Port Control authorization before going ashore. Use the pier-head landing steps only.",
+      "scope": "Visiting yacht arrival at Ascension; shore landing and Port Control clearance, separate from immigration permission.",
+      "type": "Scoped official guidance",
+      "authority": "Ascension Island Government, Port Control and Biosecurity",
+      "url": "https://www.ascension.gov.ac/wp-content/uploads/2025/12/Visiting_Yachts_Ascension_Arrival_Info_Flyer.pdf#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "X-HAINAN": [
@@ -6764,6 +7116,17 @@
       "authority": "Shanghai Customs / Shanghai Municipal Government",
       "url": "https://english.shanghai.gov.cn/en-ImmigrationCustoms/20240516/632357dc3fbe483c923a5c296795b618.html",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0730",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For a domestic flight within China to or from Hainan, do not pack a power bank with a missing or illegible CCC (3C) mark, or one from a recalled model or batch. Check current airline battery limits and any separate rules for international flight segments before departure.",
+      "scope": "Mainland PRC domestic air passenger carriage, including domestic Hainan flights; not an international route or island customs rule.",
+      "type": "Scoped official guidance",
+      "authority": "China Ministry of Transport / Civil Aviation Administration of China",
+      "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202512/t20251226_4184231.html",
+      "checked": "2026-12-21"
     }
   ],
   "X-SAB": [
@@ -7419,6 +7782,28 @@
       "authority": "UK FCDO",
       "url": "https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha/health",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0752",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before planning a shore landing at Gough or Inaccessible Island, confirm the specific landing arrangements and authorization with the Tristan da Cunha Visits Liaison Officer and vessel operator. Conservation restrictions apply to these World Heritage sites; visiting vessels may not anchor overnight off Gough, Inaccessible or Nightingale Islands.",
+      "scope": "Named Tristan da Cunha outer islands; restricted conservation-site landings and overnight vessel anchorage, not a general area permit, research authorization or national entry rule.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Tristan da Cunha",
+      "url": "https://www.tristandc.com/shipping/visiting-vessel-information-2026-04.php",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0754",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If flying to Cape Town to connect with a ship to Tristan da Cunha, follow the operating airline’s rules. The ICAO international-flight baseline allows at most two power banks, individually protected against short circuits and carried in cabin baggage only; do not recharge them aboard, and avoid using them to recharge devices. Check the shipping operator’s rules separately.",
+      "scope": "International flight sector to Cape Town, where ICAO Technical Instructions apply; Tristan has no airport. Not a ship, helicopter-transfer or Tristan local law.",
+      "type": "Scoped official guidance",
+      "authority": "International Civil Aviation Organization",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "X-TIB": [
@@ -7608,6 +7993,61 @@
       "authority": "General Administration of Customs of China (via Beijing Municipal Government)",
       "url": "https://english.beijing.gov.cn/livinginbeijing/lawsandpolicies/202104/t20210414_2355600.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0281",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For a Tibet itinerary involving international entry into mainland China, plan to report cash of at least CNY 20,000 or at least the equivalent of USD 5,000 in foreign currency to Customs. Keep any endorsed declaration for later international departure, and confirm the procedure with Customs. A domestic transfer within mainland China is not a new international arrival.",
+      "scope": "International mainland China inbound Customs guidance, not a Tibet-specific or domestic border threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Shanghai Municipal Government, Customs clearance guide",
+      "url": "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Customsclearance/20260813/8582012c04ad46be9f2fec3e99479278.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0282",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack a reusable shopping bag and reusable personal items for Tibet. The regional environment department promotes alternatives to non-degradable shopping bags and reduced provision of disposable items in hotels and tourist venues. Confirm any site-specific requirements before travel.",
+      "scope": "Tibet Autonomous Region environmental guidance for shops, accommodation and tourism venues; no personal baggage import ban or universal 2026 enforcement claim.",
+      "type": "Scoped official advisory",
+      "authority": "Tibet Autonomous Region Department of Ecology and Environment",
+      "url": "https://ee.xizang.gov.cn/zwgk/wjtz/202603/t20260331_532292.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0283",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "If flying into mainland China before visiting Tibet, the published standard duty-free limit for adult, non-frequent border crossers arriving from places other than Hong Kong or Macao is two e-cigarette devices and six cartridges or cartridge/device combinations, with total liquid not exceeding 12 mL. Check your exact arrival route and declaration obligations before packing.",
+      "scope": "International mainland China entry from origins other than Hong Kong or Macao; adults who are not frequent crossers. Duty-free allowance, not Tibet-specific permission to use or domestic flight carriage rules.",
+      "type": "Scoped official guidance",
+      "authority": "Shanghai Customs",
+      "url": "https://english.shanghai.gov.cn/en-ServicesandGuides-FAQs-Visas/20261106/91569496c7d04f5793fca63a7f05e1a8.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0755",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Before arranging a visit to Tibet Autonomous Region, confirm a Tibet travel permit and organized itinerary through a specialist travel agency in China. UK travel advice warns that permit issuance may stop without notice; confirm the route with your operator and check the separate Chinese entry requirements for your nationality.",
+      "scope": "Tibet Autonomous Region foreign visitor travel-permit procedure as reported by UK FCDO; no universal entitlement or approval for neighboring restricted areas.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0756",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If your Tibet itinerary includes international entry to China with a prescribed controlled medicine, confirm the drug classification before departure. Article 44 of China’s regulation on narcotic and psychotropic medicines specifies a medical institution’s diagnosis certificate and identity document, with narcotic and Category I psychotropic medicines limited to the maximum amount allowed on a single prescription for treatment. Check the exact substance and clearance with Customs.",
+      "scope": "China international border only for medically necessary narcotic/Category I psychotropic medicines. Tibet domestic carriage rules, other classes and individual substances not established.",
+      "type": "Scoped official guidance",
+      "authority": "China State Council regulation, Ministry of Justice legislation database",
+      "url": "https://xzfg.moj.gov.cn/law/download?LawID=1744&t=1786146592876&type=pdf#page=15",
+      "checked": "2026-12-21"
     }
   ],
   "ZA": [
@@ -8302,6 +8742,28 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/central-african-republic.html?os=vb",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0426",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Before packing non-biodegradable plastic bags or packaging for the Central African Republic, check current implementation with local authorities: the government reports a 2020 law prohibiting manufacture, import and possession of covered products, but implementation details were pending in its report.",
+      "scope": "Covered non-biodegradable plastic bags/packaging; no claim regarding all personal plastics.",
+      "type": "Scoped official advisory",
+      "authority": "Central African Republic government report to UNFCCC",
+      "url": "https://unfccc.int/sites/default/files/resource/BTR1_NC4_CAR_NIR.pdf#page=130",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0427",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Ethiopian Airlines-operated flights, carry no more than two power banks in cabin baggage only, keep them accessible under the seat rather than in overhead bins, and do not use or recharge them onboard. Check the airline’s stated 100 Wh limit before flying.",
+      "scope": "Ethiopian Airlines-operated flight segments to/from Central African Republic, not a national aviation rule.",
+      "type": "Scoped official guidance",
+      "authority": "Ethiopian Airlines",
+      "url": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+      "checked": "2026-12-21"
     }
   ],
   "SK": [
@@ -8682,6 +9144,17 @@
       "authority": "NetherlandsWorldwide, Dutch government",
       "url": "https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0325",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If entering or leaving Aruba with more than AWG 20,000 in cash or covered securities, or its foreign-currency equivalent, notify Customs and complete the MOT declaration form at the airport or harbor. This includes money carried for another person.",
+      "scope": "Aruba border crossing: cash and securities, amount strictly more than AWG 20,000 equivalent; no extrapolation to other Dutch Caribbean jurisdictions.",
+      "type": "Scoped official guidance",
+      "authority": "Departamento di Aduana Aruba",
+      "url": "https://www.douane.aw/en/money-and-securities/",
+      "checked": "2026-12-21"
     }
   ],
   "RS": [
@@ -9128,6 +9601,28 @@
       "authority": "Suriname Ministry of Agriculture, Animal Husbandry and Fisheries",
       "url": "https://gov.sr/wp-content/uploads/2026/11/Veterinaire-voorwaarden-honden-en-katten-naar-Suriname-Veterinary-requirements-cats-and-dogs-to-Suriname.pdf",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0668",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Do not carry USD 10,000 or more per person, or its equivalent in convertible foreign currencies, into or out of Suriname. The Foreign Exchange Commission says the relevant permits are restricted to the central bank and local foreign-exchange banks; a customs declaration is not permission for an ordinary traveller.",
+      "scope": "Physical cross-border foreign currency carried by individual travellers under General Decision 225; not local currency or every monetary instrument.",
+      "type": "Scoped official guidance",
+      "authority": "Suriname Foreign Exchange Commission / Public Prosecution Service",
+      "url": "https://www.openbaarministerie.sr/nl/actueel/deviezenregeling-en-afhandeling-buiten-geding.php",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0669",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Suriname’s Health Ministry states that importing electronic cigarettes is prohibited under Article 13 of the Tobacco Act. Do not pack an e-cigarette without official confirmation from Customs; the guidance does not establish a personal-device exemption or separately settle the rules for liquids.",
+      "scope": "Electronic-cigarette import into Suriname; not a general tobacco allowance or a conclusion about all possession, use or liquids.",
+      "type": "Scoped official guidance",
+      "authority": "Suriname Ministry of Public Health",
+      "url": "https://gov.sr/volksgezondheid-blijf-af-van-e-sigaretten-oftewel-vapen/",
+      "checked": "2026-12-21"
     }
   ],
   "RE": [
@@ -9884,6 +10379,50 @@
       "authority": "Vatican Museums",
       "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0695",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Arrange the appropriate Vatican Gardens or other managed attraction visit through the official Vatican Museums booking portal; check the actual itinerary, access conditions and availability before booking.",
+      "scope": "Managed Vatican Museums visitor attractions, including Vatican Gardens; venue bookings only, not a territorial permit or customs authorization.",
+      "type": "Scoped official guidance",
+      "authority": "Vatican Museums, Choose your tour",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/scegli-la-visita.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0696",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "For visits to the Vatican Museums, Sistine Chapel, St Peter’s Basilica or Vatican Gardens, wear clothing that covers shoulders and knees and avoids low necklines; remove hats. These venues exclude sleeveless or low-cut garments, shorts above the knee and miniskirts.",
+      "scope": "Dress admission conditions at four named Vatican visitor sites; not a territorial camouflage or customs rule.",
+      "type": "Scoped official guidance",
+      "authority": "Vatican Museums, Useful information for visitors",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0697",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving Vatican City with covered currency totaling €10,000 or more, submit a written declaration to the Vatican Gendarmerie or an office authorized by ASIF. Currency includes circulating banknotes and coins and covered bearer negotiable instruments.",
+      "scope": "Vatican City State cross-border transportation of statutory currency; threshold includes exactly €10,000, not a rule for Italian or other EU borders.",
+      "type": "Scoped official guidance",
+      "authority": "Vatican Supervisory and Financial Information Authority (ASIF), Law XVIII consolidated reference text",
+      "url": "https://www.asif.va/documenti/en/Legge_n.XVIII.pdf",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0699",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not use e-cigarettes or similar devices along the Vatican Museums visitor itinerary, including the Octagonal Court. Check any other venues or customs conditions separately.",
+      "scope": "Vaping conduct along the Vatican Museums itinerary only; no broader import, possession, duty-free or territorial use conclusion.",
+      "type": "Scoped official guidance",
+      "authority": "Vatican Museums, Useful information for visitors",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html",
+      "checked": "2026-12-21"
     }
   ],
   "LT": [
@@ -10681,6 +11220,17 @@
       "authority": "Gabon Directorate-General of Customs and Indirect Taxes",
       "url": "https://douanes.ga/particuliers/guide-du-?lng=FR",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0517",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack reusable bags instead of single-use plastic shopping bags before travelling to Gabon. The government announced the end of their use from 27 September 2025; consult Customs for how exceptions or any baggage import controls apply to your products.",
+      "scope": "Targeted single-use bags and local use, not all plastics or an unverified passenger import prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Gabon Government",
+      "url": "https://gouvernement.ga/2025/06/27/environnement-le-gabon-dit-adieu-aux-sachets-plastiques-a-partir-du-27-septembre-2025/",
+      "checked": "2026-12-21"
     }
   ],
   "UY": [
@@ -11083,6 +11633,39 @@
       "authority": "Rwanda Revenue Authority",
       "url": "https://www.rra.gov.rw/fileadmin/user_upload/prohibited_and_restricted_goods.pdf#page=1",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0649",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "For primate tracking in Rwanda beyond the already documented gorilla-tracking rule, check and book the activity-specific tracking permit via the official Visit Rwanda booking system before travel.",
+      "scope": "Named wildlife tracking activities only; not a general permit for all parks or all visitors.",
+      "type": "Scoped official guidance",
+      "authority": "Visit Rwanda, official tourism booking portal",
+      "url": "https://visitrwanda.com/book-a-trip/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0650",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When carrying cash or bearer negotiable instruments worth RWF 10 million or more (or equivalent), disclose them on request when entering Rwanda and declare them upfront when transiting or departing. Include amounts carried by accompanied minors when calculating the threshold; the accompanying adult makes the declaration or disclosure as applicable.",
+      "scope": "Rwanda cross-border cash and bearer negotiable instruments, inbound, transit and outbound; inclusive local-currency threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Rwanda Financial Intelligence Centre",
+      "url": "https://www.fic.gov.rw/updates/news-detail/understanding-the-cross-border-cash-bnis-declaration-disclose",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0651",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For flights governed by Rwanda civil aviation requirements, carry no more than two power banks in cabin baggage and protect each against short circuits. Do not put them in checked baggage, and confirm carrier capacity and other conditions.",
+      "scope": "Rwanda civil aviation passenger baggage guidance, not carrier-specific permission.",
+      "type": "Scoped official guidance",
+      "authority": "Rwanda Civil Aviation Authority FAQ",
+      "url": "https://www.caa.gov.rw/faqs",
+      "checked": "2026-12-21"
     }
   ],
   "BG": [
@@ -11355,6 +11938,17 @@
       "authority": "Ghana Veterinary Services Directorate",
       "url": "https://vsd.gov.gh/255-2/",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0529",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Avoid packing recreational vapes for Ghana unless the Food and Drugs Authority confirms they are lawful for your circumstances. FDA says electronic nicotine delivery systems can be registered as prescription-only cessation medicines, and warns against unlawful sale and illicit tobacco importation. Ask FDA and Customs about any medically prescribed products before travelling.",
+      "scope": "FDA vape-specific public health and unlawful trade guidance; not a blanket passenger-possession or border ban.",
+      "type": "Scoped official guidance",
+      "authority": "Ghana Food and Drugs Authority",
+      "url": "https://fdaghana.gov.gh/wp-content/uploads/2024/09/FDA-STRENGTHENS-REGULATIONS-ON-ELECTRONIC-NICOTINE-DELIVERY-SYSTEMSENDS_VAPES.pdf#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "MW": [
@@ -11667,6 +12261,28 @@
       "authority": "Curaçao Customs",
       "url": "https://douane.cw/sp_faq/mag-ik-mijn-medicijnen-meenemen/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0457",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "For Christoffelpark, check current opening hours and tickets ahead. The park publishes a 13:30 ticket-sales cutoff and a 10:00 cutoff for starting the Christoffel Mountain climb. Arrange guided tours in advance.",
+      "scope": "Christoffelpark only; not a territory-wide entry permit.",
+      "type": "Scoped official guidance",
+      "authority": "Christoffelpark operator",
+      "url": "https://www.christoffelpark.org/opening-hours-fees",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0458",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Curaçao Customs requires entry and exit declarations for covered cash, monetary papers and listed valuables at the published threshold of NAF 20,000 or more, including combined amounts of people travelling together. Confirm the current Caribbean-guilder threshold and declaration procedure with Customs before travel.",
+      "scope": "Curaçao cross-border declaration for covered valuables; legacy currency notation is quoted as published, not asserted as a new XCG amount.",
+      "type": "Scoped official guidance",
+      "authority": "Douane Curaçao",
+      "url": "https://douane.cw/particulier/reizigersbagage/melden-van-geldtransporten/",
+      "checked": "2026-12-21"
     }
   ],
   "PF": [
@@ -12001,6 +12617,50 @@
       "authority": "Bangladesh Legislative and Parliamentary Affairs Division",
       "url": "https://bdlaws.minlaw.gov.bd/act-1447/chapter-details-2396.html?lang=en",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0347",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If planning to visit Bangladesh’s Chittagong Hill Tracts, check the need for advance permission and contact the authorities at least 10 days before the intended visit. UK travel advice currently warns against all but essential travel to the Hill Tracts.",
+      "scope": "Chittagong Hill Tracts districts of Rangamati, Khagrachari and Bandarban; not Chittagong city; UK government travel advisory, not a national-entry visa rule.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/regional-risks",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0349",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Pack modest clothing for Bangladesh, particularly for public places. UK travel advice recommends that women cover their shoulders and legs.",
+      "scope": "Local dress etiquette and consular packing advice; no clothing import or universal legal requirement asserted.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0351",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack a reusable cloth or jute shopping bag for Bangladesh instead of thin polythene shopping bags. The Bangladesh government describes restrictions on production, sale and use of polythene shopping bags.",
+      "scope": "Shopping bag use and supply; no claim that all plastic articles or personal baggage imports are prohibited.",
+      "type": "Scoped official advisory",
+      "authority": "Bangladesh Department of Environment",
+      "url": "https://doe.gov.bd/sites/default/files/files/doe.portal.gov.bd/publications/25a7382d_11cc_4a55_b9d1_b575e843f401/2022-10-18-13-40-3c4c8bb9b9ed8d477a0eac9c653c6d69.pdf#page=14",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0352",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "At Dhaka's Hazrat Shahjalal International Airport, keep power banks out of checked luggage. Check your airline’s cabin-baggage rules and battery capacity limits before packing.",
+      "scope": "Checked-baggage guidance specific to Dhaka HSIA; no countrywide battery capacity or airline entitlement.",
+      "type": "Scoped official guidance",
+      "authority": "Hazrat Shahjalal International Airport",
+      "url": "https://www.hsia.gov.bd/prohibited-items/prohibited-in-check-in-luggage-3",
+      "checked": "2026-12-21"
     }
   ],
   "X-NCY": [
@@ -12557,6 +13217,28 @@
       "authority": "Galápagos Special Regime Governing Council",
       "url": "https://www.gobiernogalapagos.gob.ec/galapagos-sin-plasticos-de-un-solo-uso/",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0727",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "For lawful noncommercial driving in Ecuador, carry your valid foreign driving licence, passport showing admission or visa, and the required Spanish translation if your licence is not in Spanish. Check the period allowed by your immigration status and the Galápagos vehicle and access rules before arranging any driving.",
+      "scope": "Ecuador national foreign-licence documentation on a Galápagos itinerary; no authorization to import, rent or operate a vehicle in the islands.",
+      "type": "Scoped official guidance",
+      "authority": "Municipal Mobility Company of Cuenca (EMOV), Ecuador, published national land transport regulation",
+      "url": "https://www.emov.gob.ec/wp-content/uploads/2026/juridico/RLOTTTSV.pdf#page=40",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0728",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On LATAM-operated flights to Galápagos, bring at most two power banks of up to 100 Wh each in cabin baggage only. Keep them in the seat pocket, not in overhead storage or beneath the seat, and do not recharge or use them onboard.",
+      "scope": "Actual LATAM-operated Galápagos passenger air leg only; no other carrier, ferry or inter-island baggage rule.",
+      "type": "Scoped official guidance",
+      "authority": "LATAM Airlines Ecuador",
+      "url": "https://www.latamairlines.com/ec/es/centro-ayuda/preguntas/equipaje/articulos-restringidos/restringidos-cabina",
+      "checked": "2026-12-21"
     }
   ],
   "BL": [
@@ -12735,6 +13417,50 @@
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/fiche/cas-particuliers-de-lile-de-saint-martin-et-de-lile-de-saint-barthelemy",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0367",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If arranging a boat trip to Saint Barthélemy, check protected marine-area anchoring and mooring rules first. The territorial environmental agency says anchoring is prohibited across the nature reserve except specified areas at Fourchue and Colombier; other identified sites have anchoring restrictions. Use designated moorings or permitted locations as instructed.",
+      "scope": "Protected marine-site access and anchoring only in Saint Barthélemy; not a national-entry permit or restriction applying to all visitors.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Barthélemy Territorial Environmental Agency",
+      "url": "https://www.agencedelenvironnement.fr/fr/page/sur-l-eau",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0369",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When carrying covered cash worth €10,000 or more into Saint Barthélemy from abroad or out to a foreign destination, make a declaration to Customs. This includes cash carried on behalf of another person. Confirm the declaration process for your particular journey.",
+      "scope": "Saint Barthélemy cross-border carriage from or to abroad under Article L722-6; no inferred domestic-France or wider Caribbean route rule.",
+      "type": "Scoped official guidance",
+      "authority": "France, Code monétaire et financier, Article L722-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044065583/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0371",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If driving as a tourist with a valid US driver’s licence, US consular guidance says it is accepted in Saint Barthélemy. Confirm rental, insurance and any conditions with the supplier before departure; holders of other licences should ask the local road-safety authority.",
+      "scope": "Saint Barthélemy tourists with valid US licences only; no general claim for other licences or lengths of stay.",
+      "type": "Scoped official advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/saint-barthelemy.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0372",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For international air segments to or from Saint Barthélemy, ICAO’s 2026 instructions limit power banks to two per person in cabin baggage. Insulate each against short circuits, do not recharge the power bank in flight and check your operating airline’s stricter limits before travel.",
+      "scope": "International aviation segments under ICAO Doc 9284 addendum effective 27 March 2026; not local customs law or a domestic flight allowance.",
+      "type": "Scoped official guidance",
+      "authority": "International Civil Aviation Organization",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
+      "checked": "2026-12-21"
     }
   ],
   "SC": [
@@ -12836,6 +13562,17 @@
       "authority": "Republic of Seychelles Gazette; Seychelles Communications Regulatory Authority",
       "url": "https://www.gazette.sc/sites/default/files/2026-11/SI%2074%202026%20-%20Customs%20Management%20%28Import%20Permit%29%20Regulations%202026.pdf#page=20",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0654",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before travelling to Seychelles with electronic cigarettes, their e-liquids or cartridges, confirm required import authorization with the relevant authority and obtain it before packing if required. These products are listed as restricted goods; do not assume ordinary tobacco allowances or personal labelling exemptions authorize import.",
+      "scope": "Seychelles restricted goods import schedule; not an absolute ban, and no personal import exemption inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Seychelles Revenue Commission, SI 87 of 2023",
+      "url": "https://src.gov.sc/wp-content/uploads/2023/11/SI-87-Customs-Management-Prohibited-and-Restricted-Goods-Regulations-2023.pdf#page=18",
+      "checked": "2026-12-21"
     }
   ],
   "SV": [
@@ -13642,6 +14379,28 @@
       "authority": "Government of Anguilla",
       "url": "https://www.gov.ai/index.php/resources/immigration-labour/immigration-labour-visas-travel",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0301",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare currency, cheques or monetary instruments whose combined value reaches EC$27,000 (USD 10,000 equivalent) or more on entry to or departure from Anguilla. Complete Customs’ currency report and be ready to identify the funds and their source.",
+      "scope": "Anguilla Customs Act section 89(2) and official currency-report Schedule; inclusive combined threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Anguilla Customs Department",
+      "url": "https://customs.gov.ai/wp-content/uploads/2020/02/C169-Customs-Currency-Report-Regulations.pdf#page=2",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0302",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Bring your valid foreign driving licence and arrange a temporary local driving permit before driving in Anguilla. The government says visiting foreign-licence holders need the permit, available from Inland Revenue or most rental agencies. Confirm the permitted validity period, vehicle category and fee when arranging it.",
+      "scope": "Anguilla visitors with foreign driving licences, separate from traffic rules. No specific current fee asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Anguilla",
+      "url": "https://gov.ai/resources/driving-licences-permits/driving-licences-permit",
+      "checked": "2026-12-21"
     }
   ],
   "X-KUR": [
@@ -13776,6 +14535,17 @@
       "authority": "Erbil International Airport",
       "url": "https://erbilairport.com/english/airport-guide/arrival/baggage",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0738",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If entering Iraq on a Kurdistan Region itinerary, UK travel advice says to declare local currency over IQD 200,000 and other currency or valuables exceeding USD 10,000 equivalent. Check the requirements with customs at your actual entry checkpoint; separately confirm departure limits before carrying cash out.",
+      "scope": "UK/US consular guidance for international entry to Iraq, including a Kurdistan itinerary; regional implementation not independently confirmed; no departure ceiling determination.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements",
+      "checked": "2026-12-21"
     }
   ],
   "TN": [
@@ -13855,6 +14625,17 @@
       "authority": "Embassy of the Republic of Tunisia in the United States",
       "url": "https://www.tunisianembassy.org/visa-services/",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0687",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Lufthansa-operated flights serving Tunis, carry at most two power banks in cabin baggage, normally no more than 100 Wh each; over 100 Wh up to 160 Wh needs prior airline approval. Do not use or recharge them onboard except for approved medical devices, and keep them outside overhead lockers.",
+      "scope": "Lufthansa-operated air sectors serving Tunis only; not Tunisair, other operators or Tunisian import law.",
+      "type": "Scoped official guidance",
+      "authority": "Lufthansa",
+      "url": "https://www.lufthansa.com/tn/en/prepare-for-your-trip/baggage/electronic-devices-and-batteries",
+      "checked": "2026-12-21"
     }
   ],
   "ET": [
@@ -14235,6 +15016,28 @@
       "authority": "St Helena Government",
       "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf#page=21",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0656",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving St Helena with aggregate currency, cheques or other monetary instruments exceeding £6,000 or equivalent, declare them to Customs and provide any required supporting information.",
+      "scope": "St Helena island customs only; not Ascension or Tristan da Cunha.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government, consolidated Customs Ordinance",
+      "url": "https://www.sainthelena.gov.sh/app/uploads/2026/05/20260515_Customs-Ordinance_CONSOLIDATED.pdf#page=49",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0657",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "St Helena’s passenger duty-free schedule includes up to 15 mL of vape or electronic-cigarette liquid, with or without nicotine, from 1 April 2026. Check other import and device conditions before travel and declare amounts above the allowance.",
+      "scope": "St Helena island duty-free allowance for liquid only, not automatic permission to import hardware or for Ascension/Tristan da Cunha.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government, Customs and Excise tariff amendment LN 9/2026",
+      "url": "https://www.sainthelena.gov.sh/app/uploads/2026/04/LN-9-_Customs-Excise-Tariffs-and-Exemptions-Amendment-Regulations-2026.pdf#page=2",
+      "checked": "2026-12-21"
     }
   ],
   "LV": [
@@ -14450,6 +15253,17 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0429",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Republic of Congo restricts import and sale/use of covered plastic bags and sachets used to sell food or drinks, and covered oxo-biodegradable bags or films. Specified exceptions and ministerial authorisation may apply; confirm before importing these products.",
+      "scope": "Republic of Congo (not DRC); covered food/drink bags, sachets and oxo-biodegradable packaging under decree 2011-485.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Congo Ministry of Finance",
+      "url": "https://www.finances.gouv.cg/sites/default/files/documents/D%20n%C2%AF2011-485%20du%2020%20juillet%202011.PDF#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "GQ": [
@@ -15199,6 +16013,17 @@
       "authority": "Embassy of Brunei Darussalam, Washington DC",
       "url": "https://www.mfa.gov.bn/usa-washington/SitePages/Visa%20Application.aspx",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0381",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before bringing vaping devices or e-liquid to Brunei, obtain clarification from Royal Customs about the required authorization. Customs lists vaporizers and e-liquid in its restricted-import and restricted-export schedules; do not treat them as an unrestricted personal allowance.",
+      "scope": "Brunei Royal Customs restricted goods schedules for vaping devices and liquids; no unsupported categorical ban, quantities or personal exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Brunei Royal Customs and Excise Department",
+      "url": "https://www.customs.gov.bn/ref-rced-prohibited-restricted-controlled-items/",
+      "checked": "2026-12-21"
     }
   ],
   "NR": [
@@ -16633,6 +17458,28 @@
       "authority": "France Ministry for Europe and Foreign Affairs",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-sante",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0448",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When crossing an external CEMAC border through Cameroon, declare combined cash in CFA francs and foreign currencies exceeding CFAF 5 million, and covered negotiable instruments and securities at the applicable threshold. Retain declaration documentation for later departure.",
+      "scope": "External CEMAC border entry or exit; cash declaration distinct from nonresident exit-origin proof.",
+      "type": "Scoped official guidance",
+      "authority": "Bank of Central African States (BEAC)",
+      "url": "https://www.beac.int/wp-content/uploads/2020/06/REGLEMENT-02-18-CEMAC-UMAC-CM_001.pdf#page=22",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0451",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Cameroon prohibits import of covered low-density non-biodegradable plastic packaging 60 microns thick or less; covered thicker non-biodegradable plastic packaging is subject to an environmental permit. Check packaging specifications before bringing such items.",
+      "scope": "Covered non-biodegradable plastic packaging under joint order 004 of 24 October 2012; no blanket all-plastic baggage ban.",
+      "type": "Scoped official guidance",
+      "authority": "Cameroon Ministry of Environment and Ministry of Trade via Cameroon Trade Portal",
+      "url": "https://www.cameroontradeportal.cm/tradeportal/templates/Tip_accueil/docs/arretes/Arrete_minepded_mincommerce.pdf#page=3",
+      "checked": "2026-12-21"
     }
   ],
   "PW": [
@@ -16846,6 +17693,39 @@
       "authority": "Bahamas Customs and Excise Department",
       "url": "https://www.bahamascustoms.gov.bs/wp-content/uploads/2016/04/Customs-Management-Regulations-2013.pdf#page=17",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0394",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If planning to camp in the Exuma Cays Land and Sea Park, obtain a camping permit in advance and notify park headquarters at least two weeks ahead. Use only permitted camping locations and check current park fees and conditions.",
+      "scope": "Bahamas Exuma Cays Land and Sea Park camping only; no general tourist or immigration authorization implied.",
+      "type": "Scoped official guidance",
+      "authority": "Bahamas National Trust",
+      "url": "https://bnt.bs/storage/2020/01/Exuma-Cays-Land-and-Sea-Park-Rules.pdf#page=3",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0395",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When travelling into or out of The Bahamas with cash or negotiable instruments worth B$10,000 or more, make the currency declaration. For departure on a US Customs precleared flight use the declaration prescribed by US Customs and Border Protection instead.",
+      "scope": "Bahamas cross-border currency, statutory inclusive threshold and specifically US precleared departure forms; other US reporting conditions must be checked separately.",
+      "type": "Scoped official guidance",
+      "authority": "Parliament of The Bahamas, Travellers Currency Declaration Act 2015",
+      "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0038/2015-0038_1.pdf#page=4",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0397",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing disposable plastic shopping bags and disposable plastic foodware covered by Bahamian import controls. Customs law lists certain single-use plastic bags and items such as plastic cutlery, straws and foam cups as prohibited imports; special-purpose bags and specified packaging may be treated differently, so confirm with Customs.",
+      "scope": "Bahamas, covered single-use bags and foodware under Customs Management Act as amended and 2019 plastic pollution law; no claim all plastic or all passenger packaging banned.",
+      "type": "Scoped official guidance",
+      "authority": "Parliament of The Bahamas, Customs Management (Amendment) Act 2024",
+      "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2024/2024-0023A/2024-0023A.pdf#page=3",
+      "checked": "2026-12-21"
     }
   ],
   "AG": [
@@ -16969,6 +17849,28 @@
       "authority": "Antigua and Barbuda Plant Protection Unit",
       "url": "https://agriculture.gov.ag/wp-content/uploads/2022/06/Import-Status-of-Plant-Commodities-and-Regulated-Items-PLANT-PROTECTION-ANTIGUA-AND-BARBUDA-ver.-27082020.pdf",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0298",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When bringing cash or other covered monetary instruments into Antigua and Barbuda, report amounts above USD 10,000 (or equivalent in other currencies) to the Ministry of Finance and declare the total accurately. Check the current form with Customs before arrival.",
+      "scope": "Antigua and Barbuda inbound passenger currency/monetary instruments. Amount strictly above USD 10,000 per official declaration; separate outbound procedures remain in force.",
+      "type": "Scoped official guidance",
+      "authority": "Antigua and Barbuda Ministry of Finance, Customs Division",
+      "url": "https://ondcp.gov.ag/files/forms/customs-decleration-form.pdf#page=1",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0299",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing petroleum-based or polyethylene shopping bags into Antigua and Barbuda. The 2017 Shopping Plastic Bags Prohibition Order restricts their import and use, with defined exceptions including certain food wrapping and other listed bags. Use a reusable alternative and ask Customs about specific packaging.",
+      "scope": "Antigua and Barbuda External Trade (Shopping Plastic Bags Prohibition) Order 2017, sections 2–4 and Schedule; limited to defined shopping bags and exemptions, not all plastic packaging.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Antigua and Barbuda, Official Gazette",
+      "url": "https://laws.gov.ag/wp-content/uploads/2019/03/No.-83-The-External-Trade-Shopping-Plastic-Bags-Prohibition-Order-2017.pdf#page=4",
+      "checked": "2026-12-21"
     }
   ],
   "BQ": [
@@ -17070,6 +17972,28 @@
       "authority": "Belastingdienst Caribisch Nederland",
       "url": "https://english.belastingdienst-cn.nl/topics/customs-individuals/traveller-luggage/medication-for-travellers",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0389",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash and negotiable instruments worth USD 10,000 or more when entering or departing Caribbean Netherlands. Convert other currencies into USD and declare even if carrying another person’s cash; the Customs authority also requires declaration when people demonstrably travelling together jointly carry that amount.",
+      "scope": "Caribbean Netherlands (Bonaire, Sint Eustatius and Saba); entry/exit cash and negotiable instruments; demonstrably joint travellers as described by Customs.",
+      "type": "Scoped official guidance",
+      "authority": "Belastingdienst Caribisch Nederland / Customs",
+      "url": "https://english.belastingdienst-cn.nl/topics/customs-individuals/traveller-luggage/cash-and-negotiable-instruments",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0391",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Bring a reusable shopping bag and cutlery when visiting Bonaire. The island government prohibits businesses and others from selling or giving away specified disposable plastic carrier bags, cutlery, straws and stirring sticks, including bioplastic items.",
+      "scope": "Bonaire only; local sale/giveaway restrictions from June 2022, not Sint Eustatius or Saba and not a personal baggage import ban.",
+      "type": "Scoped official guidance",
+      "authority": "Openbaar Lichaam Bonaire",
+      "url": "https://bonairegov.com/nieuwsoverzicht/artikel/wegwerpplastic-verboden-vanaf-1-juni",
+      "checked": "2026-12-21"
     }
   ],
   "SI": [
@@ -17329,6 +18253,28 @@
       "authority": "Andorra official tourism authority",
       "url": "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0289",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If carrying cash or covered equivalents worth EUR 10,000 or more when entering or leaving Andorra, complete the cross-border cash declaration with Andorran Customs. Check the separate declaration rules at any other border on your route.",
+      "scope": "Andorra entry and departure, inclusive threshold, under Article 43 of Law 14/2017; not a substitute for EU or neighboring-country requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Andorra, Customs",
+      "url": "https://www.govern.ad/documents/1898932/2636838/Declaraci%C3%B3_de_transport_transfronterer_de_diners_en_efectiu_Full_principal.pdf/17cd01f9-9d67-0374-c736-123e5a146dfc?download=true&t=1721377135215&version=1.0#page=4",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0291",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack reusable cutlery and other non-disposable alternatives for Andorra. Government guidance lists specified single-use products, such as plastic cutlery and plates, drink stirrers and certain expanded-polystyrene food or beverage containers, under the import, production and market prohibition introduced in January 2023. Ask Customs about any personal-use exception; do not assume all plastic items are prohibited.",
+      "scope": "Andorra, Decree 331/2022 and Circular Economy Law Article 10; defined products and market/import prohibition, not every personal plastic item.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Andorra environment department",
+      "url": "https://www.govern.ad/documents/1898932/2636412/Guia_sensibilitzacio_restauracio_monodosi.pdf/773f9c3f-fe3c-070c-ca72-3426362ae3c0?download=true&t=1738661071550&version=1.0#page=5",
+      "checked": "2026-12-21"
     }
   ],
   "CL": [
@@ -17419,6 +18365,28 @@
       "authority": "Chile National Customs Service through ChileAtiende",
       "url": "https://www.chileatiende.gob.cl/fichas/139/1/pdf#page=1",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0445",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "For tourist visits to Rapa Nui (Easter Island), arrange the return ticket within the 30-day visitor stay limit and present the required entry documentation at the Policía de Investigaciones (PDI) departure control before boarding. Verify resident or other exemptions with the official service.",
+      "scope": "Regional Rapa Nui visitor duration and pre-boarding document control; not Chile mainland entry or generally applicable visa rules. The existing FUI, accredited accommodation and invitation guidance remains separate.",
+      "type": "Scoped official guidance",
+      "authority": "ChileAtiende / Policía de Investigaciones",
+      "url": "https://www.chileatiende.gob.cl/fichas/77683/1/pdf#page=2",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0446",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash or bearer negotiable instruments exceeding US$10,000 or the equivalent in other currencies, including Chilean pesos, when entering or leaving Chile.",
+      "scope": "International Chile border currency declaration, strict greater-than threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Chile National Customs Service",
+      "url": "https://www.aduana.cl/aduana/site/docs/20211015/20211015155436/2447_2021.pdf#page=2",
+      "checked": "2026-12-21"
     }
   ],
   "LS": [
@@ -17832,6 +18800,17 @@
       "authority": "Norfolk Island Health and Residential Aged Care Service",
       "url": "https://norfolkislandhealth.gov.nf/visiting-norfolk-island/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0625",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If your Norfolk Island flights are Qantas-operated, carry a maximum of two power banks rated no more than 100 Wh each in cabin baggage, keep them within reach, and do not use or recharge them on board. Check other operating carriers separately.",
+      "scope": "Applies only on Qantas-operated flights, not every Norfolk Island itinerary or all Australian airlines.",
+      "type": "Scoped official guidance",
+      "authority": "Qantas carry-on baggage policy",
+      "url": "https://www.qantas.com/en-us/baggage/carry-on",
+      "checked": "2026-12-21"
     }
   ],
   "WF": [
@@ -18166,6 +19145,17 @@
       "authority": "Hong Kong Communications Authority",
       "url": "https://www.coms-auth.hk/filemanager/common/licensing/i187e.pdf#page=2",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0555",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Do not wear uniforms, insignia or outfits closely resembling official uniforms in a way covered by Hong Kong's unauthorized uniform-wearing law; seek permission for a performance or special use. This is not a blanket ban on ordinary camouflage clothing.",
+      "scope": "Hong Kong unauthorized wearing of uniform or deceptive resemblance under Summary Offences Ordinance section 21; not a baggage/import rule.",
+      "type": "Scoped official guidance",
+      "authority": "Hong Kong Police Force, Laws related to filming in public places",
+      "url": "https://www.police.gov.hk/ppp_en/11_useful_info/filming/laws.html",
+      "checked": "2026-12-21"
     }
   ],
   "BM": [
@@ -18344,6 +19334,39 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/bermuda/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0374",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Apply for a Bermuda Department of Parks Special Permit before planning a national-park bonfire, drone flight, metal detecting or organised event that requires one. Verify the particular site and application lead time; Clearwater Beach has a separate manager.",
+      "scope": "Bermuda Department of Parks designated national parks and listed activities only; ordinary entry and immigration not addressed.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Bermuda, Department of Parks",
+      "url": "https://www.gov.bm/parks-special-permit",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0375",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If renting a minicar in Bermuda, bring a valid driving licence appropriate to that vehicle. The rental operator must check licence eligibility and the regulations require an eligible driver aged at least 18. Confirm your issuing-country licence with the operator before reserving.",
+      "scope": "Bermuda livery minicars under the Motor Car (Minicar) Regulations 2017; no claim every overseas licence is accepted or private cars may be driven.",
+      "type": "Scoped official guidance",
+      "authority": "Bermuda, Motor Car (Minicar) Regulations 2017",
+      "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1951/Motor%20Car%20%28Minicar%29%20Regulations%202017#page=5",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0377",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For a Bermuda flight operated by American Airlines, only pack up to two personal portable chargers, each no more than 100 Wh, in carry-on baggage. Keep them accessible and do not recharge them from the seat power outlet or place them in the overhead compartment.",
+      "scope": "American Airlines-operated air segments only; other airlines and Bermuda customs may impose different rules.",
+      "type": "Scoped official advisory",
+      "authority": "American Airlines",
+      "url": "https://www.aa.com/pubcontent/en_US/travel-info/baggage/restricted-items.html",
+      "checked": "2026-12-21"
     }
   ],
   "BB": [
@@ -18467,6 +19490,28 @@
       "authority": "USDA Animal and Plant Health Inspection Service",
       "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-barbados",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0345",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "For a rental car in Barbados, carry your valid driving licence and check with the rental company which licences, ages and vehicle classes it accepts. Barbados Revenue Authority says the visitor driving permit was discontinued on 15 October 2025 and a car rental levy applies.",
+      "scope": "Barbados visitors renting cars; no claim that all foreign licence formats are accepted or fixed levy amount.",
+      "type": "Scoped official guidance",
+      "authority": "Barbados Revenue Authority",
+      "url": "https://bra.gov.bb/News/Policy-Notes/Car-Rental-Levy-and-Discontinuatio",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0346",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing covered single-use disposable plastic cups, plates, trays, cutlery and straws, or petroleum-based disposable plastic bags when travelling to Barbados. Check Customs about exceptions for specific items, including certain medical, food-preservation and waste bags.",
+      "scope": "Barbados import controls on products defined in the 2019 Act; statutory exceptions and qualifying licensed imports remain; not a ban on all plastic articles.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Barbados, Control of Disposable Plastics Act 2019",
+      "url": "https://www.gov.bb/media_files/supplement-extraordinary-gazette-2019-03-29.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "NG": [
@@ -18735,6 +19780,17 @@
       "authority": "The Gambia (WTO quantitative restriction notification)",
       "url": "https://qr.wto.org/en/qrs/9134",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0539",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For TUI-operated flights, pack no more than two power banks, each no greater than 100 Wh, in cabin baggage; individually protect them against short circuits. Verify all other operating airlines' policies separately.",
+      "scope": "TUI-specific airline power-bank rules, not all flights to or from The Gambia.",
+      "type": "Scoped official guidance",
+      "authority": "TUI",
+      "url": "https://cdn.content.tuigroup.com/adamtui/2026_5/18_7/c369a17d-82a6-4868-b930-b44e007f21d5/ITEMS_ALLOWED_ON_BOARD_ED67_V2_MAY2026.pdf#page=13",
+      "checked": "2026-12-21"
     }
   ],
   "X-CLP": [
@@ -19352,6 +20408,17 @@
       "authority": "Norwegian Polar Institute",
       "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0399",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If an expedition to Bouvet Island involves off-road vehicles, apply to the Norwegian Polar Institute for specific permission before taking them ashore. Off-road vehicles are prohibited without such permission under the nature-reserve regulation.",
+      "scope": "Bouvetøya Nature Reserve off-road vehicle permission only; not an overseas driver-licence recognition rule or permission for an ordinary road network.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Polar Institute",
+      "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+      "checked": "2026-12-21"
     }
   ],
   "YT": [
@@ -19442,6 +20509,28 @@
       "authority": "DAAF Mayotte",
       "url": "https://daaf.mayotte.agriculture.gouv.fr/IMG/pdf/ficheimportanimauxcompagnie_v2-revpm_eq.pdf",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0776",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not pack plants, plant products or soil in passenger baggage for Mayotte unless the local agricultural authority expressly confirms an applicable exception. Its June 2026 update states the passenger-baggage prohibition and says plant imports must use approved air or sea freight procedures.",
+      "scope": "Mayotte introduction of plants, regulated plant products and soil via traveler baggage. Confirm item-specific exceptions; not all foods or animal products.",
+      "type": "Scoped official guidance",
+      "authority": "DAAF Mayotte, prefectural plant import guidance",
+      "url": "https://daaf.mayotte.agriculture.gouv.fr/importation-des-vegetaux-aout-2025-a733.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0778",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Air Austral-operated flights involving Mayotte, pack no more than two power banks in cabin baggage only, individually protected from short circuits. Do not use or recharge them aboard. Air Austral states that power banks above 100 Wh will be prohibited from 1 January 2027; confirm current capacity and approval conditions before departure.",
+      "scope": "Air Austral-operated sectors involving Mayotte only; the >100 Wh restriction begins 1 January 2027, not current on 21 December 2026.",
+      "type": "Scoped official guidance",
+      "authority": "Air Austral",
+      "url": "https://www.air-austral.com/en/prepare-your-flight/your-baggage/all-applicable-regulations/dangerous-goods-prohibited-on-board.html",
+      "checked": "2026-12-21"
     }
   ],
   "MK": [
@@ -19609,6 +20698,39 @@
       "authority": "North Macedonia Ministry of Foreign Affairs and Foreign Trade",
       "url": "https://mfa.gov.mk/mk-MK/konzularni-uslugi/informacii-za-vlez-vo-rsm",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0603",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If driving into Galicica National Park, check and obtain the appropriate daily vehicle ticket for your vehicle category through the park, and check current road and trail access before setting out.",
+      "scope": "Galicica National Park vehicle entry only; no claim about a present seasonal closure or universal area permit.",
+      "type": "Scoped official guidance",
+      "authority": "Galicica National Park",
+      "url": "https://galicica.org.mk/en/product/ticket/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0605",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For international air travel to or from North Macedonia, keep no more than two power banks in cabin baggage and individually protect their terminals. Do not recharge them on board; ICAO also advises against using them to recharge devices. Check the carrier’s capacity and any additional restrictions before packing.",
+      "scope": "International aviation baseline, not carrier-specific permission or domestic regulation.",
+      "type": "Scoped official guidance",
+      "authority": "ICAO Technical Instructions, 2025–2026 Addendum 1",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0606",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing vape liquid for North Macedonia, check with Customs whether any excise or declaration is due. Customs specifically identifies electronic-cigarette filling liquid as liable to excise measured by volume; do not assume the conventional tobacco allowance covers it.",
+      "scope": "North Macedonia excise guidance for e-cigarette liquid only; no personal baggage allowance, import authorization or equipment rule established.",
+      "type": "Scoped official guidance",
+      "authority": "North Macedonia Customs Administration",
+      "url": "https://customs.gov.mk/en-GB/pocetna/02/tutunski-proizvodi.nspx",
+      "checked": "2026-12-21"
     }
   ],
   "ER": [
@@ -19789,6 +20911,28 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security#taking-photos-and-using-drones",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0608",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before booking a Myanmar border-area itinerary, verify that the proposed areas are open to foreigners and obtain any required local authorization from Myanmar authorities. The UK FCDO reports that travel to most border areas is restricted; check its current regional travel warnings as well.",
+      "scope": "Myanmar border-area access advisory only; not a universal permit or visa eligibility rule.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/regional-risks",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0609",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Leave electronic cigarettes, electronic shisha and related accessories at home before travelling to Myanmar. Myanmar government media reports that Order 8/2026 prohibits their import, export, possession, storage and use; ask the relevant authority about any specific exception before travel.",
+      "scope": "Government-reported Myanmar national prohibition; original operative order not independently retrieved.",
+      "type": "Scoped official advisory",
+      "authority": "Myanmar Digital News, government media",
+      "url": "https://www.mdn.gov.mm/en/safeguarding-future-myanmars-comprehensive-ban-e-cigarettes-public-health",
+      "checked": "2026-12-21"
     }
   ],
   "FM": [
@@ -19936,6 +21080,17 @@
       "authority": "Australian DFAT",
       "url": "https://www.smartraveller.gov.au/destinations/africa/guinea",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0540",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before departing Guinea, check currency-export restrictions: UK consular advice states that travellers cannot take more than GNF 100,000, or USD 5,000 or the equivalent in euros. Confirm the current limits with Guinean Customs before departure.",
+      "scope": "Departure from Guinea, exactly the currencies specified by UK consular advice; no inbound declaration or alternative-currency inference.",
+      "type": "Scoped official advisory",
+      "authority": "UK FCDO",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/entry-requirements",
+      "checked": "2026-12-21"
     }
   ],
   "MD": [
@@ -20360,6 +21515,17 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/montenegro/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0599",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If driving in Montenegro with a US driver's licence, carry the valid original physical licence, physical passport and vehicle registration and insurance documents. The US State Department warns digital licences and photocopies are not accepted. Verify any IDP and rental requirements for your issuing country.",
+      "scope": "US licence holders and US consular driving-document guidance for Montenegro, not a conclusion about every foreign licence or IDP waiver.",
+      "type": "Scoped official advisory",
+      "authority": "United States Department of State, Montenegro travel information",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.mne.html",
+      "checked": "2026-12-21"
     }
   ],
   "BO": [
@@ -20549,6 +21715,39 @@
       "authority": "Bolivia National Customs",
       "url": "https://www.aduana.gob.bo/sites/default/files/orientacionAduanera/RegimenViajeros.pdf#page=2",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0382",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before visiting a Bolivian national protected area, check its individual visitor zones, season, permitted activities and entrance fee with SERNAP or the park. The national tourism rules allow visits in designated public areas subject to park-specific limits and an applicable admission charge.",
+      "scope": "National protected areas in Bolivia within SNAP under tourism regulations; not a visa or universal advanced permission requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Servicio Nacional de Áreas Protegidas (SERNAP), national protected areas legal compendium",
+      "url": "https://www.sernap.gob.bo/wp-content/uploads/2025/09/Normas-SERNAP-SEP-2025.pdf#page=184",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0386",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If physically carrying foreign currency into Bolivia worth US$10,000–50,000, or out worth US$10,000–20,000, declare it on Customs Form 250. Amounts above the relevant upper limit must use an ASFI-authorized financial or remittance institution. Complete Form 250 as required even if carrying less.",
+      "scope": "Bolivia international border entry and departure, physical foreign-currency transport or equivalent; distinct limits and approved financial-channel requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Aduana Nacional (Bolivia)",
+      "url": "https://www.aduana.gob.bo/node/1408170",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0388",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack reusable shopping bags and containers for visits within the department of La Paz. Its departmental regulation requires consumers to reduce single-use plastic bag and container use and prioritise reusable or biodegradable alternatives.",
+      "scope": "Bolivia, La Paz department only, consumer-use reduction under Decree 175; not a border baggage prohibition or a nationwide ban.",
+      "type": "Scoped official guidance",
+      "authority": "Gobierno Autónomo Departamental de La Paz, Decreto Departamental 175",
+      "url": "https://www.lapaz.gob.bo/storage/gaceta/DD_175.pdf#page=11",
+      "checked": "2026-12-21"
     }
   ],
   "DJ": [
@@ -20650,6 +21849,17 @@
       "authority": "France Ministry for Europe and Foreign Affairs",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/djibouti/conseils-aux-voyageurs-sante",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0472",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving Djibouti, prepare to declare cross-border cash of DJF 1,000,000 or more under the 2026 Finance Law. Confirm documentation with Customs before travel.",
+      "scope": "Cross-border cash reporting, not a cap or permission for all other instruments.",
+      "type": "Scoped official guidance",
+      "authority": "Djibouti Journal Officiel, Finance Law 203/AN/25/9e L",
+      "url": "https://www.journalofficiel.dj/texte-juridique/loi-de-finances-n203-an-25-9eme-l-portant-budget-initial-de-letat-pour-lexercice-2026/",
+      "checked": "2026-12-21"
     }
   ],
   "CD": [
@@ -21074,6 +22284,17 @@
       "authority": "Civil Aviation Authority of Kosovo",
       "url": "https://caa.rks-gov.net/wp-content/uploads/2026/01/RREGULLORE_%28AAC%29_NR._01_2026_MBI_RREGULLAT_DHE_PROCEDURAT_E_OPERIMEVE_T%C3%8B_SISTEMEVE_T%C3%8B_MJETEVE_AJRORE_PA_PILOT.pdf#page=28",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0769",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For Kosovo, carry medicines needed for personal treatment in reasonable quantities, with a medical report or prescription. Kosovo’s published medicinal products law Article 12(9) gives this personal-carriage rule for travelers entering or leaving. Check any controlled-drug permit and declaration requirements separately; a customs duty allowance is not an exemption from medicine controls.",
+      "scope": "Kosovo personal carriage under medicinal-products law; no numerical allowance or controlled-substance approval asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Kosovo Medicines Agency, Law No. 04/L-190",
+      "url": "https://akppm.rks-gov.net/wp-content/uploads/2026/11/LAW_NO._04_L-190__ON_MEDICINAL_PRODUCTS_AND_MEDICAL_DEVICES.pdf#page=12",
+      "checked": "2026-12-21"
     }
   ],
   "ML": [
@@ -21298,6 +22519,17 @@
       "authority": "Civil Aviation Authority of Zimbabwe",
       "url": "https://www.caaz.co.zw/drone-registration/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0780",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before packing agricultural produce, plants or plant products for Zimbabwe, ask the Ministry of Agriculture which import permits apply and declare restricted items to ZIMRA at entry. ZIMRA lists soil medium and invertebrates among controlled goods as well. Requirements and exceptions depend on the product and route.",
+      "scope": "Zimbabwe incoming personal baggage; agricultural/plant products and soil/invertebrate controls, not all prepared food or outdoor gear.",
+      "type": "Scoped official guidance",
+      "authority": "Zimbabwe Revenue Authority",
+      "url": "https://www.zimra.co.zw/customs/restricted-and-prohibited-goods",
+      "checked": "2026-12-21"
     }
   ],
   "AM": [
@@ -21454,6 +22686,28 @@
       "authority": "Armenia State Revenue Committee",
       "url": "https://www.src.am/storage/menu_contents_266/tq_sahman_hatogh_fizandz_eng_6666aa46082b1.pdf",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0306",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When crossing the external customs boundary into or out of Armenia, declare cash and traveller’s checks exceeding the equivalent of US$10,000 in total at the applicable exchange rate. Other monetary instruments are declarable separately. For amounts over US$100,000 equivalent in cash and monetary instruments, prepare documents establishing the source of funds.",
+      "scope": "Armenia entry or exit across the EAEU external customs boundary; not an assertion about movement within the EAEU.",
+      "type": "Scoped official guidance",
+      "authority": "Armenia State Revenue Committee",
+      "url": "https://src.am/storage/menu_contents_266/tv_required_info_for%20declaration_670fb8cfa7c10.pdf#page=8",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0307",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For a flight operated by FLYONE under its published dangerous-goods policy, pack no more than two power banks each at or below 100 Wh in hand baggage, protect them from short circuits, and do not use them to charge devices during the flight. Confirm the policy with the actual operating carrier.",
+      "scope": "FLYONE flight segment serving Armenia where this policy applies; no assertion of a nationwide Armenia rule or an allowance on another airline.",
+      "type": "Scoped official guidance",
+      "authority": "FLYONE airline",
+      "url": "https://flyone.eu/en/Before-flights/Security-articles-prohibited",
+      "checked": "2026-12-21"
     }
   ],
   "MQ": [
@@ -21700,6 +22954,17 @@
       "authority": "Afghan Embassy in Abu Dhabi",
       "url": "https://embassy.mfa.gov.af/en/visa/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0295",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before traveling through Afghanistan, check cash restrictions for your exact border. FinTRACA’s 2025 annual report cites a January 2025 order limiting physical cash carried by individuals through international airports to USD 5,000 and land borders to USD 500. Verify the current declaration process and any separate restrictions with Customs; this does not imply other financial instruments or foreign-currency amounts are unrestricted.",
+      "scope": "Afghanistan international airports and land border routes, physical cash; Order No. 4088 dated January 27 2025, as reported by FinTRACA.",
+      "type": "Scoped official guidance",
+      "authority": "Afghanistan Financial Transactions and Reports Analysis Center (FinTRACA)",
+      "url": "https://nra.fintraca.gov.af/fin_assets/Reports/Annual%20Report%202025%20-%20Final%20%28English%29.pdf#page=10",
+      "checked": "2026-12-21"
     }
   ],
   "MC": [
@@ -22093,6 +23358,28 @@
       "authority": "Saint Vincent and the Grenadines Customs and Excise Department",
       "url": "https://customs.gov.vc/aia-customs",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0700",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Leave camouflage clothing at home for Saint Vincent and the Grenadines: the UK’s official travel advice says wearing it is unlawful, including for children. Local trade regulations also restrict military-style camouflage material and uniforms; ask Customs about classification and any applicable travel-goods exception before bringing such material.",
+      "scope": "Advice against wearing camouflage in Saint Vincent and the Grenadines; conditional import-regulation context only, not a blanket passenger-baggage prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office and Saint Vincent and the Grenadines Customs",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/Safety-and-security",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0701",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "On arrival in Saint Vincent and the Grenadines, declare currency exceeding EC$10,000 or the equivalent in foreign currency to the proper Customs officer. Undeclared currency may be seized.",
+      "scope": "Arriving passengers under published Customs traveller guidance; threshold is strictly over EC$10,000. Departure and other instruments not established by this page.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Vincent and the Grenadines Customs and Excise Department",
+      "url": "https://customs.gov.vc/bag-allowances",
+      "checked": "2026-12-21"
     }
   ],
   "NC": [
@@ -22315,6 +23602,17 @@
       "authority": "New Caledonia government / Juridoc",
       "url": "https://mobi-juridoc.gouv.nc/juridoc/jdtextes.nsf/859417E817C845FE4B2583A80017ED2D/%24file/Loi-du-pays_2019-2_du_21-01-2019_ChG.pdf?openelement=#page=4",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0623",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Leave disposable electronic cigarettes and their parts out of baggage for New Caledonia. New Caledonian Customs Code prohibits importing disposable vape devices, including partly or fully assembled devices and their parts. Check Customs separately for refillable devices and liquids.",
+      "scope": "New Caledonia import restriction on disposable vapes and parts; not a blanket rule for refillable devices or e-liquid.",
+      "type": "Scoped official guidance",
+      "authority": "New Caledonia Customs, Customs Code",
+      "url": "https://douane.gouv.nc/sites/default/files/atoms/files/code-des_douanes-de-la-nc_pr_01-12-2022_chg_31-01-2024_0.pdf#page=65",
+      "checked": "2026-12-21"
     }
   ],
   "LC": [
@@ -22438,6 +23736,17 @@
       "authority": "Government of Saint Lucia / Royal Saint Lucia Police Force",
       "url": "https://www.govt.lc/services/apply-for-saint-lucia-Non-immigrant-visa",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0588",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On American Airlines-operated sectors to or from Saint Lucia, pack at most two power banks up to 100 Wh in carry-on baggage, accessible in the cabin; do not stow them in overhead bins or charge the power bank using the aircraft's outlets. Check other operating carriers separately.",
+      "scope": "American Airlines-operated air sectors involving Saint Lucia (UVF) only, not a Saint Lucia-wide or connecting-carrier rule.",
+      "type": "Scoped official guidance",
+      "authority": "American Airlines, Restricted items, portable electronic devices and batteries",
+      "url": "https://www.aa.com/pubcontent/en_US/travel-info/baggage/restricted-items.html",
+      "checked": "2026-12-21"
     }
   ],
   "GI": [
@@ -23068,6 +24377,50 @@
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/yemen",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0775",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Canada advises against all travel to Yemen and reports serious prescription medicine shortages. If essential travel goes ahead, confirm your medicine’s legal status and any authorization required before packing. Canada advises bringing the necessary medication in its original containers and carrying copies of prescriptions.",
+      "scope": "Yemen, Canadian government health and medication advice, not an import permit or confirmed quantity limit for controlled or ordinary medicines.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada, Travel Advice and Advisories",
+      "url": "https://travel.gc.ca/destinations/yemen",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0770",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Canada advises against all travel to Yemen, including Socotra. If essential travel nevertheless goes ahead, its consular advice says to obtain Yemen Tourist Police permission before travelling outside Sanaa and carry identification and travel documents for land checkpoints. Verify the requirements and current process with the relevant authorities for the exact route before any movement.",
+      "scope": "Canadian consular advisory on overland movements outside Sanaa; not a verified nationwide permit regime or guarantee of access.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada",
+      "url": "https://travel.gc.ca/destinations/yemen",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0771",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Canada advises against all travel to Yemen. If essential travel nevertheless goes ahead, Canadian consular advice recommends conservative dress and that women carry a headscarf to cover their head while travelling.",
+      "scope": "Yemen visitor cultural and consular advice; not a statutory nationwide dress requirement, camouflage rule or entry restriction.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada",
+      "url": "https://travel.gc.ca/destinations/yemen",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0773",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Canada advises against all travel to Yemen. If essential travel nevertheless goes ahead and you intend to drive on a Canadian licence, its consular advice says to carry an International Driving Permit. Confirm licence recognition, permit format and insurance with the relevant authority before driving.",
+      "scope": "Canadian licence holders and driving in Yemen; consular advisory only, not an all-nationalities licence or insurance rule.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada",
+      "url": "https://travel.gc.ca/destinations/yemen",
+      "checked": "2026-12-21"
     }
   ],
   "FK": [
@@ -23147,6 +24500,17 @@
       "authority": "Falkland Islands Government Customs & Immigration Service",
       "url": "https://www.gov.fk/customs/visitor-permit/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0503",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Before flying or sailing to the Falkland Islands, thoroughly clean clothing, footwear and outdoor equipment, empty pockets and bags, and follow Biosecurity's washing guidance. Your equipment may be inspected on arrival.",
+      "scope": "Inbound biosecurity, clothing and footwear, not a general dress or camouflage restriction.",
+      "type": "Scoped official guidance",
+      "authority": "Falkland Islands Department of Agriculture",
+      "url": "https://www.gov.fk/agriculture/biosecurity/travelling-to-the-falkland-islands/",
+      "checked": "2026-12-21"
     }
   ],
   "LA": [
@@ -23749,6 +25113,17 @@
       "authority": "U.S. Food and Drug Administration",
       "url": "https://www.fda.gov/industry/import-basics/personal-importation",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0707",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For FAA-regulated air sectors involving the U.S. Virgin Islands, keep power banks in carry-on baggage and protect battery terminals against short circuits. FAA’s ordinary rechargeable lithium battery limit is 100 Wh per battery; larger batteries up to 160 Wh require airline approval and are limited to two spares. Confirm every operator’s power-bank count, cabin-use and capacity rules, particularly for international connections.",
+      "scope": "FAA-regulated air carriage involving the U.S. Virgin Islands; not a universal international or airline-specific acceptance rule.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Federal Aviation Administration, PackSafe Lithium Batteries",
+      "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+      "checked": "2026-12-21"
     }
   ],
   "FJ": [
@@ -23872,6 +25247,39 @@
       "authority": "Fiji Revenue and Customs Service, SIG 2025-09 paragraphs 51–52",
       "url": "https://frcs.org.fj/wp-content/uploads/2025/04/SIG-2025-09-Code-218-218A-219-and-291A.pdf",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0500",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Do not plan a recreational visit to Fiji's Sovi Basin: the National Trust says it is not open to recreational visitors. If planning research, contact the Trust for the research application process.",
+      "scope": "Sovi Basin conservation area only; no generalized Fiji park permit requirement.",
+      "type": "Scoped official guidance",
+      "authority": "National Trust of Fiji, Sovi Basin",
+      "url": "https://nationaltrust.org.fj/sovi-basin/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0501",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If driving in Fiji on an Australian driver's licence, carry it when driving; DFAT advises that it can be used to hire and drive a vehicle during the first six months after arrival, after which obtain a Fiji licence. Check acceptance of digital licences with the rental provider.",
+      "scope": "Australian licence holders only; first six months from arrival.",
+      "type": "Scoped official advisory",
+      "authority": "Australian DFAT, Smartraveller",
+      "url": "https://www.smartraveller.gov.au/destinations/pacific/fiji",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0502",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For flights to or from Fiji, follow the aviation regulator's guidance: pack no more than two power banks in carry-on baggage, protect them from short circuits, do not recharge them during flight and avoid using them to recharge devices in flight. Confirm capacity and any stricter rules with the operating airline.",
+      "scope": "CAAF aviation safety guidance, not a Fiji Airways-specific capacity or approval rule.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Authority of Fiji",
+      "url": "https://www.caaf.org.fj/wp-content/uploads/2026/07/Aviation-Safety-Bulletin-Qtr-2-2026.pdf#page=17",
+      "checked": "2026-12-21"
     }
   ],
   "X-SAL": [
@@ -24472,6 +25880,39 @@
       "authority": "Ecuador National Customs Service (SENAE)",
       "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0486",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If visiting Bartolomé in the Galápagos, arrange an authorized service with a naturalist guide: the national park says visitors must be accompanied on the route. Confirm site-specific escort and access requirements for other islands with the park.",
+      "scope": "Bartolomé only; no blanket all-sites requirement or resident exception inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Dirección del Parque Nacional Galápagos",
+      "url": "https://galapagos.gob.ec/mantenimiento-de-la-infraestructura-de-bartolome/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0488",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "For a Galápagos itinerary, pack reusable items and avoid unnecessary packaging and single-use products. The islands' visitor code encourages these choices.",
+      "scope": "Galápagos visitor advisory only; no personal baggage ban or Ecuador mainland restriction.",
+      "type": "Scoped official advisory",
+      "authority": "Dirección del Parque Nacional Galápagos, Visitor Code of Conduct",
+      "url": "https://galapagos.gob.ec/wp-content/uploads/2026/09/Galapagos-Islands-Visitor-Code-of-Conduct-EN-Full-version.pdf#page=3",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0489",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On LATAM-operated flights, bring no more than two power banks, each up to 100 Wh, in your cabin baggage only. Keep them in the seat pocket rather than overhead or under the seat. Do not recharge or use them onboard.",
+      "scope": "LATAM-operated flight restrictions only.",
+      "type": "Scoped official guidance",
+      "authority": "LATAM, restricted cabin baggage items",
+      "url": "https://www.latamairlines.com/es/en/centre-assistance/questions/baggage/restricted-articles/restricted-cabin",
+      "checked": "2026-12-21"
     }
   ],
   "SB": [
@@ -24786,6 +26227,17 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/north-korea.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0580",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If travel to North Korea is possible, do not arrange independent travel outside Pyongyang: the UK travel advice states visitors' travel is severely restricted, a guide usually accompanies them and obtains permission for travel outside Pyongyang. Confirm any proposed route with the authorized agency before booking.",
+      "scope": "Practical DPRK internal travel permission beyond Pyongyang, not entry permission or proof of individual permit categories; official third-country advisory, UK recommends against all but essential travel.",
+      "type": "Scoped official advisory",
+      "authority": "UK FCDO, North Korea safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/safety-and-security",
+      "checked": "2026-12-21"
     }
   ],
   "AZ": [
@@ -24920,6 +26372,50 @@
       "authority": "Azerbaijan State Customs Committee",
       "url": "https://customs.gov.az/en/ferdler-ucun/fiziki-sexsler-ucun-melumat",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0339",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If planning travel in permitted areas of Azerbaijan’s territories described by its tourism authority as liberated, obtain the required regional access permission before visiting. Foreign visitors staying up to 90 days may use the Yolumuz Qarabağa portal for approved private-car routes or travel on a licensed organized tour. Follow current approved routes and mine-safety instructions; reconfirm access before departure.",
+      "scope": "Specified regional visits, including Shusha, Lachin, Aghdam, Fuzuli, Khojaly and Khankendi, under the tourism-board scheme announced July 2025; not national visa permission, border reopening, or an assurance all locations are safe or accessible.",
+      "type": "Scoped official guidance",
+      "authority": "Azerbaijan Tourism Board",
+      "url": "https://azerbaijan.travel/press-media/press-releases/travel-opportunities-to-liberated-territories-expanded-for-foreign-citizens",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0341",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If leaving Azerbaijan with foreign cash, check Customs declaration requirements. Customs describes oral declaration for amounts below USD 10,000 equivalent, and written declaration with evidence of prior cash import for amounts above USD 10,000 up to USD 50,000. Confirm treatment at the boundary and before carrying larger sums.",
+      "scope": "Departure from Azerbaijan; foreign-currency cash only. Exact USD 10,000 boundary not resolved by overlapping official wording; domestic currency excluded.",
+      "type": "Scoped official guidance",
+      "authority": "State Customs Committee of Azerbaijan",
+      "url": "https://customs.gov.az/en/ferdler-ucun/valyuta-nezareti/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0342",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack a reusable shopping bag for Azerbaijan. The environment ministry describes restrictions on the production, commercial import and provision or use of thin polyethylene bags up to 15 microns by businesses.",
+      "scope": "Shopping and service-sector supply only; not a prohibition on personal baggage or all plastics.",
+      "type": "Scoped official advisory",
+      "authority": "Azerbaijan Ministry of Ecology and Natural Resources",
+      "url": "https://www.eco.gov.az/az/nazirlik/xeber?newsID=18508",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0343",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If flying with Azerbaijan Airlines, keep your power bank in cabin baggage, not checked luggage, and do not stow it in the overhead locker or use it onboard. AZAL says one factory-marked power bank up to 100 Wh; confirm any other battery arrangements with the airline.",
+      "scope": "Azerbaijan Airlines only; not all Azerbaijani airports or airlines.",
+      "type": "Scoped official guidance",
+      "authority": "Azerbaijan Airlines (AZAL)",
+      "url": "https://www.azal.az/en/airline/blog/tips-for-first-time-travelers/",
+      "checked": "2026-12-21"
     }
   ],
   "HT": [
@@ -25021,6 +26517,17 @@
       "authority": "French Ministry for Europe and Foreign Affairs",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/haiti/conseils-aux-voyageurs-entree-sejour",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0563",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "If visiting Sans-Souci Palace and the Citadelle, the municipal site describes a shared entry ticket, with guides available. Confirm current availability, safety, opening and any special access requirements before attempting the visit.",
+      "scope": "Sans-Souci Palace and Citadelle visitor ticket only; not a nationwide area permit or mandatory guide.",
+      "type": "Scoped official guidance",
+      "authority": "Cap-Haïtien municipality, Sans-Souci visitor information",
+      "url": "https://cap-haitien.ht/sites/sans-souci/",
+      "checked": "2026-12-21"
     }
   ],
   "GW": [
@@ -25111,6 +26618,17 @@
       "authority": "TAP Air Portugal",
       "url": "https://www.flytap.com/en-ru/information/baggage/dangerous-items",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0554",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing disposable plastic bags for Guinea-Bissau; the government reaffirmed its ban on production, import and distribution of covered plastic bags in July 2026. Check with Customs for the exact product and any exceptions.",
+      "scope": "Guinea-Bissau covered plastic bags under Decree-Law 16/2013; not all plastic products or every bag.",
+      "type": "Scoped official guidance",
+      "authority": "Guinea-Bissau Council of Ministers, 28 July 2026 communiqué, Ministry of Energy official copy",
+      "url": "https://ministeriodaenergia.gw/wp-content/uploads/2026/08/Comunicado-de-Conselho-de-Ministros-de-28-de-julho-de-2026.pdf#page=2",
+      "checked": "2026-12-21"
     }
   ],
   "BJ": [
@@ -25179,6 +26697,17 @@
       "authority": "apisiteweb.impots.bj",
       "url": "https://apisiteweb.impots.bj/media/6adcbd46ab83b_B%C3%A9nin-Code%20G%C3%A9n%C3%A9ral%20des%20Imp%C3%B4ts%202026.pdf#page=136",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0365",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Benin Customs announced online declaration for covered banknotes through CUSTOMS WEBB from 1 December 2026. Have the registered declaration validated at customs at entry or departure within five days. Bearer negotiable instruments are declared directly to customs. Confirm the applicable declaration thresholds and separate foreign-exchange obligations before travel.",
+      "scope": "Benin border declaration process for the banknotes specified by circular No. 181 of 26 November 2026; no generalized threshold or exemption inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Benin General Directorate of Customs",
+      "url": "https://douanes.gouv.bj/note-circulaire-n-181-du-26-11-2026-relative-a-la-dematerialisation-de-la-declaration-des-especes-transportees-par-les-voyageurs-sur-customs/",
+      "checked": "2026-12-21"
     }
   ],
   "BT": [
@@ -25583,6 +27112,17 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/montserrat/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0615",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering Montserrat with currency or monetary instruments exceeding US$10,000 or equivalent, complete the prescribed declaration and provide Customs with the origin and intended use of the funds.",
+      "scope": "Montserrat inbound declaration under section 27 only; departure rule not established.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montserrat, Customs and Excise (Control and Management) Act",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/17.04-Customs-Control-and-Management-Act.pdf#page=29",
+      "checked": "2026-12-21"
     }
   ],
   "KN": [
@@ -25673,6 +27213,17 @@
       "authority": "Saint Kitts and Nevis Veterinary Services, protocol via USDA APHIS",
       "url": "https://www.aphis.usda.gov/sites/default/files/st-kitts-nevis-dog-cat-protocol.pdf",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0577",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Do not pack or wear camouflage gear for St Kitts and Nevis unless you have confirmed a lawful exception: the government says members of the public may not possess or wear camouflage gear, including clothing and masks. Check with Customs before bringing such items.",
+      "scope": "St Kitts and Nevis public possession and wearing of camouflage gear; not a separately verified statutory import clause or exhaustive exceptions list.",
+      "type": "Scoped official guidance",
+      "authority": "St Kitts and Nevis Information Service, 13 May 2020 official police reminder",
+      "url": "https://www.sknis.gov.kn/2020/05/13/general-public-reminded-to-refrain-from-wearing-camouflage-gear-as-it-is-an-illegal-act-punishable-by-law/",
+      "checked": "2026-12-21"
     }
   ],
   "X-ASH": [
@@ -25930,6 +27481,17 @@
       "authority": "Côte d’Ivoire Customs, Law No. 2022-975",
       "url": "https://www.douanes.ci/sites/default/files/code_de_douanes/Code_des_Douanes_Partie_Partie_Legis.pdf#page=25",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0437",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing covered plastic carrier bags and packaging bags to Côte d’Ivoire: import, possession and use of specified low-density thin/small or inadequately labelled bags are prohibited. The trade portal lists covered types, including bags used by individuals for carrying goods, and specified exceptions.",
+      "scope": "Specified plastic bags under decrees 2013-327 and 2014-844; not all plastic packaging or all bags.",
+      "type": "Scoped official guidance",
+      "authority": "Côte d’Ivoire official trade information portal",
+      "url": "https://pwic.gouv.ci/en/plastic-bags-and-plastic-bag-waste/",
+      "checked": "2026-12-21"
     }
   ],
   "VE": [
@@ -26330,6 +27892,39 @@
       "authority": "UK Department of Health and Social Care",
       "url": "https://www.gov.uk/guidance/uk-reciprocal-healthcare-agreements-with-non-eu-countries",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0522",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check the published tidal causeway opening window for your actual day before visiting Lihou. Access is tide-dependent; comply with any seasonal nesting-area restrictions shown locally.",
+      "scope": "Lihou island, tidal access; no national permit implied.",
+      "type": "Scoped official guidance",
+      "authority": "Visit Guernsey",
+      "url": "https://www.visitguernsey.com/experiences/island-hopping/lihou",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0525",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If taking a motorhome or touring caravan to Guernsey, arrange the necessary permit in advance through Le Vaugrat campsite; allow for checks by the ferry operator and Guernsey Border Agency.",
+      "scope": "Visitor motorhome or touring caravan permit, not ordinary passenger-car requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Visit Guernsey",
+      "url": "https://www.visitguernsey.com/planning/useful-information/travelling-to-guernsey/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0528",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For flights from Guernsey, pack power banks in hand baggage only; under the ICAO baseline, carry no more than two, protect from short circuits and do not recharge them in flight. Ask your operating airline about capacity, use and stricter restrictions.",
+      "scope": "Guernsey Airport's lithium-battery handling guidance plus ICAO international aviation baseline, not a named carrier policy.",
+      "type": "Scoped official guidance",
+      "authority": "Guernsey Airport / ICAO",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "EH": [
@@ -26965,6 +28560,17 @@
       "authority": "U.S. Code of Federal Regulations",
       "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol1/pdf/CFR-2025-title19-vol1-part101.pdf#page=2",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0552",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For FAA-regulated flights involving Guam, keep power banks and spare lithium batteries in cabin baggage, not checked bags. FAA general limits are up to 100 Wh, 101–160 Wh only with airline approval, and above 160 Wh prohibited for ordinary passengers. Check stricter limits on every carrier and international sector.",
+      "scope": "FAA-regulated air sectors involving Guam, not a universal permission to carry or a uniform international carrier rule.",
+      "type": "Scoped official guidance",
+      "authority": "United States FAA, PackSafe Airline passengers and batteries",
+      "url": "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
+      "checked": "2026-12-21"
     }
   ],
   "HM": [
@@ -27022,6 +28628,28 @@
       "authority": "Australian Antarctic Division",
       "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0559",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If a permitted Heard Island and McDonald Islands expedition involves driving a vehicle on land, obtain the applicable environmental permit before operating it, and confirm licence and operator requirements separately.",
+      "scope": "HIMI Territory land vehicle activity under environmental permit rules; not a driving-licence or IDP ruling.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Antarctic Program, HIMI permits",
+      "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0562",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "For permitted expeditions to Heard Island and McDonald Islands, remove unnecessary plastic bags and bubble wrap from gear before boarding and landing, and do not discard plastic or other refuse ashore. Check current expedition permit conditions.",
+      "scope": "HIMI expedition environmental packing guidance, not an import ban on all plastic products.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Antarctic Program, HIMI Environmental Guidelines 2016",
+      "url": "https://www.antarctica.gov.au/site/assets/files/61283/himi_environmental_guidelines_2016.pdf#page=5",
+      "checked": "2026-12-21"
     }
   ],
   "IM": [
@@ -27325,6 +28953,17 @@
       "authority": "French government / Légifrance",
       "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000042749864",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0601",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "US visitors planning to drive on French Saint Martin should carry their valid US driver's licence. Verify vehicle rental conditions and other licence or IDP requirements separately, especially if crossing to Dutch Sint Maarten.",
+      "scope": "French Saint Martin, US tourist driving licence only; not Dutch Sint Maarten or all foreign licence holders.",
+      "type": "Scoped official advisory",
+      "authority": "United States Department of State, Saint Martin travel information",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.maf.html",
+      "checked": "2026-12-21"
     }
   ],
   "MP": [
@@ -27448,6 +29087,28 @@
       "authority": "CNMI Department of Finance, Customs and Quarantine",
       "url": "https://dof.gov.mp/cus-import-requirements.php",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0611",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For arrival in the Northern Mariana Islands, declare aggregate currency and monetary instruments exceeding US$10,000 under CNMI Customs procedures and complete the required declaration. Separately check US federal reporting applicable to your precise itinerary.",
+      "scope": "CNMI customs arrival declaration, not a rule for all US domestic routes or outbound reporting.",
+      "type": "Scoped official guidance",
+      "authority": "CNMI Department of Finance, Customs",
+      "url": "https://dof.gov.mp/cus-import-requirements.php",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0612",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On US-regulated flights to or from the Northern Mariana Islands, carry power banks only in cabin baggage, individually protect terminals and remove them from any bag checked at the gate. Confirm airline capacity and quantity limits and the rules on other international segments.",
+      "scope": "US FAA passenger baggage rule, not blanket permission for all CNMI flight itineraries.",
+      "type": "Scoped official guidance",
+      "authority": "US Federal Aviation Administration, PackSafe",
+      "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+      "checked": "2026-12-21"
     }
   ],
   "PR": [
@@ -27659,6 +29320,28 @@
       "authority": "USDA Animal and Plant Health Inspection Service",
       "url": "https://www.aphis.usda.gov/news/program-update/reminder-dont-carry-prohibited-plant-animal-products-back-mainland",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0635",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid wearing a US military uniform or distinctive part of one in Puerto Rico unless lawfully authorized. Federal law restricts unauthorized wearing of these items, subject to statutory exceptions. Ordinary camouflage clothing is not established as prohibited by this provision.",
+      "scope": "US federal unauthorized uniform wearing rule, not an import prohibition or general camouflage restriction.",
+      "type": "Scoped official guidance",
+      "authority": "US House Office of Law Revision Counsel, 18 USC 702",
+      "url": "https://uscode.house.gov/us/usc/t18/s702/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0637",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For US-regulated flights to or from Puerto Rico, pack power banks in cabin baggage, remove them from a gate-checked bag and individually protect terminals. Check airline capacity and quantity restrictions and any separately regulated international segments.",
+      "scope": "US FAA flight baggage rule, not all carriers or international segments.",
+      "type": "Scoped official guidance",
+      "authority": "US Federal Aviation Administration, PackSafe",
+      "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+      "checked": "2026-12-21"
     }
   ],
   "SL": [
@@ -27837,6 +29520,17 @@
       "authority": "Sierra Leone National Public Health Agency",
       "url": "https://poep.npha.gov.sl/index.aspx",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0664",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Brussels Airlines-operated flights serving Freetown, take at most two power banks in your cabin baggage, normally up to 100 Wh each; over 100 Wh up to 160 Wh needs airline approval. Keep them out of overhead lockers, protect against short circuits, and do not use or recharge them onboard except for approved medical devices.",
+      "scope": "Brussels Airlines-operated air sectors serving Freetown; not Sierra Leone import law or other airlines.",
+      "type": "Scoped official guidance",
+      "authority": "Brussels Airlines",
+      "url": "https://www.brusselsairlines.com/ci/en/extra-services/baggage/electronic-devices-and-batteries",
+      "checked": "2026-12-21"
     }
   ],
   "TF": [
@@ -27971,6 +29665,17 @@
       "authority": "Terres australes et antarctiques françaises (TAAF)",
       "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-australes/",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0676",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "In the reinforced marine protection zones of the French Southern Lands nature reserve, all waste discharge is prohibited, including organic waste. Retain plastic packaging and other waste for approved disposal; ask the expedition operator about waste handling and landing requirements.",
+      "scope": "Reinforced marine protection zones of the French Southern Lands nature reserve; not a territory-wide plastic import ban.",
+      "type": "Scoped official guidance",
+      "authority": "French Southern and Antarctic Lands (TAAF) administration",
+      "url": "https://taaf.fr/missions-et-activites/protection-de-lenvironnement/conservation-des-territoires/rnn-australe/",
+      "checked": "2026-12-21"
     }
   ],
   "TM": [
@@ -28138,6 +29843,17 @@
       "authority": "UK Foreign, Commonwealth and Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0684",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Turkmenistan Customs says foreign cash can be brought in without an amount limit if declared. It lists an outbound allowance of up to USD 10,000 equivalent and separately recognizes cash previously imported and declared when the import declaration is provided. Keep your stamped import declaration and confirm your intended departure amount with Customs.",
+      "scope": "Turkmenistan customs passenger rules for foreign currency cash; not manat, noncash instruments or a combined outbound allowance formula.",
+      "type": "Scoped official guidance",
+      "authority": "State Customs Service of Turkmenistan",
+      "url": "https://www.customs.gov.tm/en/customs-info/for-individuals",
+      "checked": "2026-12-21"
     }
   ],
   "TZ": [
@@ -28740,6 +30456,17 @@
       "authority": "European Commission, Directorate-General for Health and Food Safety",
       "url": "https://food.ec.europa.eu/animals/animal-products-movements/personal-imports_en",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0717",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If flying on AEGEAN to mainland Greece before visiting Mount Athos, bring at most one power bank up to 100 Wh in cabin baggage only; do not use or recharge it onboard. Ask your ferry operator separately about its carriage rules.",
+      "scope": "Actual AEGEAN-operated mainland Greece flight on a Mount Athos itinerary only; not a ferry or Mount Athos aviation rule.",
+      "type": "Scoped official guidance",
+      "authority": "AEGEAN Airlines",
+      "url": "https://en.aegeanair.com/travel-info/travelling-with-aegean/baggage/dangerous-goods/?app_version=14&origin=app",
+      "checked": "2026-12-21"
     }
   ],
   "X-CBZ": [
@@ -29151,6 +30878,28 @@
       "authority": "Korea Tourism Organization",
       "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=156588",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0725",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For a DMZ itinerary that enters South Korea from overseas, report combined foreign currency, Korean won notes and covered checks exceeding US$10,000 equivalent to Korea Customs on arrival, and obtain the declaration certificate before leaving the arrivals process. Ask your tour operator about separate DMZ access rules.",
+      "scope": "International arrival into South Korea only, not a DMZ boundary crossing or departure-currency rule.",
+      "type": "Scoped official guidance",
+      "authority": "Korea Customs Service",
+      "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=5500&mi=10800",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0726",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "If arriving in South Korea from overseas for a DMZ visit, Korea Customs lists a duty-free allowance of 20 mL of e-cigarette nicotine liquid with nicotine concentration below 1%; declare baggage above applicable allowances. Check all import conditions and separate DMZ site and tour rules before packing or using vaping items.",
+      "scope": "South Korean international passenger arrival only, e-cigarette nicotine liquid duty exemption; no DMZ site possession/use permission or North Korean rule.",
+      "type": "Scoped official guidance",
+      "authority": "Korea Customs Service",
+      "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2743",
+      "checked": "2026-12-21"
     }
   ],
   "X-JAN": [
@@ -29351,6 +31100,28 @@
       "authority": "Jan Mayen station commander (Norwegian authorities)",
       "url": "https://jan.mayen.no/nyheter/guidelines-for-ship-calls-and-visitors-to-jan-mayen-2023/",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0731",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Do not assume a driving licence permits you to drive in the Jan Mayen nature reserve. Ordinary motor vehicle travel in the reserve is restricted to station transport on roads and tracks. Confirm any exceptional vehicle arrangements with the station authority before visiting.",
+      "scope": "Jan Mayen nature reserve motor vehicle access; not general Norwegian licence or IDP recognition, or access outside the reserve.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Ministry of Climate and Environment, NOU 2024:10",
+      "url": "https://www.regjeringen.no/contentassets/6643b7714a0f45b3837e6e014599116e/no/pdfs/nou202420240010000dddpdfs.pdf#page=86",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0736",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not bring ordinary e-cigarettes or refill liquids with a characteristic flavour other than tobacco to Jan Mayen. Norway’s tobacco-control law expressly covers Jan Mayen and restricts those imports. Confirm the separate rules for nicotine and any medically regulated smoking-cessation products before packing.",
+      "scope": "Jan Mayen import of e-cigarettes and refill liquids with characteristic aroma under §§3 and 32a, not a blanket vaping or possession ban, nor an ordinary Norwegian customs-territory inference.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Labour Inspection Authority, Tobacco Control Act (sections 3 and 32a)",
+      "url": "https://www.arbeidstilsynet.no/regelverk/lover/tobakksskadeloven--tobskl/",
+      "checked": "2026-12-21"
     }
   ],
   "X-JEJ": [
@@ -30006,6 +31777,17 @@
       "authority": "Somaliland Ministry of Finance / Customs Department",
       "url": "https://somalilandcustoms.com/new/uploads/Customs%20Regulations%202019%20English%20final.pdf#page=198",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0749",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "If traveling to Somaliland despite official travel warnings, confirm current passenger baggage allowances and declare prohibited, restricted or dutiable items to local Customs as applicable. Regulation 345 of the 2019 published customs regulations lists relief for qualifying used personal belongings and noncommercial personal effects, gifts and souvenirs purchased abroad up to USD 800. Verify the allowance at your crossing before packing.",
+      "scope": "Somaliland customs jurisdiction; published 2019 relief, not permission to carry restricted items or current confirmation of amount at every crossing.",
+      "type": "Scoped official guidance",
+      "authority": "Somaliland Ministry of Finance Development, Customs Act Regulations",
+      "url": "https://customselfservice.slmof.org/uploads/Customs%20Regulations%202019%20English%20final.pdf#page=177",
+      "checked": "2026-12-21"
     }
   ],
   "X-SOS": [
@@ -30318,6 +32100,28 @@
       "authority": "Moldova Customs Service",
       "url": "https://customs.gov.md/en/articles/bunuri-cu-regim-special-de-transportare-dispozitive-electronice-si-telefoane-mobile-nedeclarate-depistate-la-vama-aeroport-3829-ro",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0758",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "UK travel advice advises against all travel to Transnistria. If you have an essential journey despite this warning, confirm your national entry documents for Moldova and the separate de facto checkpoint procedures. The UK advice says passports are checked at Transnistrian checkpoints but are not stamped; entry may be refused.",
+      "scope": "British passport-holder consular guidance for de facto Transnistrian checkpoints, not recognized international border admission or guaranteed access for any nationality.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/entry-requirements",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0759",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If your Transnistria-related itinerary includes crossing a recognized Moldovan international customs frontier, bring prescriptions or medical documentation for prescribed medicines and pack only permitted treatment quantities. Moldova Customs identifies a personal-use exception of up to three weeks of acute treatment or up to 12 months of prescribed chronic treatment, with distinct rules for controlled substances. Confirm controlled ingredients and local checkpoint rules before departure.",
+      "scope": "Recognized Moldovan international customs frontier; personal carriage only under Law 153/2025, no confirmation of de facto Transnistrian controls or universal quantity entitlement.",
+      "type": "Scoped official guidance",
+      "authority": "Customs Service of the Republic of Moldova",
+      "url": "https://customs.gov.md/en/articles/medicamente-1915-ro",
+      "checked": "2026-12-21"
     }
   ],
   "X-UND": [
@@ -30408,6 +32212,39 @@
       "authority": "Israel Ministry of Agriculture and Food Security",
       "url": "https://www.gov.il/en/service/import_pets_cats_dogs",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0762",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If an essential itinerary includes international arrival at Israel’s Ben Gurion Airport with plants or regulated plant material in baggage, check the import license requirements with Plant Protection and Inspection Services beforehand. Ministry instructions specify advance licensing for regulated material and presentation for inspection at arrival. Confirm any current item-specific exception and do not assume this permits travel into the UNDOF area or Ghajar.",
+      "scope": "Ben Gurion passenger terminal, Israeli international plant controls only; not a local separation-area biosecurity rule or entitlement to bring plant products.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Ministry of Agriculture, Plant Protection and Inspection Services",
+      "url": "https://www.gov.il/BlobFolder/policy/moag-pro-170/ar/procedure_yevu_tzmachim.pdf#page=13",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0763",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "If an essential itinerary involves international entry into Israel, check which goods are prohibited or dutiable and make required declarations to Israeli Customs. The UK government’s entry guidance specifically warns to declare goods that may be restricted or taxable. Confirm the rules for the exact crossing; no assumption of access to the UNDOF separation area or Ghajar.",
+      "scope": "Israel international entry only, British-passport consular advisory; not a local zone customs process or access permit.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0766",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If an essential itinerary involves international arrival in Israel with controlled prescription medication, verify the exact medicine with the Israeli health authority before departure. Israel’s Ministry of Health submission to INCB lists a valid prescription, original packaging and a certificate endorsed by the health authority where you live, with 31-day quantities for covered narcotic and psychotropic medicines. Confirm current requirements before travel.",
+      "scope": "Israel international personal-carriage requirements as reported to INCB on 4 December 2023; specific controlled substance classification and other entry routes need confirmation. Not permission to enter UNDOF/Ghajar.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Ministry of Health, national report to International Narcotics Control Board",
+      "url": "https://www.incb.org/incb/uploads/documents/Travellers/files/ISR_ENG_2023.pdf#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "BF": [
@@ -30520,6 +32357,39 @@
       "authority": "France Ministry for Europe and Foreign Affairs",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/burkina-faso/conseils-aux-voyageurs-sante",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0354",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If you are a nonresident travelling to or from Burkina Faso with foreign-currency banknotes exceeding CFA 500,000 equivalent, make the written customs declaration required by BCEAO foreign-exchange rules. Preserve proof of prior cash import or qualifying purchase from an authorised intermediary for departure. Separate UMOA rules also apply to international cash and bearer instruments.",
+      "scope": "Nonresidents and foreign cash only, under BCEAO Instruction 06-07-2025 RFE Arts. 7–8, in UMOA member Burkina Faso. Not a rule for all currencies, residents or instruments.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO, signed Instruction 06-07-2025 RFE (official Benin Treasury mirror)",
+      "url": "https://tresorbenin.bj/documentation/serve/instruction-ndeg-06-07-2025-rfe-relative-a-la-delivrance-des-allocations-en-devises-aux-voyageurs-residents-et-non-residents#page=2",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0356",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing covered single-use disposable plastic bags and packaging, and plastic bags or packaging thinner than 70 microns, into Burkina Faso. Check Customs about specific statutory exemptions or authorisations before packing.",
+      "scope": "Burkina Faso Law 045-2024/ALT, covered bags and packaging only. Statutory industrial, public-health, reusable and other exceptions remain.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso National Assembly",
+      "url": "https://www.assembleenationale.bf/storage/Loi/vsKCQx5S21NWUS4mkV4wBdTeSZLllRpUsdF5zV7y.pdf#page=5",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0357",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If travelling with Brussels Airlines, carry no more than two power banks in hand baggage, each up to 100 Wh unless the airline has approved a larger battery up to 160 Wh. Do not use or charge power banks onboard or store them in the overhead locker.",
+      "scope": "Brussels Airlines policy only; not a Burkina Faso government or all-airlines rule.",
+      "type": "Scoped official guidance",
+      "authority": "Brussels Airlines",
+      "url": "https://www.brusselsairlines.com/bf/en/extra-services/baggage/electronic-devices-and-batteries",
+      "checked": "2026-12-21"
     }
   ],
   "BI": [
@@ -30643,6 +32513,39 @@
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/burundi",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0361",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving Burundi, declare foreign currency cash exceeding USD 10,000 equivalent, Burundi banknotes exceeding BIF 200,000, or Burundi coins exceeding BIF 1,000, as required by the central bank exchange regulation. Check any additional restrictions with Customs.",
+      "scope": "Physical cash entry or exit, distinguishing foreign currencies, domestic notes and domestic coins. Declaration is not permission to export unrestricted amounts.",
+      "type": "Scoped official guidance",
+      "authority": "Bank of the Republic of Burundi",
+      "url": "https://www.brb.bi/sites/default/files/2024-10/R%C3%A9glementation%20des%20changes%20du%2028.12.2023.pdf#page=11",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0363",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing covered plastic bags and plastic packaging into Burundi. Check with the revenue authority whether your specific item falls under the prohibition or an authorised exemption, and pack reusable alternatives where practical.",
+      "scope": "Burundi controls under Decree 100/099 and tariff-specific implementing order, not all plastic goods; authorized exemptions may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Revenue Authority",
+      "url": "https://infocommerce.obr.bi/menu/25",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0364",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If flying Ethiopian Airlines, carry your power bank in cabin baggage, store it under the seat, protect the terminals, and remove it before any gate-checking of your bag. Do not use a power bank onboard; confirm carrier capacity and quantity limits before flying.",
+      "scope": "Ethiopian Airlines only; not national Burundi battery rule.",
+      "type": "Scoped official guidance",
+      "authority": "Ethiopian Airlines",
+      "url": "https://www.ethiopianairlines.com/BI/travel-update",
+      "checked": "2026-12-21"
     }
   ],
   "BZ": [
@@ -30810,6 +32713,61 @@
       "authority": "U.S. Centers for Disease Control and Prevention (CDC)",
       "url": "https://www.cdc.gov/yellow-book/hcp/americas-caribbean/guatemala-and-belize.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0404",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Arrange guided tours at Actun Tunichil Muknal (ATM), Barton Creek and Nohoch Ch’een archaeological reserves. ATM requires advance tickets and booking through a licensed tour operator. Check current reserve-specific access, group arrangements and opening times.",
+      "scope": "Named Belize archaeological cave reserves; site access rather than immigration.",
+      "type": "Scoped official guidance",
+      "authority": "National Institute of Culture and History",
+      "url": "https://nichbelize.org/policies-terms-conditions/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0406",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Wear appropriate clothing and footwear when visiting Belize archaeological reserves; check the operator’s site-specific clothing and footwear requirements before a cave trip.",
+      "scope": "Archaeological reserve visiting advice; not a countrywide dress rule.",
+      "type": "Scoped official advisory",
+      "authority": "National Institute of Culture and History",
+      "url": "https://nichbelize.org/policies-terms-conditions/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0407",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare combined family holdings of cash or monetary instruments at or above BZ$20,000 (US$10,000 equivalent) when entering or departing Belize; the customs declaration is made per family.",
+      "scope": "International entry and exit; declaration threshold and combined family holdings.",
+      "type": "Scoped official guidance",
+      "authority": "Belize National Assembly / Customs and Excise",
+      "url": "https://www.nationalassembly.gov.bz/wp-content/uploads/2023/11/SI-No.-60-of-2023-CustomsDeclaration-Form-and-Green-Line-Notice-Amendment-Regulations-2023.pdf#page=5",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0410",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Check Belize’s restrictions on importing listed single-use plastic food containers, cups and carrier bags before packing them. The 2020 regulations provide a limited exception for up to ten listed items carried on a person at an airport or border; verify current exemptions with the Department of the Environment.",
+      "scope": "Products listed in Schedule II and the specified airport/border exception; not all plastics or packaging.",
+      "type": "Scoped official advisory",
+      "authority": "Belize Department of the Environment",
+      "url": "https://doe.gov.bz/wp-content/uploads/2024/02/Environmental-Protection-Pollution-From-Plastics-Regulations-2020.pdf#page=29",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0411",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For flights covered by Belize’s civil aviation circular A003/26, carry a maximum of two power banks; do not recharge power banks onboard, and follow the advisory against using power banks to recharge devices in flight.",
+      "scope": "Belize civil aviation circular A003/26; distinguish the prohibition on recharging power banks from advice on recharging devices.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Department of Civil Aviation",
+      "url": "https://civilaviation.gov.bz/index.php/technical-library/aeronautical-information-circulars-aics-and-advisory-circulars-acs/series-a-aics?download=551%3Aa003-2026#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "CC": [
@@ -30966,6 +32924,50 @@
       "authority": "Australian Therapeutic Goods Administration",
       "url": "https://www.tga.gov.au/resources/consumer-information-and-resources/travelling-medicines-and-medical-devices",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0414",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Obtain the applicable Parks Australia permit before scuba diving or surfing in Pulu Keeling National Park. Confirm current activity access and permit conditions before travel.",
+      "scope": "Named national park and specified recreational activities.",
+      "type": "Scoped official guidance",
+      "authority": "Parks Australia",
+      "url": "https://pulukeelingnationalpark.gov.au/access/permits/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0417",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When arriving in or departing the Cocos (Keeling) Islands internationally by yacht, declare cash of A$10,000 or more (or equivalent); check current Australian reporting requirements for monetary instruments as well.",
+      "scope": "International yacht arrival/departure, not domestic travel.",
+      "type": "Scoped official guidance",
+      "authority": "Port of Cocos (Keeling) Islands",
+      "url": "https://cocoskeelingislands.com.au/app/uploads/2025/05/Vessel-Code-of-Conduct-and-Information-Guide-Cocos-May-2025.pdf#page=6",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0421",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On flights subject to Australian civil aviation rules, carry power banks in carry-on baggage only; CASA advises no more than two, with airline approval required for batteries over 100 Wh up to 160 Wh. Confirm the airline’s stricter requirements before travel.",
+      "scope": "Australia-regulated airline segments serving Cocos (Keeling) Islands.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Safety Authority",
+      "url": "https://www.casa.gov.au/sites/default/files/2026-03/lithium-battery-passenger-checklist-a3-poster-portrait.pdf",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0422",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "For eligible travellers entering Australia by ship or aircraft, the personal-use vaping goods exemption limits quantities to two vapes, 20 cartridges/capsules/pods and 200 mL of vape liquid. Check the eligibility and exclusions before international travel.",
+      "scope": "Australian international entry on a Cocos itinerary; traveller personal-use exemption, not domestic movement.",
+      "type": "Scoped official guidance",
+      "authority": "Therapeutic Goods Administration",
+      "url": "https://www.tga.gov.au/resources/guidance/possession-and-supply-exemptions-vaping-goods",
+      "checked": "2026-12-21"
     }
   ],
   "CK": [
@@ -31078,6 +33080,39 @@
       "authority": "UK National Travel Health Network and Centre (NaTHNaC)",
       "url": "https://travelhealthpro.org.uk/countries/cook-islands-niue-tokelau",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0440",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Visitors to the islands of Suwarrow National Park need the Park Ranger’s permission, must be accompanied by a ranger and are subject to ranger availability and applicable visit fees. Confirm current park access before travel.",
+      "scope": "Suwarrow National Park islands, including ranger-accompanied island visits; not Cook Islands general entry.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands National Environment Service",
+      "url": "https://environment.gov.ck/wp-content/uploads/2025/09/FINAL_New-NES-Suwarrow-Rules-2025.pdf#page=5",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0441",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Dress modestly when visiting Cook Islands villages and public areas away from the beach; reserve beachwear for beach settings.",
+      "scope": "Visitor etiquette in villages and public non-beach areas; not a legal clothing ban.",
+      "type": "Scoped official advisory",
+      "authority": "Cook Islands Tourism",
+      "url": "https://cookislands.travel/mana-tiaki",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0444",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Air New Zealand flights, carry a maximum of two power banks of up to 100 Wh each in cabin baggage, keep them accessible and out of overhead lockers, do not recharge them onboard, and do not use them to power other devices during taxi, take-off or landing.",
+      "scope": "Air New Zealand-operated flights serving Cook Islands; carrier-specific policy.",
+      "type": "Scoped official guidance",
+      "authority": "Air New Zealand",
+      "url": "https://www.airnewzealand.com/restricted-items",
+      "checked": "2026-12-21"
     }
   ],
   "CX": [
@@ -31223,6 +33258,61 @@
       "authority": "Australian Therapeutic Goods Administration",
       "url": "https://www.tga.gov.au/resources/consumer-information-and-resources/travelling-medicines-and-medical-devices",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0463",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Contact Christmas Island National Park before planning a research project, event, or commercial tour: these activities can require a Parks Australia permit.",
+      "scope": "Activity-specific permission; ordinary sightseeing is not treated as requiring a permit.",
+      "type": "Scoped official guidance",
+      "authority": "Parks Australia, Christmas Island National Park",
+      "url": "https://christmasislandnationalpark.gov.au/plan/plan-your-trip/permits/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0465",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If your Christmas Island itinerary crosses Australia's international border, declare cash of A$10,000 or more (or equivalent foreign currency) before clearing Customs. Keep the declaration receipt. This is not a new international declaration solely because of a domestic connection.",
+      "scope": "Australian international entry/departure reporting only; no independent island-specific or domestic flight requirement asserted.",
+      "type": "Scoped official guidance",
+      "authority": "AUSTRAC, Moving money overseas",
+      "url": "https://www.austrac.gov.au/general-public/moving-money-overseas",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0466",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "For driving on Christmas Island, Parks Australia says international visitors may use a valid foreign driving licence for up to three months. If it is not in English, bring an international driving permit.",
+      "scope": "Christmas Island visitors only; confirm rental and licence conditions separately.",
+      "type": "Scoped official guidance",
+      "authority": "Parks Australia, Getting around Christmas Island",
+      "url": "https://christmasislandnationalpark.gov.au/plan/getting-here/getting-around/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0470",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For your flights to Christmas Island, keep power banks in carry-on, not in checked baggage. Australian civil aviation passenger guidance limits power banks to two per passenger; check your operating airline's capacity, storage and use restrictions before flying.",
+      "scope": "Australian aviation passenger guidance for applicable flight segments; operator-specific details must be checked.",
+      "type": "Scoped official guidance",
+      "authority": "Civil Aviation Safety Authority, lithium battery passenger checklist",
+      "url": "https://www.casa.gov.au/sites/default/files/2026-03/lithium-battery-passenger-checklist-a3-poster-portrait.pdf",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0471",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "For international arrival in Australia on your Christmas Island itinerary, the TGA traveller vaping exemption for personal use or use by a person in your care on the same ship or aircraft allows no more than 2 vapes, 20 cartridges or pods and 200 mL of vaping liquid. Check current TGA and Customs rules before packing.",
+      "scope": "Australian international traveller exemption only; no independent island rule, domestic air carriage permission or local use permission inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Therapeutic Goods Administration, possession and supply exemptions",
+      "url": "https://www.tga.gov.au/resources/guidance/possession-and-supply-exemptions-vaping-goods",
+      "checked": "2026-12-21"
     }
   ],
   "FO": [
@@ -31445,6 +33535,61 @@
       "authority": "TAKS / Faroe Islands Customs",
       "url": "https://www.taks.fo/en/individuals/customs/medicine/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0507",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before hiking to Drangarnir, arrange a guide and check the current hiking access and fee information from Visit Faroe Islands. Access conditions and fees differ by route.",
+      "scope": "Named Drangarnir hike, not a nationwide hiking permit or fee.",
+      "type": "Scoped official guidance",
+      "authority": "Visit Faroe Islands",
+      "url": "https://visitfaroeislands.com/en/see-do/activities/hiking/hiking-fees",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0508",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid using official uniforms, insignia or lookalikes unlawfully in the Faroe Islands; ordinary camouflage clothing is not addressed by this provision as a blanket import ban.",
+      "scope": "Unlawful use of official attire, marks and their imitations; no generic camouflage prohibition established.",
+      "type": "Scoped official guidance",
+      "authority": "Faroe Islands legislation database",
+      "url": "https://logir.fo/Logtingslogarkunngerd/8-fra-20-02-2024-um-revsing-Revsilogin",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0509",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Notify TAKS and complete its cash declaration when bringing in or taking out cash or covered bearer securities worth EUR 10,000 or more (or an equivalent amount). The declaration can be prepared in advance.",
+      "scope": "International arrival and departure, cash and covered bearer instruments; declaration not a cap.",
+      "type": "Scoped official guidance",
+      "authority": "TAKS Customs",
+      "url": "https://www.taks.fo/en/individuals/customs/bringing-cash-in-or-out-of-the-faroe-islands",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0511",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If travelling on a Nordic or EU driver's licence, Visit Faroe Islands says an international driving permit is not needed. For other licence issuers, it recommends bringing an IDP together with your valid domestic licence; confirm with Akstovan and your rental company.",
+      "scope": "Issuer-specific tourism guidance, not a blanket exemption or permission.",
+      "type": "Scoped official guidance",
+      "authority": "Visit Faroe Islands",
+      "url": "https://visitfaroeislands.com/en/plan-your-stay/get-ready-for-your-trip/general-facts/faq",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0515",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check TAKS's duty-free personal allowance before packing e-liquid for the Faroe Islands. The published tobacco allowance lists 20 ml of e-liquid as an alternative; the tobacco category is age-restricted to 18 or older. Ask Customs about other products or quantities.",
+      "scope": "Inbound e-liquid duty-free allowance; not a general vaping device or use permission.",
+      "type": "Scoped official guidance",
+      "authority": "TAKS Customs",
+      "url": "https://www.taks.fo/en/individuals/customs/duty-free-for-travellers",
+      "checked": "2026-12-21"
     }
   ],
   "GL": [
@@ -31612,6 +33757,50 @@
       "authority": "Greenland Ministry of Nature and Environment",
       "url": "https://naalakkersuisut.gl/Departementer/Miljoe_Natur_Energi_og_Forskning/Natur?sc_lang=da",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0531",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check Greenland's regulated expedition areas and apply for an expedition permit before travelling if required. The ice sheet and its glaciers, National Park and adjoining waters, and specified parts of North and East Greenland are regulated; geographic and other exemptions apply, so consult the official route maps.",
+      "scope": "Designated regulated expedition areas, not all travel in Greenland.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Greenland Expedition Office",
+      "url": "https://expeditionsgreenland.gl/en/about",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0532",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Avoid unlawful use of official uniforms, insignia and their imitations in Greenland; the Criminal Code covers marks or attire reserved for public authorities or military personnel. It does not establish a blanket ordinary camouflage import prohibition.",
+      "scope": "Misuse of reserved official clothing/marks and replicas, not general apparel import controls.",
+      "type": "Scoped official guidance",
+      "authority": "Danish legal information service (Greenland Criminal Code)",
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1016/pdf#page=6",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0534",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If driving in Greenland on a U.S. state-issued driver's licence, U.S. consular advice says it is accepted for up to 90 days. Check the requirements for longer stays and other licence issuers before travel.",
+      "scope": "U.S. state-issued licences, up to 90 days.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/greenland.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0536",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "On Air Greenland, pack no more than two power banks in carry-on baggage, secure them against short circuits and keep them accessible outside overhead bins; do not recharge them on board. Air Greenland announces that power banks above 100 Wh will not be accepted from 1 January 2027; check the policy for your date of travel.",
+      "scope": "Air Greenland-operated flights; capacity change expressly dated 1 January 2027, not assumed already effective.",
+      "type": "Scoped official guidance",
+      "authority": "Air Greenland",
+      "url": "https://kundeservice.airgreenland.gl/hc/en-us/articles/4896281085212-Power-Banks-Lithium-Batteries",
+      "checked": "2026-12-21"
     }
   ],
   "MY": [
