@@ -88,6 +88,61 @@
       "authority": "UAE Ministry of Climate Change and Environment",
       "url": "https://www.moccae.gov.ae/Handlers/DownloadPDF.ashx?id=67608#page=1",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0865",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "In UAE natural reserves, do not capture, move, harm or remove wild or marine creatures, or damage natural formations. Ask the reserve authority before collecting shells, rocks or other natural objects.",
+      "scope": "Designated UAE natural reserves; no conclusion about collecting outside reserves.",
+      "type": "Scoped official guidance",
+      "authority": "UAE legislation portal",
+      "url": "https://uaelegislation.gov.ae/en/legislations/1146/download#page=24",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0866",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "When shopping for antiquities in the UAE, use a dealer authorized by the competent emirate authority and request provenance documentation. Even trade in items certified as not needing written registration is subject to licensing and commercial-premises conditions.",
+      "scope": "Trade in antiquities covered by federal law and executive regulation; authority is emirate-specific, no export authorization implied.",
+      "type": "Scoped official guidance",
+      "authority": "UAE legislation portal",
+      "url": "https://uaelegislation.gov.ae/en/legislations/2859/download#page=4",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0867",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Dispose of rubbish only at designated facilities. UAE federal waste law penalizes individuals who litter, bury, burn or dump waste in open areas, roads, waterways, public gardens or other undesignated places.",
+      "scope": "UAE public disposal and littering under Federal Law 12 of 2018, not an import restriction.",
+      "type": "Scoped official guidance",
+      "authority": "UAE legislation portal",
+      "url": "https://www.uaelegislation.gov.ae/en/legislations/1164/download#page=12",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0868",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If you accidentally find a potential antiquity in the UAE, leave it untouched and report it within 24 hours to the competent authority, ministry or nearest police station. The emirate determines subsequent measures.",
+      "scope": "Unintentional discovery or knowledge of antiquities under Federal Law 11 of 2017 Art. 12; no classification of specific finds inferred.",
+      "type": "Scoped official guidance",
+      "authority": "UAE legislation portal",
+      "url": "https://uaelegislation.gov.ae/en/legislations/1236/download#page=6",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0869",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Before recreation in a UAE nature reserve, ask the competent local authority which activities are permitted. Reserve rules prohibit harmful recreation and sports, introducing foreign species, polluting the reserve and damaging habitats.",
+      "scope": "Designated natural reserves under Federal Law 24 of 1999 Articles 63–64; local decrees define boundaries and additional measures.",
+      "type": "Scoped official guidance",
+      "authority": "UAE legislation portal",
+      "url": "https://uaelegislation.gov.ae/en/legislations/1146/download#page=24",
+      "checked": "2026-12-21"
     }
   ],
   "AR": [
@@ -626,6 +681,61 @@
       "authority": "Finnair",
       "url": "https://www.finnair.com/fi-en/frequently-asked-questions/baggage/can-i-bring-spare-batteries-or-power-banks-with-me-to-the-airplane--1940670",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0876",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "When winter road conditions prevail from November through March in Åland, use winter tyres or equivalent equipment on passenger cars up to 3.5 tonnes, with at least 3 mm main-groove tread depth. Ask the rental company to confirm the vehicle meets the rule.",
+      "scope": "Passenger cars up to 3.5 t on Åland, winter road conditions, Section 77 as amended in 2024; heavier vehicles and statutory exceptions separate.",
+      "type": "Scoped official guidance",
+      "authority": "Åland Government official gazette",
+      "url": "https://www.regeringen.ax/sites/default/files/attachments/law/afs2024_Nr59.pdf#page=1",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0877",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Treat archaeological monuments and their surrounding protected ground in Åland as protected heritage. Do not dig, change, damage, remove or cover an ancient monument without authorization.",
+      "scope": "Fixed archaeological remains protected by Åland Antiquities Act 1965:9 §1; site classification and any permit are separate.",
+      "type": "Scoped official guidance",
+      "authority": "Åland Government consolidated legislation",
+      "url": "https://www.regeringen.ax/sites/default/files/law/code/o_s1069-1178_2024.pdf#page=92",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0879",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Before aerial photography in Åland, check whether the subject or airspace is restricted. Finnish law requires authorization for aerial recordings of specified restricted areas, defence facilities or exercises and foreign military activity in Finland; contact the Finnish Defence Forces for permits.",
+      "scope": "Aerial photography or data-gathering in Finnish territory including Åland, Territorial Surveillance Act §14; not an ordinary ground-photo or blanket drone ban.",
+      "type": "Scoped official guidance",
+      "authority": "Finnish Defence Forces / Finnish Government",
+      "url": "https://valtioneuvosto.fi/en/-/1948673/amendment-to-territorial-surveillance-act-specifies-restrictions-on-aerial-photography",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0880",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid drinking alcohol in public places in built-up areas of Åland and on public transport. The public-order law provides exceptions for licensed serving areas, private vehicle interiors and specifically designated places/times under government rules.",
+      "scope": "Åland Ordninglag 2010:23 §4, as amended 2021:141; public places in designated built-up areas and public transport.",
+      "type": "Scoped official guidance",
+      "authority": "Åland Government consolidated legislation",
+      "url": "https://www.regeringen.ax/node/11184#page=4",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0881",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking into covered commercial accommodation in Åland, complete and sign the guest card. The operator submits foreign visitors’ cards to police the day after arrival unless police allow more time.",
+      "scope": "Covered accommodation businesses under Åland Regulation 1996:49 §12; operator’s submission obligation, not an independent visitor police-registration duty.",
+      "type": "Scoped official guidance",
+      "authority": "Åland Government consolidated legislation",
+      "url": "https://www.regeringen.ax/sites/default/files/law/code/j_s517-562_2024.pdf#page=3",
+      "checked": "2026-12-21"
     }
   ],
   "BA": [
@@ -840,6 +950,39 @@
       "type": "Scoped official guidance",
       "authority": "Parks Canada",
       "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/visit/planifiez-plan",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0912",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave prehistoric and historic artifacts and structures undisturbed in Canada’s national parks. Do not wilfully remove, deface, damage or destroy them; museum display removal requires a superintendent permit.",
+      "scope": "National Parks General Regulations section 14, covered federal parks; not provincial or municipal sites or all heritage areas.",
+      "type": "Scoped official guidance",
+      "authority": "Justice Laws Website, Government of Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-78-213/section-14.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0913",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Respect other people’s reasonable expectation of privacy in Canada: never secretly record someone for a sexual purpose or in a situation covered by the voyeurism offence. A shared or public-facing location is not by itself proof that privacy is absent.",
+      "scope": "Canada Criminal Code section 162(1), voyeurism criteria and contextual privacy; not a general ban on public photography.",
+      "type": "Scoped official guidance",
+      "authority": "Supreme Court of Canada, R. v. Jarvis case in brief",
+      "url": "https://www.scc-csc.ca/judgments-jugements/cb/2019/37833/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0914",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Do not intentionally promote hatred against identifiable groups in Canada. The federal Justice Department states that hate-propaganda offences have high legal thresholds and the 2026 Combatting Hate Act does not criminalize ordinary religious teaching, peaceful assembly, advocacy, disagreement or criticism.",
+      "scope": "Canada federal hate-propaganda offences and 2026 legislative changes, not blanket speech or religious criticism restriction; individual statutory tests apply.",
+      "type": "Scoped official guidance",
+      "authority": "Justice Canada, Canada’s stronger hate crime protections become law",
+      "url": "https://www.canada.ca/en/department-justice/news/2026/06/canadas-stronger-hate-crime-protections-become-law.html",
       "checked": "2026-12-21"
     }
   ],
@@ -1311,6 +1454,17 @@
       "authority": "JetBlue, Prohibited items",
       "url": "https://www.jetblue.com/help/prohibited-items",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0959",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Wear seatbelts when driving or riding in a motor vehicle in the Dominican Republic. Article 231 prohibits drivers from driving or carrying passengers without the applicable seatbelts.",
+      "scope": "Dominican Republic motor-vehicle driver and passenger seatbelt requirements; no specific licence, speed limit or unspecified fine claim.",
+      "type": "Scoped official guidance",
+      "authority": "Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT)",
+      "url": "https://www.intrant.gob.do/phocadownload/SobreNosotros/MarcoLegal/Leyes/MARCO%20LEGAL-LEY%2063-17%20SOBRE%20TRANSITO%2C%20TRANSPORTE%2C%20Y%20SEGURIDAD%20VIAL.pdf#page=80",
+      "checked": "2026-12-21"
     }
   ],
   "EG": [
@@ -1627,6 +1781,28 @@
       "authority": "France-Visas",
       "url": "https://www.france-visas.gouv.fr/en/la-france-dans-l-espace-schengen",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0990",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "When carrying prescribed narcotic or psychotropic medicine in Guadeloupe, keep the valid original prescription available and verify the exact substance and possession conditions with Customs or ANSM. French Customs can control covered medicines in circulation or possession, not only at entry.",
+      "scope": "Guadeloupe within French territory; controlled medicines and customs controls, not automatic authorization to possess or import a foreign prescription.",
+      "type": "Scoped official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/demarche/importer-ou-exporter-des-medicaments-stupefiants-et-psychotropes",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0992",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Plan alcohol purchases before 20:00 in Guadeloupe: the prefecture’s rules effective 1 January 2026 restrict takeaway alcohol sales from that time and prohibit ticketed bring-your-own-drink events of the specified kind. Check any local exemption and the venue’s closing rules.",
+      "scope": "Guadeloupe prefectural rules for alcohol sales and covered events; not a general public-consumption ban.",
+      "type": "Scoped official guidance",
+      "authority": "Préfecture de la Guadeloupe",
+      "url": "https://www.guadeloupe.gouv.fr/contenu/telechargement/35831/259318/file/23102025%20CP%20BCI%20d%C3%A9bit%20de%20boisson%20-V3.pdf#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "GR": [
@@ -1795,6 +1971,83 @@
       "type": "Scoped official guidance",
       "authority": "Guatemala Directorate General of Civil Aviation, 22 April 2026 government announcement",
       "url": "https://prensa.gob.gt/comunicado/conoce-las-nuevas-reglas-para-el-transporte-de-power-banks-en-vuelos",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0994",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave rocks, animals, plant samples and archaeological remains where you find them in Guatemala’s protected areas; CONAP advises visitors not to collect or handle wildlife. Confirm any authorized specialist collection with the park.",
+      "scope": "Protected-area visitor conduct, not a general nationwide shells or sand rule.",
+      "type": "Scoped official guidance",
+      "authority": "Consejo Nacional de Áreas Protegidas (CONAP)",
+      "url": "https://conap.gob.gt/wp-content/uploads/2026/03/Guia-viaje-por-areas-protegidas-2025.pdf#page=27",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0995",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before operating an amateur-radio station in Guatemala, check SIT registration and station registration requirements, and obtain confirmation of any recognition of a foreign amateur authorization.",
+      "scope": "Amateur radio only; excludes satellite and other personal-radio services, and general equipment import.",
+      "type": "Scoped official guidance",
+      "authority": "Superintendencia de Telecomunicaciones (SIT)",
+      "url": "https://www.sit.gob.gt/radioaficionados.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0997",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "In Guatemala’s protected areas, use designated camping and fire areas only, take all waste away when there are no bins, do not use soap or detergents in lakes or rivers, and do not feed wildlife.",
+      "scope": "CONAP protected-area environmental visitor guidance, not blanket national prohibitions.",
+      "type": "Scoped official guidance",
+      "authority": "Consejo Nacional de Áreas Protegidas (CONAP)",
+      "url": "https://conap.gob.gt/wp-content/uploads/2026/03/Guia-viaje-por-areas-protegidas-2025.pdf#page=27",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0998",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "If planning a filming or organized photography project at archaeological parks or sites managed by Guatemala’s Ministry of Culture and Sports, check and submit its project authorization process before filming. Confirm ordinary personal photography and drone rules separately.",
+      "scope": "Ministry-administered archaeological sites; organized photography, film and recording projects.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala Ministry of Culture and Sports",
+      "url": "https://mcd.gob.gt/tramites-y-servicios-nuevo/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0999",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check opening hours for each protected area in Guatemala and contact the site administration before arranging after-hours access. Sign the visitor register where provided, follow staff instructions and stay on marked visitor trails.",
+      "scope": "CONAP protected-area visitor arrangements; individual access rules and guide requirements vary by site.",
+      "type": "Scoped official guidance",
+      "authority": "Consejo Nacional de Áreas Protegidas (CONAP)",
+      "url": "https://conap.gob.gt/wp-content/uploads/2026/03/Guia-viaje-por-areas-protegidas-2025.pdf#page=27",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1000",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not smoke tobacco in enclosed public spaces in Guatemala, including cafés, restaurants, bars, shops, workplaces and public transport; health authorities provide a reporting mechanism for violations.",
+      "scope": "Conventional tobacco smoking in covered enclosed premises and transport; does not establish vaping or outdoor smoking restrictions.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala Ministry of Public Health and Social Assistance",
+      "url": "https://guatemala.gob.gt/salud-lanza-el-boton-digital-de-denuncia-para-fortalecer-la-vigilancia-de-ambientes-libres-de-humo-de-tabaco/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1001",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When using registered lodging establishments in Guatemala, expect the accommodation operator to record your stay on its authorized guest register or guest registration cards. Confirm the details needed for check-in.",
+      "scope": "Registered accommodation establishments; operator recordkeeping only, not a universal self-registration obligation.",
+      "type": "Scoped official guidance",
+      "authority": "Instituto Guatemalteco de Turismo (INGUAT)",
+      "url": "https://registro.inguat.gob.gt/wp-content/uploads/2023/01/Formularios-para-Registro-e-Inscripcion-v2.pdf#page=4",
       "checked": "2026-12-21"
     }
   ],
@@ -2084,6 +2337,28 @@
       "authority": "JetBlue",
       "url": "https://www.jetblue.com/help/prohibited-items",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1012",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check the exact controlled medicine before possessing it in Guyana: the Narcotic Drugs and Psychotropic Substances (Control) Act provides limited exceptions for lawful licences, qualifying medicinal prescriptions or other authorized possession. Verify foreign-prescription recognition with authorities before travel.",
+      "scope": "Guyana controlled narcotic possession under Act cap.10:10 s.4(3); not import permission or all medications.",
+      "type": "Scoped official guidance",
+      "authority": "Guyana Ministry of Legal Affairs",
+      "url": "https://www.mola.gov.gy/public/laws/Volume%204%20Cap.%2010.08%20-%2012.211696971083.pdf#page=20",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1013",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Avoid hate speech and expressions capable of inciting hostility or ill-will against people in Guyana. Article 146 of the Constitution does not protect such speech, and separate law prohibits statements or actions causing or capable of causing racial or ethnic violence or hatred.",
+      "scope": "Guyana freedom-of-expression limitations; not a blanket prohibition on ordinary religious belief or criticism.",
+      "type": "Scoped official guidance",
+      "authority": "Parliament of Guyana",
+      "url": "https://parliament.gov.gy/documents/acts/6494-act_no.6_of_2001_constitution_%28amendment%29_%28no.4%29_act_2001.pdf#page=7",
+      "checked": "2026-12-21"
     }
   ],
   "HN": [
@@ -2251,6 +2526,17 @@
       "authority": "Honduras Customs Administration",
       "url": "https://www.aduanas.gob.hn/wp-content/uploads/2018/11/Declaraci%C3%B3n-de-Viajero-Final-CA-4-revisado-por-DARA-mayo-2018-version-1.0.pdf#page=2",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1018",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Choose neat, modest clothing away from beaches and sports areas in Honduras; the U.S. Air Force cultural guide describes shorts as less usual for adults in those settings. Check dress expectations at individual religious sites.",
+      "scope": "Cultural guidance for ordinary attire, not statutory dress requirements or a venue-specific ban.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Air Force Culture and Language Center",
+      "url": "https://www.airuniversity.af.edu/Portals/10/AFCLC/04.%20Ready%20Airman/Field%20Guides/SOUTHCOM/ECFG%20Honduras%202025-r1.pdf#page=78",
+      "checked": "2026-12-22"
     }
   ],
   "HU": [
@@ -2622,6 +2908,17 @@
       "authority": "Jersey Legal Information Board",
       "url": "https://www.jerseylaw.je/laws/current/ro_9409",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-1037",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before using specialist business radio or fixed-link radio equipment in Jersey, check the relevant spectrum licence or exemption with Ofcom.",
+      "scope": "Specialized radio spectrum use in Jersey; not ordinary consumer phones or receivers.",
+      "type": "Scoped official guidance",
+      "authority": "Ofcom",
+      "url": "https://www.ofcom.org.uk/spectrum/frequencies/channel-islands-and-isle-of-man?language=en",
+      "checked": "2026-12-22"
     }
   ],
   "JO": [
@@ -3015,6 +3312,17 @@
       "authority": "Kazakhstan regional veterinary authority, published national veterinary regulations",
       "url": "https://www.gov.kz/org/karaganda-veterinaria/documents/details/28929?lang=ru",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-1054",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "If a state of emergency is declared in an area of Kazakhstan, check its current movement limits and curfew notices. During an imposed curfew, the state-of-emergency law restricts presence outdoors and in public places without prescribed passes and identity documents.",
+      "scope": "Kazakhstan Law on State of Emergency, articles 1, 15–16; conditional only, no active curfew or hours asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Kazakhstan, Adilet legal information system",
+      "url": "https://old.adilet.zan.kz/eng/docs/Z030000387_",
+      "checked": "2026-12-22"
     }
   ],
   "LI": [
@@ -3160,6 +3468,17 @@
       "authority": "Liechtenstein Office for Foreign Affairs",
       "url": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-auswaertige-angelegenheiten/bekaempfung-rassismus-u.-minderheitsschutz/pdf-llv-aaa-nationale_minderheiten-rahmengl04-en.pdf#page=10",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-1058",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Before carrying or using a potentially controlled prescription medicine in Liechtenstein, confirm whether your documents authorize possession under local law. Unauthorized possession and use of controlled narcotic substances are punishable.",
+      "scope": "Liechtenstein Narcotics Act articles 20(1)(e) and 21; no blanket prescription recognition, quantity exemption, or travel certificate sufficiency asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Liechtenstein official legislation portal",
+      "url": "https://www.gesetze.li/konso/pdf/1983038000#page=9",
+      "checked": "2026-12-22"
     }
   ],
   "LK": [
@@ -3406,6 +3725,17 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1060",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not smoke or use tobacco on public transport or in enclosed public places in Liberia, except in an applicable permitted area. Check local signs and designated areas; do not assume public venues are entirely smoke-free.",
+      "scope": "Liberia Tobacco Regulations MOHSW/R-001/2011, sections 5–6 and exceptions, public places and transport.",
+      "type": "Scoped official guidance",
+      "authority": "Liberia Ministry of Health and Social Welfare (official regulation copy hosted by Tobacco Control Laws)",
+      "url": "https://assets.tobaccocontrollaws.org/uploads/legislation/Liberia/Liberia-Tobacco-Regs-2011-native.pdf#page=5",
+      "checked": "2026-12-22"
     }
   ],
   "MA": [
@@ -3909,6 +4239,17 @@
       "authority": "Embassy of Niger in Washington",
       "url": "https://embassyofniger-usa.org/visa-dentree/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1124",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Keep prescribed medicines in their original packaging together with a copy of the prescription during your Niger stay. Confirm the legality of each ingredient with Niger’s authorities; do not assume a foreign prescription alone authorizes possession.",
+      "scope": "Niger visitor medication advice; no specific possession exemption or transit allowance claimed.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/niger",
+      "checked": "2026-12-22"
     }
   ],
   "NL": [
@@ -4146,6 +4487,39 @@
       "authority": "Air New Zealand batteries and devices policy",
       "url": "https://www.airnewzealand.com/travelling-with-batteries-and-devices-on-planes",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1136",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Niue uses NZ dollars. Bring some cash for markets and smaller businesses, since Niue Tourism says there are no ATMs. Check whether your own card can be used for withdrawals through the listed local businesses or Kiwibank; do not rely on card access alone.",
+      "scope": "Niue payment and cash access; card eligibility and cash withdrawal not guaranteed.",
+      "type": "Scoped official advisory",
+      "authority": "Niue Tourism",
+      "url": "https://www.niueisland.com/discover-niue/faqs",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1137",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left in Niue. Avoid night driving outside built-up areas because lighting and road markings can be poor, and watch for pedestrians and animals. Use the class of vehicle actually permitted by your local licence.",
+      "scope": "Niue traffic direction and safety; does not duplicate driving-document procedure.",
+      "type": "Scoped official advisory",
+      "authority": "Ireland Department of Foreign Affairs",
+      "url": "https://dfat.ie/travel/travel-advice/a-z-list-of-countries/niue/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1138",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If your medicine is a controlled drug in Niue, ask the Director or local health authorities whether the supplier and your intended possession are authorized under section 6 of the Misuse of Drugs Act. Do not assume a foreign prescription by itself establishes lawful possession.",
+      "scope": "Niue controlled-drug authorized supply and possession, not generic traveller import allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Niue Trade Portal, Misuse of Drugs Act 2007",
+      "url": "https://niue.tradeportal.org/media/Act%20288%20Misuse%20of%20Drugs%20Act%202007.pdf",
+      "checked": "2026-12-22"
     }
   ],
   "NZ": [
@@ -4337,6 +4711,28 @@
       "authority": "Oman Air Conditions of Carriage",
       "url": "https://services.omanair.com/om/en/conditions-carriage",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1141",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Before purchasing an object that may legally constitute cultural heritage in Oman, check with the competent heritage authority whether the transaction is licensed and whether the seller has the necessary approval. This is not a licence requirement for ordinary souvenirs.",
+      "scope": "Omani cultural heritage transactions under Art.16 as amended by Royal Decree 62/2026; no general retail restriction.",
+      "type": "Scoped official guidance",
+      "authority": "Oman Ministry of Justice and Legal Affairs",
+      "url": "https://www.mjla.gov.om/decrees/1/page/3",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1142",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If you discover possible archaeological remains or signs of cultural heritage in Oman, leave the site undisturbed and notify the competent heritage authority within 48 hours. Anyone performing construction work must also stop immediately on discovery.",
+      "scope": "Chance finds under amended Art.55 of Cultural Heritage Law, 2026 amendment; not all rocks or souvenirs.",
+      "type": "Scoped official guidance",
+      "authority": "Oman Ministry of Justice and Legal Affairs",
+      "url": "https://www.mjla.gov.om/decrees/1/page/3",
+      "checked": "2026-12-22"
     }
   ],
   "PE": [
@@ -4866,6 +5262,17 @@
       "authority": "Norwegian",
       "url": "https://www.norwegian.com/en/travel-info/baggage/restricted-items/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1179",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "In Longyearbyen, ask local residents before photographing them and respect their privacy. Visit Svalbard’s community guidance asks visitors not to photograph children. Check the separate current aviation rules if using a drone.",
+      "scope": "Longyearbyen visitor etiquette, not a general statutory photography prohibition, not Jan Mayen.",
+      "type": "Scoped official advisory",
+      "authority": "Visit Svalbard",
+      "url": "https://www.visitsvalbard.com/en/practical-information/safety-and-rules/longyearbyen-community-guidelines",
+      "checked": "2026-12-22"
     }
   ],
   "SO": [
@@ -5523,6 +5930,17 @@
       "authority": "Turks and Caicos Islands Border Force",
       "url": "https://borderforce.gov.tc/entry-requirements",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-1215",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Avoid willful indecent exposure in the view of others in the Turks and Caicos Islands. Follow venue and beach dress expectations; the statute does not specify a general dress code or list particular garments.",
+      "scope": "Summary Offences Ordinance Cap 3.12 section 12(d); indecent exposure, not blanket prohibition on swimwear or a defined garment.",
+      "type": "Scoped official guidance",
+      "authority": "Turks and Caicos Attorney General’s Chambers",
+      "url": "https://gov.tc/agc/component/edocman/03-12-summary-offences-ordinance-2/fdocument?Itemid=9999#page=11",
+      "checked": "2026-12-22"
     }
   ],
   "TJ": [
@@ -5813,6 +6231,50 @@
       "authority": "Air New Zealand",
       "url": "https://www.airnewzealand.com/travelling-with-batteries-and-devices-on-planes",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1232",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Before acquiring or trying to take a historically significant Tokelauan object away from Tokelau, have Customs classify it and obtain the required export permit. A recovered archaeological object or an item designated by village rules can also qualify.",
+      "scope": "Tokelau Customs Rules historical artefact export controls; not a permit for ordinary purchases or excavation.",
+      "type": "Scoped official guidance",
+      "authority": "Tokelau Customs Rules, official-text copy on PacLII",
+      "url": "https://www.paclii.org/tk/legis/consol_act_2016/cr1991173.pdf#page=15",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1233",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If your medication contains a controlled ingredient in Tokelau, confirm lawful possession with the Director of Health. Rule 49 prohibits specified knowing drug possession, subject to exceptions; the separate written-prescription import clause does not by itself establish an unrestricted right to possess the medicine after entry.",
+      "scope": "Tokelau r49 possession; separate prescription import and public-notice exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Tulafono a Tokelau, Crimes Procedure and Evidence Rules",
+      "url": "https://www.paclii.org/tk/legis/consol_act_2016/cpaer2003302.pdf#page=18",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1234",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Ask permission before photographing people or activities in Tokelau. Follow the village host’s directions before photographing any ceremony or church service.",
+      "scope": "Tokelau host-community etiquette, not a statutory or universal camera prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "Pacific Community, Cultural Etiquette in the Pacific",
+      "url": "https://library.sprep.org/sites/default/files/2023-05/2020_Cultural_Etiquette_Pacific_Islands.pdf#page=116",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1236",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Ask your Tokelau village host about evening prayer customs. Avoid walking through the village during its prayer period; if you unintentionally arrive during prayer, wait quietly for the local all-clear. Sunday expectations also differ across atolls.",
+      "scope": "Local prayer and religious-conduct etiquette, not nationally fixed curfew hours or speech law.",
+      "type": "Scoped official advisory",
+      "authority": "Pacific Community, Cultural Etiquette in the Pacific",
+      "url": "https://library.sprep.org/sites/default/files/2023-05/2020_Cultural_Etiquette_Pacific_Islands.pdf#page=116",
+      "checked": "2026-12-22"
     }
   ],
   "TL": [
@@ -5947,6 +6409,17 @@
       "authority": "Timor-Leste Customs Authority",
       "url": "https://customs.gov.tl/travelers/duty-free-allowances/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1237",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "In Timor-Leste, illicit possession of controlled drugs is prohibited even for personal use. For a medicine containing a scheduled narcotic or psychotropic ingredient, confirm its authorization and ask the health authority about documentation before taking or obtaining it; a foreign prescription does not automatically establish permission.",
+      "scope": "Timor-Leste Law 2/2017 Arts.6,26 controlled substances, not a blanket ban on authorized prescription medication.",
+      "type": "Scoped official guidance",
+      "authority": "Timor-Leste Ministry of Justice",
+      "url": "https://www.mj.gov.tl/jornal/public/docs/2017/traducao/Traducao_Lei_Combate_Droga%20final_1.pdf#page=17",
+      "checked": "2026-12-22"
     }
   ],
   "TV": [
@@ -8764,6 +9237,39 @@
       "authority": "Ethiopian Airlines",
       "url": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0925",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before setting up a private satellite communications network or operating a Starlink kit, consult ARCEP about its VSAT application or kit-identification procedure.",
+      "scope": "Private satellite network establishment and Starlink kit operation in the Central African Republic; no blanket temporary handheld or personal-device rule.",
+      "type": "Scoped official guidance",
+      "authority": "ARCEP Central African Republic",
+      "url": "https://www.arcep.cf/page.php?slug=agrements-homologations",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0926",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave archaeological discoveries undisturbed and report chance finds immediately to the nearest competent administrative and scientific authorities. Obtain authorization before archaeological prospecting, excavations or changing historical monuments.",
+      "scope": "Covered Central African Republic cultural heritage under Charter articles 13–14, not all souvenir purchases.",
+      "type": "Scoped official advisory",
+      "authority": "Central African Republic Cultural Charter, government legislation held by FAO/UNESCO",
+      "url": "https://faolex.fao.org/docs/pdf/cfa217890.pdf#page=5",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0927",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "CDC travel guidance advises travelers carrying personal prescription medicine to verify each ingredient with the Central African Republic embassy, carry a doctor letter listing generic names, and keep medicine in labelled original containers.",
+      "scope": "Attributed CDC traveler preparation advice; not a determination of medicine import or possession legality.",
+      "type": "Scoped official advisory",
+      "authority": "US Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/immune_compromised/central-african-republic",
+      "checked": "2026-12-21"
     }
   ],
   "SK": [
@@ -8832,6 +9338,17 @@
       "authority": "Slovak Regulatory Authority for Electronic Communications and Postal Services",
       "url": "https://www.teleoff.gov.sk/zivotne-situacie/obcan/podnety-riesenie-sporov-informacie/kupil-som-si-radiove-zariadenie-ktore-je-vyrobene-usa-resp-japonsku-mozem-ho-pouzivat-slovensku/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1181",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If you accidentally discover an object of archaeological significance in Slovakia, leave it in place and notify the relevant Regional Monuments Board directly or through the municipality by the second working day after discovery.",
+      "scope": "Monuments Fund Protection Act 49/2002, section 40, accidental finds outside authorized research; not all ordinary lost objects.",
+      "type": "Scoped official guidance",
+      "authority": "Slovakia official Slov-Lex legislation portal",
+      "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/49/20250401",
+      "checked": "2026-12-22"
     }
   ],
   "SN": [
@@ -9456,6 +9973,61 @@
       "authority": "Jamaica National Environment and Planning Agency",
       "url": "https://www.nepa.gov.jm/sites/default/files/2024-10/Plastic_Pkging_Mtrls_Prohibition_Order_2024.pdf#page=2",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1038",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not dig up, move or remove natural or cultural features such as minerals, coral, shellfish, seaweed or artefacts from Jamaican designated protected areas without the required permission.",
+      "scope": "Protected Areas Regulations 2023, regulation 16(1)(a); not all Jamaican territory.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica National Environment and Planning Agency",
+      "url": "https://www.nepa.gov.jm/sites/default/files/2025-09/The_Natural_Resources_Conservation_Protected%20Areas_Regulations_2023.pdf#page=10",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1039",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check local police notices for temporary curfews if travelling in Jamaican areas affected by states of emergency or zones of special operations, and comply with current local hours and boundaries. Do not assume past orders remain active.",
+      "scope": "Official foreign-government security advisory, localized temporary curfews; not a nationwide curfew or identified active schedule.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/jamaica/safety-and-security",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1040",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not discharge refuse, oily waste or other substances injurious to wildlife into waters in designated Jamaican protected areas.",
+      "scope": "Protected Areas Regulations 2023, regulation 17(1); designated protected areas, not nationwide.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica National Environment and Planning Agency",
+      "url": "https://www.nepa.gov.jm/sites/default/files/2025-09/The_Natural_Resources_Conservation_Protected%20Areas_Regulations_2023.pdf#page=10",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1043",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check which activities are allowed in the specific designated zone of a Jamaican protected area; avoid activities outside the zone’s designated purposes and conditions.",
+      "scope": "Protected Areas Regulations 2023, regulations 14–15, designated management zones; not a nationwide access rule.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica National Environment and Planning Agency",
+      "url": "https://www.nepa.gov.jm/sites/default/files/2025-09/The_Natural_Resources_Conservation_Protected%20Areas_Regulations_2023.pdf#page=10",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1044",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid smoking cannabis in public places in Jamaica, including beaches, public transport and hotel balconies. Check the statutory exceptions instead of assuming a medical or religious exemption applies.",
+      "scope": "Dangerous Drugs Act public smoking provisions, First Schedule, restricted premises and exceptions; not blanket cannabis-possession guidance.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica Ministry of Justice",
+      "url": "https://laws.moj.gov.jm/legislation/statutes/D/The%20Dangerous%20Drugs%20Act%20%282%29_0.pdf#page=45",
+      "checked": "2026-12-22"
     }
   ],
   "SR": [
@@ -9623,6 +10195,50 @@
       "authority": "Suriname Ministry of Public Health",
       "url": "https://gov.sr/volksgezondheid-blijf-af-van-e-sigaretten-oftewel-vapen/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1197",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not collect or possess sea-turtle eggs or disturb, damage or remove their nests in Suriname. Leave nesting animals and eggs undisturbed.",
+      "scope": "Sea turtles and eggs under Suriname Hunting Act 1954, not all shells or natural souvenirs.",
+      "type": "Scoped official guidance",
+      "authority": "Suriname Forest Service (LBB), government information portal",
+      "url": "https://cds.gov.sr/de-boodschap/vernietiging-7000-inbeslaggenomen-krape-eieren-door-lbb/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1198",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Do not purchase or accept sea-turtle eggs in Suriname, including as a gift. The Forest Service states that possessing, selling and trading these eggs is prohibited.",
+      "scope": "Sea-turtle egg commercial and gift/possession restrictions; not general trading or all wildlife products.",
+      "type": "Scoped official guidance",
+      "authority": "Suriname Forest Service (LBB), government information portal",
+      "url": "https://gov.sr/stropers-te-braamspunt-aangehouden-door-jachtopzieners/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1199",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before operating amateur-radio transmitting equipment in Suriname, contact the Telecommunications Authority for the applicable guest licence and provide the operating location and equipment details as requested. Low-power short-range devices are treated separately.",
+      "scope": "Amateur-radio operation and guest licensing; not a licence requirement for normal phones or every transmitter.",
+      "type": "Scoped official guidance",
+      "authority": "Telecommunicatie Autoriteit Suriname",
+      "url": "https://tas.sr/media/1073/aanvraag_formulier_radiozend_amateur_gastlicentie.pdf#page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1200",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not leave rubbish or other waste on roads, sidewalks, other public spaces or drainage waterways in Suriname. Use designated disposal locations.",
+      "scope": "Police Penal Act provisions on rubbish in public places; no assertion of exact penalty or all park-specific rules.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Suriname",
+      "url": "https://gov.sr/wp-content/uploads/2024/04/Handleiding-verwaarloosde-percelen.pdf#page=3",
+      "checked": "2026-12-22"
     }
   ],
   "RE": [
@@ -10480,6 +11096,17 @@
       "authority": "Lithuanian Communications Regulatory Authority",
       "url": "https://rrt.lt/paslaugos/gauti/leidima/leidimas-uzsiimti-radijo-megeju-veikla",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1063",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "When visiting Vilnius Cathedral as a tourist, plan the visit outside religious services. The cathedral’s visitor information says sightseeing visits and excursions are not permitted during services.",
+      "scope": "Vilnius Cathedral Basilica sightseeing conduct, not a nationwide dress or worship restriction.",
+      "type": "Scoped official guidance",
+      "authority": "Vilnius Cathedral visitor information",
+      "url": "https://www.katedra.lt/lankytojams/",
+      "checked": "2026-12-22"
     }
   ],
   "SY": [
@@ -10972,6 +11599,17 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/mozambique/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1119",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When staying at a Mozambique hotel, campground, guesthouse or similar lodging, expect it to report your foreign-guest information to Migration using an individual accommodation form. A nonresident staying in their own dwelling and people hosting foreigners have reporting responsibilities too; ask Migration about the applicable procedure and deadline.",
+      "scope": "Foreign guest accommodation reporting under enacted Law 23/2022 Art.40; operator and own dwelling/private host responsibilities distinguished.",
+      "type": "Scoped official guidance",
+      "authority": "Mozambique Official Gazette, Law 23/2022",
+      "url": "https://www.inm.gov.mz/pt-br/content/assembleia-da-rep%C3%BAblica-suplemento-n%C2%BA-2-de-291222-pag-2730-19-40-br-n%C2%BA-251-boletim-da",
+      "checked": "2026-12-22"
     }
   ],
   "MT": [
@@ -11477,6 +12115,28 @@
       "authority": "Macao SAR Government Information Bureau",
       "url": "https://yearbook.gcs.gov.mo/yearbook_pdf/2002/myb2002ePA02.pdf#page=313",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-1092",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Controlled narcotic and psychotropic medicines are subject to Macao’s possession and use controls. Ask the Health Bureau about the named medicine and lawful possession documentation before carrying it.",
+      "scope": "Controlled substances, not ordinary medication or a general 30-day during-visit allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Macao Official Gazette",
+      "url": "https://bo.dsaj.gov.mo/bo/i/99/29/declei34.asp?printer=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1093",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "At the Cotai Ecological Zones, use the areas open to the public and arrange guided access where required: the government describes Zone 1 as restricted and Zone 2 as publicly accessible.",
+      "scope": "Cotai Ecological Zones-specific access; no blanket Macao reserve permit.",
+      "type": "Scoped official guidance",
+      "authority": "Macao Government Information Bureau",
+      "url": "https://www.gcs.gov.mo/news/detail/en/G26APVVJen?category=Macao_Moments_in_Photos",
+      "checked": "2026-12-22"
     }
   ],
   "RW": [
@@ -11666,6 +12326,28 @@
       "authority": "Rwanda Civil Aviation Authority FAQ",
       "url": "https://www.caa.gov.rw/faqs",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1170",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave wild plants and animal eggs or nests where they are in Rwanda. Before collecting any wildlife or plant specimens, confirm whether the activity is authorized under the biodiversity law.",
+      "scope": "Rwanda law 064/2021 article 32 conservation of wildlife, no broad collecting permission; species-specific and authorization rules.",
+      "type": "Scoped official guidance",
+      "authority": "Rwanda Ministry of Environment, Official Gazette",
+      "url": "https://www.environment.gov.rw/index.php?eID=dumpFile&f=32108&t=f&token=ceba6b1fe2e52c8628eeae7dfa0e639ad02c37c5",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1171",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Avoid capturing, stressing or harming wildlife and damaging or degrading natural wildlife habitats in Rwanda. Follow the instructions for your particular protected area.",
+      "scope": "Rwanda law 064/2021 article 32, wildlife disturbance and habitat damage; distinct from collection.",
+      "type": "Scoped official guidance",
+      "authority": "Rwanda Ministry of Environment, Official Gazette",
+      "url": "https://www.environment.gov.rw/index.php?eID=dumpFile&f=32108&t=f&token=ceba6b1fe2e52c8628eeae7dfa0e639ad02c37c5",
+      "checked": "2026-12-22"
     }
   ],
   "BG": [
@@ -11804,6 +12486,17 @@
       "authority": "cuba.travel",
       "url": "https://www.cuba.travel/en/useful-information/accessories-for-traveling",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0950",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When staying at a Cuban hotel or authorized private rental, be ready to provide the information needed for the provider’s foreign guest register; the provider must report guest arrivals and departures to the competent foreigners authority.",
+      "scope": "Cuba hotels and authorized non-state house/room rentals, provider reporting under Law 173/2024 effective November 2026; no independent tourist reporting deadline.",
+      "type": "Scoped official guidance",
+      "authority": "Cuba Official Gazette, Law 173/2024",
+      "url": "https://api-gaceta.eltoque.com/files/goc-2026-o39.pdf#page=64",
+      "checked": "2026-12-21"
     }
   ],
   "GH": [
@@ -12283,6 +12976,28 @@
       "authority": "Douane Curaçao",
       "url": "https://douane.cw/particulier/reizigersbagage/melden-van-geldtransporten/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0951",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Carry a small amount of cash in U.S. dollars or Caribbean guilders when visiting attractions outside Willemstad or taking taxis; confirm card acceptance before paying.",
+      "scope": "Curaçao visitor payment advice, cash-dependent attractions and taxis, no universal acceptance or ATM guarantee.",
+      "type": "Scoped official advisory",
+      "authority": "Curaçao Tourist Board",
+      "url": "https://www.curacao.com/en/questions/money-atms-and-tipping/does-everywhere-in-curacao-accept-credit-and-debit-cards",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0953",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the right. At a T-junction, yield to traffic on the continuing road as advised by the Curaçao Tourist Board. Observe posted signs and markings at junctions and roundabouts.",
+      "scope": "Curaçao visitor driving advice, specifically T-junction priority; not licence recognition or definitive treatment of every junction.",
+      "type": "Scoped official advisory",
+      "authority": "Curaçao Tourist Board",
+      "url": "https://www.curacao.com/en/questions/getting-around/are-there-specific-traffic-rules-to-know-about",
+      "checked": "2026-12-21"
     }
   ],
   "PF": [
@@ -12461,6 +13176,28 @@
       "authority": "French Polynesia Customs",
       "url": "https://www.service-public.pf/douane/faq/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1145",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not collect or carry away living or dead coral in the environmental protection zones of Moorea’s maritime management plan. Check the current zone maps and local notices before beachcombing or diving. The published plan includes special authorizations for specified projects, not routine souvenir collecting.",
+      "scope": "Moorea PGEM designated environmental protection zones; Art.28 coral, not all reefs in French Polynesia.",
+      "type": "Scoped official guidance",
+      "authority": "French Polynesia Direction de la Construction et de l’Aménagement",
+      "url": "https://www.service-public.pf/dca/wp-content/uploads/sites/26/2022/09/Arrete-n%C2%B0-2009-CM-du-10_09_2021-22263-22312.pdf#page=27",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1147",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "When boating in Moorea’s designated environmental protection zones, observe the plan’s 5-knot speed limit and use authorized environmentally suitable moorings. Do not anchor there without specific authorization. Check the current protected-zone map and local directions.",
+      "scope": "Moorea environmental protection zones only; PGEM Arts.29–30; not a territorywide boating limit.",
+      "type": "Scoped official guidance",
+      "authority": "French Polynesia Direction de la Construction et de l’Aménagement",
+      "url": "https://www.service-public.pf/dca/wp-content/uploads/sites/26/2022/09/Arrete-n%C2%B0-2009-CM-du-10_09_2021-22263-22312.pdf#page=27",
+      "checked": "2026-12-22"
     }
   ],
   "BD": [
@@ -12660,6 +13397,83 @@
       "type": "Scoped official guidance",
       "authority": "Hazrat Shahjalal International Airport",
       "url": "https://www.hsia.gov.bd/prohibited-items/prohibited-in-check-in-luggage-3",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0882",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not collect protected plants, take wildlife or wildlife trophies in Bangladesh without confirming the applicable authorization from the wildlife authority. The 2026 Wildlife Act covers Schedule IV plants and possession or movement of protected wildlife and trophies.",
+      "scope": "Bangladesh Wildlife (Conservation and Security) Act 2026, §§10 and 26; wildlife, trophies and listed plants, not all natural objects.",
+      "type": "Scoped official guidance",
+      "authority": "Bangladesh Ministry of Law official legislation database",
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1715.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0883",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before operating a specialist radio or satellite handset in Bangladesh, confirm its licensing and frequency authorization with the Bangladesh Telecommunication Regulatory Commission. The amended telecommunications law restricts use of radio apparatus without applicable licence or spectrum allocation.",
+      "scope": "Bangladesh specialist radio and satellite communications; Telecommunications (Amendment) Act 51/2026 §36 replacing §55(1); not ordinary consumer mobile handsets or a conclusion about device-specific exemptions.",
+      "type": "Scoped official guidance",
+      "authority": "Bangladesh Ministry of Law official legislation database",
+      "url": "https://bdlaws.minlaw.gov.bd/act-1680/section-58736.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0884",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Do not drive after consuming alcohol or intoxicating drugs in Bangladesh. Section 49 of the Road Transport Act prohibits this conduct; violations may carry criminal penalties.",
+      "scope": "Bangladesh motor vehicle drivers, Road Transport Act 2018 §49(1)(a) and §92(1); no numerical BAC threshold inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Bangladesh Ministry of Law official legislation database",
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-1262/section-print-47901.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0885",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "During a Sundarbans visit, keep all waste aboard until it can be disposed of appropriately, do not throw rubbish into the water or onto land, and follow forest staff instructions.",
+      "scope": "Sundarbans ecotourism visits; Forest Department visitor guidance, not a nationwide rule.",
+      "type": "Scoped official guidance",
+      "authority": "Bangladesh Forest Department",
+      "url": "https://sundarbantourism.bforest.gov.bd/en/content/page/eco-tourism-dos-and-donts",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0886",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If you need medicines containing controlled narcotics in Bangladesh, check with the Department of Narcotics Control which authorization is required before carrying or using them. The Narcotics Control Act distinguishes licences for possession, permits for use and passes for transport; a prescription alone should not be assumed sufficient.",
+      "scope": "Medicines containing substances controlled under Bangladesh Narcotics Control Act 2018 §9(3), §12; no drug-specific quantity, ordinary medicine or entry allowance inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Bangladesh Legislative and Parliamentary Affairs Division",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-legislativediv/2024/12/3ffa194b42184daea3ccb2cfa1fbc050.pdf#page=10",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0887",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Be cautious when photographing government facilities in Bangladesh. U.S. consular advice says travellers may be questioned for taking photos of military facilities, embassies, police stations, shipyards, traffic inspection stations or airports; ask before photographing sensitive sites.",
+      "scope": "US consular safety advice, Bangladesh, photography of sensitive buildings; no blanket legal prohibition or drone rule.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/bangladesh.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0888",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "For a Sundarbans ecotourism trip, the Forest Department’s visitor guidance asks visitors to obtain permission at least three days before the trip, register at the specified forest station and obtain prior Forest Department approval before staying overnight. Confirm booking conditions for your chosen tour.",
+      "scope": "Sundarbans ecotourism visitor process, not all Bangladesh protected areas; site-specific ticket options may differ.",
+      "type": "Scoped official guidance",
+      "authority": "Bangladesh Forest Department",
+      "url": "https://sundarbantourism.bforest.gov.bd/en/content/page/eco-tourism-dos-and-donts",
       "checked": "2026-12-21"
     }
   ],
@@ -13762,6 +14576,61 @@
       "authority": "Avianca",
       "url": "https://ayuda.avianca.com/hc/en-us/articles/13522878045467-What-items-should-I-carry-in-my-carry-on-baggage",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1205",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "If traveling to El Salvador for investment, business or commercial representation, check the appropriate immigration category with the Migration Directorate before conducting activities. It publishes a consulted-visa process for such travelers whose nationality falls in category C and a separate temporary residence route for work or business.",
+      "scope": "Specific category C consulted visa and temporary residence options; no blanket rule that incidental visitor meetings need residence or work permission.",
+      "type": "Scoped official guidance",
+      "authority": "El Salvador Dirección General de Migración y Extranjería",
+      "url": "https://www.migracion.gob.sv/wp-content/uploads/2022/04/F.49-VISA-CONSULTADA-A-PERSONAS-INVERSIONISTA-NEGOCIO-O-REPRESENTANTES-COMERCIALES.pdf#page=2",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1206",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before transmitting as an amateur-radio operator in El Salvador, check qualification and registration requirements with SIGET. The telecommunications statute requires amateur operators using free-use spectrum to be qualified by SIGET and entered in its register.",
+      "scope": "Amateur-radio operation; not ordinary mobile phones; visitor reciprocity or guest licence exceptions not established.",
+      "type": "Scoped official guidance",
+      "authority": "El Salvador Legislative Assembly",
+      "url": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/171117_073657795_archivo_documento_legislativo.pdf#page=13",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1207",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If you discover archaeological or palaeontological objects or remains as a result of erosion or groundworks, notify the cultural heritage authority within five days and make the objects available to it. Do not disturb the site or remove other material.",
+      "scope": "El Salvador heritage protection regulation article 67 governing incidental finds in specified circumstances; no blanket export prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "El Salvador official heritage regulation (eRegulations portal)",
+      "url": "https://elsalvador.eregulations.org/media/reglamento%20de%20la%20Ley%20especial%20de%20protecci%C3%B3n%20al%20patrimonio%20cultural.pdf#page=12",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1208",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Keep prescribed medication in original labelled packaging and carry the doctor’s prescription. Ask El Salvador’s authorities to confirm the specific medicine is legal there before carrying or using it.",
+      "scope": "Official country-specific consular guidance, not blanket legal authorization, dosage or personal allowance.",
+      "type": "Scoped official advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/el-salvador.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1209",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Before visiting El Imposible National Park, check current reservation arrangements and register at the park control entrance. Follow the park rules on alcohol, smoking, noise and removing waste to designated containers.",
+      "scope": "El Imposible National Park-specific access and behavior rules; not a universal entry permit for all reserves.",
+      "type": "Scoped official guidance",
+      "authority": "El Salvador Ministry of Environment and Natural Resources",
+      "url": "https://www.marn.gob.sv/wp-content/uploads/2021/01/ingreso_El_Imposible.pdf#page=1",
+      "checked": "2026-12-22"
     }
   ],
   "TW": [
@@ -13942,6 +14811,28 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/belarus.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0908",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Do not travel to Belarus. If already there, avoid restricted military exercise or operation areas; leave a potentially restricted site immediately if unsure, even when no warning sign is posted. Follow local instructions and current security advisories.",
+      "scope": "Belarus, security-related movement near military restricted areas; no general or fixed-hour curfew established.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0909",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "At Belovezhskaya Pushcha National Park, only camp, pitch a tent or light a fire in places designated for those purposes. Check the park’s current access and activity restrictions before visiting.",
+      "scope": "Belovezhskaya Pushcha National Park, restrictions on campsites/tents/fires; not permission to enter other areas or all Belarus parks.",
+      "type": "Scoped official guidance",
+      "authority": "Belarus Presidential Decree 59, amended by Decree 99 (2016), FAOLEX legal text",
+      "url": "https://faolex.fao.org/docs/pdf/blr159367.pdf#page=12",
+      "checked": "2026-12-21"
     }
   ],
   "TT": [
@@ -14278,6 +15169,17 @@
       "authority": "French government Service Public",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10610",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1157",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Confirm with your mobile carrier that your phone plan provides service in Saint-Pierre-et-Miquelon and what calls and data will cost. The territorial tourism guide notes local operator arrangements with Canadian, U.S. and French operators, but these do not establish coverage for every plan.",
+      "scope": "Saint-Pierre-et-Miquelon visitor mobile connectivity; carrier-dependent; not a telecommunications licensing rule.",
+      "type": "Scoped official advisory",
+      "authority": "Saint-Pierre-et-Miquelon Tourism",
+      "url": "https://www.tourisme-saint-pierre-et-miquelon.com/en/12-practical-tips.html",
+      "checked": "2026-12-22"
     }
   ],
   "AI": [
@@ -15264,6 +16166,28 @@
       "authority": "Republic of Congo Ministry of Finance",
       "url": "https://www.finances.gouv.cg/sites/default/files/documents/D%20n%C2%AF2011-485%20du%2020%20juillet%202011.PDF#page=1",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0929",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Canada’s travel advice recommends avoiding public displays of affection for 2SLGBTQI+ travelers in the Republic of the Congo because of reports of harassment by residents and authorities.",
+      "scope": "Republic of the Congo (Brazzaville), consular safety advice for 2SLGBTQI+ visitors; not a general prohibition on public affection.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/congo-brazzaville",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0930",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Ask your accommodation provider or private host to confirm its declaration to the competent local authorities within 24 hours of receiving a foreign guest, as provided in the published 2017 immigration amendment. Confirm the procedure with immigration before changing residence.",
+      "scope": "Republic of the Congo, lodging provider/host duty, including free accommodation; not individual tourist registration.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of the Congo, Official Gazette",
+      "url": "https://www.sgg.cg/JO/2017/congo-jo-2017-38.pdf#page=4",
+      "checked": "2026-12-21"
     }
   ],
   "GQ": [
@@ -15444,6 +16368,17 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/libya/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1065",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "UK consular advice describes road travel in Libya as highly dangerous because of armed violence, carjacking and unexploded ordnance off-road. Avoid nonessential travel, check local security conditions and arrange appropriate security and contingencies.",
+      "scope": "Libya road-travel safety advisory, not a traffic-code or permit rule; UK warns against all or all but essential travel depending on area.",
+      "type": "Scoped official advisory",
+      "authority": "UK FCDO",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/safety-and-security",
+      "checked": "2026-12-22"
     }
   ],
   "KH": [
@@ -16272,6 +17207,17 @@
       "authority": "Luxembourg Institut Luxembourgeois de Régulation",
       "url": "https://www.ilr.lu/secteurs-activites/frequences-radioelectriques/nouvelle-demande-de-licence/demander-licence-radioamateur/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1064",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Comply with a police direction to leave a specific public place in Luxembourg. Under the July 2026 law, police may issue removal orders for specified public-order or movement-obstructing conduct, and temporary exclusion orders for repeated such conduct.",
+      "scope": "Luxembourg individualized public-order removal/exclusion measures, not general curfews or a blanket location ban.",
+      "type": "Scoped official guidance",
+      "authority": "Grand-Ducal Police",
+      "url": "https://police.public.lu/de/actualites/2026/07/semaine-32/controle-gare-platzverweis.html",
+      "checked": "2026-12-22"
     }
   ],
   "AQ": [
@@ -16553,6 +17499,17 @@
       "authority": "Maldives Ministry of Agriculture and Animal Welfare",
       "url": "https://agriculture.gov.mv/en/announcements/important-notice-for-plant-importers",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1117",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Do not take medicinal cannabis, CBD or other hemp- or cannabis-based products to the Maldives or buy or use them during your stay. A medical prescription does not make those products lawful according to Australian consular guidance. Ask MFDA separately about other prescribed controlled medicines.",
+      "scope": "Cannabis-derived products and medicinal use during Maldives visit, attributed consular advice; not all controlled medications.",
+      "type": "Scoped official advisory",
+      "authority": "Australian DFAT Smartraveller",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/maldives",
+      "checked": "2026-12-22"
     }
   ],
   "MU": [
@@ -16676,6 +17633,28 @@
       "authority": "Mauritius Information and Communication Technologies Authority",
       "url": "https://www.icta.mu/eclearance-guidelines/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1114",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "In Mauritius, drive on the left, give priority to traffic coming from the right at roundabouts, and use seat belts in cars. Follow posted speed limits.",
+      "scope": "Mauritius government tourist-driving guidance; no uniform speed-limit figures or driver-license assumption.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritius Permanent Mission in Geneva",
+      "url": "https://mauritius-geneva.govmu.org/Documents/Consular%20documents/Annex%209%20-%20Tourist%20Driving%20in%20Mauritius.pdf#page=2",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1115",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At a licensed Mauritian guesthouse, expect the operator to record your identity and passport details, address and other required guest information. Ask the accommodation what it needs at check-in.",
+      "scope": "Mauritius licensed guesthouses only, operator recordkeeping obligations, not a personal police-registration requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritius Tourism Authority",
+      "url": "https://www.tourismauthority.mu/wp-content/uploads/2023/04/Guidelines-for-Guesthouse-gazetted.pdf#page=15",
+      "checked": "2026-12-22"
     }
   ],
   "RU": [
@@ -17168,6 +18147,39 @@
       "authority": "Israel Airports Authority",
       "url": "https://www.iaa.gov.il/en/companies/government-offices/population-and-immigration-authority-%D7%A8%D7%A9%D7%95%D7%AA-%D7%94%D7%90%D7%95%D7%9B%D7%9C%D7%95%D7%A1%D7%99%D7%9F-%D7%95%D7%94%D7%94%D7%92%D7%99%D7%A8%D7%94/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1021",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Before moving within Israel, check the current Home Front Command directions and whether your roads and public transport are open. Follow any shelter or movement restrictions promptly; restrictions can change at short notice.",
+      "scope": "Israel current local security instructions; no specific national curfew or blanket closure asserted.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/israel/safety-and-security",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1022",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Do not hold a phone, read or send text messages while your vehicle is moving in Israel. Use a hands-free setup with the phone securely mounted or pull over safely before handling it.",
+      "scope": "Israel traffic regulation 28, moving motor vehicle; not an assertion about stationary vehicle rules.",
+      "type": "Scoped official guidance",
+      "authority": "National Road Safety Authority",
+      "url": "https://www.gov.il/he/pages/regulations_for_using_mobile_phone_while_driving_and_walking",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1023",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If a prescribed medicine may be classified as narcotic or psychotropic in Israel, confirm its carrying and use conditions with the Israeli Ministry of Health. The ministry says travelers with a tourist visa and controlled medication certificate endorsed by the competent authority in the origin country may qualify for an import exception, and that travelers remain responsible for checking Israeli carrying and use rules.",
+      "scope": "Controlled prescription medication during Israel visit; import certificate does not establish unrestricted use/possession; no medical treatment recommendation.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Ministry of Health, Pharmaceutics Division",
+      "url": "https://www.gov.il/en/pages/drugs-personal-import",
+      "checked": "2026-12-22"
     }
   ],
   "PK": [
@@ -17335,6 +18347,17 @@
       "authority": "Pakistan Federal Board of Revenue",
       "url": "https://download1.fbr.gov.pk/SROs/2024129141213475172006sro666.pdf#page=1",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1155",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "If you stay at paid lodging in Pakistan, be prepared to provide the required foreign-guest details to the accommodation keeper, which must maintain and provide information under prescribed procedures. Ask the accommodation or local authorities what documents and local reporting procedures apply.",
+      "scope": "Foreigners Act 1946 s7, paid lodging keepers and foreign guests; no universal deadline or private-host rule.",
+      "type": "Scoped official guidance",
+      "authority": "Pakistan Code, Foreigners Act 1946",
+      "url": "https://pakistancode.gov.pk/pdffiles/administrator8922590399098ddfed00a6db56f2f91b.pdf#page=7",
+      "checked": "2026-12-22"
     }
   ],
   "CM": [
@@ -17592,6 +18615,17 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/palau.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1169",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "If your address changes while visiting Palau, give written notice to the Director of Immigration within 24 hours. Supply an address where you can be reached on the entry form.",
+      "scope": "Palau Immigration Regulations 2026 §202, foreign entrants and post-arrival changes; not a resident-only requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Palau Bureau of Customs and Border Protection",
+      "url": "https://bcbp.pw/wp-content/uploads/2026/11/Immigration-Regulations-2026_Adopted-through-APA-on-16-November-2026.pdf#page=6",
+      "checked": "2026-12-22"
     }
   ],
   "BS": [
@@ -18387,6 +19421,17 @@
       "authority": "Chile National Customs Service",
       "url": "https://www.aduana.cl/aduana/site/docs/20211015/20211015155436/2447_2021.pdf#page=2",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0942",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Before travel in Biobío, Arauco, Cautín or Malleco provinces, check local security instructions and movement orders. UK travel advice reports an ongoing state of emergency in these provinces.",
+      "scope": "Named Chilean provinces, regional security advisory; not a verified curfew schedule or nationwide restriction.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/chile/regional-risks",
+      "checked": "2026-12-21"
     }
   ],
   "LS": [
@@ -18811,6 +19856,61 @@
       "authority": "Qantas carry-on baggage policy",
       "url": "https://www.qantas.com/en-us/baggage/carry-on",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1125",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Use Australian dollars in Norfolk Island. Keep backup cash because the council identifies the Commonwealth Bank ATM in the main township and says most, not all, retailers accept major cards. Confirm current cash availability before relying on your card.",
+      "scope": "Norfolk Island payment and cash access guidance; no guaranteed ATM service or payment acceptance.",
+      "type": "Scoped official advisory",
+      "authority": "Norfolk Island Regional Council",
+      "url": "https://www.nirc.gov.au/Economic-development/About-Norfolk-Island",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1127",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Do not drive while affected by drugs in Norfolk Island; police may require a roadside saliva test. Provisional drivers should check local conditions, including the published 10 pm–6 am night-driving restriction and required P signs, before hiring a vehicle.",
+      "scope": "Norfolk Island road rules, specific provisional-driver curfew, not general visitor curfew; exact exceptions and testing details check local authority.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Department of Infrastructure",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/migrated/territories/norfolk_island/files/fact-sheet-changes-to-the-traffic-act-2010-20210217.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1128",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not drink alcohol or carry an open alcoholic drink intending to consume it in a public place in Norfolk Island, unless an applicable exception covers the place and time. Follow local licensing and permit conditions.",
+      "scope": "Norfolk Island Liquor Act s91 public-place consumption/intentional open container with statutory exceptions; not mere transport or blanket public possession ban.",
+      "type": "Scoped official guidance",
+      "authority": "Norfolk Island Regional Council, Liquor Act 2005",
+      "url": "https://www.nirc.gov.au/files/assets/public/v/2/customer-service/documents/liquor_act_2005.pdf#page=40",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1129",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At registered tourist accommodation on Norfolk Island, expect the manager to register your party’s name and address, number of guests and arrival/departure dates, and ask the registering guest to sign. Confirm the property’s check-in arrangements.",
+      "scope": "Registered tourist accommodation guest register, Regulations r31; no universal personal immigration or police registration.",
+      "type": "Scoped official guidance",
+      "authority": "Norfolk Island Tourist Accommodation Regulations, FAOLEX official-text copy",
+      "url": "https://faolex.fao.org/docs/pdf/nfk98912.pdf#page=19",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1130",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "In Norfolk Island, avoid publicly targeted racially offensive conduct. Australian federal racial-discrimination protections apply to external territories and prohibit specified public racial vilification, subject to statutory good-faith exceptions. This is not a general restriction on religious criticism.",
+      "scope": "External territory coverage; public race/ethnic-origin conduct under ss4,18C–18D, not religion alone.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A00274/2022-12-13/2022-12-13/text/original/epub/OEBPS/document_1/document_1.html",
+      "checked": "2026-12-22"
     }
   ],
   "WF": [
@@ -18967,6 +20067,28 @@
       "authority": "Wallis and Futuna Customs",
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/728/4880/file/Reglementation_douaniere.pdf#page=8",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1260",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Before collecting trochus shells in Wallis and Futuna, check the applicable fishing authorization: government guidance prohibits exploitation of trochus with largest diameter below 9 cm or above 12 cm and requires separate export authorization for trochus shells. Leave protected giant tritons and other listed marine species in place, including dead specimens.",
+      "scope": "Territorial fisheries rules; trochus diameter limits and protected species, not permission to collect specimens in the permitted size range.",
+      "type": "Scoped official guidance",
+      "authority": "Wallis and Futuna state and territorial fisheries services",
+      "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/13210/109107/file/AFFICHE_LMNSV_HD.pdf#page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1264",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking into covered tourist accommodation in Wallis and Futuna as a foreign national, expect to complete and sign the individual police registration form on arrival. It includes identity and nationality, usual residence and stay dates; the accommodation keeps it for six months and provides it to police or gendarmerie on request.",
+      "scope": "CESEDA R814-1–R814-3 as extended by R834-2; foreign guests at specified lodging categories, not personal police visit or private unpaid stay.",
+      "type": "Scoped official guidance",
+      "authority": "French Légifrance, Code of Entry and Stay of Foreigners and Right of Asylum",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042804990",
+      "checked": "2026-12-22"
     }
   ],
   "HK": [
@@ -19791,6 +20913,17 @@
       "authority": "TUI",
       "url": "https://cdn.content.tuigroup.com/adamtui/2026_5/18_7/c369a17d-82a6-4868-b930-b44e007f21d5/ITEMS_ALLOWED_ON_BOARD_ED67_V2_MAY2026.pdf#page=13",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0988",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When staying in hotels, lodging houses or other paid accommodation in The Gambia, expect the operator to maintain a guest register for inspection by immigration or police and supply the required guest details.",
+      "scope": "Immigration Rules rule 4, operator requirement for covered paid accommodation; no personal registration duty claimed for unpaid private stays.",
+      "type": "Scoped official guidance",
+      "authority": "Government of The Gambia",
+      "url": "https://security-legislation.gm/wp-content/uploads/2022/05/IMMIGRATION-ACT-1.pdf#page=30",
+      "checked": "2026-12-21"
     }
   ],
   "X-CLP": [
@@ -20015,6 +21148,50 @@
       "authority": "U.S. Fish & Wildlife Service, Code of Federal Regulations",
       "url": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-C/part-27/subpart-I/section-27.94",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1242",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "For an authorized Palmyra Atoll vessel visit, consult NOAA Coast Pilot and refuge officials for communications arrangements. NOAA reports that personnel on Cooper Island monitor VHF-FM channel 16; do not assume this replaces prior access permission or safety procedures.",
+      "scope": "Palmyra Atoll/Cooper Island only; official maritime navigation guidance, not equipment obligation for all U.S. minor outlying islands.",
+      "type": "Scoped official advisory",
+      "authority": "NOAA U.S. Coast Pilot",
+      "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp10/CPB10_C10_WEB.pdf#page=7",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1244",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "On a US national wildlife refuge in the U.S. minor outlying islands, use vehicles only if permitted and on designated routes or in approved areas. Observe the posted speed limit; federal refuge rules generally cap speed at 25 mph unless legally posted otherwise. Confirm the specific refuge access and driving conditions.",
+      "scope": "National wildlife refuge units only, §27.31; no general road access, island-wide speed limit or access guarantee.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Code of Federal Regulations, Fish and Wildlife Service",
+      "url": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-C/part-27/subpart-C/section-27.31",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1245",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "For an authorized visit to a U.S. national wildlife refuge in the minor outlying islands, ensure any federally controlled medicine was lawfully obtained from a practitioner or pursuant to a valid prescription or order, or otherwise authorized by applicable law. Confirm separate travel and access requirements.",
+      "scope": "National Wildlife Refuge System, 50 CFR §27.82; not permission for a specific ingredient or border transport.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/law/alcohol-and-other-drugs",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1246",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "If authorized to visit a refuge such as Palmyra Atoll, ask the refuge manager how the 2025 filming rules apply to your specific site. Small groups of eight or fewer using hand-carried equipment may qualify for permit-free photography or recording only where all conditions are met, including public access, no exclusive access or disturbance, and other site rules. Other projects usually need a permit; paid tours and commercial visitor services have separate requirements.",
+      "scope": "FWS refuge-specific filming, photography and audio activity under EXPLORE Act; no general refuge access or paid service exemption.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/story/filming-photography-and-audio-recording-national-wildlife-refuge-system",
+      "checked": "2026-12-22"
     }
   ],
   "MH": [
@@ -20061,6 +21238,17 @@
       "authority": "Marshall Islands Parliament",
       "url": "https://www.rmiparliament.org/cms/component/phocadownload/category/1-general.html?Itemid=435&download=3%3Aconstitution-of-the-republic-of-the-marshall-islands#page=9",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-1081",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "Dress conservatively and behave discreetly when visiting communities in the Marshall Islands; ask local hosts about religious and social customs.",
+      "scope": "Marshall Islands cultural courtesy, not a statutory dress restriction.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/marshall-islands",
+      "checked": "2026-12-22"
     }
   ],
   "SX": [
@@ -20228,6 +21416,17 @@
       "authority": "Sint Maarten Immigration and Border Protection",
       "url": "https://www.entry.sx/customs-immigration",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1210",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "If emergency authorities impose a disaster or hurricane curfew in Sint Maarten, remain off public roads unless authorized or exempted. Follow the current emergency instructions instead of relying on ordinary access or holding an unrelated permit.",
+      "scope": "Sint Maarten emergency-only curfew mechanism; no current curfew, regular hours or visitor pass eligibility asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Sint Maarten",
+      "url": "https://www.sintmaartengov.org/services/pages/HURRICANE-EMERGENCY-PASS.aspx",
+      "checked": "2026-12-22"
     }
   ],
   "DM": [
@@ -20418,6 +21617,17 @@
       "type": "Scoped official guidance",
       "authority": "Norwegian Polar Institute",
       "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0906",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before an amateur-radio expedition to Bouvet Island, arrange the required callsign/licence with Norway’s communications authority. Do not rely on CEPT reciprocal authority there; confirm permitted bands and equipment with Nkom.",
+      "scope": "Bouvet Island amateur-radio expedition callsigns and reciprocity only; not general satellite, GPS or ordinary communications permission.",
+      "type": "Scoped official guidance",
+      "authority": "Norwegian Communications Authority (Nkom), guidance on amateur-radio regulations",
+      "url": "https://nkom.no/frekvenser-og-elektronisk-utstyr/radioamator/_/attachment/download/4eb6c6c4-e80e-4897-ae5a-648994b33012%3Aaa237c979872af358a2696afb9fddeafb5a11e32/Rettleiing%20til%20radioamat%C3%B8rforskrifta%20V1_0.pdf#page=38",
       "checked": "2026-12-21"
     }
   ],
@@ -20731,6 +21941,61 @@
       "authority": "North Macedonia Customs Administration",
       "url": "https://customs.gov.mk/en-GB/pocetna/02/tutunski-proizvodi.nspx",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1083",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "When visiting a monastery in North Macedonia, check its opening hours and dress expectations in advance; dress appropriately, speak quietly and follow its rules on food, drinks and smoking.",
+      "scope": "Monastery-specific etiquette and conditions; not nationwide dress law.",
+      "type": "Scoped official advisory",
+      "authority": "North Macedonia Agency for Promotion and Support of Tourism",
+      "url": "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/A-gudie-to-the-monasteries-in-the-RM-1.pdf#page=12",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1084",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "In Mavrovo National Park, leave wild plants, animals and their parts where found; do not damage caves, cave decorations or rare minerals. Check park permissions before collecting any specimen.",
+      "scope": "Mavrovo National Park rules; no universal North Macedonia shell or rock collection prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Mavrovo National Park authority",
+      "url": "https://npmavrovo.org.mk/en/%D0%BF%D1%80%D0%B5%D0%B2%D0%B5%D0%B7%D0%BC%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1085",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Take your rubbish away when visiting Mavrovo National Park, keep pets on a short leash and check designated areas and conditions for camping and fires.",
+      "scope": "Mavrovo National Park only.",
+      "type": "Scoped official guidance",
+      "authority": "Mavrovo National Park authority",
+      "url": "https://npmavrovo.org.mk/en/%D0%BF%D1%80%D0%B5%D0%B2%D0%B5%D0%B7%D0%BC%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1086",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "North Macedonian law prohibits possessing or using controlled narcotic or psychotropic substances unless statutory conditions are met. Check the exact medicine and documentation with the medicines authority; a foreign prescription may not establish all permissions.",
+      "scope": "Controlled substances under Article 4, not all prescription medicines; separate crossing/import rules apply.",
+      "type": "Scoped official guidance",
+      "authority": "North Macedonia Agency for Medicines and Medical Devices (MALMED)",
+      "url": "https://malmed.gov.mk/wp-content/uploads/Zakon_za_kontrola_opojni_drogi_psihotropni_supstancii-Redakciski_precisten_tekst.pdf#page=4",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1087",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check admission tickets and separate activity tickets before visiting Galičica National Park, including for off-road driving, camping and Golem Grad where applicable.",
+      "scope": "Galičica National Park-specific ticket categories; not every protected area requires an admission permit.",
+      "type": "Scoped official guidance",
+      "authority": "Galičica National Park authority",
+      "url": "https://galicica.org.mk/en/product/ticket/",
+      "checked": "2026-12-22"
     }
   ],
   "ER": [
@@ -20933,6 +22198,17 @@
       "authority": "Myanmar Digital News, government media",
       "url": "https://www.mdn.gov.mm/en/safeguarding-future-myanmars-comprehensive-ban-e-cigarettes-public-health",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1090",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid public displays of affection while visiting Myanmar; official consular advice notes that these are generally frowned upon for couples.",
+      "scope": "Cultural conduct advisory for all couples, not a claim that public affection is itself always illegal.",
+      "type": "Scoped official advisory",
+      "authority": "UK FCDO",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security",
+      "checked": "2026-12-22"
     }
   ],
   "FM": [
@@ -21012,6 +22288,17 @@
       "authority": "Congress of the Federated States of Micronesia",
       "url": "https://www.cfsm.gov.fm/wp-content/uploads/2024/06/PUBLIC-LAW-NO.-23-72.pdf#page=4",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0977",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "In Pohnpei's designated marine sanctuaries and wildlife refuges, do not disturb or damage mangroves, forests or other protected natural resources. Do not take wildlife or its parts unless the applicable sanctuary rules permit it.",
+      "scope": "Pohnpei State Marine Sanctuary and Wildlife Refuge System only; not all of Pohnpei or the other FSM states.",
+      "type": "Scoped official guidance",
+      "authority": "Pohnpei State Legislature",
+      "url": "https://psl.gov.fm/wp-content/uploads/2026/05/2020-DIGITAL-CODE.htm",
+      "checked": "2026-12-21"
     }
   ],
   "GN": [
@@ -21359,6 +22646,28 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1035",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not dump solid waste, animal waste or similar pollutants into rivers or other water resources in Iraq.",
+      "scope": "Iraqi Environmental Protection and Improvement Law 27/2009, article 14; not separate Kurdistan-specific rules.",
+      "type": "Scoped official guidance",
+      "authority": "Iraqi Supreme Judicial Council",
+      "url": "https://www.sjc.iq/view-en.81293/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1036",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Before camping within an Iraqi designated nature reserve, obtain the applicable campsite authorization from the competent authority. Check each reserve’s site conditions.",
+      "scope": "Natural Reserves Regulation No. 2 of 2014, article 9, reserve campsites; not a general access permit.",
+      "type": "Scoped official guidance",
+      "authority": "Iraqi Ministry of Justice",
+      "url": "https://moj.gov.iq/upload/pdf/a5e6dc58fa935631_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9%20-%20Copy.pdf#page=14",
+      "checked": "2026-12-22"
     }
   ],
   "ME": [
@@ -21748,6 +23057,39 @@
       "authority": "Gobierno Autónomo Departamental de La Paz, Decreto Departamental 175",
       "url": "https://www.lapaz.gob.bo/storage/gaceta/DD_175.pdf#page=11",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0901",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Use bolivianos for ordinary local payments and confirm cash or card acceptance before making purchases, particularly outside major centres. Change money through legitimate exchange providers.",
+      "scope": "Bolivia, practical retail payment and currency advisory, not immigration work authorization or mandatory payment acceptance.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice for Bolivia",
+      "url": "https://travel.gc.ca/destinations/bolivia",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0902",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave archaeological, paleontological and underwater cultural finds in place in Bolivia. Ask the cultural authority before excavation, removal or claiming ownership.",
+      "scope": "Bolivia archaeological, paleontological and underwater cultural heritage, Law 530 Article 13; not all souvenir exports.",
+      "type": "Scoped official guidance",
+      "authority": "Bolivia State Service of Autonomies, Law No. 530",
+      "url": "https://sea.gob.bo/digesto/CompendioII/E/34_L_530.pdf#page=1",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0903",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At a tourist lodging establishment in Bolivia, present identification and the immigration document requested for guest registration; check the appropriate arrangements for private stays separately.",
+      "scope": "Tourist lodging establishments under lodging regulation Article 15; hotel duty to verify identity and record guests, no assumption about private hosts.",
+      "type": "Scoped official guidance",
+      "authority": "Bolivia Ministry of Production, tourist lodging regulations",
+      "url": "https://conocebolivia.produccion.gob.bo/wp-content/uploads/2025/11/REGLAMENTO-ESPECIFICO-DE-ESTABLECIMIENTOS-DE-HOSPEDAJE-TURISTICO.pdf#page=6",
+      "checked": "2026-12-21"
     }
   ],
   "DJ": [
@@ -21859,6 +23201,17 @@
       "type": "Scoped official guidance",
       "authority": "Djibouti Journal Officiel, Finance Law 203/AN/25/9e L",
       "url": "https://www.journalofficiel.dj/texte-juridique/loi-de-finances-n203-an-25-9eme-l-portant-budget-initial-de-letat-pour-lexercice-2026/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0958",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Keep prescribed medicine in its original packaging with your doctor's prescription during your stay in Djibouti. Confirm the legality of the exact medicine with Djibouti’s Ministry of Health; a foreign prescription alone is not permission.",
+      "scope": "Djibouti during-visit prescription medication precautions and official confirmation; no guarantee of possession exemption or controlled substance permission.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/djibouti.html",
       "checked": "2026-12-21"
     }
   ],
@@ -22429,6 +23782,17 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/mali.html?os=vb....",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1089",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Mali restricts possession of controlled drugs: Schedule I substances are prohibited, and possession of Schedule II or III substances requires lawful authorization. Ask the competent authorities about your exact medicine and supporting documents.",
+      "scope": "Mali Law 01-078 arts 10 and 67; not a universal rule for all prescription medicines or a quantified personal allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Mali Official Gazette",
+      "url": "https://sgg-mali.ml/JO/2002/mali-jo-2002-29.pdf#page=8",
+      "checked": "2026-12-22"
     }
   ],
   "ZW": [
@@ -23055,6 +24419,17 @@
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/monaco/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1072",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "In Monaco, unauthorized possession or use of scheduled narcotic or psychotropic substances is punishable. Confirm the exact medicine and any authorization or prescription-recognition requirements with Monaco’s health authorities before carrying it.",
+      "scope": "Monaco Law 890 on narcotics as in force 1 October 2026; unauthorized possession/use, not a universal prescription allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Legimonaco official legislation",
+      "url": "https://legimonaco.mc/tnc/loi/1970/07-01-890",
+      "checked": "2026-12-22"
     }
   ],
   "PG": [
@@ -23134,6 +24509,28 @@
       "authority": "Papua New Guinea NICTA",
       "url": "https://ta.nicta.gov.pg/faqs/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1151",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "In Papua New Guinea, wear the fitted seat belt in motor cars and use a hands-free device if you need to use a mobile phone or two-way radio while driving on public streets. Rule 34 has a specific emergency-service work exception.",
+      "scope": "PNG Road User Rules 2017, motor-car seat belts and public-street mobile device use; not all vehicle classes for seat belts.",
+      "type": "Scoped official guidance",
+      "authority": "Papua New Guinea Road Traffic Authority",
+      "url": "https://www.rta.gov.pg/pdfs/licences%26approvals/RTR_RoadUserRules2017.pdf#page=22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1152",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At premises in Papua New Guinea’s National Capital District operating under a publican’s, limited hotel or club licence, expect the licensee to record your name, accommodation times and assigned room at check-in. This is a licensed-premises register, not a nationwide foreigner reporting requirement.",
+      "scope": "National Capital District covered licensed premises under Licensing Law s114; operator lodger register, not immigration registration.",
+      "type": "Scoped official guidance",
+      "authority": "National Capital District Licensing Law (enacted text hosted by Port Moresby Chamber of Commerce)",
+      "url": "https://pomcci.org.pg/wp-content/uploads/2023/07/NCD-Licensing-Law.pdf#page=90",
+      "checked": "2026-12-22"
     }
   ],
   "KY": [
@@ -23235,6 +24632,17 @@
       "authority": "Cayman Islands Customs and Border Control",
       "url": "https://gov.ky/web/cbc/trade/trade-restrictions",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-1053",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave coral and sponges undisturbed anywhere in Cayman waters. Do not collect marine life while scuba diving, except under the applicable lionfish licence. Check marine reserve boundaries and separate collection or export rules.",
+      "scope": "Cayman waters, coral/sponges and scuba-taking prohibitions; no permission to export or collect other species inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Cayman Islands Department of Environment",
+      "url": "https://doe.ky/wp-content/uploads/2021/03/Marine-Parks-Brochure-March-18-2021.pdf#page=2",
+      "checked": "2026-12-22"
     }
   ],
   "VC": [
@@ -23613,6 +25021,39 @@
       "authority": "New Caledonia Customs, Customs Code",
       "url": "https://douane.gouv.nc/sites/default/files/atoms/files/code-des_douanes-de-la-nc_pr_01-12-2022_chg_31-01-2024_0.pdf#page=65",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1121",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check the current New Caledonia High Commission and local police notices before planning evening journeys or routes during unrest. Australian consular advice says authorities may impose curfews or alcohol-sale restrictions with little warning. Follow the actual local order and dates.",
+      "scope": "New Caledonia security-related curfews and local orders; no present curfew hours claimed.",
+      "type": "Scoped official advisory",
+      "authority": "Australian DFAT Smartraveller",
+      "url": "https://www.smartraveller.gov.au/destinations/pacific/new-caledonia",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1122",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If you unexpectedly discover possible archaeological objects, ruins or historic remains in New Caledonia’s South Province, leave the find undisturbed and immediately report it to the local mayor or gendarmerie. Check with the provincial heritage authority before excavation or removal.",
+      "scope": "South Province only, chance archaeological discoveries under Deliberation 14-90/APS Art.41; no nationwide or other province extrapolation.",
+      "type": "Scoped official guidance",
+      "authority": "Province Sud, New Caledonia",
+      "url": "https://www.province-sud.nc/juribaseweb/juribase/Html/8a818f8544e1c8110144e1e08bb802d6/htmlByVersionContenu?_responseMode=html&versionContenuId=8a8186916e916e53016e9172f6380a50",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1123",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If your medication is a listed psychotropic, narcotic or other controlled substance in New Caledonia, retain the medical prescription and ask the territorial health authority which extra controls apply to its possession. A foreign prescription alone should not be treated as authorization.",
+      "scope": "New Caledonian controlled-medication prescription and classification framework, not import or foreign-prescription clearance.",
+      "type": "Scoped official guidance",
+      "authority": "Government of New Caledonia",
+      "url": "https://gouv.nc/sites/default/files/atoms/files/2025.10.08_cp_decisions_du_gouvernement.pdf#page=10",
+      "checked": "2026-12-22"
     }
   ],
   "LC": [
@@ -23815,6 +25256,17 @@
       "authority": "gibraltar.gov.gi",
       "url": "https://www.gibraltar.gov.gi/environment/ape-management",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0987",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "For prescribed controlled medicine in Gibraltar, check that possession of the exact Schedule 2, 3 or 4 substance meets regulation 12 and the conditions for treatment under a recognized practitioner’s direction. Confirm foreign prescription recognition with the authority; do not assume it authorizes possession.",
+      "scope": "Gibraltar Drugs (Misuse) Regulations 2005, regulation 12; personal medical possession, not import permission or all foreign prescriptions.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Gibraltar",
+      "url": "https://www.gibraltarlaws.gov.gi/legislations/drugs-misuse-regulations-2005-1086/download#page=16",
+      "checked": "2026-12-21"
     }
   ],
   "TO": [
@@ -24050,6 +25502,39 @@
       "authority": "Embassy of Israel in the Netherlands",
       "url": "https://embassies.gov.il/netherlands/en/announcements/international-travel-controlled-substances-guidelines-travelers",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1165",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before operating specialist radio transmitting equipment in areas where Palestinian telecommunications law applies, check the licence or exemption with the competent regulator. Confirm separate crossing and local authority requirements.",
+      "scope": "Palestinian Decree-Law 37/2021, frequency authorization; ordinary devices and Israeli-controlled areas not determined.",
+      "type": "Scoped official guidance",
+      "authority": "Palestinian Official Legal Repository",
+      "url": "https://mjr.ogb.gov.ps/Decrees/ViewText/32027",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1166",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "At cultural heritage sites covered by Palestinian law, leave objects and stones in place, do not write or carve on monuments, and do not damage or disturb their fabric.",
+      "scope": "Palestinian Decree-Law 11/2018 on tangible cultural heritage, immovable sites; current geographic authority and access conditions vary.",
+      "type": "Scoped official guidance",
+      "authority": "Palestinian Official Legal Repository",
+      "url": "https://mjr.ogb.gov.ps/Decrees/Download/?d=pages-from-%D9%85%D9%85%D8%AA%D8%A7%D8%B2-16-3-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86&p=7b08577f-6df4-4fe3-860a-7b66a1a3afe4.pdf#page=7",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1167",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "In areas where Palestinian medicines law applies, confirm that the medical report and prescribed quantity for any covered controlled medication satisfy the local requirements. Do not share the medicine. Ask the relevant authority before assuming a foreign prescription is accepted.",
+      "scope": "Palestinian regulation 31/2022 article 23, patient possession; foreign prescription recognition and actual Gaza/East Jerusalem enforcement unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Palestinian Official Legal Repository",
+      "url": "https://mjr.ogb.gov.ps/Decrees/ViewText/33372/%D9%86%D8%B8%D8%A7%D9%85-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%A4%D8%AB%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%82%D9%84%D9%8A%D8%A9-%D8%B1%D9%82%D9%85-31-%D9%84%D8%B3%D9%86%D8%A9-2022%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86",
+      "checked": "2026-12-22"
     }
   ],
   "SM": [
@@ -24195,6 +25680,61 @@
       "authority": "environmental-data.ec.europa.eu",
       "url": "https://environmental-data.ec.europa.eu/cites/reference-guide/chapters/annexes_v.html",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-1190",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before operating an amateur radio station in San Marino as a foreign visitor, confirm whether the temporary authorization for VHF and higher bands is required for your licence and intended operation.",
+      "scope": "San Marino foreign amateur radio operators, VHF and higher; no blanket device licence or reciprocal-license determination.",
+      "type": "Scoped official guidance",
+      "authority": "San Marino Government, Council of State",
+      "url": "https://www.gov.sm/pub1/GovSM/dam/jcr%3A4557ce5a-db7c-456f-b5cc-dddbb0739431/Ordinanza%20CdS-2-2026%20e%20allegati.pdf#page=48",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1192",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Dispose of rubbish inside appropriate designated containers in San Marino. Do not dump it on land, beside bins or into water.",
+      "scope": "San Marino environmental code, delegated decree 44/2012 article 28 as amended, waste disposal; not a universal collection ban.",
+      "type": "Scoped official guidance",
+      "authority": "San Marino State Public Services Authority (AASS)",
+      "url": "https://www.aass.sm/site/home/ambiente/abbandono-rifiuti.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1193",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If you unexpectedly discover an archaeological object or monumental remains in San Marino, notify the competent heritage authority immediately and leave the discovery undisturbed pending inspection, unless moving it is necessary to safeguard it.",
+      "scope": "Law 17/1919 article 21, accidental archaeological objects or monumental remains; not export or simple souvenir rules.",
+      "type": "Scoped official guidance",
+      "authority": "San Marino Grand and General Council",
+      "url": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/16881leggi_412.pdf#page=5",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1194",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "At San Marino’s State Archive, personal photography of limited quantities of non-digitized documents is permitted only under its stated study or research conditions and signed form. Obtain the Director’s authorization before publishing reproductions.",
+      "scope": "San Marino State Archive document photography and publication only; no state-museum or general street-photography rule.",
+      "type": "Scoped official guidance",
+      "authority": "San Marino Cultural Institutes, service charter",
+      "url": "https://gov.sm/pub2/GovSM/dam/jcr%3A876e46d9-420d-4eee-8cdb-edd56b9a0d00/Carta%20dei%20Servizi%20Istituti%20Culturali.pdf#page=43",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1195",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "If walking the Rupe Path in the UNESCO-protected Monte Titano area, wear high-visibility reflective clothing or equipment in poor visibility and during physical activity from 30 minutes after sunset to 30 minutes before sunrise, as instructed by San Marino’s tourism authority.",
+      "scope": "Rupe Path protected-area itinerary safety/use condition, cited delegated decree 73/2023; no general protected-zone permit or blanket access ban.",
+      "type": "Scoped official guidance",
+      "authority": "Visit San Marino official tourism office",
+      "url": "https://www.visitsanmarino.com/pub1/VisitSM/luogo/ITINERARI-NATURALISTICI/Sentiero-della-Rupe.html",
+      "checked": "2026-12-22"
     }
   ],
   "IR": [
@@ -24511,6 +26051,17 @@
       "authority": "Falkland Islands Department of Agriculture",
       "url": "https://www.gov.fk/agriculture/biosecurity/travelling-to-the-falkland-islands/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0976",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "If you hold a Falkland Islands immigration permit, notify the Principal Immigration Officer as soon as reasonably practicable of a change to your address or any other personal circumstance relevant to your permit.",
+      "scope": "Falkland Islands permit holders and address changes; not a new universal arrival registration duty.",
+      "type": "Scoped official guidance",
+      "authority": "Falkland Islands legislation register",
+      "url": "https://legislation.gov.fk/download/pdf/1abf35c8-0f0e-47d8-9166-4f8fb3e2ef8f/d71fe090-00f5-4d85-b557-01bf3507eb74/fisl-2021-7_2021-09-01.pdf#page=10",
+      "checked": "2026-12-21"
     }
   ],
   "LA": [
@@ -24601,6 +26152,17 @@
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/laos.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1055",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Canada advises against non-essential travel to Xaisomboun Province and specified Bokeo areas in Laos. If nevertheless travelling there, avoid travel after dark and comply with local authority instructions.",
+      "scope": "Canadian regional security advisory; Xaisomboun and specified border/Golden Triangle SEZ areas of Bokeo, not a legally imposed curfew or nationwide rule.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/laos",
+      "checked": "2026-12-22"
     }
   ],
   "X-BRG": [
@@ -25124,6 +26686,39 @@
       "authority": "U.S. Federal Aviation Administration, PackSafe Lithium Batteries",
       "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1256",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not collect coral, shells, sand, rocks or other natural material in the U.S. Virgin Islands Coral Reef National Monument. Fishing is also prohibited, including catch-and-release, except limited NPS-permitted baitfish collection in Hurricane Hole and hardnose fishing at the designated Cabritte Horn moorings. Confirm the current permit and approved location; neighboring Virgin Islands National Park has different fishing rules.",
+      "scope": "Virgin Islands Coral Reef National Monument (VICR), 36 CFR 7.46 and 2026 compendium; distinct from neighboring VIIS, no general territory-wide ban.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. National Park Service",
+      "url": "https://www.nps.gov/vicr/planyourvisit/vicr-fishing-info.htm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1257",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left in the U.S. Virgin Islands. The Virgin Islands Police Department also reminds visitors not to text while driving, not to drive under the influence, and to follow posted speed limits, especially on bends and dark roads.",
+      "scope": "US Virgin Islands road conduct; VIPD traffic guidance, distinct from BVI.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Virgin Islands Police Department",
+      "url": "https://vipd.vi.gov/news/traffic-advisory-for-st-thomas-carnival-2025/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1258",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If relying on a medical cannabis authorization while visiting the U.S. Virgin Islands, ask the Office of Cannabis Regulation whether your documentation meets its nonresident medical-patient criteria and the territorial limits that apply. Do not assume a prescription or another jurisdiction’s card automatically permits possession, or that territorial authorization covers international travel, transport across borders or federal land.",
+      "scope": "U.S. Virgin Islands territorial medical cannabis rules, qualifying patient criteria and scope limits; not federal or import permission.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Virgin Islands Office of Cannabis Regulation",
+      "url": "https://ocr.vi.gov/wp-content/uploads/2024/05/Approved-Rules-and-Regs-2024.pdf",
+      "checked": "2026-12-22"
     }
   ],
   "FJ": [
@@ -25279,6 +26874,28 @@
       "type": "Scoped official guidance",
       "authority": "Civil Aviation Authority of Fiji",
       "url": "https://www.caaf.org.fj/wp-content/uploads/2026/07/Aviation-Safety-Bulletin-Qtr-2-2026.pdf#page=17",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0973",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left in Fiji. Avoid unnecessary driving outside urban areas after dark: consular guidance warns of poor lighting, stray animals and potholes. Seek local advice before setting out after severe weather.",
+      "scope": "Fiji road-driving practical safety advice, not legal citation for all road rules or a licence recognition determination.",
+      "type": "Scoped official advisory",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/fiji.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0974",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Follow smoke-free signs in Fiji, including at workplaces, restaurants, bars and nightclubs, and ask staff where smoking is permitted. Check separate rules on vaping before using an e-cigarette in public.",
+      "scope": "Fiji tobacco smoking public-place restrictions and venue-specific application; no independent vaping prohibition or permission claim.",
+      "type": "Scoped official advisory",
+      "authority": "Fiji Ministry of Health and Medical Services",
+      "url": "https://www.health.gov.fj/wp-content/uploads/2026/03/Fiji-2025-STEPS-Survey-%E2%80%93-Country-Report.pdf#page=103",
       "checked": "2026-12-21"
     }
   ],
@@ -25913,6 +27530,17 @@
       "authority": "LATAM, restricted cabin baggage items",
       "url": "https://www.latamairlines.com/es/en/centre-assistance/questions/baggage/restricted-articles/restricted-cabin",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0962",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not excavate or prospect at archaeological sites in Ecuador without authorization from the Instituto Nacional de Patrimonio Cultural. If you unexpectedly discover an archaeological or paleontological object, preserve its context, report it to the heritage authority through INPC and follow its handover instructions.",
+      "scope": "Ecuador archaeological and paleontological cultural heritage under Organic Culture Law art. 85; not an ordinary sightseeing ticket, private ownership, or export authorization.",
+      "type": "Scoped official guidance",
+      "authority": "Ecuador cultural ministry / Instituto Nacional de Patrimonio Cultural",
+      "url": "https://www.creatividad.gob.ec/wp-content/uploads/downloads/2020/03/Ley-Cultura.pdf#page=21",
+      "checked": "2026-12-21"
     }
   ],
   "SB": [
@@ -26137,6 +27765,17 @@
       "authority": "Lebanese General Security",
       "url": "https://general-security.gov.lb/en/posts/38",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1056",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If your prescription medicine contains a substance controlled by Lebanese law, confirm the authorization for possession with the Ministry of Public Health; substances in Lebanese Schedules II and III can be possessed only in statutorily permitted circumstances. Do not assume a foreign prescription establishes permission to possess it during a tourist stay.",
+      "scope": "Lebanon Law 673/1998 article 103 restriction; article 101 transit exception does not necessarily apply to a tourist stay. No quantity, foreign-prescription recognition, or permission stated for tourists.",
+      "type": "Scoped official guidance",
+      "authority": "United Nations Digital Library (government-submitted Lebanese narcotics law)",
+      "url": "https://digitallibrary.un.org/record/467535/files/E_NL.2002_3-5-EN.pdf#page=24",
+      "checked": "2026-12-22"
     }
   ],
   "KP": [
@@ -26238,6 +27877,17 @@
       "authority": "UK FCDO, North Korea safety and security",
       "url": "https://www.gov.uk/foreign-travel-advice/north-korea/safety-and-security",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1050",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Australia advises against all travel to North Korea. If essential travel nonetheless proceeds, confirm whether any prescription medicine you intend to carry or use is permitted there, and ask the competent authority about controlled medicines. Do not assume a foreign prescription makes a controlled drug legal there.",
+      "scope": "Official foreign-government advisory for North Korea, no particular local possession exemption, prescription recognition or quantity limit.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/north-korea-democratic-peoples-republic-korea",
+      "checked": "2026-12-22"
     }
   ],
   "AZ": [
@@ -26528,6 +28178,17 @@
       "authority": "Cap-Haïtien municipality, Sans-Souci visitor information",
       "url": "https://cap-haitien.ht/sites/sans-souci/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1019",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Use designated waste collection in Haiti and keep rubbish out of streets and stormwater drains. The public works ministry’s environmental plan cites statutory rules against leaving household waste in streets or obstructing drains with rubbish.",
+      "scope": "Haiti public-space waste and drainage, as described in ministry legal overview; not a permit or complete waste law.",
+      "type": "Scoped official advisory",
+      "authority": "Ministère des Travaux Publics, Transports et Communications",
+      "url": "https://www.mtptc.gouv.ht/media/upload/doc/publications/CHUD_PGES_Rehabilitation_%20Route_SOS-Octobre_2023.pdf#page=25",
+      "checked": "2026-12-22"
     }
   ],
   "GW": [
@@ -26628,6 +28289,50 @@
       "type": "Scoped official guidance",
       "authority": "Guinea-Bissau Council of Ministers, 28 July 2026 communiqué, Ministry of Energy official copy",
       "url": "https://ministeriodaenergia.gw/wp-content/uploads/2026/08/Comunicado-de-Conselho-de-Ministros-de-28-de-julho-de-2026.pdf#page=2",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1006",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not collect or fish as a visitor in integral-preservation zones of Guinea-Bissau’s protected areas. The framework law reserves the harvesting and fishing exception in those zones for resident communities under local rules; verify any authorized scientific activity separately.",
+      "scope": "Integral-preservation zones, Decree-Law 5-A/2011 article 26; not a nationwide rule for all shells, rocks or harvesting.",
+      "type": "Scoped official guidance",
+      "authority": "Institute of Biodiversity and Protected Areas (IBAP)",
+      "url": "https://www.ibapgbissau.org/wp-content/uploads/2022/12/Lei-Quadro-das-APs-2011.pdf#page=7",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1008",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Respect marked integral-preservation zones in Guinea-Bissau’s protected areas: do not destroy vegetation or harm wildlife, and comply with the protected area’s access and environmental rules.",
+      "scope": "Marked integral-preservation zones; Decree-Law 5-A/2011 article 48(a), not an all-territory environmental rule.",
+      "type": "Scoped official guidance",
+      "authority": "Institute of Biodiversity and Protected Areas (IBAP)",
+      "url": "https://www.ibapgbissau.org/wp-content/uploads/2022/12/Lei-Quadro-das-APs-2011.pdf#page=10",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1009",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Before acquiring or transporting potentially protected cultural property or national treasures in Guinea-Bissau, check classification with Customs and retain appropriate documentation of lawful provenance, temporary import or authorized export, as applicable. Customs may demand these documents.",
+      "scope": "ECOWAS Customs Code documentation for covered cultural property/national treasures; not a blanket export allowance.",
+      "type": "Scoped official guidance",
+      "authority": "Guinea-Bissau Customs / ECOWAS",
+      "url": "https://alfandegas.mef.gw/wp-content/uploads/2025/03/Codigo_Alfandega_CEDEAO_10_2017.pdf",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1011",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Obtain prior permission from the relevant local community before entering sacred forests or sacred sites located in Guinea-Bissau’s protected areas. Confirm religious ceremony and photography arrangements separately.",
+      "scope": "Sacred forests and sites within protected areas; Decree-Law 5-A/2011 art.34(3), not a general religion, speech or assembly prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Institute of Biodiversity and Protected Areas (IBAP)",
+      "url": "https://www.ibapgbissau.org/wp-content/uploads/2022/12/Lei-Quadro-das-APs-2011.pdf#page=8",
       "checked": "2026-12-21"
     }
   ],
@@ -26787,6 +28492,17 @@
       "authority": "oag.gov.bt",
       "url": "https://oag.gov.bt/wp-content/uploads/2026/08/Penal-Code-of-Bhutan-2004_English-version_.pdf#page=72",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0905",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Stay only in accommodation or campsites approved by Bhutan’s Department of Tourism and provide the information your lodging provider requires for guest registration.",
+      "scope": "Bhutan tourist lodging; registration duty belongs to accommodation provider, not an independent universal tourist self-registration rule.",
+      "type": "Scoped official guidance",
+      "authority": "Bhutan Tourism Council 2022 Tourism Rules and Regulations / Department of Tourism",
+      "url": "https://www.tourism.gov.bt/uploads/attachment_files/tcb_7uivTQtN_23.09.22%20Final%20Tourism%20Rules%20and%20Regulations%202022.pdf#page=6",
+      "checked": "2026-12-21"
     }
   ],
   "GF": [
@@ -26967,6 +28683,17 @@
       "authority": "Kuwait CITRA",
       "url": "https://www.citra.gov.kw/sites/en/Pages/CategoriesParagraphs/AdoptingQuality.aspx",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1051",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not discard rubbish or other waste on Kuwait’s beaches or islands; use designated waste disposal facilities.",
+      "scope": "Kuwait Environmental Protection Law, Article 143 bis, beaches and islands; not a protected-reserve access rule.",
+      "type": "Scoped official guidance",
+      "authority": "Kuwait Ministry of Interior",
+      "url": "https://moi.gov.kw/main/News/Index/79552",
+      "checked": "2026-12-22"
     }
   ],
   "MS": [
@@ -27123,6 +28850,61 @@
       "authority": "Government of Montserrat, Customs and Excise (Control and Management) Act",
       "url": "https://www.gov.ms/wp-content/uploads/2026/02/17.04-Customs-Control-and-Management-Act.pdf#page=29",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1107",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not cut, extract or remove timber from Montserrat protected areas without the relevant authorization; check with the environment authority before collecting forest products.",
+      "scope": "Protected-area forest resources specifically; no inferred universal restriction on shells, coral or rocks.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montserrat",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/12.03-Conservation-and-Environmental-Management-Act.pdf#page=47",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1109",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the left in Montserrat; keep left when meeting or being overtaken by traffic unless a sufficient reason prevents it. Pull over to the left and allow emergency vehicles to pass.",
+      "scope": "Montserrat Road Traffic Regulations, approved 1 Jan 2025 revision posted Feb 2026; no unverified speed or penalty claim.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montserrat",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/7.06-Road-Traffic-Act.pdf#page=106",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1110",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not leave litter or refuse on streets, beaches, other public places or someone else’s property; use approved locations and methods for disposal.",
+      "scope": "Montserrat Public Health (Collection and Disposal of Refuse) Regulations; approved disposal exceptions, no assumed penalty or island-wide collection arrangement.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montserrat",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/14.01-Public-Health-Act.pdf#page=65",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1111",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid disorderly conduct in public and noisy behavior disturbing the neighborhood. Montserrat’s Penal Code also makes drunkenness in a public place or licensed alcohol-sale premises an offence.",
+      "scope": "Montserrat Penal Code ss 353–354, Jan 2025 revision; distinguish specified public/licensed premises from private intoxication.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montserrat",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/4.02-Penal-Code.pdf#page=163",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1113",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Do not intentionally disrupt a religious service or ceremony in Montserrat. During a religious ceremony, avoid indecent or disorderly behavior, and do not smoke in a building used for the service.",
+      "scope": "Montserrat Penal Code ss 130 and 353(3); religious worship or ceremony, not restriction on all religious opinions.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montserrat",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/4.02-Penal-Code.pdf#page=163",
+      "checked": "2026-12-22"
     }
   ],
   "KN": [
@@ -27492,6 +29274,50 @@
       "authority": "Côte d’Ivoire official trade information portal",
       "url": "https://pwic.gouv.ci/en/plastic-bags-and-plastic-bag-waste/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0931",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "If setting up or operating a private PMR or walkie-talkie radio network in Côte d’Ivoire, contact ARTCI for its general authorization and any required frequency resources.",
+      "scope": "Private network operation in MF, HF, VHF or UHF bands; not a blanket permit requirement for every handheld radio.",
+      "type": "Scoped official guidance",
+      "authority": "Autorité de Régulation des Télécommunications/TIC de Côte d’Ivoire",
+      "url": "https://www.artci.ci/images/stories/pdf/autorisation/Formulaire_de_demande_dAutorisation_Gnrale_C3_D_Rseaux_PMR_ou_Talkie_Walkie_v20250415.pdf#page=1",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0933",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not arrange hunting in Côte d’Ivoire without confirming the current closure and any lawful exception with the competent wildlife authority; the 2023 Environmental Code separately requires hunting permits subject to applicable law.",
+      "scope": "Wildlife hunting only; no conclusion that a permit can be issued or that hunting is generally open.",
+      "type": "Scoped official advisory",
+      "authority": "Ministry of Environment, Sustainable Development and Ecological Transition",
+      "url": "https://www.environnement.gouv.ci/wp-content/uploads/2015/08/LOI-N%C2%B02023-900-DU-23-NOVEMBRE-2023-PORTANT-CODE-DE-LENVIRONNEMENT.pdf#page=42",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0934",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Reserve your visit to Taï National Park in advance. The park authority recommends booking at least 48 hours before arrival; confirm access arrangements with park management.",
+      "scope": "Taï National Park visit reservations; no countrywide permit or fixed 48-hour legal requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Office Ivoirien des Parcs et Réserves (OIPR)",
+      "url": "https://oipr-ci.org/ecotourisme-parc-de-tai/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0935",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking in at accommodation using the HORA system, be prepared to provide the guest details required by the accommodation operator for its police registration process.",
+      "scope": "Côte d’Ivoire hotel guest registration through HORA at participating accommodation providers; no individual post-arrival reporting deadline.",
+      "type": "Scoped official advisory",
+      "authority": "Agence Ivoirienne de Presse, reporting National Police implementation",
+      "url": "https://www.aip.ci/cote-divoire-aip-les-hoteliers-du-loh-djiboua-formes-au-systeme-hora-pour-le-renforcement-de-la-securite/?amp=1",
+      "checked": "2026-12-21"
     }
   ],
   "VE": [
@@ -27692,6 +29518,17 @@
       "authority": "Venezuela National Parks Institute (INPARQUES)",
       "url": "https://www.inparques.gob.ve/tramites.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1251",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At a hotel, pension or other lodging in Venezuela, expect the operator to record foreign-guest information including nationality. The law requires covered operators to report their registry every eight days, subject to regulations. Ask the lodging what identity documentation it needs; this is not a personal eight-day reporting requirement.",
+      "scope": "Venezuela 2004 Migration and Foreigners Law Art.25 operator foreign-guest register; distinct from personal registration by migrant category.",
+      "type": "Scoped official guidance",
+      "authority": "Venezuelan Official Gazette 37,944, text hosted by SELA",
+      "url": "https://selasite.azurewebsites.net/wp-content/uploads/2023/07/ley-n-37-944-de-migracion-y-extranjeria-venezuela-2004.pdf#page=7",
+      "checked": "2026-12-22"
     }
   ],
   "GG": [
@@ -27925,6 +29762,17 @@
       "authority": "Guernsey Airport / ICAO",
       "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0985",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When staying in paid self-catering visitor accommodation in a private dwelling on Guernsey, expect your host to maintain a guest register and provide the information they need at check-in.",
+      "scope": "Guernsey paid private-dwelling self-catering permit holder obligations; no general guest immigration-registration rule or extension to other islands.",
+      "type": "Scoped official guidance",
+      "authority": "States of Guernsey / VisitGuernsey",
+      "url": "https://trade.visitguernsey.com/media/devjjb5j/private-dwelling-minimum-standards-self-catering-accommodation.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "EH": [
@@ -28015,6 +29863,17 @@
       "authority": "UK Foreign, Commonwealth and Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/western-sahara/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0968",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At regulated tourist accommodation subject to Moroccan administration in Western Sahara, be prepared to complete the guest form and show identification at check-in. The accommodation operator reports guest arrivals and departures to the competent authorities. Ask the property about its procedure.",
+      "scope": "Only Moroccan-administered establishments covered by Moroccan tourist lodging law; not other administrations, informal stays or a separate guest police filing.",
+      "type": "Scoped official guidance",
+      "authority": "Moroccan Ministry of Tourism / Decree 2-15-865",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2025/06/Decret-n%C2%B02-15-865-teledec.pdf#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "VG": [
@@ -28171,6 +30030,28 @@
       "authority": "British Virgin Islands Department of Immigration",
       "url": "https://gov.vg/news/valid-passport-required-enter-virgin-islands",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-1252",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Use U.S. dollars in the British Virgin Islands. U.S. notes are legal tender for any amount under the territory’s published currency law, while separate limits apply to tendering U.S. coins. Confirm card acceptance before relying on card payments on smaller islands.",
+      "scope": "British Virgin Islands Legal Tender Act s3; currency, not general merchant card acceptance.",
+      "type": "Scoped official guidance",
+      "authority": "British Virgin Islands legislation",
+      "url": "https://laws.gov.vg/sites/default/files/2025-10/Legal%20Tender%20%28Adoption%20of%20United%20States%20Currency%29%20Act.pdf#page=7",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1254",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "In the British Virgin Islands, follow no-smoking and no-vaping signage. Health Ministry guidance says smoking is prohibited in hotel rooms and within 50 feet of entrances, exits and windows of covered public buildings, and the amended rules include electronic cigarettes. Do not smoke in a vehicle when a person under 18 is present.",
+      "scope": "BVI specified public buildings, hotels and vehicles; not all outdoor places.",
+      "type": "Scoped official guidance",
+      "authority": "British Virgin Islands Ministry of Health and Social Development",
+      "url": "https://www.gov.vg/news/ministry-health-warns-about-dangers-vapes-and-e-cigarettes",
+      "checked": "2026-12-22"
     }
   ],
   "TD": [
@@ -28316,6 +30197,39 @@
       "authority": "Chad Ministry of Security, Decree 0128 of 23 July 2024, article 28",
       "url": "https://securite.gouv.td/wp-content/uploads/2024/09/decret-0128-du-23-juillet-2024-fixant-les-conditions-dadmission-au-sejour-des-etrangers-sur-le-territoire-de-la-Republique-du-Tchad-.pdf#page=7",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-1218",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Confirm the driving documents required for your licence-issuing country before driving in Chad. UK consular advice states that a UK licence must be converted to a Chadian licence. Ask the Chadian authority what is required for your own licence; do not assume that an international driving permit alone is sufficient.",
+      "scope": "Chad; UK licence-specific consular guidance. Other licence/document requirements need separate confirmation.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1219",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not dump rubbish or other waste at unauthorized sites in Chad, or leave waste in public places in conditions that encourage pests or disease vectors. Follow authorized disposal instructions.",
+      "scope": "Chad environment implementing decree arts 138–139, no generalized fine or collection arrangement.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Chad legal text via FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/cha106099.pdf#page=28",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1220",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If archaeological remains, historic objects or fossils are uncovered in Chad, leave them undisturbed and inform the landowner and local cultural authority promptly. The landowner must inventory and declare such discoveries to the local administrative chief within five days.",
+      "scope": "Law No. 018/PR/2018 dated January 10 2019 article 64; owner-specific legal deadline, visitor prompt notification is practical guidance; not a blanket export ban.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Chad heritage protection law, corroborated by Chad’s UNESCO national periodic report",
+      "url": "https://legitchad.org/textes/lois/loi-19-018-2019-01-10-pr/",
+      "checked": "2026-12-22"
     }
   ],
   "GU": [
@@ -28571,6 +30485,50 @@
       "authority": "United States FAA, PackSafe Airline passengers and batteries",
       "url": "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1002",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "In War in the Pacific National Historical Park, the superintendent’s compendium permits hand-gathering up to ten unoccupied seashells per person per day for personal use. Keep within that narrow allowance and check park closures, other collection rules and any separate export restrictions.",
+      "scope": "War in the Pacific NHP-administered areas in Guam only; unoccupied shells, hand collection, daily individual quantity and personal use. Not other beaches, commercial collecting or export permission.",
+      "type": "Scoped official guidance",
+      "authority": "United States National Park Service",
+      "url": "https://www.nps.gov/wapa/learn/compendium.htm",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1003",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before operating a General Mobile Radio Service (GMRS) station in Guam, make sure operation is under a valid FCC individual GMRS licence or an authorized exception, such as immediate-family operation on the licensee’s station. Verify other personal-radio services separately.",
+      "scope": "FCC-regulated GMRS service in Guam, not a universal handheld-radio licence or import rule.",
+      "type": "Scoped official guidance",
+      "authority": "Federal Communications Commission / eCFR",
+      "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95/subpart-E/section-95.1705",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1004",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Guam’s territorial law provides limited adult cannabis possession exceptions for people aged 21 or older, subject to product-specific limits; check the exact product and any public-use restrictions. Do not treat Guam’s law as permission to carry cannabis across borders or onto federally controlled property.",
+      "scope": "Territorial Guam-law adult cannabis possession only, not all controlled medicines, cross-border transport or federal sites.",
+      "type": "Scoped official guidance",
+      "authority": "Guam Compiler of Laws",
+      "url": "https://www.guamcourts.org/compileroflaws/GCA/11gca/11gc008.pdf#page=3",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1005",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "At War in the Pacific National Historical Park, recording incidental to an allowed or authorized activity is treated separately from organized filming or photo projects. For projects meeting all federal conditions, groups of fewer than six need no filming authorization or permit; groups of six to eight may need a no-fee authorization, not a permit. Larger or nonqualifying projects may need a permit. Check park-specific requirements before starting; other visitor rules still apply.",
+      "scope": "War in the Pacific NHP only; 54 USC 100905(a)(2)–(5), (c), and park compendium. Conditions include public access, no exclusive site use or high-volume localized area, no staged sets, no adverse effects or additional administrative costs, and compliance with all other rules; no drone or access permission.",
+      "type": "Scoped official guidance",
+      "authority": "US Code and National Park Service",
+      "url": "https://uscode.house.gov/us/usc/t54/subtitleI-divisionA-chapter1009.html",
+      "checked": "2026-12-22"
     }
   ],
   "HM": [
@@ -28650,6 +30608,17 @@
       "authority": "Australian Antarctic Program, HIMI Environmental Guidelines 2016",
       "url": "https://www.antarctica.gov.au/site/assets/files/61283/himi_environmental_guidelines_2016.pdf#page=5",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1015",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "For an authorized Heard Island expedition, confirm that installing or leaving communications equipment is covered by the environmental approval before deployment. Check transmitter licensing separately for the planned equipment.",
+      "scope": "Heard Island and McDonald Islands expedition radio equipment installation or leaving equipment; no ordinary device or frequency-licensing determination.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Antarctic Division",
+      "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+      "checked": "2026-12-22"
     }
   ],
   "IM": [
@@ -28784,6 +30753,61 @@
       "authority": "Isle of Man Customs and Excise",
       "url": "https://www.gov.im/categories/tax-vat-and-your-money/customs-and-excise/arriving-and-leaving-the-island/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1025",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave sand, gravel and rocks in place inside Manx Marine Nature Reserves unless you have an applicable permit or specified legal exception. Reserve boundaries extend to the shore in many locations; check local maps before collecting.",
+      "scope": "Manx Marine Nature Reserves only, Byelaw 4 (subject to byelaws 19–20), not blanket island or empty-shell rule.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man Government, Manx Marine Nature Reserves Byelaws 2018",
+      "url": "https://legislation.gov.im/cms/images/LEGISLATION/SUBORDINATE/2018/2018-0186/2018-0186_1.pdf#page=6",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1026",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Dispose of rubbish in designated facilities, and never deposit waste or other objects into Manx Marine Nature Reserves without checking the applicable approval and exceptions.",
+      "scope": "Manx Marine Nature Reserves, bylaw 5 restrictions on deposits; ordinary public litter separately enforced by local authorities.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man Government, Manx Marine Nature Reserves Byelaws 2018",
+      "url": "https://legislation.gov.im/cms/images/LEGISLATION/SUBORDINATE/2018/2018-0186/2018-0186_1.pdf#page=6",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1027",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If you find an object that you believe may qualify as treasure on the Isle of Man, notify Manx National Heritage within 14 days of discovery or, if later, when you first have reason to believe it is treasure. Ask the Trust about separate archaeological-object reporting rules.",
+      "scope": "Qualifying treasure finds under Treasure Act 2017 section 8; not every old object or archaeological find automatically qualifies.",
+      "type": "Scoped official guidance",
+      "authority": "Manx National Heritage, Treasure Act 2017",
+      "url": "https://manxnationalheritage.im/wp-content/uploads/2024/09/TreasureAct2017.pdf#page=9",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1029",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Visit Ballalough Reedbeds nature reserve only in daylight. Do not bring dogs; children under 16 must be supervised by a responsible adult throughout the visit.",
+      "scope": "Ballalough Reedbeds Castletown Nature Reserve site rules only; no general Manx reserve access rule.",
+      "type": "Scoped official guidance",
+      "authority": "Castletown Town Commissioners",
+      "url": "https://www.castletown.gov.im/ballalough-reedbeds-castletown-nature-reserve/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1030",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "If a police officer warns you to stop drinking alcohol in a public place on the Isle of Man, comply. Section 42 makes continued drinking an offence after a warning in specified disorderly, intimidating or nuisance circumstances.",
+      "scope": "Liquor Licensing and Public Entertainments Act 2021 section 42; not a blanket public drinking ban.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man Department of Home Affairs",
+      "url": "https://consult.gov.im/home-affairs/secondary-legislation-liquor-licensing-act/supporting_documents/LiquorLicensingandPublicEntertainmentsAct2021_1%201.pdf#page=34",
+      "checked": "2026-12-22"
     }
   ],
   "IN": [
@@ -28964,6 +30988,61 @@
       "authority": "United States Department of State, Saint Martin travel information",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.maf.html",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1074",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "On French Saint Martin, do not wear clothing intended to conceal your face in public places unless a recognized exception applies. Exceptions include legal authorization, health, work, sports, festivals and artistic or traditional events; freedom of worship in places of worship is protected.",
+      "scope": "French law 2010-1192 arts 1–2, 6 applies throughout the Republic; public streets, publicly accessible places and public services, not Dutch Sint Maarten.",
+      "type": "Scoped official guidance",
+      "authority": "French Légifrance",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000022911670/2026-07-20",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1075",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Inside the Saint Martin National Nature Reserve, leave coral, living shellfish and other animals and plants where you find them. The reserve prohibits removal of animal or plant material and recreational fishing; check the reserve authority before collecting natural objects.",
+      "scope": "French Saint Martin National Nature Reserve only; not entire island or every shell/rock outside reserve.",
+      "type": "Scoped official guidance",
+      "authority": "Réserve Nationale Naturelle de Saint-Martin",
+      "url": "https://reservenaturelle-saint-martin.com/en/ecosystemes/coral-and-seagrass-beds",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1076",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Drive on the right and obey French highway rules in French Saint Martin. Verify your driving licence and any rental requirements; check rules separately before crossing to Dutch Sint Maarten.",
+      "scope": "French Saint Martin road driving; no universal foreign licence recognition assertion.",
+      "type": "Scoped official guidance",
+      "authority": "Collectivité de Saint-Martin",
+      "url": "https://www.com-saint-martin.fr/en/thematiques/mobilite-et-transport/modes-de-transport/conduite-transports-en-commun",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1077",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "If you unexpectedly uncover an archaeological object or remains in French Saint Martin, leave the find undisturbed and report it promptly to the local authority or regional archaeology service. Do not remove or alter the site.",
+      "scope": "French Saint Martin; chance discoveries under French Heritage Code L531-14, not Dutch Sint Maarten.",
+      "type": "Scoped official guidance",
+      "authority": "French Légifrance and Ministry of Culture",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006845749/2026-10-10",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1079",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "In French Saint Martin, avoid publicly inciting discrimination, hatred or violence against people because of their ethnicity, religion or other characteristics protected by French law, including online publications.",
+      "scope": "French Saint Martin, French Press Freedom Law of 29 July 1881 arts 23–24; not a blanket prohibition on religious criticism or private views.",
+      "type": "Scoped official guidance",
+      "authority": "French Légifrance",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000877119/2026-03-16",
+      "checked": "2026-12-22"
     }
   ],
   "MP": [
@@ -29109,6 +31188,116 @@
       "authority": "US Federal Aviation Administration, PackSafe",
       "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1094",
+      "phase": "during_visit",
+      "title": "Dress codes and cultural conduct",
+      "text": "In the Northern Mariana Islands, dress respectfully for church services and when visiting elders; check whether a special occasion requires more formal attire.",
+      "scope": "Local cultural etiquette, not a statute or blanket dress code.",
+      "type": "Scoped official advisory",
+      "authority": "SPREP / Pacific regional cultural etiquette guide",
+      "url": "https://library.sprep.org/sites/default/files/2023-05/2020_Cultural_Etiquette_Pacific_Islands.pdf#page=33",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1095",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "The Northern Mariana Islands use the US dollar. Check accepted payment methods with individual accommodation and merchants.",
+      "scope": "Northern Mariana Islands currency; no universal cash/card acceptance claim.",
+      "type": "Scoped official guidance",
+      "authority": "Marianas Visitors Authority",
+      "url": "https://www.mymarianas.com/storage/2025/03/MVA-Brochure-FINAL_English_July-2024.pdf#page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1096",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Wear seat belts when driving or riding in vehicles in the Northern Mariana Islands; check applicable restraint requirements for young passengers.",
+      "scope": "Northern Mariana Islands vehicle restraint law; statutory exemptions may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Commonwealth Law Revision Commission",
+      "url": "https://cnmilaw.gov/docs/public_laws/10/pl10-16.pdf#page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1097",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not litter on land or in waters in the Northern Mariana Islands; littering can incur fines and cleanup costs.",
+      "scope": "Commonwealth Code 2 CMC §3416; no universal waste collection arrangement.",
+      "type": "Scoped official guidance",
+      "authority": "Commonwealth Law Revision Commission",
+      "url": "https://cnmilaw.org/pdf/cmc_section/T2/3416.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1098",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Possession of controlled substances in the Northern Mariana Islands must be lawful, such as under a valid prescription or practitioner order or other statutory authority. Confirm recognition of your prescription and exact medicine.",
+      "scope": "Commonwealth controlled-substances law; separate federal restrictions and border rules may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Commonwealth Law Revision Commission",
+      "url": "https://cnmilaw.gov/docs/cmc_section/T6/2142.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1099",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "At American Memorial Park, ordinary photography in publicly accessible areas generally does not require a permit when incidental to an allowed visit. Separate filming/photo projects have conditions: groups below six may qualify for the no-permit provision if all statutory conditions are met; groups of six to eight may require de minimis authorization and other projects may require a permit. Check with park management for organized filming.",
+      "scope": "US National Park Service system units, specifically American Memorial Park; no nationwide street-photography rule or blanket exemption for professional shoots.",
+      "type": "Scoped official guidance",
+      "authority": "US Code / National Park Service",
+      "url": "https://uscode.house.gov/us/usc/t54/subtitleI-divisionA-chapter1009.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1100",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Check the rules for the specific marine protected area before swimming, boating, fishing or collecting marine life in the Northern Mariana Islands. The Commonwealth identifies five no-take areas and two species-specific reserves, each with its own restrictions.",
+      "scope": "CNMI designated marine protected areas only; no universal ban on swimming, boating, fishing or entry.",
+      "type": "Scoped official guidance",
+      "authority": "CNMI Department of Lands and Natural Resources",
+      "url": "https://www.dlnr.cnmi.gov/marine-protected-areas.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1101",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid intoxication that leaves you unable to protect your own safety, endangers others or property, or obstructs a public way at recognized tourist sites and in designated public areas of Garapan, Saipan. These are disorderly-conduct offences under Commonwealth law.",
+      "scope": "Public Law 24-15, new 6 CMC §3119(d)–(e); defined tourist and Garapan public places; not intoxication alone or every public place.",
+      "type": "Scoped official guidance",
+      "authority": "CNMI Commonwealth Law Revision Commission",
+      "url": "https://www.cnmilaw.gov/docs/public_laws/24/PL24-15.pdf#page=7",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1102",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Federal US alien-registration rules apply in the Northern Mariana Islands. Visitors admitted on a US visa or issued qualifying registration evidence such as Form I-94 generally are already registered; a visitor not already registered who remains for 30 days or more must register before the 30 days expire if required. Parents/guardians register unregistered children under 14; turning 14 in the US triggers a separate 30-day requirement. Use the USCIS determination tool and check any applicable address-change duty.",
+      "scope": "Federal immigration registration applying to CNMI, not a blanket local lodging or repeat registration obligation; limited exceptions and distinct address-change rules.",
+      "type": "Scoped official guidance",
+      "authority": "US Citizenship and Immigration Services",
+      "url": "https://www.uscis.gov/alienregistration",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1103",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "If organizing a public demonstration, vigil or religious service at American Memorial Park, check the designated demonstration area and obtain a permit when required. NPS guidance allows groups of 25 or fewer in designated areas without a permit if they do not use stages, platforms, structures or sound systems; larger groups or such equipment require a permit.",
+      "scope": "NPS-system First Amendment activities and American Memorial Park; not a blanket restriction on private religion or speech.",
+      "type": "Scoped official guidance",
+      "authority": "US National Park Service",
+      "url": "https://www.nps.gov/aboutus/demonstrations.htm",
+      "checked": "2026-12-22"
     }
   ],
   "PR": [
@@ -29342,6 +31531,61 @@
       "authority": "US Federal Aviation Administration, PackSafe",
       "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1160",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave living and dead coral, plants and other protected wildlife in place when visiting Culebra National Wildlife Refuge, Puerto Rico. The refuge prohibits collecting or possessing coral and removing live or dead plant material.",
+      "scope": "Culebra National Wildlife Refuge only; official refuge brochure; not all Puerto Rico beaches and not a Jobos Bay claim.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/rivers/sites/default/files/documents/2024-11/culebra-nwr-brochure-with-qr-code-final.pdf#page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1161",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Expect Puerto Rico sales tax (IVU) on taxable purchases and entertainment. Hacienda describes a standard 11.5% rate and a 7% reduced rate for eligible prepared food and certain nonalcoholic items at authorized restaurants; the reduced restaurant rate does not cover alcohol. Check the receipt and current merchant certification.",
+      "scope": "Puerto Rico IVU taxable transactions and certified restaurant reduced rate; exemptions and other specific rates may differ.",
+      "type": "Scoped official guidance",
+      "authority": "Puerto Rico Department of Hacienda",
+      "url": "https://hacienda.pr.gov/publicaciones/determinacion-administrativa-num-19-03",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1162",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before arriving in Puerto Rico, confirm that your mobile carrier and plan include coverage there. Many US plans work without an international add-on, but the tourism board notes service varies by plan and coverage can be limited in remote or mountainous areas.",
+      "scope": "Puerto Rico carrier-dependent domestic-plan and coverage information; not guaranteed for specific carriers or international plans.",
+      "type": "Scoped official advisory",
+      "authority": "Discover Puerto Rico",
+      "url": "https://www.discoverpuertorico.com/node/771",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1163",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "When driving in Puerto Rico, avoid using a handheld mobile phone; use hands-free calling where permitted or safely park first. Article 10.25 has narrow exceptions, and some vehicle categories have stricter rules.",
+      "scope": "Puerto Rico Vehicle and Traffic Law Art.10.25; ordinary drivers, prescribed exceptions not blanket permission.",
+      "type": "Scoped official guidance",
+      "authority": "Puerto Rico Office of Management and Budget, consolidated vehicle and traffic law",
+      "url": "https://bvirtualogp.pr.gov/ogp/bvirtual/leyesreferencia/pdf/22-2000.pdf#page=153",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1164",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Protect sea turtles and nesting beaches in Culebra, Puerto Rico. Do not approach, touch or damage turtles, nests, coral or seagrass. If you see or suspect a nesting site, the refuge asks boat visitors to tell their captain so it can be reported to refuge officials.",
+      "scope": "Culebra refuge visitor sea-turtle protection and reporting; specific refuge recommendation, not general Puerto Rico reporting law.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/apps/sites/default/files/documents/2024-11/culebra-fact-sheets-eng-and-spa.pdf#page=5",
+      "checked": "2026-12-22"
     }
   ],
   "SL": [
@@ -29531,6 +31775,72 @@
       "authority": "Brussels Airlines",
       "url": "https://www.brusselsairlines.com/ci/en/extra-services/baggage/electronic-devices-and-batteries",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1182",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave wood, plants and other forest produce in classified national or community forests in Sierra Leone unless the competent forestry authority confirms that you are authorized to take it.",
+      "scope": "Forestry Act 1988 sections 11 and 29, national/community forests; prior rights and permits may apply. Not ordinary collection outside classified forests.",
+      "type": "Scoped official guidance",
+      "authority": "FAOLEX (Sierra Leone Gazette Forestry Act)",
+      "url": "https://faolex.fao.org/docs/pdf/sie5732.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1183",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "If you intend to provide services, work or conduct gainful business in Sierra Leone, confirm work permit or exemption requirements before starting. Do not assume a visitor or business entry visa permits gainful activity.",
+      "scope": "Non-citizens intending gainful activities, not meetings or other specific visitor exceptions; verify eligibility with Labour and Immigration.",
+      "type": "Scoped official guidance",
+      "authority": "Sierra Leone Unified Permit portal",
+      "url": "https://unifiedpermit.gov.sl/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1184",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "At Tiwai Island Wildlife Sanctuary, use the bins at the visitor centre or research camp, and leave no litter in the forest or the Moa River. Follow staff directions and keep your distance from wildlife.",
+      "scope": "Tiwai Island Wildlife Sanctuary site visitor code only; not nationally uniform waste-law conclusion.",
+      "type": "Scoped official guidance",
+      "authority": "Tiwai Island Wildlife Sanctuary management",
+      "url": "https://www.tiwaiisland.org/wp-content/uploads/2022/06/Tiwai-Island_Guest-Code-of-Conduct.pdf#page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1185",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Leave protected monuments and relics undisturbed in Sierra Leone. Obtain written permission from the Monuments and Relics Commission before excavating an ancient site or removing a covered relic or monument from its original location.",
+      "scope": "Monuments and Relics legislation, covered archaeological sites and protected objects; no export permission or general souvenir restriction inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Sierra Leone Gazette legislation via UNODC and Sierra Leone Heritage",
+      "url": "https://www.sierra-leone.org/Laws/Cap%2059.pdf#page=6",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1186",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If a medicine may be classified as a Class A Part 1 drug in Sierra Leone, confirm with the Pharmacy Board that possession for your planned visit is lawful and keep relevant authorization and medical documents. Do not assume a foreign prescription establishes lawful possession.",
+      "scope": "Pharmacy and Drugs Act 2001 section 17, Class A Part 1 medicines; reasonable excuse and statutory exceptions, no medication-specific clearance inferred.",
+      "type": "Scoped official guidance",
+      "authority": "UNODC legislation database (Sierra Leone Pharmacy and Drugs Act)",
+      "url": "https://sherloc.unodc.org/cld/en/legislation/sle/the_pharmacy_and_drugs_act_2001/part_iv/section_17/section_17.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1187",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Arrange Gola Rainforest National Park bookings in advance so the park can prepare permits and guides. Park visitors, including campers, must be accompanied by park staff and a community guide.",
+      "scope": "Gola Rainforest National Park site-specific visitor access procedures; not Western Area or nationwide.",
+      "type": "Scoped official guidance",
+      "authority": "Gola Rainforest National Park management",
+      "url": "https://golarainforest.org/visiting-gola",
+      "checked": "2026-12-22"
     }
   ],
   "TF": [
@@ -29676,6 +31986,61 @@
       "authority": "French Southern and Antarctic Lands (TAAF) administration",
       "url": "https://taaf.fr/missions-et-activites/protection-de-lenvironnement/conservation-des-territoires/rnn-australe/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1221",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Arrange payment methods before traveling to the French Southern Territories. The December 2026 TAAF winter-staff guide says cards cannot be used on the bases and describes online bank transfers for district cooperative and postal purchases without mobile-phone authentication; confirm arrangements with your expedition or district.",
+      "scope": "Purchases at TAAF bases, specifically winter-staff arrangements; not a legal prohibition on card usage throughout the territory or ships.",
+      "type": "Scoped official advisory",
+      "authority": "Administration des TAAF",
+      "url": "https://taaf.fr/content/uploads/2026/12/Guide-hivernant-2026.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1222",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "If assigned as winter-over personnel in the TAAF, do not bring a low-earth-orbit satellite antenna for personal use; the administration says such antennas are not authorized for winterers. Scientific missions may request professional-use authorization from the prefect. Other visitors should check their own communications arrangements with TAAF.",
+      "scope": "Specific winter-over LEO satellite terminal rule and scientific mission authorization; not all phones, satellite telephones or visitors.",
+      "type": "Scoped official guidance",
+      "authority": "Administration des TAAF",
+      "url": "https://taaf.fr/content/uploads/2026/12/Guide-hivernant-2026.pdf#page=53",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1223",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "Use vehicles only on designated roads and tracks in the French Southern Territories national nature reserve; follow district instructions and the approved route maps. Do not drive off-trail.",
+      "scope": "Vehicle use in the Southern Territories reserve under prefectoral order 2022-107, not a licence or permission to operate any vehicle.",
+      "type": "Scoped official guidance",
+      "authority": "Administration des TAAF",
+      "url": "https://taaf.fr/content/uploads/2026/12/Guide-hivernant-2026.pdf#page=38",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1225",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "In the French Southern Territories national nature reserve, check authorization before using images, films or sound recordings for anything beyond strictly private use. Commercial or communication recording is restricted; scientific-program recording and approved educational or scientific outreach operations have specific conditions.",
+      "scope": "Land and marine areas classified in French Southern Territories reserve; prefectoral order 2007-10 arts 1–3, not ordinary private photography prohibition or drone permission.",
+      "type": "Scoped official guidance",
+      "authority": "Administration des TAAF",
+      "url": "https://taaf.fr/content/uploads/2026/12/Guide-hivernant-2026.pdf#page=52",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1226",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "For personnel assigned to or transiting through TAAF districts or ships, alcohol sales are restricted to designated places and alcohol consumption during service is prohibited unless a competent authority allows an exception. Follow the district or vessel’s current rules.",
+      "scope": "TAAF assigned or transiting personnel, order 2021-126; no rule generalized to every ordinary visitor, no import quota or unsourced event exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Administration des TAAF",
+      "url": "https://taaf.fr/content/uploads/2026/12/Guide-hivernant-2026.pdf#page=30",
+      "checked": "2026-12-22"
     }
   ],
   "TM": [
@@ -29999,6 +32364,39 @@
       "authority": "Tanzania Office of Solicitor General",
       "url": "https://elibrary.osg.go.tz/server/api/core/bitstreams/65958a45-4f4f-4276-b859-2834fade097c/content#page=60",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1239",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before using a satellite phone in Tanzania, consult TCRA about registering the satellite mobile phone and any spectrum authorization. Equipment type approval is not proof of the right to transmit, and a traveller import exemption has not been established.",
+      "scope": "Tanzania satellite mobile phone registration; no general mobile-phone registration or blanket ban on importing devices.",
+      "type": "Scoped official guidance",
+      "authority": "Tanzania Communications Regulatory Authority",
+      "url": "https://tanzanite.tcra.go.tz/services/broadcasting/radio-frequency-spectrum",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1240",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Check local security announcements before traveling during unrest in Tanzania, including intercity journeys. Australian travel advice warns that movement restrictions and military checkpoints may be imposed without notice. Follow current local directions.",
+      "scope": "Tanzania unrest-related movement measures; no current fixed curfew or nationwide order asserted.",
+      "type": "Scoped official advisory",
+      "authority": "Australian DFAT Smartraveller",
+      "url": "https://www.smartraveller.gov.au/destinations/africa/tanzania",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1241",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At tourist facilities in mainland Tanzania, expect operators to record your name, address and prescribed details for lodging, and on covered travel vehicles or vessels. Ask your operator what is required; this is not a personal immigration registration requirement.",
+      "scope": "Mainland Tanzania Tourism Act s30 operator registration/roster; Zanzibar excluded.",
+      "type": "Scoped official guidance",
+      "authority": "Tanzania Office of the Attorney General",
+      "url": "https://www.oag.go.tz/uploads/documents/en-1772105908-THE%20TOURISM%20ACT.pdf",
+      "checked": "2026-12-22"
     }
   ],
   "X-ABK": [
@@ -32390,6 +34788,39 @@
       "authority": "Brussels Airlines",
       "url": "https://www.brusselsairlines.com/bf/en/extra-services/baggage/electronic-devices-and-batteries",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0889",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Before collecting plants, fruit, firewood or other forest products in Burkina Faso, check with the forest authority for permission. The Forest Code recognizes specified traditional collection rights for neighboring communities in classified and protected forests; do not assume those rights extend to visitors.",
+      "scope": "Classified/protected forests and forest products under Forest Code 003-2011/AN Articles 53–57; not general collecting of rocks or other objects.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso Forest Code (CODE/SP government portal)",
+      "url": "https://www.codesp.bf/site/wp-content/uploads/2021/10/loi-n%C2%B0003-2011_an-portant-code-forestier-au-bf-1.pdf#page=11",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0892",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not smoke in covered public indoor or outdoor places or on public transport in Burkina Faso. Follow posted no-smoking signs and ask staff about the applicable rules; an unlisted place should not be assumed exempt.",
+      "scope": "Burkina Faso Decree 2025-0455 on smoking in public places and public transport; tobacco smoking, no separate vaping conclusion.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso National Police Academy official decree",
+      "url": "https://mail.academiedepolice.bf/index.php/telechargement/category/22-tabac?download=230%3Adecret-n-2025-0455-interdiction-de-fumer-dans-les-lieux-public-clos-ou-ouverts-et-des-transports-en-commun-au-burkina-faso#page=3",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0893",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Foreign nationals planning a stay of more than 30 days in Burkina Faso must declare their residence to local police within ten days of arrival under Article 12. If settling or staying over 90 days, check the residence-permit requirement and applicable community-national exemptions.",
+      "scope": "Burkina Faso Law 001-2024/ALT, Article 12; planned stays over 30 days and separate residence-permit condition over 90 days, special diplomatic and community exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso Legislative Assembly",
+      "url": "https://www.an.bf/storage/Loi/HOXQmWKNk2YdMXKFyPnBF6bTrWVsfTVDoigFyRnr.pdf#page=7",
+      "checked": "2026-12-21"
     }
   ],
   "BI": [
@@ -32545,6 +34976,61 @@
       "type": "Scoped official guidance",
       "authority": "Ethiopian Airlines",
       "url": "https://www.ethiopianairlines.com/BI/travel-update",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0895",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave wild birds’ eggs and feathers in place and avoid taking specimens of protected wildlife in Burundi. Ask the relevant protected-area manager before any proposed scientific collecting.",
+      "scope": "Burundi Law 1/10 of 30 May 2011, Articles 5–6; wild birds and species designated threatened, not all natural souvenirs.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi National Assembly",
+      "url": "https://assemblee.bi/wp-content/uploads/2024/01/loi-n%C2%B01_10_du_30_mai_2011.pdf#page=7",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0896",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "Before connecting or operating specialized radio or communications terminals in Burundi, check their ARCT approval and any required registration with the regulator. Ask ARCT about your actual equipment and intended use.",
+      "scope": "Radioelectric equipment and communications terminals under Communications Law arts. 68–70; no ordinary handset or short-term visitor procedure inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Agency for Regulation and Control of Telecommunications",
+      "url": "https://arct.gov.bi/wp-content/uploads/2024/09/LOI_COMMUNICATIONS-ELECTRONIQUES.pdf#page=20",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0897",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Avoid deliberately damaging breeding, resting or other natural habitat of protected animals and protected threatened plants in Burundi. Follow conservation staff directions.",
+      "scope": "Habitat protection for threatened animals and plants specified by Law 1/10 Articles 6–7; not a universal litter or park access rule.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi National Assembly",
+      "url": "https://assemblee.bi/wp-content/uploads/2024/01/loi-n%C2%B01_10_du_30_mai_2011.pdf#page=7",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0898",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "Do not deface, damage or move classified cultural property in Burundi; obtain prior authorization before excavating or prospecting for archaeological objects.",
+      "scope": "Classified cultural property and archaeological prospecting/excavation under the cultural heritage law, not broad export or all historic site access.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Official Bulletin, No. 1/1984",
+      "url": "https://amategeko.gov.bi/wp-content/uploads/2019/12/BOB_No1-1984.pdf#page=11",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0900",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Expect hotels and similar lodging establishments in Burundi to record your identification as a foreign visitor for migration authorities. Provide the required identification at check-in; ask about any private-host arrangements separately.",
+      "scope": "Foreign guests in lodging establishments including hotels and guest houses; Article 51 assigns duty to establishments, not every private host or self-registration.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Official Bulletin No. 11/2021, migration law",
+      "url": "https://amategeko.gov.bi/wp-content/uploads/2022/02/BOB_No11-2021.pdf#page=41",
       "checked": "2026-12-21"
     }
   ],
@@ -32768,6 +35254,28 @@
       "authority": "Belize Department of Civil Aviation",
       "url": "https://civilaviation.gov.bz/index.php/technical-library/aeronautical-information-circulars-aics-and-advisory-circulars-acs/series-a-aics?download=551%3Aa003-2026#page=1",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0910",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check whether your medicine is a controlled drug in Belize and follow the directions of a practitioner authorized under Belize’s rules. Regulation 10(2) allows qualifying possession of Schedule II or III drugs for medical, dental or veterinary administration, subject to its conditions; confirm your specific prescription with authorities.",
+      "scope": "Belize domestic possession under Misuse of Drugs Regulations 10(2); no foreign-prescription recognition or border permission inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Attorney-General’s Ministry, Misuse of Drugs Regulations",
+      "url": "https://agm.gov.bz/uploads/laws/63f5161530204_Cap_103_Misuse_of_Drugs_Regulations_1.pdf",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0911",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Avoid drinking liquor on public roads, streets and sidewalks in Belize. Limited statutory exceptions apply to certain organized public celebrations and container types; do not assume an event makes public drinking lawful.",
+      "scope": "Belize public drinking, Intoxicating Liquor Licensing Act section 44A; not an alcohol import rule, vaping rule or blanket prohibition.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Attorney-General’s Ministry, Intoxicating Liquor Licensing Act",
+      "url": "https://agm.gov.bz/uploads/laws/63d16080a9295_Cap_150_Intoxicating_Liquor_Licensing_Act.pdf#page=40",
+      "checked": "2026-12-21"
     }
   ],
   "CC": [
@@ -32968,6 +35476,50 @@
       "authority": "Therapeutic Goods Administration",
       "url": "https://www.tga.gov.au/resources/guidance/possession-and-supply-exemptions-vaping-goods",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0915",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Carry a sufficient Australian-dollar cash fallback while visiting the Cocos (Keeling) Islands. The Visitor Centre reports ATMs on West Island and Home Island and partial card acceptance, but the Commonwealth travel page still says there are no ATMs; confirm local ATM availability and opening hours before relying on them.",
+      "scope": "Cocos (Keeling) Islands local visitor-service cash advice, not confirmed government ATM availability or payment law.",
+      "type": "Scoped official advisory",
+      "authority": "Cocos Keeling Islands Visitor Centre",
+      "url": "https://cocoskeelingislands.com.au/what-to-know-before-you-come/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0917",
+      "phase": "during_visit",
+      "title": "Traffic, vehicle and road restrictions",
+      "text": "When hiring a car on West Island, follow local posted speed limits and Australian road rules. The local visitor centre lists 30 km/h in the settlement and 50 km/h outside it; confirm any different signs or route conditions.",
+      "scope": "West Island visitor road guidance only, not current Home Island vehicle import or territory-wide uniform speed rules.",
+      "type": "Scoped official advisory",
+      "authority": "Cocos Keeling Islands Visitor Centre",
+      "url": "https://cocoskeelingislands.com.au/what-to-know-before-you-come/car-hire-getting-around/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0918",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "Do not litter on the Cocos (Keeling) Islands. Use designated waste facilities and ask the Shire or accommodation provider about disposal arrangements, especially for unusual or bulky waste.",
+      "scope": "Cocos (Keeling) Islands Shire’s litter enforcement and waste-disposal guidance; not detailed statutory penalties or an assumption of current historic rates.",
+      "type": "Scoped official guidance",
+      "authority": "Shire of Cocos (Keeling) Islands Ranger Services",
+      "url": "https://shire.cc/en/services/ranger.html",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0920",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "On Home Island, respect local Muslim customs by avoiding alcohol in public or outside your accommodation. Ask your host about acceptable arrangements; do not assume the same guidance applies to every island or that it constitutes a statutory possession ban.",
+      "scope": "Home Island visitor etiquette concerning public alcohol use, not legislation, tobacco or vaping restrictions.",
+      "type": "Scoped official advisory",
+      "authority": "Cocos Keeling Islands Visitor Centre",
+      "url": "https://cocoskeelingislands.com.au/travel-tips/what-to-pack-for-cocos-keeling-islands/",
+      "checked": "2026-12-21"
     }
   ],
   "CK": [
@@ -33112,6 +35664,61 @@
       "type": "Scoped official guidance",
       "authority": "Air New Zealand",
       "url": "https://www.airnewzealand.com/restricted-items",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0936",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Leave shells and coral in place at Suwarrow National Park, including dead coral. Do not remove sand, turtle parts or listed wildlife specimens.",
+      "scope": "Suwarrow National Park, 2026 rules only; no restriction conclusion for other Cook Islands sites or specimens.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands National Environment Service",
+      "url": "https://environment.gov.ck/wp-content/uploads/2026/06/NES-Suwarrow-Rules-2026.docx.pdf#page=3",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0937",
+      "phase": "during_visit",
+      "title": "Environmental protection, waste and wildlife",
+      "text": "At Suwarrow National Park, do not litter, dump waste or discharge vessel sewage into the lagoon. Use sunscreen labelled reef-safe or coral-safe; ask the ranger before fishing or setting fires.",
+      "scope": "Suwarrow National Park, 2026 environmental and vessel rules; no Cook Islands-wide obligation implied.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands National Environment Service",
+      "url": "https://environment.gov.ck/wp-content/uploads/2026/06/NES-Suwarrow-Rules-2026.docx.pdf#page=5",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0938",
+      "phase": "during_visit",
+      "title": "Historic site and monument protections",
+      "text": "At Suwarrow National Park, do not alter, damage or take historic artifacts. Ask the ranger or cultural heritage authority before handling any object that might be historic.",
+      "scope": "Historic artifacts at Suwarrow National Park only; not generalized across other islands.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands National Environment Service",
+      "url": "https://environment.gov.ck/wp-content/uploads/2026/06/NES-Suwarrow-Rules-2026.docx.pdf#page=5",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0939",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not smoke or vape at educational and health facilities, government premises, public transport, or designated no-smoking areas in workplaces, public places and food or drink premises.",
+      "scope": "Cook Islands designated smoke-free settings, including activated imitation tobacco products, under the 2024 amendment; no alcohol consumption claim.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands Ministry of Health, Tobacco Products Control Amendment Act 2024",
+      "url": "https://www.health.gov.ck/wp-content/uploads/2024/06/Tobacco-Products-Control-Amendment-2024.pdf#page=7",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0940",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Notify the Principal Immigration Officer promptly of material changes affecting your visa or permit, including a change to your ability to meet applicable funding or sponsorship requirements.",
+      "scope": "Cook Islands visa/permit holders, post-grant notification of material changes; not general visitor accommodation registration.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands Ministry of Foreign Affairs and Immigration",
+      "url": "https://mfai.gov.ck/immigration/faqs/",
       "checked": "2026-12-21"
     }
   ],
@@ -33312,6 +35919,28 @@
       "type": "Scoped official guidance",
       "authority": "Therapeutic Goods Administration, possession and supply exemptions",
       "url": "https://www.tga.gov.au/resources/guidance/possession-and-supply-exemptions-vaping-goods",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0954",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Bring some Australian cash to Christmas Island, particularly if using foreign cards. The tourism association reports no ATM on the island and limited cash withdrawal options; confirm current cash access before relying on card-only payment.",
+      "scope": "Christmas Island visitor payments and banking access; attributed practical guidance, not a legal restriction or service guarantee.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Infrastructure / Christmas Island Tourism Association",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/documents/service-delivery-arrangements-information-kit-indian-ocean-territories-november2024.pdf#page=71",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0957",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Avoid public racially abusive speech or conduct on Christmas Island. Australia’s Racial Discrimination Act applies to external territories, with specific provisions against non-private conduct reasonably likely to offend, insult, humiliate or intimidate on racial or ethnic grounds, subject to statutory exceptions.",
+      "scope": "Christmas Island under federal Racial Discrimination Act §§4, 18C–18D; civil unlawfulness rather than a categorical criminal or religious-speech ban.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A00274/2022-12-13/2022-12-13/text/original/epub/OEBPS/document_1/document_1.html",
       "checked": "2026-12-21"
     }
   ],
@@ -33590,6 +36219,17 @@
       "authority": "TAKS Customs",
       "url": "https://www.taks.fo/en/individuals/customs/duty-free-for-travellers",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0979",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Avoid public or widely disseminated messages that threaten, ridicule or degrade groups on protected grounds, including race, ethnicity, faith, sexual identity or disability. Section 266b of the Faroese Penal Code penalizes such conduct.",
+      "scope": "Faroe Islands Penal Code §266b; public or intended wider dissemination, not a blanket restriction on religious observance or criticism.",
+      "type": "Scoped official guidance",
+      "authority": "Faroese legal register (Lógasavn)",
+      "url": "https://logir.fo/Logtingslogarkunngerd/8-fra-20-02-2024-um-revsing-Revsilogin",
+      "checked": "2026-12-21"
     }
   ],
   "GL": [
@@ -33836,6 +36476,17 @@
       "authority": "wildlife.gov.my",
       "url": "https://www.wildlife.gov.my/en/pelesenan/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-1118",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Before arranging boat travel, fishing or diving in eastern Sabah, confirm the current coastal water curfew and police permissions. Australian consular guidance reports a 6 pm to 6 am water-travel curfew in six coastal districts and daylight permit requirements off Lahad Datu and Sandakan. Follow current police orders and operator advice.",
+      "scope": "Eastern Sabah coastal water travel only, advisory describes reported curfew hours; not a general land or nationwide curfew.",
+      "type": "Scoped official advisory",
+      "authority": "Australian DFAT Smartraveller",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/malaysia",
+      "checked": "2026-12-22"
     }
   ],
   "TH": [
