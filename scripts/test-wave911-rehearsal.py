@@ -147,7 +147,8 @@ def exercise(browser, base):
         page.goto(url+"#country="+code)
         card = page.locator('[data-evidence="s19-prioritized-'+key+'"]')
         expect(card).to_have_count(1)
-        expect(card).to_contain_text(phrase)
+        card.evaluate("e => { for(let p=e.parentElement;p;p=p.parentElement) if(p.tagName==='DETAILS') p.open=true; }")
+        expect(card.locator("xpath=ancestor::article[1]")).to_contain_text(phrase)
         expect(card.locator('a')).to_have_attribute('href','https://uscode.house.gov/us/usc/t54/subtitleI-divisionA-chapter1009.html')
     print("Guam and American Memorial Park photography cards verified")
     # Verify an existing source-linked, route-scoped entry in both apps.
