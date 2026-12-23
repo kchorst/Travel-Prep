@@ -1,0 +1,79 @@
+name: Zimbabwe currency correction staged cross-app regression
+on:
+  push:
+    branches: [s19-zimbabwe-correction-20261223]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: 0b8f390c5e8aa63c053652a504645968e18dac8f
+          path: baseline
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 233e144bd32eadc232e50c746f2a24d31629083c
+          path: visa
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and validate Travel-Prep
+        run: |
+          for dir in baseline .; do
+            (
+              cd "$dir"
+              npm ci
+              npm run build:css
+              node scripts/build-data-shards.mjs
+              node scripts/validate-data-shards.mjs
+              node scripts/prepare-pages-artifact.mjs
+            )
+          done
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          python scripts/test-first-scan-alerts.py
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+      - name: Validate VisaBrowser
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Travel-Prep upgrade, rollback, Croatia, mobile, desktop and offline
+        run: |
+          PRODUCTION_ROOT=baseline/dist VISA_ROOT=visa/site python -u scripts/test-zimbabwe-rehearsal.py
+          PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py
+          python -m http.server 8611 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server"' EXIT
+          PREVIEW_URL=http://127.0.0.1:8611/ python -u scripts/test-pages.py
+      - name: VisaBrowser acceptance
+        working-directory: visa
+        run: python -u tests/browser_acceptance.py
+
+      - name: Upload review screenshots
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: interim-browser-review
+          path: release-evidence/*.png
+          if-no-files-found: warn

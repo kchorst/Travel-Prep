@@ -1,12 +1,12 @@
 # TravelPrep
 
-[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.7.md)
+[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.8.md)
 
 Choose from 275 destinations. Read guidance by topic, build a trip from 196 full profiles and save it for offline use. The other 79 destinations show available guidance with a limited coverage label.
 
-## What's new in v1.3.7
+## What's new in v1.3.8
 
-Adds 188 scoped traveler advisories across 123 destinations from S19 Waves 15–18. All 1,993 initial checks have now been reviewed; 787 unresolved or protected cases remain tracked separately. Existing evidence is preserved. This is not comprehensive legal verification. See [release notes](docs/Release-Notes-v1.3.7.md).
+Corrects the superseded Zimbabwe outbound currency advisory using the newer Zimbabwe Revenue Authority guidance and the Reserve Bank of Zimbabwe’s 2026 guidelines. The general threshold without authorization is US$2,000 equivalent, subject to applicable conditions; documented nonresident re-export is not automatic. Existing advisory IDs, all other records and the visa dataset are unchanged. See [release notes](docs/Release-Notes-v1.3.8.md).
 
 ## What's new in v1.3.0
 
@@ -14,7 +14,7 @@ One destination selector now brings together practical advice, restrictions and 
 
 American Samoa, Croatia and Japan also have selected priority checks. Read the full guidance for other conditions and exceptions. Open [VisaBrowser](https://kchorst.github.io/VisaBrowser/) for passport-specific checks.
 
-Returning users can reload online, check for **v1.3.7**, then choose **Update available** or **Save offline**. Wait for the saved profile count before disconnecting.
+Returning users can reload online, check for **v1.3.8**, then choose **Update available** or **Save offline**. Wait for the saved profile count before disconnecting.
 
 Travel information can change. Verify current entry, health, safety, transportation, and other time-sensitive details with official sources before travel. A profile marked complete means it meets this project's data-coverage checks; it is not a guarantee that every fact or external link is current.
 

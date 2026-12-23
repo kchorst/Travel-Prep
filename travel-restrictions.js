@@ -26354,12 +26354,12 @@ globalThis.travelRestrictions = {
       "id": "stage-20261202-round4-zw-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Zimbabwe Revenue Authority lists a US$10,000 equivalent outbound foreign-currency and gold-coin threshold without authorization. Nonresidents seeking to re-export larger balances should retain the arrival declaration and check permission with Customs.",
-      "scope": "Zimbabwe, outbound foreign currency or gold coins.",
+      "text": "Before leaving Zimbabwe, confirm the cash and currency rules with Customs. The general outbound foreign-currency threshold without authorization was reduced in 2024 to US$2,000 or equivalent, including gold coins. Nonresidents carrying more may be permitted to re-export the amount or unused balance declared on arrival; retain the original processed declaration and confirm permission. Zimbabwean residents require RBZ authorization above the relevant threshold.",
+      "scope": "Zimbabwe outbound accompanied currency and gold coins; distinction by residency and documented re-export, not nationality.",
       "type": "Sourced travel guidance",
-      "authority": "Zimbabwe Revenue Authority",
-      "url": "https://www.zimra.co.zw/news/22-taxmans-corner/2196-importation-and-exportation-of-currency-by-travellers-2",
-      "checked": "2026-12-02"
+      "authority": "Zimbabwe Revenue Authority, updated currency guidance (SI 166 of 2024)",
+      "url": "https://www.zimra.co.zw/profile/2014-importation-and-exportation-of-currency-by-travellers",
+      "checked": "2026-12-23"
     },
     {
       "id": "stage-20261202-round4-zw-during_visit-environment",
