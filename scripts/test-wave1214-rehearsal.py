@@ -192,6 +192,7 @@ def exercise(browser, base):
     context.set_offline(True)
     page.reload()
     saved(page,False)
+    expect(page.locator("#app-version")).to_have_text("v1.3.5")
     assert visa.evaluate("JSON.parse(localStorage.getItem('visabrowser.v1')).passengers.length")==3
     assert not errors,errors
     print("Rollback restored production offline with trip and traveler storage intact")
