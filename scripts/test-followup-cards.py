@@ -11,6 +11,8 @@ def serve(directory):
   try:yield f'http://127.0.0.1:{server.server_port}/'
   finally:server.shutdown();t.join()
 (root/'release-evidence').mkdir(exist_ok=True)
+places=json.loads((root/'visa/site/data/places.json').read_text())
+places.update({'CD':'Congo (Democratic Republic of the Congo)','CG':'Congo (Republic of the Congo)'})
 results=[]
 with serve(root/'dist') as tp,serve(root/'visa/site') as vb,sync_playwright() as p:
  browser=p.chromium.launch()
@@ -42,12 +44,20 @@ with serve(root/'dist') as tp,serve(root/'visa/site') as vb,sync_playwright() as
      form.get_by_label('Traveler name or initials').fill('Visitor')
      form.get_by_label('Passport country').select_option('US')
      form.get_by_role('button',name='Save first traveler').click()
+    # Identical regional advisories occur across several destinations. Wait for
+    # the requested screen's final render, not a matching card on the previous screen.
+    expect(page.get_by_role('heading',level=1,name=places[code],exact=True)).to_be_visible()
+    expect(page.locator('main')).to_have_attribute('aria-busy','false')
     locator=page.locator('details li').filter(has_text=r['text'])
     expect(locator).to_have_count(1)
     expect(locator).to_contain_text(r['scope'])
     expect(locator.locator('a')).to_have_attribute('href',r['url'])
    # Expand all ancestors to confirm the evidence is user-accessible, not just in JS.
-   locator.evaluate('(el)=>{while(el){if(el.tagName==="DETAILS")el.open=true;el=el.parentElement}}')
+   if app=='VB':
+    section=locator.locator('xpath=ancestor::details[1]')
+    if not section.evaluate('el=>el.open'): section.locator('summary').click()
+   else:
+    locator.evaluate('(el)=>{while(el){if(el.tagName==="DETAILS")el.open=true;el=el.parentElement}}')
    expect(locator).to_be_visible()
    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(app,code)
    results.append({'app':app,'code':code,'id':r['id'],'source_visible':True})
