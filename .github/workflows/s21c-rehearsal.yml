@@ -1,0 +1,89 @@
+name: S21C isolated candidate rehearsal
+on:
+  push:
+    branches: [s21c-rehearsal-20261227]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: 78616e2c1e0e57508a69e260b1aebc6cb299709f
+          path: baseline
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 2de07ef0cff7b5ab0a5522377415804101867fbc
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay pinned exact reviewed candidate and bump test versions
+        run: |
+          python research/s21c/prepare.py
+          test "$(git hash-object first-scan-alerts.js)" = c404d851644de52dc9b67aa9064f4f29dbb950fd
+          test "$(git hash-object travel-restrictions.js)" = 83c431a0163e9f993fcc2c9c1ad9fb3e6759112c
+          test "$(git hash-object travel-restrictions-update.js)" = 7f783231c49112b89fdb118e5f8afa2271df09e4
+          test "$(git hash-object visa/site/travel-restrictions-update.js)" = 0df1e6ecbd6fc678c998221c7218c2aae660e5bc
+      - name: Build and validate Travel-Prep
+        run: |
+          for dir in baseline .; do
+            (cd "$dir"; npm ci; npm run build:css; node scripts/build-data-shards.mjs; node scripts/validate-data-shards.mjs; node scripts/prepare-pages-artifact.mjs)
+          done
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          python scripts/test-first-scan-alerts.py
+          mkdir -p release-evidence
+          cp data/index.json release-evidence/s21c-data-index.json
+          cp research/s10-coverage.csv release-evidence/s21c-coverage.csv
+          cp research/s10-review.csv release-evidence/s21c-review.csv
+          git diff -- research/s10-coverage.csv research/s10-review.csv data/index.json > release-evidence/s21c-generated.patch
+      - name: Validate VisaBrowser with unchanged passport snapshot
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Browser regressions and S21C scoped cards
+        run: |
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py
+          PRODUCTION_ROOT=baseline/dist VISA_ROOT=visa/site python -u scripts/test-s21c-rehearsal.py
+          PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py
+          python -m http.server 8611 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server"' EXIT
+          PREVIEW_URL=http://127.0.0.1:8611/ python -u scripts/test-pages.py
+      - name: VisaBrowser browser acceptance
+        working-directory: visa
+        run: python -u tests/browser_acceptance.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s21c-rehearsal-evidence
+          path: release-evidence/
+          if-no-files-found: warn
