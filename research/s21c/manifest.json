@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-27",
+  "status": "review_only_candidate_not_applied",
+  "refs": {
+    "Travel-Prep": "78616e2c1e0e57508a69e260b1aebc6cb299709f",
+    "VisaBrowser": "2de07ef0cff7b5ab0a5522377415804101867fbc"
+  },
+  "sources": {
+    "Travel-Prep": {
+      "travel-restrictions.js": "85bb5064519bc40c0607120948c1d87cf3703694",
+      "travel-restrictions-update.js": "055401ca33e7167375e79e71cb7ef986bfce21ea",
+      "first-scan-alerts.js": "29732d42ac8f729f23b3b6374d9fa4e83fdb286e"
+    },
+    "VisaBrowser": {
+      "site/travel-restrictions.js": "ff719cb9662048ac648bfc6c2f765dd697233e53",
+      "site/travel-restrictions-update.js": "87291342f9dbc6d50abb32f540b14e3cff670e1d",
+      "site/first-scan-alerts.js": "6e4ce4808d008e3011c9ddf3e42412025f0908b4"
+    }
+  },
+  "replacements": [
+    {
+      "repo": "Travel-Prep",
+      "file": "first-scan-alerts.js",
+      "code": "SG",
+      "block": null,
+      "before": {
+        "id": "prior-f6f9a21c4b26659b",
+        "phase": "during_visit",
+        "category": "Drone registration, pilot credentials, operational permits and no-fly areas",
+        "text": "Singapore requires registration of unmanned aircraft weighing more than 250g; tourists without Singpass can apply for UAPass, which CAAS says takes five working days.",
+        "scope": "Singapore national civil aviation; drone import separately unverified",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Civil Aviation Authority of Singapore",
+        "url": "https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/",
+        "checked": ""
+      },
+      "after": {
+        "id": "prior-f6f9a21c4b26659b",
+        "phase": "during_visit",
+        "category": "Drone registration, pilot credentials, operational permits and no-fly areas",
+        "text": "Singapore requires registration of unmanned aircraft weighing more than 250g, except aircraft used exclusively for light shows under a Class 1 Activity Permit; tourists without Singpass can apply for UAPass, which CAAS says takes five working days.",
+        "scope": "Singapore national civil aviation; drone import separately unverified",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Civil Aviation Authority of Singapore",
+        "url": "https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/",
+        "checked": "2026-12-27"
+      },
+      "reason": "CAAS current source: scope exemption; UAPass account access is not flight permission."
+    },
+    {
+      "repo": "Travel-Prep",
+      "file": "first-scan-alerts.js",
+      "code": "SG",
+      "block": null,
+      "before": {
+        "id": "sg-caas-registration-recheck-SG",
+        "phase": "during_visit",
+        "category": "Drone registration, pilot credentials, operational permits and no-fly areas",
+        "text": "Current CAAS guidance confirms registration for unmanned aircraft over 250 g and gives overseas users without Singpass a UAPass process taking five working days.",
+        "scope": "Singapore; registration and access to the visitor operator account process",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Civil Aviation Authority of Singapore",
+        "url": "https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/",
+        "checked": "2026-11-22"
+      },
+      "after": {
+        "id": "sg-caas-registration-recheck-SG",
+        "phase": "during_visit",
+        "category": "Drone registration, pilot credentials, operational permits and no-fly areas",
+        "text": "Current CAAS guidance confirms registration for unmanned aircraft over 250 g, except aircraft used exclusively for light shows under a Class 1 Activity Permit, and gives overseas users without Singpass a UAPass process taking five working days.",
+        "scope": "Singapore; registration and access to the visitor operator account process",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Civil Aviation Authority of Singapore",
+        "url": "https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/",
+        "checked": "2026-12-27"
+      },
+      "reason": "CAAS current source: scope exemption; UAPass account access is not flight permission."
+    },
+    {
+      "repo": "Travel-Prep",
+      "file": "travel-restrictions.js",
+      "code": "TR",
+      "block": null,
+      "before": {
+        "id": "s1-hakkari-permit-TR",
+        "phase": "before_go",
+        "title": "Access to parts of Hakkari",
+        "text": "UK travel guidance reports that permission from the local governor is required to visit certain areas of Hakkari near the Iranian and Iraqi borders.",
+        "scope": "Hakkari Province; limited border zones",
+        "type": "Government travel advisory",
+        "authority": "UK FCDO",
+        "url": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks",
+        "checked": "2026-11-23"
+      },
+      "after": {
+        "id": "s1-hakkari-permit-TR",
+        "phase": "before_go",
+        "title": "Regional and protected area authorizations",
+        "text": "UK travel guidance reports that permission from the local governor is required to visit certain areas of Hakkari near the Iranian and Iraqi borders.",
+        "scope": "Hakkari Province; limited border zones",
+        "type": "Government travel advisory",
+        "authority": "UK FCDO",
+        "url": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks",
+        "checked": "2026-11-23"
+      },
+      "reason": "Restore canonical AREA_PERMITS mapping. Recheck display, preserve separate provincial movement orders and historical date."
+    },
+    {
+      "repo": "Travel-Prep",
+      "file": "travel-restrictions.js",
+      "code": "NR",
+      "block": null,
+      "before": {
+        "id": "followup-20261204-nr-during_visit-medicine_possession",
+        "phase": "during_visit",
+        "title": "Prescribed controlled medicines in Nauru",
+        "text": "Nauru allows possession of the quantity of a controlled medicine lawfully prescribed or provided to treat the person possessing it or someone in their care. Check current declaration and carriage rules separately if crossing the border.",
+        "scope": "Nauru, possession for lawful medical treatment under section 14(3)",
+        "type": "Legal requirement",
+        "authority": "Nauru Illicit Drugs Control Act 2004",
+        "url": "https://nauru.tradeportal.org/media/Illicit%20Drugs%20Control%20Act%202004.pdf#page=8",
+        "checked": "2026-12-04"
+      },
+      "after": {
+        "id": "followup-20261204-nr-during_visit-medicine_possession",
+        "phase": "during_visit",
+        "title": "Medicines and substances while visiting",
+        "text": "Nauru allows possession of the quantity of a controlled medicine lawfully prescribed or provided to treat the person possessing it or someone in their care. Check current declaration and carriage rules separately if crossing the border.",
+        "scope": "Nauru, possession for lawful medical treatment under section 14(3)",
+        "type": "Legal requirement",
+        "authority": "Nauru Illicit Drugs Control Act 2004, current Service 6 consolidation, section 14(3)",
+        "url": "https://ronlaw.gov.nr/assets/docs/acts/2004/Illicit%20Drugs%20Control%20Act%202004_serv6.pdf#page=13",
+        "checked": "2026-12-27"
+      },
+      "reason": "Restore MEDICINE_POSSESSION, current source confirms existing scoped text."
+    },
+    {
+      "repo": "Travel-Prep",
+      "file": "travel-restrictions-update.js",
+      "code": "NR",
+      "block": "additions",
+      "before": {
+        "id": "review-20261213-rh-nr-during_visit-medicine_possession",
+        "phase": "during_visit",
+        "title": "Medicines and substances while visiting",
+        "text": "Nauru's Illicit Drugs Control Act allows possession of a lawfully prescribed or supplied drug for treatment, subject to its conditions. The traveler exception at entry, departure or transit generally covers up to one month's treatment.",
+        "scope": "Nauru statutory traveler exception for qualifying controlled drugs",
+        "type": "Sourced travel guidance",
+        "authority": "Nauru Trade Portal",
+        "url": "https://nauru.tradeportal.org/media/Illicit%20Drugs%20Control%20Act%202004.pdf#page=8",
+        "checked": "2026-12-13"
+      },
+      "after": {
+        "id": "review-20261213-rh-nr-during_visit-medicine_possession",
+        "phase": "during_visit",
+        "title": "Medicines and substances while visiting",
+        "text": "Nauru’s Illicit Drugs Control Act allows possession of a lawfully prescribed or supplied drug for medical treatment, subject to section 14(3). The separate section 13 traveler exemption covers qualifying drugs for up to one month of treatment; travelers entering or transiting Nauru with such drugs must declare them to Customs on arrival. Confirm the substance, prescription recognition and declaration procedure before traveling.",
+        "scope": "Nauru; conditional lawful possession under section 14(3) and separate statutory border exception under section 13 for qualifying drugs. No blanket import clearance.",
+        "type": "Sourced travel guidance",
+        "authority": "Nauru Illicit Drugs Control Act 2004, current Service 6 consolidation, sections 13–14",
+        "url": "https://ronlaw.gov.nr/assets/docs/acts/2004/Illicit%20Drugs%20Control%20Act%202004_serv6.pdf#page=12",
+        "checked": "2026-12-27"
+      },
+      "reason": "2024 amendment replaced superseded greater-quantity permission with arrival declaration; newer consolidation includes 2026 amendments."
+    }
+  ],
+  "additions": [
+    {
+      "repo": "Travel-Prep",
+      "file": "travel-restrictions-update.js",
+      "code": "MY",
+      "record": {
+        "id": "s21b-20261227-my-before_go-health-yellow-fever",
+        "phase": "before_go",
+        "title": "Vaccinations, disease certificates, insurance",
+        "text": "Malaysia’s Immigration Department requires travelers arriving from countries at risk of yellow fever to present a vaccination certificate. Check the current Ministry of Health country list and confirm whether your transit stops or any age or medical exemptions affect the requirement before departure.",
+        "scope": "Malaysia arrivals with relevant travel history; not a universal vaccination requirement. Current risk-country list, precise transit threshold and exemptions not verified.",
+        "type": "Scoped official advisory",
+        "authority": "Malaysia Immigration Department, visa requirement by country, section 4",
+        "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+        "checked": "2026-12-27"
+      },
+      "reason": "Destination-primary border-related guidance; no changes to passport eligibility."
+    },
+    {
+      "repo": "Travel-Prep",
+      "file": "travel-restrictions-update.js",
+      "code": "NR",
+      "record": {
+        "id": "s21b-20261227-nr-before_go-medicine-customs",
+        "phase": "before_go",
+        "title": "Medicine, controlled substances, prescriptions",
+        "text": "If carrying a medicine classed as an illicit drug under Nauru’s Illicit Drugs Control Act, the traveler exemption applies to qualifying drugs lawfully prescribed by a health practitioner for treatment of you or a person under your care or supervision, up to one month of treatment. Travelers entering or transiting Nauru with such drugs must declare them to Customs on arrival. Confirm the qualifying medicine, prescription recognition and declaration procedure before travel.",
+        "scope": "Nauru statutory traveler exemption under section 13; not blanket import clearance, no assertion of automatic foreign-prescription recognition or greater-quantity permission.",
+        "type": "Scoped official advisory",
+        "authority": "Nauru Illicit Drugs Control Act 2004, current Service 6 consolidation, section 13",
+        "url": "https://ronlaw.gov.nr/assets/docs/acts/2004/Illicit%20Drugs%20Control%20Act%202004_serv6.pdf#page=12",
+        "checked": "2026-12-27"
+      },
+      "reason": "Destination-primary border-related guidance; no changes to passport eligibility."
+    },
+    {
+      "repo": "VisaBrowser",
+      "file": "site/travel-restrictions-update.js",
+      "code": "MY",
+      "record": {
+        "id": "s21b-20261227-my-before_go-health-yellow-fever",
+        "phase": "before_go",
+        "title": "Vaccinations, disease certificates, insurance",
+        "text": "Malaysia’s Immigration Department requires travelers arriving from countries at risk of yellow fever to present a vaccination certificate. Check the current Ministry of Health country list and confirm whether your transit stops or any age or medical exemptions affect the requirement before departure.",
+        "scope": "Malaysia arrivals with relevant travel history; not a universal vaccination requirement. Current risk-country list, precise transit threshold and exemptions not verified.",
+        "type": "Scoped official advisory",
+        "authority": "Malaysia Immigration Department, visa requirement by country, section 4",
+        "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+        "checked": "2026-12-27"
+      },
+      "reason": "Destination-primary border-related guidance; no changes to passport eligibility."
+    },
+    {
+      "repo": "VisaBrowser",
+      "file": "site/travel-restrictions-update.js",
+      "code": "NR",
+      "record": {
+        "id": "s21b-20261227-nr-before_go-medicine-customs",
+        "phase": "before_go",
+        "title": "Medicine, controlled substances, prescriptions",
+        "text": "If carrying a medicine classed as an illicit drug under Nauru’s Illicit Drugs Control Act, the traveler exemption applies to qualifying drugs lawfully prescribed by a health practitioner for treatment of you or a person under your care or supervision, up to one month of treatment. Travelers entering or transiting Nauru with such drugs must declare them to Customs on arrival. Confirm the qualifying medicine, prescription recognition and declaration procedure before travel.",
+        "scope": "Nauru statutory traveler exemption under section 13; not blanket import clearance, no assertion of automatic foreign-prescription recognition or greater-quantity permission.",
+        "type": "Scoped official advisory",
+        "authority": "Nauru Illicit Drugs Control Act 2004, current Service 6 consolidation, section 13",
+        "url": "https://ronlaw.gov.nr/assets/docs/acts/2004/Illicit%20Drugs%20Control%20Act%202004_serv6.pdf#page=12",
+        "checked": "2026-12-27"
+      },
+      "reason": "Destination-primary border-related guidance; no changes to passport eligibility."
+    }
+  ],
+  "holds": [
+    {
+      "code": "SB",
+      "id": "pending-20261204-r2-sb-during_visit-photos",
+      "action": "Retain existing record, ENTRY_DOCUMENTS access and PHOTOS discovery; current direct page unavailable, no general tourist photography rule. Test cross-topic behavior before changing."
+    }
+  ]
+}

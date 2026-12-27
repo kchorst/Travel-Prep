@@ -775,7 +775,6 @@
 "SG","MEDICINE","alerts","prior-fc0f7acd5840adb4","official_government_secondary_scope_review"
 "SG","DRIVING_DOCS","alerts","firstscan-20261123-SG-driving-docs","research prompt + government_source_lead"
 "SG","CLOTHING_CONDUCT","alerts","firstscan-20261123-SG-dress","research prompt + government_source_lead"
-"SG","DRONE_OPERATION","alerts","prior-f6f9a21c4b26659b","missing date"
 "SG","DRONE_OPERATION","alerts","prior-e7936c92a18a4494","missing date"
 "SX","HEALTH","alerts","world-c068a7495a16914d","government_source_lead"
 "SX","MEDICINE","restrictions","next-20261205-sx-before_go-medicine","check applicability"

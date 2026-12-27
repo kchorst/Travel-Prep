@@ -46,7 +46,12 @@ for (const row of [...destinations, {...globalAviation, code: "GLOBAL-AVIATION"}
   }
   assert.equal(originals.size, 0);
 }
-assert.equal(labels.size, topics.reduce((n,t) => n + 1 + t.titles.length, 0));
+const retired = ["Access to parts of Hakkari", "Prescribed controlled medicines in Nauru"];
+for (const label of retired) {
+  assert(topics.some(t => t.titles.includes(label)), label + " alias lost");
+  assert(!labels.has(label), label + " remains in current records");
+}
+assert.equal(labels.size, topics.reduce((n,t) => n + 1 + t.titles.length, 0) - retired.length);
 assert.equal(totals.records, Object.values(firstScanTravelAlerts.notes).flat().length +
   Object.values(travelRestrictions).flat().length);
 assert.equal(totals.records - totals.items, reasons["shared statement"]);
