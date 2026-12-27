@@ -10,6 +10,8 @@ visa=Path(sys.argv[1]).resolve()
 sys.path.insert(0,str(visa/'tests'))
 from browser_acceptance import add_traveler, QuietHandler
 manifest=json.loads((root/'research/first-scan/visa-reviewed-overrides.json').read_text())
+places=json.loads((visa/'site/data/places.json').read_text())
+places.update({'CD':'Congo (Democratic Republic of the Congo)','CG':'Congo (Republic of the Congo)'})
 groups={}
 for c in manifest['candidates']: groups.setdefault(c['code'],[]).append(c['after'])
 with ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(visa/'site'))) as server, sync_playwright() as pw:
@@ -21,7 +23,9 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(visa
     page.goto(base); add_traveler(page,'Review traveler','US')
     count=0
     for code,notes in groups.items():
-        page.goto(base+'#country='+code)
+        page.goto(base+'?review='+code+'#country='+code)
+        expect(page.get_by_role('heading',level=1,name=places[code],exact=True)).to_be_visible(timeout=20000)
+        expect(page.locator('main')).to_have_attribute('aria-busy','false')
         summary=page.locator('details summary').filter(has_text='Preliminary passport and visa checks (')
         expect(summary).to_be_visible(timeout=20000)
         details=summary.locator('..')
@@ -34,6 +38,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(visa
             expect(card).to_contain_text(n['scope'])
             expect(card).to_contain_text('Checked '+n['checked'])
             count+=1
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),code
         print(f'PASS {code} {len(notes)} reviewed cards',flush=True)
     assert count==len(manifest['candidates']) and not errors,errors
     browser.close()
