@@ -50,12 +50,15 @@ jobs:
           node scripts/test-destination-index.mjs
           node scripts/test-travel-topics.mjs
           node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs --report
           node scripts/test-coverage.mjs
           python scripts/test-first-scan-alerts.py
           mkdir -p release-evidence
           cp data/index.json release-evidence/s21c-data-index.json
           cp research/s10-coverage.csv release-evidence/s21c-coverage.csv
           cp research/s10-review.csv release-evidence/s21c-review.csv
+          cp research/first-scan/findings.csv release-evidence/s21c-first-scan-findings.csv
+          cp scripts/test-travel-topics.mjs release-evidence/s21c-topic-test.mjs
           git diff -- research/s10-coverage.csv research/s10-review.csv data/index.json > release-evidence/s21c-generated.patch
       - name: Validate VisaBrowser with unchanged passport snapshot
         working-directory: visa

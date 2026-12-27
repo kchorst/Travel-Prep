@@ -20,22 +20,14 @@ with serve(root/'dist') as tp,serve(root/'visa/site') as vb,sync_playwright() as
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.goto(base+'#country='+code)
   if app=='Travel-Prep':
-   # Alert presentation may use an evidence ID or a preliminary-card wrapper.
    locator=page.locator('[data-evidence="'+r['id']+'"]')
-   if item['file']=='first-scan-alerts.js':
-    page.get_by_text(r['text'],exact=False).first.wait_for(state='attached')
-    locator=page.get_by_text(r['text'],exact=False).first
-    locator.evaluate('(el)=>{while(el){if(el.tagName==="DETAILS")el.open=true;el=el.parentElement}}')
-    expect(locator).to_be_visible()
-    assert page.locator('a[href="'+r['url']+'"]').count()>=1
-   else:
-    expect(locator).to_have_count(1)
-    article=locator.locator('xpath=ancestor::article[1]')
-    expect(article).to_contain_text(r['text'])
-    expect(article).to_contain_text(r['scope'])
-    expect(locator.locator('a')).to_have_attribute('href',r['url'])
-    locator.evaluate('(el)=>{while(el){if(el.tagName==="DETAILS")el.open=true;el=el.parentElement}}')
-    expect(locator).to_be_visible()
+   expect(locator).to_have_count(1)
+   article=locator.locator('xpath=ancestor::article[1]')
+   expect(article).to_contain_text(r['text'])
+   expect(article).to_contain_text(r['scope'])
+   expect(locator.locator('a')).to_have_attribute('href',r['url'])
+   locator.evaluate('(el)=>{while(el){if(el.tagName==="DETAILS")el.open=true;el=el.parentElement}}')
+   expect(locator).to_be_visible()
   else:
    form=page.get_by_role('form',name='First traveler details')
    locator=page.locator('details li').filter(has_text=r['text'])
