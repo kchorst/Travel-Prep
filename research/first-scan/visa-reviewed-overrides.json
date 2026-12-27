@@ -3271,6 +3271,40 @@
       },
       "matched_tp_text": "A yellow-fever vaccination certificate may be required for entry or onward travel; check visa, origin and transit requirements.",
       "source_review": "Direct destination authority yellow-fever page lines 12–23, 35–41 confirms travel from risk countries, international certificate, transit under 12 hours exemption and group-specific health considerations. WHO 2022 country table lines 79–82 lists ages 1–50; TravelHealthPro lists 1–60, so no precise age cutoffs asserted. Source resolves direction (inbound risk-origin rather than Honduras local risk), but follow-up exact age and medical exceptions remains warranted. No blanket certificate requirement."
+    },
+    {
+      "code": "KR",
+      "id": "kr-keta-temporary-waiver-KR",
+      "review_type": "source_supersession",
+      "before": {
+        "id": "kr-keta-temporary-waiver-KR",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "The Ministry of Justice extended its K-ETA temporary exemption for the already designated eligible passport holders through 31 December 2026, Korean time. Eligible travelers may still apply voluntarily.",
+        "scope": "South Korea; temporary waiver for participating passports only",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Republic of Korea Ministry of Justice, K-ETA",
+        "url": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=299707&esntlPnotiMtYn=Y&locale=EN",
+        "checked": "2026-11-22"
+      },
+      "after": {
+        "id": "kr-keta-temporary-waiver-KR",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "South Korea extended its temporary K-ETA exemption for the same already eligible passport groups through December 31, 2027, Korea time. Eligible travelers may still apply voluntarily for K-ETA; existing approvals remain valid until their expiry.",
+        "scope": "South Korea; temporary waiver for participating passports only",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Embassy of the Republic of Korea to Canada, Ministry of Justice extension notice",
+        "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822",
+        "checked": "2026-12-27"
+      },
+      "supersedes_url": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=299707&esntlPnotiMtYn=Y&locale=EN",
+      "source_published": "2026-11-24",
+      "matched_base_id": "next-20261205-r3-kr-before_go-entry_documents",
+      "scope": "Same passport groups previously eligible; Korean time. Not a change to passport rules.",
+      "source_review": "Direct Korean Embassy browser notice dated 2026-11-24 confirms continuation through Dec 31 2027 KST, same currently exempt groups, optional application and existing approvals valid until expiration. Korea Immigration notice 332884 corroborated by index; direct retrieval failed. Historical source row retained. Both apps already show updated base note."
     }
   ]
 }

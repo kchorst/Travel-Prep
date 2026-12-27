@@ -44,6 +44,28 @@ with tempfile.TemporaryDirectory() as tmp:
     o.write_text(json.dumps(bad)); assert 'Stale reviewed override' in run(False).stderr
     bad=json.loads(saved); bad['candidates'][0]['after']['scope']+=' changed'
     o.write_text(json.dumps(bad)); assert 'changes status/scope/routing' in run(False).stderr
+    supersessions = [x for x in reviewed if x.get('review_type') == 'source_supersession']
+    assert len(supersessions) == 1
+    kr = supersessions[0]
+    assert kr['code'] == 'KR' and kr['id'] == 'kr-keta-temporary-waiver-KR'
+    assert '31 December 2026' in kr['before']['text']
+    assert 'December 31, 2027' in kr['after']['text']
+    for field, value, error in (
+        ('review_type', 'generic_wording', 'Stale reviewed override'),
+        ('supersedes_url', 'https://example.invalid/', 'Invalid source supersession'),
+        ('source_published', '2026-11-21', 'Invalid source supersession date'),
+        ('source_published', '2027-01-01', 'Invalid source supersession date'),
+        ('matched_base_id', '', 'Invalid source supersession'),
+    ):
+        bad=json.loads(saved)
+        item=next(x for x in bad['candidates'] if x['id'] == kr['id'])
+        item[field]=value
+        o.write_text(json.dumps(bad))
+        assert error in run(False).stderr
+    bad=json.loads(saved)
+    item=next(x for x in bad['candidates'] if x['id'] == kr['id'])
+    item['after']['scope'] += ' changed'
+    o.write_text(json.dumps(bad)); assert 'changes status/scope/routing' in run(False).stderr
     bad=json.loads(saved); bad['candidates'].append(bad['candidates'][0])
     o.write_text(json.dumps(bad)); assert 'Duplicate reviewed override' in run(False).stderr
 print(f'PASS exact {len(reviewed)} changes, 497 VB records, unchanged TP, source scope and routing, fail-closed stale/duplicate/altered scope')
