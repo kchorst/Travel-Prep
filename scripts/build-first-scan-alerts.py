@@ -32,6 +32,23 @@ if len(set(ids)) != len(ids):
 travel = {"destinations": destinations, "notes": {}}
 visa = {"destinations": destinations, "notes": {}}
 visa_terms = re.compile(r"\b(?:visa|visas|evisa|e-visa|etias|k-eta|entry authori[sz]ation)\b", re.I)
+# Explicit source-reviewed overrides for existing VisaBrowser preliminary checks.
+# Keep Travel-Prep's underlying evidence and routing intact. A stale override
+# must fail closed instead of silently attaching old evidence to changed data.
+override_file = root / "research" / "first-scan" / "visa-reviewed-overrides.json"
+reviewed = {}
+if override_file.exists():
+    payload = json.loads(override_file.read_text(encoding="utf-8"))
+    if payload.get("schema_version") != 1:
+        raise ValueError("Unsupported reviewed override schema")
+    for review in payload["candidates"]:
+        key = (review["code"], review["id"])
+        if key in reviewed:
+            raise ValueError(f"Duplicate reviewed override: {key}")
+        reviewed[key] = review
+used_overrides = set()
+generic_visa_text = ("Check passport, visa or entry-permission documentation and conditions "
+                     "with the cited authority; other travel requirements may also apply.")
 classified = set()
 for row in findings:
     did = row["destination_id"]
@@ -65,10 +82,30 @@ for row in findings:
     if visa_related:
         visa_note = note.copy()
         if not entry or row["proposed_app"] == "both_review":
-            visa_note["text"] = ("Check passport, visa or entry-permission documentation and conditions "
-                                 "with the cited authority; other travel requirements may also apply.")
+            visa_note["text"] = generic_visa_text
+        key = (did, row["finding_id"])
+        if key in reviewed:
+            review = reviewed[key]
+            if visa_note != review["before"] or visa_note["text"] != generic_visa_text:
+                raise ValueError(f"Stale reviewed override: {key}")
+            replacement = review["after"]
+            allowed_changes = {"text", "url", "authority", "checked"}
+            if set(replacement) != set(visa_note) or any(
+                replacement[k] != visa_note[k] for k in visa_note if k not in allowed_changes
+            ):
+                raise ValueError(f"Reviewed override changes status/scope/routing: {key}")
+            if (not replacement["text"].strip() or replacement["text"] == generic_visa_text
+                    or not replacement["authority"].strip() or not replacement["checked"]
+                    or urlparse(replacement["url"]).scheme not in ("http", "https")
+                    or not (review.get("source_review") or review.get("scope"))):
+                raise ValueError(f"Incomplete reviewed override: {key}")
+            visa_note = replacement
+            used_overrides.add(key)
         visa["notes"].setdefault(did, []).append(visa_note)
         classified.add(row["finding_id"])
+
+if used_overrides != set(reviewed):
+    raise ValueError(f"Unrouted reviewed overrides: {set(reviewed) - used_overrides}")
 
 if classified != set(ids):
     raise ValueError(f"Unrouted findings: {set(ids) - classified}")

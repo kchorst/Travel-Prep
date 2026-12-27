@@ -212,3 +212,7 @@ See [PUBLISHING.md](PUBLISHING.md) for deployment setup, artifact preparation, c
 - `scripts/` — data enrichment, generation, auditing, and validation tools.
 - `.github/workflows/pages.yml` — Pages build and deployment workflow.
 - `PUBLISHING.md`, `USER_GUIDE.md` — publishing and end-user documentation.
+
+### Reviewed VisaBrowser first-scan guidance (maintainer workflow)
+
+The source-linked, app-specific reviews in `research/first-scan/visa-reviewed-overrides.json` refine existing VisaBrowser preliminary checks without rewriting Travel-Prep's published guidance or changing research status. The generator `scripts/build-first-scan-alerts.py` applies an override only to its exact original scoped note; stale, duplicate, unrouted or scope-changing overrides fail rather than being silently reused. Regenerate both alert files in an isolated checkout and run `scripts/test-reviewed-visa-alerts.py <VisaBrowser site directory>` against the matching staged VisaBrowser revision. Review any evidence holds independently. The Travel-Prep runtime stays at v1.3.10 for this source-only change.
