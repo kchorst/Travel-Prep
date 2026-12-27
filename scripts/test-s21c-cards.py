@@ -20,12 +20,15 @@ with serve(root/'dist') as tp,serve(root/'visa/site') as vb,sync_playwright() as
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.goto(base+'#country='+code)
   if app=='Travel-Prep':
-   locator=page.locator('[data-evidence="'+r['id']+'"]')
+   source="alerts" if item["file"]=="first-scan-alerts.js" else "restrictions"
+   locator=page.locator('[data-source="'+source+'"][data-evidence="'+r['id']+'"]')
    expect(locator).to_have_count(1)
    article=locator.locator('xpath=ancestor::article[1]')
    expect(article).to_contain_text(r['text'])
    expect(article).to_contain_text(r['scope'])
    expect(locator.locator('a')).to_have_attribute('href',r['url'])
+   expect(locator).to_contain_text(r.get("title") or r["category"])
+   expect(locator).to_contain_text("Checked "+r["checked"])
    locator.evaluate('(el)=>{while(el){if(el.tagName==="DETAILS")el.open=true;el=el.parentElement}}')
    expect(locator).to_be_visible()
   else:
