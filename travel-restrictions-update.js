@@ -41015,4 +41015,1675 @@
   for (const [code, notes] of Object.entries(additions)) {
     (globalThis.travelRestrictions[code] ??= []).push(...notes);
   }
+const f01Additions = {
+  "ZW": [
+    {
+      "id": "s19-f01-008",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If eligible for visa-free entry or visa on arrival in Zimbabwe, you can pre-fill the immigration entry declaration online through the official eVisa platform before travel.",
+      "scope": "Category A (visa-free) and B (visa on arrival) passport holders; not a health declaration or visa approval.",
+      "type": "Scoped official advisory",
+      "authority": "Zimbabwe Department of Immigration eVisa FAQ",
+      "url": "https://www.evisa.gov.zw/faq.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TK": [
+    {
+      "id": "s19-f01-011",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "When travelling to Tokelau via Apia and entering Samoa before or after the ferry, complete Samoa’s arrival and declaration cards supplied by the carrier or at the immigration arrival booths.",
+      "scope": "Conditional on entering Samoa via the air or sea border, not a Tokelau-specific form; check Samoa visa/admission requirements separately.",
+      "type": "Scoped official advisory",
+      "authority": "Samoa Immigration",
+      "url": "https://immigration.gov.ws/border-services/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TJ": [
+    {
+      "id": "s19-f01-017",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Tajik Government Resolution No. 207 (31 March 2020), rule 10, provides for a migration card at border crossing for foreign or stateless travelers aged 16 and over unless another applicable legal rule provides otherwise. Keep the card for return to border officials on departure.",
+      "scope": "Age 16+ and applicable exceptions; confirm current instructions at intended crossing. Distinct from post-arrival registration.",
+      "type": "Scoped official guidance",
+      "authority": "Tajik Government Resolution 207 (CIS statistical authority)",
+      "url": "https://new.cisstat.org/documents/20143/570526/3_TA_Resolution%2Bof%2Bthe%2BGovernment%2Bof%2BTajikistan-Rules%2Bof%2BArrival%2Band%2BStay%2Bof%2BForeign%2BCitizens%2B2020.pdf/3ba225e0-c1de-e394-b20e-ab65e3db9ae2?t=1675065787415#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TM": [
+    {
+      "id": "s19-f01-018",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Canadian and Australian official travel advice still describes a migration card and migration fee on arrival. Canadian guidance says keep the copy and return it at exit. Confirm current procedure with your sponsor or competent border authority in light of digital migration changes.",
+      "scope": "Consular advisory for Canadian/Australian travelers; current implementation, exceptions and fee should be confirmed, not a blanket passport-independent rule.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice",
+      "url": "https://travel.gc.ca/destinations/turkmenistan",
+      "checked": "2026-12-26"
+    }
+  ],
+  "UA": [
+    {
+      "id": "s19-f01-023",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "For essential travel, check that the health insurance covers needed local treatment and medical evacuation; confirm whether traveling against official warnings invalidates coverage. Ukraine’s tourism agency provides information on licensed insurers covering foreign tourists.",
+      "scope": "Health insurance safety advisory only; not a visa-application document or universal border requirement. Follow current regional travel warnings.",
+      "type": "Scoped official advisory",
+      "authority": "Ukraine State Agency for Tourism Development",
+      "url": "https://www.tourism.gov.ua/en/eng-blogs/life-and-health-insurance-for-foreign-tourists",
+      "checked": "2026-12-26"
+    }
+  ],
+  "RU": [
+    {
+      "id": "s19-f01-028",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Russian transport prosecutors explain that personal medicines containing narcotic or psychotropic substances require supporting medical documents listing the medicine and quantity, in Russian or with a notarized Russian translation, and a written passenger customs declaration. Check the ingredient classification before travel.",
+      "scope": "Travelers personally importing or exporting medicines containing narcotic or psychotropic substances through Russian customs; not general medicines, not automatic admissibility.",
+      "type": "Scoped official guidance",
+      "authority": "Russian transport prosecutors",
+      "url": "https://epp.genproc.gov.ru/ru/vstp/activity/legal-education/explain/e2149071/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GW": [
+    {
+      "id": "s19-f01-031",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Guinea-Bissau Customs limits the medicine quantity eligible for traveler duty exemption to the traveler’s personal needs. Keep carried medicines within that personal-use scope; confirm any controlled ingredient restrictions with Customs.",
+      "scope": "Noncommercial personal luggage under the ordinary traveler duty-exemption scheme; separate overall customs-value rules and local frequent-border-crossing exceptions may apply. No fixed days or controlled-medicine permission established.",
+      "type": "Scoped official guidance",
+      "authority": "Guinea-Bissau Customs",
+      "url": "https://alfandegas.mef.gw/isencoes-de-pagamentos-de-direitos/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-SHT": [
+    {
+      "id": "s19-f01-039",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "St Helena airport customs instructions list controlled drugs among restricted or prohibited goods that must be declared. Before carrying a controlled medicine, ask St Helena Customs to confirm whether it is admissible and what advance authorization is required. A declaration or prescription alone does not establish permission.",
+      "scope": "St Helena airport arrivals only; not Ascension or Tristan da Cunha.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Airport passenger customs guidance",
+      "url": "https://sthelenaairport.com/st-helena/arriving/customs-excise-requirements/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GG": [
+    {
+      "id": "s19-f01-042",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Before bringing purchases or duty-free goods to Guernsey, check the allowance for your route. The official visitor guidance distinguishes commercial and private air/sea arrivals, counts all alcohol and tobacco you carry, and says multiple travelers cannot combine allowances for a single item. Confirm current limits with the Guernsey Border Agency before packing.",
+      "scope": "Guernsey passenger baggage; current monetary or quantity limits not asserted.",
+      "type": "Scoped official advisory",
+      "authority": "Visit Guernsey official visitor guidance",
+      "url": "https://www.visitguernsey.com/planning/useful-information/travelling-to-guernsey/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BB": [
+    {
+      "id": "s19-f01-044",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If arriving in Barbados carrying foreign currency worth BDS$10,000 or more, tell Customs and ask how to make the current declaration before clearing the border. Keep proof of funds intended for re-export; the separate transfer-reporting law does not establish the passenger declaration boundary.",
+      "scope": "Barbados arrivals with foreign currency, conservative declaration advice; separate transfer-reporting law and departure restrictions.",
+      "type": "Scoped official advisory",
+      "authority": "Barbados Customs passenger SOP",
+      "url": "https://asycuda.customs.gov.bb/documents/PassengerSop.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CG": [
+    {
+      "id": "s19-f01-045",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If carrying substantial cash into or out of the Republic of Congo, confirm the current declaration threshold and procedure directly with Customs before traveling. The regional financial-transfer guidance and local event guidance give different thresholds; do not assume an exemption.",
+      "scope": "Republic of Congo, not DRC; external CEMAC border regulatory rule versus event guidance; verify local procedure.",
+      "type": "Scoped official advisory",
+      "authority": "Republic of Congo Financial Transfers Regulatory Agency",
+      "url": "https://www.artf.cg/storage/download/publications/tCw5wc3bY46xAssqZXXiL14XXnVuqhSkFPdjJLxF.pdf#page=35",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GD": [
+    {
+      "id": "s19-f01-046",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before departing Grenada with foreign currency over US$10,000, ask Customs about the currency declaration and any authorization needed. The Caribbean Financial Action Task Force reports the 2024 Foreign Currency Export Order requires declaring amounts over that threshold. Arrival paperwork and currency rules are separate; confirm them with Customs before travel.",
+      "scope": "Grenada departure, foreign currency; official intergovernmental compliance report, not a definitive arrival threshold.",
+      "type": "Scoped official advisory",
+      "authority": "Caribbean Financial Action Task Force",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-fur/CFATF-Grenada-FUR.pdf.coredownload.inline.pdf#page=16",
+      "checked": "2026-12-26"
+    }
+  ],
+  "ML": [
+    {
+      "id": "s19-f01-047",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "SN": [
+    {
+      "id": "s19-f01-048",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TD": [
+    {
+      "id": "s19-f01-049",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Canadian government travel guidance advises declaring currency on arrival in Chad, keeping the entry declaration and checking with a local commercial bank about proof of funds. Before departure, confirm currency export limits and declaration procedures directly with Customs.",
+      "scope": "Chad; Canadian consular advisory, not a universal statutory threshold.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice",
+      "url": "https://travel.gc.ca/destinations/chad#laws",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TG": [
+    {
+      "id": "s19-f01-050",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f01Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f02Additions = {
+  "SB": [
+    {
+      "id": "s19-f02-053",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For travel into or out of Solomon Islands, declare covered currency totaling SBD 50,000 or more (or foreign equivalent) to an authorized officer on the prescribed form. The Currency Declaration Act covers more than banknotes and coins, including negotiable instruments and specified valuables. Confirm the current form and exact threshold with Customs, especially at the boundary.",
+      "scope": "Both entry and departure; statutory minimum is inclusive unless changed by regulation. Statutory currency includes cash, monetary instruments, precious metals, precious stones, pearls, jewellery made of them and electronic currency.",
+      "type": "Scoped official guidance",
+      "authority": "Solomon Islands Attorney General’s Chambers, Currency Declaration Act 2009 ss2,3,16",
+      "url": "https://attorneygenerals.gov.sb/wp-content/uploads/2024/10/Currency-Declaration-Act-2009-No.-15-of-2009_as-at-010110.pdf#page=4",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BH": [
+    {
+      "id": "s19-f02-056",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering Bahrain, be ready to disclose funds when requested by Customs and explain their source, type and amount; carry supporting evidence of the funds where appropriate. The disclosure-on-request rule also covers departure. Verify current declaration thresholds before traveling.",
+      "scope": "Bahrain airport, seaport or land customs offices; Article 3 disclosure upon request, not a numeric threshold or unlimited-cash entitlement.",
+      "type": "Scoped official guidance",
+      "authority": "Bahrain Ministry of Interior, Decision 207 of 2022, Article 3",
+      "url": "https://www.lloc.gov.bh/OG/3647.pdf#page=22",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s19-f02-096",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "If bringing vaping products to Bahrain, confirm admissibility and current allowances with Customs before packing. The archived November 2025 Customs passenger list distinguished electronic cigarettes, electronic heating devices, electronic hookahs and hookah refill liquid, with separate personal-use duty relief conditions. A duty allowance alone does not establish import permission.",
+      "scope": "Noncommercial accompanied passenger baggage; archived official guidance, not a current guaranteed quantity or permission.",
+      "type": "Scoped official advisory",
+      "authority": "Bahrain Customs Affairs (archived passenger guidance)",
+      "url": "https://web.archive.org/web/20251125144922/https://www.customs.gov.bh/en/duty-free-purchases",
+      "checked": "2026-12-26"
+    }
+  ],
+  "NE": [
+    {
+      "id": "s19-f02-057",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "Niger as UEMOA member; nonresident travelers, foreign currency only, entry and exit. Effective August 1, 2025. Not resident or general AML rule.",
+      "type": "Scoped official guidance",
+      "authority": "Central Bank of West African States (BCEAO)",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "HM": [
+    {
+      "id": "s19-f02-063",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "On authorized Heard Island and McDonald Islands expeditions that cross Australia’s international border, report cash and covered bearer negotiable instruments with a combined value of AUD 10,000 or more (or foreign equivalent). Arrange the reporting process with AUSTRAC or Australian Border Force before travel, since island-specific clearance arrangements need confirmation.",
+      "scope": "Australian international border movements, including external territory where relevant; not a conclusion about mainland-to-HIMI movement, environmental permits or any specific port clearance.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation, AML/CTF Act 2006; AUSTRAC",
+      "url": "https://www.legislation.gov.au/C2006A00169/2026-12-24/2026-12-24/text/original/pdf#page=108",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-ABK": [
+    {
+      "id": "s19-f02-065",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For a lawful itinerary involving Abkhazia, confirm the applicable route with Georgian authorities. The de facto customs code requires declaration of monetary instruments other than travellers’ cheques and of cash and travellers’ cheques above its separately prescribed threshold. Check that threshold before travel and prepare the passenger customs declaration with the source, ownership and intended use of the funds where applicable.",
+      "scope": "De facto Abkhazia customs code section Customs declaration of goods for personal use, parts 1(7)-(8), 3, 5, 13–14, subject to part 2 airside transit exception; only regional de facto procedures, not recognition or permission to enter, and not an estimate of threshold or practical enforcement.",
+      "type": "Scoped official guidance",
+      "authority": "De facto Abkhazia customs authority",
+      "url": "https://customsra.com/tamozhennyj-kodeks-ra/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BN": [
+    {
+      "id": "s19-f02-068",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not pack raw meat or raw fish products, temperature-sensitive processed meat or fish, or temperature-sensitive food without packaging that maintains its required temperature for personal import into Brunei. For other processed foods, check both BDFA personal import approval and Customs concession requirements before packing.",
+      "scope": "BDFA personal-consumption processed-food import guidance sections 1.1–1.2; no commercial import, fresh produce allowance, automatic release or specific concession quantity inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Brunei Darussalam Food Authority",
+      "url": "https://bdfa.gov.bn/wp-content/uploads/2023/06/GUIDELINE-FOR-PERSONAL-CONCESSION-Public-13062023.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "IL": [
+    {
+      "id": "s19-f02-069",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "When bringing regulated plant material in personal hand baggage through Ben Gurion airport, arrange the required plant-import authorisation in advance, notify the plant protection service before arrival, and show the material and approval to the inspector in the arrivals hall. The material may need transfer to the cargo quarantine station for inspection and clearance before release.",
+      "scope": "Ministry plant-quarantine procedure 01-02.03 dated 1 Jan 2019, Ben Gurion passenger terminal hand-baggage procedure for plant materials regulated by the 2009 regulations; confirm current advance-notice and clearance arrangements. Not all plants/foods at every crossing.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Ministry of Agriculture Plant Protection and Inspection Services",
+      "url": "https://www.gov.il/BlobFolder/policy/moag-pro-170/ar/procedure_yevu_tzmachim.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BL": [
+    {
+      "id": "s19-f02-070",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before importing live plants to Saint-Barthélemy, request prior authorisation from the Territorial Environment Agency and check its list of prohibited invasive species. Do not bring listed prohibited species; confirm how the application applies to your particular baggage and arrival port.",
+      "scope": "Territorial flora import controls under environmental code art 32-17 and annex; prior request applies to plant import generally, but traveler-specific route mechanism, fruit/food, seed and other product exemptions unverified.",
+      "type": "Scoped official guidance",
+      "authority": "Saint-Barthélemy Territorial Environment Agency",
+      "url": "https://www.agencedelenvironnement.fr/en/page/Identify-invasive-exotic-species",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BD": [
+    {
+      "id": "s19-f02-074",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If arriving at Dhaka’s Hazrat Shahjalal International Airport with agricultural goods such as fruits, vegetables, spices or dried fruit, submit the plant-quarantine declaration at the arrivals desk. Arrange any required permit and phytosanitary certificate before travel with the plant quarantine authority. If departing with agricultural goods, apply to the quarantine office for the phytosanitary certificate 24 hours in advance.",
+      "scope": "Passenger procedures at Dhaka HSIA under Plant Quarantine Act 2011; specific items and applicable permits/exemptions must be checked. Do not extrapolate airport procedures to every border or the plant procedure to animal products.",
+      "type": "Scoped official guidance",
+      "authority": "Hazrat Shahjalal International Airport Plant Quarantine Office",
+      "url": "https://www.hsia.gov.bd/content-details/15/Plant-Quarantine",
+      "checked": "2026-12-26"
+    }
+  ],
+  "OM": [
+    {
+      "id": "s19-f02-075",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If travelling to Oman with live plants, arrange the applicable import permit through the customs declaration system before travel and confirm the plant-specific conditions with the agricultural authority.",
+      "scope": "Oman Embassy in the Netherlands advice for travellers to Oman; live plants only, especially travellers using that consular route; exact plant categories, exemptions, inspection and other food biosecurity conditions remain unresolved.",
+      "type": "Scoped official advisory",
+      "authority": "Oman Ministry of Foreign Affairs, embassy in the Netherlands",
+      "url": "https://www.fm.gov.om/en/missions/om-nl-the-hague-em/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CF": [
+    {
+      "id": "s19-f02-077",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Central African Republic wildlife and protected areas law prohibits entering a national park without authorization. Confirm and obtain the applicable authorization from the park management before entering; the national law leaves detailed visitor access rules to ministerial regulation.",
+      "scope": "National parks only; not a general restriction for all sites or all territory; not a claim that a specific application, advance booking, fee or permission guarantees access.",
+      "type": "Scoped official guidance",
+      "authority": "Central African Republic Law 20.026, single-window business portal",
+      "url": "https://gufe-rca.org/wp-content/uploads/2026/01/Loi-n%C2%B0-20.code-de-la-faune-et-des-aires-protegees.pdf#page=7",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-BRG": [
+    {
+      "id": "s19-f02-078",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Australian consular guidance warns that visitors should avoid areas near Belarus’s borders with Poland and Lithuania except for border crossings, and that designated limited-entry border zones require an advance State Border Committee permit. Before any visit to such a zone in Brest or Grodno, check the current zone boundaries and authorization with the State Border Committee; do not enter without a valid permit.",
+      "scope": "Designated Belarus limited-entry border zones in Brest/Grodno, not entire oblasts or ordinary legal border crossing transit; permit exceptions and procedures not verified.",
+      "type": "Scoped official advisory",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/europe/belarus",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BI": [
+    {
+      "id": "s19-f02-083",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "When arranging a Ruvubu National Park visit, use tourism arrangements coordinated with park management. Burundi’s founding decree says tourism activities are conducted under management supervision and activities in the park’s integral-protection zone require prior agreement. Check which zone and activity you intend to visit before going.",
+      "scope": "Ruvubu National Park and specifically the integral-protection zone for prior agreement; no claim of universal advance visitor permit or mandatory private guide.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Official Bulletin, Ruvubu National Park decree",
+      "url": "https://amategeko.gov.bi/wp-content/uploads/2019/11/BOB_No4-2011.pdf#page=11",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CI": [
+    {
+      "id": "s19-f02-084",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Côte d’Ivoire’s parks law requires permission from the managing authority for movement or camping in national parks, within authorized activities such as recreation. Confirm current permission, designated routes and camping arrangements with park management before entering or camping.",
+      "scope": "National parks; specific activities of movement/camping; not general access rules for all protected-area categories, no particular advance permit or fee claimed.",
+      "type": "Scoped official guidance",
+      "authority": "Côte d’Ivoire Law 2002-102, national ABS filing",
+      "url": "https://absch.cbd.int/api/v2013/documents/47EC18E8-998F-EC3E-B20E-2EF28AAEF491/attachments/203727/loi%202002-102.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "VI": [
+    {
+      "id": "s19-f02-087",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "For renting a vehicle in the U.S. Virgin Islands, the official tourism FAQ says a valid U.S. driver’s license is accepted for 90 days. Carry your valid license and confirm insurance and rental terms with the provider. Visitors relying on non-U.S. licences should verify the applicable permit with the Bureau of Motor Vehicles before driving.",
+      "scope": "Only the U.S.-issued licence portion of FAQ; no foreign licence universal validity or IDP equivalence, and no assumption of authorization after 90 days.",
+      "type": "Scoped official advisory",
+      "authority": "US Virgin Islands Department of Tourism",
+      "url": "https://www.visitusvi.com/travel-information/travel-tips-frequently-asked-questions/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "IO": [
+    {
+      "id": "s19-f02-090",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "If you have authorized business on Diego Garcia, arrange transportation through your host; the US military installation guidance says privately owned vehicles are not allowed on the atoll. Do not plan an independent tourist self-drive itinerary.",
+      "scope": "Diego Garcia only; authorized personnel or official visitors, not yacht visitors to the Outer Islands. No claim about licence issuance or recognition.",
+      "type": "Scoped official advisory",
+      "authority": "US Department of Defense MilitaryINSTALLATIONS",
+      "url": "https://installations.militaryonesource.mil/in-depth-overview/navy-support-facility-diego-garcia",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-ATH": [
+    {
+      "id": "s19-f02-092",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Arrange local transport or walking for your Mount Athos pilgrimage. The Pilgrims’ Office instructions prohibit bicycle use and describe local transport to monasteries. Ask the Holy Community for specific approval before planning to bring a private motor vehicle; a pilgrimage entry permit is not vehicle permission.",
+      "scope": "Mount Athos pilgrims; no assertion of current vehicle exception or foreign licence recognition.",
+      "type": "Scoped official advisory",
+      "authority": "Mount Athos Holy Supervisory Committee Pilgrims’ Office via Mount Athos Center",
+      "url": "https://www.agioritikiestia.gr/el/grafeio-proskinitwn",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-SOM": [
+    {
+      "id": "s19-f02-094",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "US travel advice says a US driving licence alone is not recognized in Hargeisa, and foreign drivers should obtain an International Driving Permit to use with their national licence. Confirm acceptance and permission directly with Somaliland authorities; follow official security advice and do not assume self-driving is safe.",
+      "scope": "Hargeisa specifically named by US consular advice; not verification of Somaliland’s local statutory IDP recognition, eligibility or permits for every nationality.",
+      "type": "Scoped official advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/somalia.html?os=icxa75gdubczxcfkgd",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BO": [
+    {
+      "id": "s19-f02-097",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check with Bolivian Customs and the health authorities before bringing vape devices or refill products. Article 14 of Law 1280 provides for regulation of imports and use of nicotine and nicotine-free electronic systems and heated tobacco. Ordinary tobacco baggage limits do not establish a vape allowance.",
+      "scope": "Framework law only; no verified current implementing passenger allowance, permission or ban.",
+      "type": "Scoped official advisory",
+      "authority": "Bolivia Official Gazette, Law 1280 Article 14",
+      "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/167994#page=5",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f02Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f03Additions = {
+  "CU": [
+    {
+      "id": "s19-f03-103",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Leave electronic cigarettes and personal vaporizers at home when traveling to Cuba. Canada’s current travel advice warns that these devices are not allowed into Cuba and will be seized on arrival. Do not pack cannabis-containing or cannabis-related vaping products. Ask Cuban Customs before bringing refill-only products.",
+      "scope": "Ordinary visitor luggage and e-cigarette/personal vaporizer devices; Canada consular advice, not an assertion that the Cuban law prohibits every nicotine refill in isolation.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice; Cuba Ministry of Public Health Resolution 23/2020",
+      "url": "https://travel.gc.ca/destinations/cuba",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GG": [
+    {
+      "id": "s19-f03-106",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check Guernsey Customs before traveling with vaping liquid: the States approved a new excise-duty regime effective November 9, 2026, at £2.20 per 10 mL. A separate resolution directed a 50 mL personal duty-free relief, but confirm that relief and how to declare any excess before relying on it.",
+      "scope": "Guernsey arrival, consumer-ready/intended vaping liquids; recognizes duty, not device import permission. No inference for Sark or another Crown Dependency.",
+      "type": "Scoped official advisory",
+      "authority": "Guernsey States of Deliberation, Excise Duties (Budget) Ordinance 2026 and November 6 resolutions 10 and 13",
+      "url": "https://parliament.gg/parliamentary-business/assets/resolutions/resolution-xviii-2026-2026-11-06#page=4",
+      "checked": "2026-12-26"
+    }
+  ],
+  "IL": [
+    {
+      "id": "s19-f03-107",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "For adult tourists entering Israel, Customs’ conditional personal-effects tax exemption covers through January 15, 2027, up to 10 mL of e-cigarette liquid, including liquid in cartridges or devices, and at most five filled non-refillable e-cigarettes. Under the published amendment, from January 16, 2027 through May 31, 2028 those limits reduce to 5 mL and three filled disposables. Check current Customs rules for your arrival date, especially from June 1, 2028, and declare goods outside the applicable exemption.",
+      "scope": "Ordinary tourist age 18 or older, accompanied conditional tax exemption only; quantities are joint restrictions, not cumulative extra liquid. Do not infer item admissibility beyond tax exemption, crew allowance, or Palestinian crossing treatment.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Tax Authority Customs Tariff rules, item 0071010000/9; Customs Tariff Amendment 9 of 2025",
+      "url": "https://shaarolami-query.customs.mof.gov.il/CustomspilotWeb/he/CustomsBook/Import/Rules?customsItemId=16026",
+      "checked": "2026-12-26"
+    }
+  ],
+  "PS": [
+    {
+      "id": "s19-f03-113",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check the responsible crossing authority before packing vaping devices or liquids for Palestine. WHO’s 2025 country profile, reporting 2024 policy, records a general import ban for nicotine and nicotine-free electronic delivery systems in the occupied Palestinian territory. Do not assume a personal-baggage exception or that a rule for entry into Israel applies at a Palestinian crossing.",
+      "scope": "WHO 2024 reported policy, not a verified passenger-specific statute. Crossing authority, geographical implementation and possible personal exceptions unresolved.",
+      "type": "Scoped official advisory",
+      "authority": "World Health Organization, 2025 global tobacco epidemic country profile",
+      "url": "https://cdn.who.int/media/docs/default-source/country-profiles/tobacco/gtrc-2025/tobacco-2025-pse.pdf?download=true#page=7",
+      "checked": "2026-12-26"
+    }
+  ],
+  "SV": [
+    {
+      "id": "s19-f03-116",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing nicotine-containing vape liquids for El Salvador, ask the Ministry of Health and Customs whether a personal-consumption import authorization is required for your status. The published authorization procedure includes electronic-device liquids and asks foreign applicants for a resident card. Do not assume the ordinary passenger cigarette allowance covers vape liquid.",
+      "scope": "Personal-consumption tobacco or derivative product authorization; ordinary nonresident tourist treatment not established; not a statement that all vape devices are banned or permitted.",
+      "type": "Scoped official advisory",
+      "authority": "El Salvador Diario Oficial, Tobacco Control Regulation Art. 13-A and Legislative Assembly traveler baggage law",
+      "url": "https://www.diariooficial.gob.sv/seleccion/30159#page=48",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-ABK": [
+    {
+      "id": "s19-f03-120",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "If considering lawful travel to Abkhazia, do not pack electronic cigarettes or vaping liquids without specific confirmation of admissibility. The de facto customs authority identifies these products as prohibited imports and reports seizures at its customs post and local shops. Check the Georgian authorities separately about the legality of the planned route.",
+      "scope": "De facto customs import enforcement; no permission to use any particular crossing, no confirmed individual traveler exemption, and no claim that all personal-use quantities have been adjudicated.",
+      "type": "Scoped official advisory",
+      "authority": "Abkhazia de facto State Customs Committee",
+      "url": "https://customsra.com/nikotinosoderzhashhaja-produkcija-izjata-na-t-p-psou/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-NCY": [
+    {
+      "id": "s19-f03-123",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before bringing vaping products into northern Cyprus, consult the local customs authorities and leave affected items at home unless they confirm a valid exception. The Turkish Cypriot administration’s import rules list refillable liquid cigarettes, electronic hookahs, cartridges with or without nicotine, associated devices and refill liquids among prohibited imports.",
+      "scope": "Turkish Cypriot-administered area import regulation, not Republic of Cyprus or mainland Turkey baggage rules; traveler-specific exemptions, disposable models and Green Line crossing details remain unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Turkish Cypriot administration, Central Legislation Department, Import and Export Regulation Schedule 10 item 6",
+      "url": "https://mevzuat.gov.ct.tr/Portals/48/Ithalat%20ve%20Ihracat%20%28Duzenleme%20ve%20Denetim%29%20Tuzugu%2025_11_26_1.pdf#page=43",
+      "checked": "2026-12-26"
+    }
+  ],
+  "AX": [
+    {
+      "id": "s19-f03-130",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check the applicable product and route rules with Finnish Customs before travelling to Åland with e-cigarettes or nicotine liquid. Official Nordic cooperation guidance explicitly lists both among goods subject to special import rules; do not rely on the general traveller value allowance or ferry tax-free sales alone.",
+      "scope": "Arrival in Åland, including travel across its special fiscal border; no specific permitted volume, strength, route exemption or guaranteed admissibility established.",
+      "type": "Scoped official advisory",
+      "authority": "Nordic Council of Ministers, Info Norden",
+      "url": "https://www.norden.org/sv/info-norden/tullbestammelser-pa-aland",
+      "checked": "2026-12-26"
+    }
+  ],
+  "MW": [
+    {
+      "id": "s19-f03-137",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before bringing vaping devices or refills into Malawi, ask Customs whether they must be declared and which duties or baggage exemptions apply. The gazetted 2025 tariff amendment raised import and excise duties on electronic cigarettes; the ordinary passenger cigarette allowance does not specify vaping goods.",
+      "scope": "Passenger baggage, including temporarily imported personal devices; tariff measures verified as enacted in 2025, not a verified current product-specific passenger rate, allowance or import prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "Malawi Government Gazette, GN 25 (4 April 2025); Malawi Trade Portal",
+      "url": "https://portal.trade.gov.mw/en-gb/site/display/113",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-KUR": [
+    {
+      "id": "s19-f03-138",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing a vape for the Kurdistan Region, seek confirmation from the regional customs authority; consider leaving it at home if the rule cannot be confirmed. Erbil Governorate reported confiscations and closure of businesses trading in vaping devices in June 2025. Do not assume a federal Iraqi import policy also establishes permission at a regional crossing.",
+      "scope": "Erbil official commercial enforcement evidence only; current personal-use passenger possession or entry scope in the Kurdistan Region remains unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Erbil Governorate, 2 June 2025",
+      "url": "https://www.erbil.gov.krd/app/node/11112",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GQ": [
+    {
+      "id": "s19-f03-139",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "If flying on Ethiopian Airlines, pack power banks in cabin baggage, protect them from damage and short circuits, keep them with you or under the seat, and do not use or recharge them in flight. The airline’s main baggage page specifies no more than two and an aggregate rating of 100 Wh; confirm the exact capacity limit with the operating airline before departure because some regional pages display conflicting limits.",
+      "scope": "Ethiopian Airlines operated flights only; other carriers and Equatorial Guinea national airport requirements not established.",
+      "type": "Scoped official advisory",
+      "authority": "Ethiopian Airlines",
+      "url": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GF": [
+    {
+      "id": "s19-f03-148",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Before flying from French Guiana, check the permitted power-bank capacity and packing with every operating airline, including connecting flights. French civil aviation guidance specifically warns that airlines may impose different carriage restrictions; removable lithium power banks must meet cabin-carriage conditions.",
+      "scope": "French civil aviation guidance; airline-specific restrictions, quantities and approvals may differ. Not a blanket airline policy.",
+      "type": "Scoped official advisory",
+      "authority": "French Directorate-General for Civil Aviation (DGAC)",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/articles-reglementes-interdits-avion-helicoptere",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f03Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f04Additions = {
+  "CX": [
+    {
+      "id": "s19-f04-164",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "When visiting Christmas Island, do not use or wear Australian Defence Force emblems, including close imitations that could be mistaken for real ones, unless authorized in writing. A statutory exception applies to dramatic or visual representations and filmmaking. Check before packing items with such badges if you plan to wear them.",
+      "scope": "Australian Defence Force emblems only; use/wearing by nonmembers, not all camouflage patterns or passenger baggage imports.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Government, Defence Act 1903 sections 5A and 83",
+      "url": "https://www.legislation.gov.au/C1903A00020/2026-09-29/2026-09-29/text/original/epub/OEBPS/document_1/document_1.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CY": [
+    {
+      "id": "s19-f04-165",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "In the Republic of Cyprus, do not wear or use its armed-forces or police uniforms, or lookalikes likely to deceive, if you are not entitled to wear them and lack the Council of Ministers’ written permission.",
+      "scope": "Republic of Cyprus official military/police uniforms and deceptively similar uniforms, not generic fashion camouflage or Northern Cyprus.",
+      "type": "Scoped official guidance",
+      "authority": "Cyprus Uniforms Without Permission Law, Cap.165 section 3",
+      "url": "https://www.cylaw.org/nomoi/enop/ind/0_165/section-scdbbc0e1a-01c4-eaba-51c4-2a00c7dc1278.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "DO": [
+    {
+      "id": "s19-f04-167",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "In the Dominican Republic, do not publicly wear reserved official uniforms or insignia without entitlement. Avoid publicly using lookalike official uniforms or insignia outside genuine cultural or artistic activity.",
+      "scope": "Reserved public-authority uniforms/insignia and resembling items, not a general tourist luggage or camouflage ban.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic Organic Law 74-25, Penal Code Articles 317–318 and 393",
+      "url": "https://www.presidencia.gob.do/sites/default/files/laws/2025-08/Ley%20Nu%CC%81m.%2074-25%20%28Co%CC%81digo%20Penal%20RD%29.pdf#page=152",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s19-f04-187",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Prefer reusable cutlery and containers before traveling to the Dominican Republic. Law 98-25 restricts imports of listed uncertified plastic straws, cutlery, lids and polystyrene foam products; ask Customs whether particular personal baggage is covered. Separate exceptions apply for qualifying medical and laboratory containers and construction foam.",
+      "scope": "Import control in waste law Article 26; item-specific certification scope. Not a blanket ban on every plastic bag, reusable product, or personal possession.",
+      "type": "Scoped official advisory",
+      "authority": "Dominican Republic Ministry of Environment, Law 98-25 Article 26",
+      "url": "https://ambiente.gob.do/wp/download/2972/2025/312542/ley-98-25-sobre-residuos-solidos.pdf#page=38",
+      "checked": "2026-12-26"
+    }
+  ],
+  "LT": [
+    {
+      "id": "s19-f04-168",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "In Lithuania, avoid wearing a Lithuanian military uniform, its regulated individual components, or military insignia if you are not entitled to do so.",
+      "scope": "Actual military uniform elements or insignia; not ordinary camouflage clothing or customs treatment.",
+      "type": "Scoped official guidance",
+      "authority": "Lithuanian Law VIII-723 on the Organisation of the National Defence System and Military Service, ILO NATLEX reproduction and Seimas index",
+      "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/59852/LTU-59852.pdf#page=84",
+      "checked": "2026-12-26"
+    }
+  ],
+  "EE": [
+    {
+      "id": "s19-f04-169",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "In Estonia, do not wear an active Estonian Defence Forces uniform or its insignia unless entitled under the applicable regulation. Unauthorized use is punishable.",
+      "scope": "Regulated active servicemember uniform and insignia; no blanket restriction for civilian camouflage or passenger import.",
+      "type": "Scoped official guidance",
+      "authority": "Estonian Military Service Act §§13 and 224¹",
+      "url": "https://www.riigiteataja.ee/en/tolge/pdf/502032026001#page=91",
+      "checked": "2026-12-26"
+    }
+  ],
+  "ML": [
+    {
+      "id": "s19-f04-174",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Before packing clothing, fabric or accessories intended for military use (including military fatigues or camouflage) for Mali, obtain the Defence Ministry authorization required by Mali Customs or leave these items at home. Ask Customs before bringing civilian camouflage if its classification is unclear.",
+      "scope": "Import of military-use garments, fabrics and accessories; ordinary fashion camouflage not proven restricted; no public-wearing assertion.",
+      "type": "Scoped official guidance",
+      "authority": "Mali Customs, passenger declaration guidance and restrictive-prohibition list",
+      "url": "https://douanes.gouv.ml/quavez-vous-declarer",
+      "checked": "2026-12-26"
+    }
+  ],
+  "NF": [
+    {
+      "id": "s19-f04-175",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "When visiting Norfolk Island, do not use or wear Australian Defence Force emblems, including close imitations that could be mistaken for real ones, unless authorized in writing. A statutory exception applies to dramatic or visual representations and filmmaking. Check before packing items with such badges if you plan to wear them.",
+      "scope": "Australian Defence Force emblems only; use/wearing by nonmembers, not all camouflage patterns or passenger baggage imports.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Government, Defence Act 1903 sections 5A and 83",
+      "url": "https://www.legislation.gov.au/C1903A00020/2026-09-29/2026-09-29/text/original/epub/OEBPS/document_1/document_1.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-AKD": [
+    {
+      "id": "s19-f04-176",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "For visits to the Sovereign Base Areas, avoid wearing actual military or police uniforms, or clothing resembling official uniforms closely enough to cause confusion, unless you have lawful written permission. Ask the SBA Administration about other distinctive uniforms before packing them.",
+      "scope": "Wearing or use of uniforms in Akrotiri and Dhekelia; not a prohibition of all civilian camouflage, nor an established baggage ban.",
+      "type": "Scoped official advisory",
+      "authority": "Sovereign Base Areas Administration, Cap. 165 Unauthorised Uniforms Law",
+      "url": "https://www.sbaadministration.org/home/legislation/01_02_09_01_COLONIAL_CAPS_1959/01_02_01_04_Caps-125-175A/19600101_CAP165_u.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "XK": [
+    {
+      "id": "s19-f04-181",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "When choosing clothing for a visit to Kosovo, avoid wearing official or military insignia without authorization or presenting yourself as an official. The published Criminal Code specifically addresses unauthorized wearing of such insignia and impersonation.",
+      "scope": "Official or military insignia and impersonation, not an established ban on every camouflage-print garment or import in personal baggage.",
+      "type": "Scoped official advisory",
+      "authority": "Assembly of Kosovo, Criminal Code 06/L-074 Article 409",
+      "url": "https://www.kuvendikosoves.org/Uploads/Data/Documents/Codeno06L-074_km3reesd5V.pdf#page=199",
+      "checked": "2026-12-26"
+    }
+  ],
+  "RE": [
+    {
+      "id": "s19-f04-188",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Plan to use reusable tableware when dining in Réunion. The prefecture confirms reusable service ware is required for on-site meals at professional food-service establishments able to serve at least 20 people at once. France also restricts provision of single-use plastic carrier bags. Consider bringing a reusable shopping bag.",
+      "scope": "Local dining and shopping supply rules, not a verified passenger baggage ban or restriction on takeaway at every venue.",
+      "type": "Scoped official advisory",
+      "authority": "Prefecture of Réunion and French Ministry of Ecological Transition",
+      "url": "https://www.reunion.gouv.fr/index.php/contenu/telechargement/39124/292092/file/2023-09-25-CP-controle_enseignes_vaisselles_reutilisables.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "KW": [
+    {
+      "id": "s19-f04-192",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "If visiting Kuwait aboard a covered ship, check vessel arrangements before packing single-use plastic items. Kuwait’s maritime order restricts use of listed single-use bags, containers, cutlery and bottles on Kuwaiti ships and foreign ships in Kuwaiti ports or waters. Follow the operator’s storage and use instructions.",
+      "scope": "Maritime commercial-law and foreign-vessel scope; not a nationwide passenger land/air import ban, nor verified extension to every private craft.",
+      "type": "Scoped official advisory",
+      "authority": "Kuwait Ministry of Communications, maritime administration circular 08/2019",
+      "url": "https://www.classnk.or.jp/hp/pdf/activities/statutory/ism/flag/kuwait/ism_kuwait_circ-08-2019.pdf#page=3",
+      "checked": "2026-12-26"
+    }
+  ],
+  "MK": [
+    {
+      "id": "s19-f04-197",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Bring a reusable shopping bag when visiting North Macedonia. Article 10 of the packaging law restricts retail plastic carrier bags, with a regulated paid exception for qualifying biodegradable bags, and restricts single-use plastic packaging in hospitality establishments within protected areas.",
+      "scope": "Market supply and protected-area hospitality, not a verified traveler import ban or general possession prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "North Macedonia Packaging and Packaging Waste Management Law, Article 10",
+      "url": "https://gazibaba.gov.mk/wp-content/uploads/2025/05/zakon-za-upravuvanje-so-pakuvanje-i-otpad-od-pakuvanje-konsolidirana-verzija-maj-2025.pdf#page=6",
+      "checked": "2026-12-26"
+    }
+  ],
+  "NG": [
+    {
+      "id": "s19-f04-200",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "If traveling to Lagos, plan to use reusable bags and avoid expecting disposable plastic straws, cups, cutlery and styrofoam food containers at retailers. The state Environment Commissioner announced enforcement against storage, sale and distribution of specified single-use plastics from July 2025.",
+      "scope": "Lagos State commercial supply, not a federal entry ban or verified prohibition of personal-baggage possession across Nigeria.",
+      "type": "Scoped official advisory",
+      "authority": "Voice of Nigeria, reporting Lagos State Commissioner for Environment and Water Resources",
+      "url": "https://von.gov.ng/lagos-state-implements-single-use-ban-on-plastics/",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f04Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f05Additions = {
+  "RS": [
+    {
+      "id": "s19-f05-201",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack a reusable shopping bag for visits to Belgrade: the city adopted retail plastic carry-bag restrictions from January 2020. This is a local shopping measure, not a nationwide baggage ban.",
+      "scope": "Shopping in Belgrade; not border clearance elsewhere in Serbia.",
+      "type": "Scoped official advisory",
+      "authority": "City of Belgrade; Ministry of Environmental Protection",
+      "url": "https://www.beograd.rs/cir/beoinfo-vesti/a61163/Vesic-Zabrana-plasticnih-kesa-istorijska-odluka-za-Beograd.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CX": [
+    {
+      "id": "s19-f05-215",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Bring a reusable shopping bag for Christmas Island. The local law prevents retailers from supplying defined single-use plastic shopping bags, whether free or paid. This rule concerns retail supply, not a general ban on bringing plastics in baggage.",
+      "scope": "Shopping within Christmas Island district; covered handled thin plastic carry bags; defined alternative and presealed packaging exclusions.",
+      "type": "Scoped official guidance",
+      "authority": "Shire of Christmas Island",
+      "url": "https://www.shire.gov.cx/environmental-services",
+      "checked": "2026-12-26"
+    }
+  ],
+  "DJ": [
+    {
+      "id": "s19-f05-216",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Minimize non-biodegradable plastic bags and packaging before travel to Djibouti. The 2016 order prohibits importing and marketing non-biodegradable bags and packaging not produced domestically. Ask Customs about your personal baggage and any exceptions before departure.",
+      "scope": "Foreign-produced non-biodegradable plastic bags and packaging; application to individual passenger effects not confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Djibouti Journal Officiel, Order 2016-284/PRE",
+      "url": "https://www.journalofficiel.dj/texte-juridique/arrete-n2016-284-pre-portant-interdiction-dimportation-et-de-commercialisation-des-sacs-plastiques-non-biodegradables-non-produits-en-republique-de-djibouti/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "EG": [
+    {
+      "id": "s19-f05-218",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Take reusable alternatives if visiting Egypt's Red Sea governorate and check current local rules with your accommodation. The environmental ministry reported a governor's decision in 2019 prohibiting plastic-bag use there; it was not a nationwide luggage rule.",
+      "scope": "Red Sea governorate tourism, local bag use rather than border import; current product exceptions and enforcement not independently established.",
+      "type": "Scoped official advisory",
+      "authority": "Egyptian Environmental Affairs Agency / Ministry of Environment",
+      "url": "https://www.eeaa.gov.eg/News/5880/Details",
+      "checked": "2026-12-26"
+    }
+  ],
+  "ET": [
+    {
+      "id": "s19-f05-219",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing single-use plastic bags for Ethiopia; choose reusable alternatives. Proclamation 1383/2025 prohibits import and use of single-use plastic, with a directive-based special-condition regime that expressly excludes plastic bags. Confirm product-specific exceptions and handling of passenger personal effects with Customs before travel.",
+      "scope": "Single-use plastics including bags; not all plastic products; personal passenger baggage application and current special-condition directives not confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Federal Negarit Gazette, Proclamation 1383/2025",
+      "url": "https://cerfepdb.gov.et/sites/default/files/2026-05/Proc.No%201383-2025%20Solid%20Waste%20Management%20and%20Disposal%20%281%29.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GT": [
+    {
+      "id": "s19-f05-224",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "If visiting San Pedro La Laguna, use reusable alternatives to disposable plastic bags, straws and expanded-polystyrene products. Municipal Agreement 111-2016 prohibits use, sale and distribution of listed items locally. Check for any current municipal changes; this is not a nationwide baggage ban.",
+      "scope": "San Pedro La Laguna municipality, Sololá; specified single-use products and use on site, not national border clearance.",
+      "type": "Scoped official guidance",
+      "authority": "San Pedro La Laguna Municipality; Official Gazette through AMSCLAE",
+      "url": "https://www.amsclae.gob.gt/wp-content/uploads/2021/11/snpedro2.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "AM": [
+    {
+      "id": "s19-f05-236",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Expect accommodation providers to collect guest information: the tourism law requires providers to maintain a customer register. Ask your provider which details are required.",
+      "scope": "Accommodation-provider recordkeeping under tourism law article 22; not a verified separate tourist police-registration requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Armenia official legal information system (ARLIS), Law on Tourism, art. 22",
+      "url": "https://www.arlis.am/hy/acts/225665/download/act#page=10",
+      "checked": "2026-12-26"
+    }
+  ],
+  "DO": [
+    {
+      "id": "s19-f05-241",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Hotels maintain guest registers with identity and address details under tourism law; expect to provide and sign your guest information at accommodation.",
+      "scope": "Hotel records under Law 541 article 35; not a separate traveler police-registration mandate.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic Ministry of Tourism, Law 541 art. 35",
+      "url": "https://eys.mitur.gob.do/wp-content/uploads/2021/02/Ley-No.-541-Orga%CC%81nica-de-Turismo.pdf#page=12",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f05Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f06Additions = {
+  "MR": [
+    {
+      "id": "s19-f06-251",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking into accommodation in Mauritania, be ready to give your name, usual residence, nationality and arrival/departure details. The accommodation operator must maintain a register of overnight guests for administrative inspection.",
+      "scope": "Overnight guests in covered accommodation; operator recordkeeping, not a distinct personal police reporting obligation.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritania Ministry of Interior, Decree 1964.169 Article 35(4)",
+      "url": "https://dgat.interieur.gov.mr/sites/default/files/2025-06/1-%20D%C3%A9cret%20n%C2%B0%201964.169%20du%2015%20decembre%201964-Consolid%C3%A9.pdf#page=9",
+      "checked": "2026-12-26"
+    }
+  ],
+  "MS": [
+    {
+      "id": "s19-f06-252",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At hotels and guesthouses covered by Montserrat’s Hotels Tax Act, supply your permanent address and occupation or qualification and sign the guest register when checking in and immediately before checking out, unless unable to sign.",
+      "scope": "Hotel/guesthouse register under tax legislation; not a visit to police or a foreigner-specific immigration requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Montserrat Hotels Tax Act Cap.17.13 section 6",
+      "url": "https://www.gov.ms/wp-content/uploads/2020/06/Hotels-Tax-Act.pdf#page=10",
+      "checked": "2026-12-26"
+    }
+  ],
+  "PF": [
+    {
+      "id": "s19-f06-253",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When arriving at covered hotels, guesthouses, furnished tourist accommodation or campsites in French Polynesia, expect to complete and sign an individual police registration form for foreign guests as required by the accommodation operator.",
+      "scope": "Foreign guests in listed lodging types; unfurnished rentals excluded; provider administers the form, not separate personal registration with police.",
+      "type": "Scoped official guidance",
+      "authority": "French CESEDA Articles R814-1 to R814-4 and overseas application chapter; 1 October 2015 police-form order",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000042805028/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-JEJ": [
+    {
+      "id": "s19-f06-267",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When staying in covered accommodation on Jeju during a qualifying infectious-disease or terrorism alert, short-stay foreign visitors must provide passport or other required travel-document information to their host. The operator reports it to immigration within 12 hours of check-in or alert issuance. Check the current alert and reporting status; this is not a blanket year-round tourist registration rule.",
+      "scope": "Short-stay foreign nationals at legally designated accommodations during qualifying alerts, Korea-wide law applies to Jeju; current alert status unverified.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Korea Immigration Act Article 81-3; Korea Immigration Service short-stay accommodation reporting notice",
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031822715",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-SAB": [
+    {
+      "id": "s19-f06-268",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "For hotel or lodging-house check-in in Kota Kinabalu, Sabah, be ready to provide your travel document number, nationality and other particulars for the operator’s guest register. Check separately when staying elsewhere in Sabah or Sarawak.",
+      "scope": "Kota Kinabalu local lodging by-law; licensed operators keep records, not proof of unified Sabah/Sarawak or separate immigration registration.",
+      "type": "Scoped official guidance",
+      "authority": "Kota Kinabalu City Hall Hotel and Lodging Houses By-laws 1966 §9",
+      "url": "https://dbkk.sabah.gov.my/sites/default/files/uploads/downloads/2024-07/hotel_and_lodging_houses_by_law_1966.pdf#page=5",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BZ": [
+    {
+      "id": "s19-f06-271",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking into regulated tourist accommodation in Belize, be ready to provide your name, home address, passport or ID number and signature for the establishment’s guest register.",
+      "scope": "Tourist accommodation operator register under hospitality rules; not separate police registration by foreign visitors.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Hotels and Tourist Accommodation Act subsidiary regulations, regulation 41",
+      "url": "https://belizetourismboard.org/wp-content/uploads/2016/04/Chapter-285-Hotel-Tourist-Accommodation-Act-Subsidiary-Laws.pdf#page=27",
+      "checked": "2026-12-26"
+    }
+  ],
+  "MV": [
+    {
+      "id": "s19-f06-274",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At Maldivian tourist resorts, hotels, guesthouses or tourist vessels, expect the operator to maintain a guest register and guest registration card for Green Tax compliance. Provide accurate check-in information and ask your operator what documents it needs.",
+      "scope": "Guest records kept by covered businesses for tax administration; no personal immigration reporting obligation or universal passport-copy requirement established.",
+      "type": "Scoped official guidance",
+      "authority": "Maldives Inland Revenue Authority, Green Tax Regulation November 2026",
+      "url": "https://mira.gov.mv/Files/GetFile/81eaec4c-6844-4817-b28e-04092f9f0558#page=13",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-GAL": [
+    {
+      "id": "s19-f06-278",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking into regulated tourist accommodation in the Galápagos, provide the requested information and identity documents for everyone entering. The accommodation provider maintains a daily register of guests and supplies data to competent authorities when required.",
+      "scope": "Guest check-in duty and operator daily accommodation register in Galápagos; separate from Transit Control Card or park-site registration.",
+      "type": "Scoped official guidance",
+      "authority": "Ecuador Ministry of Tourism, Galápagos Tourist Accommodation Regulation Articles 5 and 6",
+      "url": "https://www.turismo.gob.ec/wp-content/uploads/2017/09/2.REGLAMENTO-ALOJAMIENTO-TURISTICO-GALAPAGOS.pdf#page=3",
+      "checked": "2026-12-26"
+    }
+  ],
+  "MP": [
+    {
+      "id": "s19-f06-284",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "When traveling with children on Saipan, plan around the statutory minor loitering curfew: under 16, 9 p.m.–5 a.m.; ages 16–17, 10 p.m.–5 a.m. Exceptions include accompaniment by a parent, guardian or adult with lawful custody, qualifying supervised activities and direct travel to or from them, and lawful employment/direct travel. Confirm current local enforcement.",
+      "scope": "Saipan only; under-18 public-place loitering, not a general adult curfew or all-CNMI movement ban.",
+      "type": "Scoped official guidance",
+      "authority": "CNMI Saipan Local Laws 8-3 and 11-4; 10 CMC §§3311–3319",
+      "url": "https://cnmilaw.gov/commonwealth-code/8144",
+      "checked": "2026-12-26"
+    }
+  ],
+  "EE": [
+    {
+      "id": "s19-f06-290",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Official indexed State Borders Act text indicates police permission is required to be on the Narva River, reservoir, lakes Vaniku, Pattina, Kriiva and Pabra or their islets from half an hour after sunset until half an hour before sunrise. Confirm current restrictions with the Estonian Police and Border Guard Board before going.",
+      "scope": "Named Estonian border waters and small islands only; State Borders Act §9⁶(3), not a nationwide curfew.",
+      "type": "Scoped official advisory",
+      "authority": "Riigi Teataja, State Borders Act §9⁶(3)",
+      "url": "https://www.riigiteataja.ee/en/akt/514112013026?leiaKehtiv=",
+      "checked": "2026-12-26"
+    }
+  ],
+  "ML": [
+    {
+      "id": "s19-f06-298",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Australia advises against all travel to Mali. If already there, confirm any current local curfew and movement restrictions before leaving your accommodation, carry identification and follow official instructions. Curfews can change at short notice.",
+      "scope": "Mali; current state-of-emergency advisory, not a single nationwide timed order. Dioïla December order is temporary.",
+      "type": "Scoped official advisory",
+      "authority": "Australian DFAT Smartraveller; AMAP regional order reporting",
+      "url": "https://www.smartraveller.gov.au/destinations/africa/mali",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f06Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f07Additions = {
+  "NE": [
+    {
+      "id": "s19-f07-334",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Canada advises against all travel to Niger. If already there, verify current curfew orders with local authorities before moving around and comply with the restrictions in affected areas. Emergency and movement measures apply in many regions; no nationwide uniform hours established.",
+      "scope": "Affected areas of Niger only; exact current hours, orders, and exceptions unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/niger",
+      "checked": "2026-12-26"
+    }
+  ],
+  "IM": [
+    {
+      "id": "s19-f07-344",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check with the Isle of Man health authorities that your controlled medication qualifies under the local possession rules before relying on a prescription during your stay. The Manx Misuse of Drugs Act restricts possession subject to secondary legislation; prescription-based exemptions exist but foreign-prescription recognition is not established.",
+      "scope": "Controlled drugs in the Isle of Man during a stay; exact product and applicable secondary-legislation exemption, foreign prescription recognition and border permissions unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man legislation; Tynwald",
+      "url": "https://legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1976/1976-0021/1976-0021.pdf#page=11",
+      "checked": "2026-12-26"
+    }
+  ],
+  "JM": [
+    {
+      "id": "s19-f07-345",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "For medical cannabis in Jamaica, ask the Ministry of Health and Wellness whether the published nonresident medical-purpose permit procedure applies to you. Section 7D(10) of the Dangerous Drugs Act provides a conditional in-country purchase and possession provision for no more than two ounces at a time, requiring both supporting medical evidence and a valid Ministry permit. Do not assume a foreign prescription or decriminalization alone establishes lawful possession.",
+      "scope": "Nonresidents seeking to possess or purchase no more than two ounces of ganja at a time for medical or therapeutic purposes within Jamaica under the published section 7D(10), not import or general cannabis permission; current permit procedure and amendment status to verify.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica Ministry of Justice, Dangerous Drugs Act",
+      "url": "https://laws.moj.gov.jm/legislation/statutes/D/The%20Dangerous%20Drugs%20Act%20%282%29_0.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f07Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f08Additions = {
+  "X-SAB": [
+    {
+      "id": "s19-f08-360",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If visiting Sabah or Sarawak with controlled medication, confirm whether it is lawful for you to possess under Malaysia's Dangerous Drugs Regulations. Regulation 6 requires authorized possession; specified lawful supply by registered practitioners or on lawfully issued prescriptions can qualify. Ask Malaysia's Pharmacy Enforcement Division about recognition of your exact foreign prescription; border allowance alone does not establish permission.",
+      "scope": "Sabah and Sarawak; drugs and preparations covered by regulation 6 during stay. Foreign prescriptions, ingredient-specific exceptions and lawful cross-border transport separately unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Malaysia Ministry of Health, Dangerous Drugs Regulations 1952 and Dangerous Drugs Act 1952",
+      "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/dangerous-drugs-regulations-1952-clean.pdf#page=4",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-HAINAN": [
+    {
+      "id": "s19-f08-378",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "When visiting Hainan scenic attractions, respect local customs and posted visitor safety warnings; do not deface heritage sites, damage facilities or the environment, or ignore warnings against dangerous activities. The provincial scenic-area regulation provides for records of serious uncivilized visitor conduct.",
+      "scope": "Regulated scenic attractions in Hainan, article 29 and 30; not an island-wide general alcohol or tobacco rule.",
+      "type": "Scoped official guidance",
+      "authority": "National People’s Congress legal database, Hainan scenic-area management regulation arts. 29–30",
+      "url": "https://wb.flk.npc.gov.cn/dfxfg/PDF/d3092aef0959405591c0d3c33addfa14.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "SX": [
+    {
+      "id": "s19-f08-381",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not purchase alcohol to supply to minors on Sint Maarten. The police reminded adults that providing alcohol to minors is punishable, and vendors may request identification.",
+      "scope": "Dutch Sint Maarten; adult supply to minors and age verification, not a blanket public drinking prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "Police Force of Sint Maarten (government notice, April 2026)",
+      "url": "https://www.sintmaartengov.org/news/Pages/KPSM-Urges-Strict-Age-Verification-During-Carnival-Season.aspx",
+      "checked": "2026-12-26"
+    }
+  ],
+  "PF": [
+    {
+      "id": "s19-f08-384",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "At tourism-service-managed public sites in French Polynesia, follow the site’s own rules and avoid drinking alcohol or creating disruptive noise there. Confirm specific restrictions at your chosen site.",
+      "scope": "Managed public sites, especially when occupying an area for an event; not a territory-wide alcohol or tobacco rule.",
+      "type": "Scoped official advisory",
+      "authority": "French Polynesia Service du Tourisme, site visits and occupation guidance",
+      "url": "https://www.service-public.pf/sdt/sites-touristiques-visites-et-occupations/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "AS": [
+    {
+      "id": "s19-f08-387",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Before organized filming or photography in the National Park of American Samoa, contact the park for a permit if the activity uses closed areas, exclusive site use, sets or staging beyond handheld equipment, or involves more than eight people. Confirm exceptions and any additional park requirements before shooting.",
+      "scope": "NPS park lands and waters; July 2026 superintendent compendium under 54 USC 100905, not all American Samoa photography.",
+      "type": "Scoped official guidance",
+      "authority": "National Park Service, American Samoa Superintendent’s Compendium (July 7 2026)",
+      "url": "https://www.nps.gov/npsa/learn/management/lawsandpolicies.htm",
+      "checked": "2026-12-26"
+    }
+  ],
+  "HM": [
+    {
+      "id": "s19-f08-395",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "For a permitted expedition intending to photograph or film in the HIMI Marine Reserve’s yellow habitat-protection zone, check individual assessment and permits with the Australian Antarctic Division before departure. The zone’s published conditional approval covers photography and filming for both personal and commercial use only subject to specified usage rights and individual assessment.",
+      "scope": "Yellow IUCN IV zone, specified usage rights and permit assessment; not an island-wide prohibition or general authorization for ordinary cameras.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Antarctic Division, HIMI Marine Reserve IUCN IV zone approval",
+      "url": "https://www.antarctica.gov.au/site/assets/files/70005/heard_island_and_mcdonald_islands_marine_reserve_-_habitat_protection_yellow_zone_iucn_iv_-_general_approval.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f08Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f09Additions = {
+  "CK": [
+    {
+      "id": "s19-f09-401",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "In the Cook Islands, do not deliberately interfere with religious services or disturb people conducting or attending them without lawful justification. The Crimes Act provides a specific offence for disrupting public worship.",
+      "scope": "Religious service or lawful religious meeting, not ordinary discussion, all religion or proselytism.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands Crimes Act 1969 section 100, revised laws",
+      "url": "https://faolex.fao.org/docs/pdf/cok247128.pdf#page=3",
+      "checked": "2026-12-26"
+    }
+  ],
+  "IO": [
+    {
+      "id": "s19-f09-404",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "For any authorized visit to BIOT, do not damage sacred objects or places of worship with intent to insult religion, disturb lawful worship, or deliberately use words, sounds or gestures to wound another person’s religious feelings.",
+      "scope": "BIOT Penal Code specific offenses; exceptional permitted visitors only. Not a general travel authorization or ban on private faith.",
+      "type": "Scoped official guidance",
+      "authority": "BIOT Penal Code 1981, revised edition, sections 114–117",
+      "url": "https://www.biot.gov.io/wp-content/uploads/The-Penal-Code-1981-C.2-1.pdf#page=52",
+      "checked": "2026-12-26"
+    }
+  ],
+  "UM": [
+    {
+      "id": "s19-f09-408",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "If specifically authorized to visit Midway Atoll National Wildlife Refuge, avoid threatening behavior, abusive language directed at others, and unreasonable noise or offensive gestures when intended to cause public alarm, inconvenience or annoyance or recklessly risking that result.",
+      "scope": "Midway Atoll only; authorized access only; statutory breach-of-peace conditions, not a general religious speech prohibition or other outlying islands.",
+      "type": "Scoped official guidance",
+      "authority": "US Code of Federal Regulations 50 CFR Part 38 §38.9",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xhtml/CFR-2025-title50-vol9-part38.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BI": [
+    {
+      "id": "s19-f09-416",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "In Burundi, do not publicly preach atheism or proclaim yourself to be God. The 2022 law governing religious confessions explicitly prohibits these acts even when done in an individual capacity.",
+      "scope": "The specific acts identified in Article 2; not a prohibition on personal nonbelief, ordinary private religious practice or all foreign preaching.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Law No.1/30 of 16 Sept 2022, Article 2",
+      "url": "https://primature.gov.bi/wp-content/uploads/2026/08/loi_confessions_religieuses.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "ZM": [
+    {
+      "id": "s19-f09-418",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Before organizing a public meeting, procession or demonstration in Zambia, check with local police about current advance-notice rules. The published Public Order Act requires at least seven days’ notice from organizers; written religious-organization exemptions can apply. A 2026 replacement bill has been proposed, so verify which law is operative before relying on the timing.",
+      "scope": "Organizer of public meeting/procession/demonstration, not ordinary attendance or private worship; commencement of replacement not verified.",
+      "type": "Scoped official guidance",
+      "authority": "Zambia Public Order Act sections 5 and 8; proposed Public Gathering Bill 2026",
+      "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Public%20Order%20Act.pdf#page=5",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BF": [
+    {
+      "id": "s19-f09-430",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Plan to make ordinary purchases in Burkina Faso with CFA francs, preferably small denominations. Canada’s travel advisory says most transactions are cash-based and change may be difficult to obtain. ATMs are available in major cities; verify access and merchant acceptance in advance.",
+      "scope": "Ordinary short visitor retail payments; not authorization for establishing commercial enterprise or conducting work.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice; BCEAO legal tender communiqué",
+      "url": "https://voyage.gc.ca/destinations/burkina-faso",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-KUR": [
+    {
+      "id": "s19-f09-437",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "In the Kurdistan Region of Iraq, be particularly cautious about messages and posts on phones, social media and email. A September 2026 UK government country report identifies regional laws criminalizing alleged misuse of communications, including threats, slander, insults, disclosure of private conversations and content deemed contrary to public morals, with broadly interpreted terms.",
+      "scope": "Regional communications-use risk, not a device import/registration prohibition or all speech ban.",
+      "type": "Scoped official advisory",
+      "authority": "UK Home Office country policy and information note, Kurdistan Region of Iraq, September 2026",
+      "url": "https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes/country-policy-and-information-note-opposition-to-the-government-in-the-kurdistan-region-of-iraq-kri-iraq-july-2023-accessible",
+      "checked": "2026-12-26"
+    }
+  ],
+  "EG": [
+    {
+      "id": "s19-f09-440",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "For Egypt’s protected areas, check the official reserve directory for the specific location before departure. Some sites need special permits; where online booking is offered, book one reserve per order, keep an individual visitor ticket and present it at the gate. Check campsite and overnight arrangements separately.",
+      "scope": "Site-specific bookings via Ministry trial portal where available; not universal booking or permission for all reserves.",
+      "type": "Scoped official advisory",
+      "authority": "Egypt Ministry of Environment Protected Areas terms and policies",
+      "url": "https://parks.moenv.gov.eg/reserves/en/information/policies/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "SR": [
+    {
+      "id": "s19-f09-448",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Before entering a nature reserve in Suriname, including the Central Suriname Nature Reserve around Tafelberg, check whether the Forest Service has closed all or part of your intended destination. Entry to a closed reserve area requires written permission from the head of the Forest Service and compliance with its conditions.",
+      "scope": "Closed portions of reserves under Nature Protection Act, not claim that all reserves are closed or every tourist requires an entry permit.",
+      "type": "Scoped official guidance",
+      "authority": "Suriname Forest Service guidance on Nature Protection Act Article 4",
+      "url": "https://gov.sr/wp-content/uploads/2022/10/Tafelberg-de-enige-Roraima-zandsteenberg-in-Suriname.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "SY": [
+    {
+      "id": "s19-f09-449",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Do not plan a visit to the Halabiye and Zalabiye archaeological sites in Syria. The local tourism director told the state news agency that neither site was receiving visitors because war remnants remain to be cleared. Recheck official safety and access information; travel advisories against travel to Syria remain separate.",
+      "scope": "Two named archaeological sites only; temporary access situation, not all Syria reserves or permanent closure.",
+      "type": "Scoped official advisory",
+      "authority": "Syrian Arab News Agency, statement of Deir Ezzor Tourism Director",
+      "url": "https://sana.sy/en/tour-syria/2360607/",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f09Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f10Additions = {
+  "AZ": [
+    {
+      "id": "s19-f10-471",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not collect plant or mushroom species listed in Azerbaijan's Red Book. Before gathering any permitted wild berries, mushrooms, medicinal plants or other forest products for personal use, check the specific forest, park or reserve's restrictions.",
+      "scope": "Azerbaijan Forest Code art. 53; personal gathering in forests, with restrictions or prohibitions possible in national parks, reserves and other protected areas.",
+      "type": "Scoped official guidance",
+      "authority": "Azerbaijan official e-Qanun, Forest Code art. 53",
+      "url": "https://frameworks.e-qanun.az/46/f_46941.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "ME": [
+    {
+      "id": "s19-f10-474",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If carrying cash or covered payment instruments worth €10,000 or more into or out of Montenegro, use the border Customs declaration form. At exactly €10,000, Customs' traveler guidance explicitly calls for declaration despite its separate wording about sums up to that amount; confirm any clarification before departure.",
+      "scope": "Montenegro accompanied cross-border cash/payment instruments; cautious action at exact equality.",
+      "type": "Scoped official advisory",
+      "authority": "Montenegro Customs Administration traveler information",
+      "url": "https://info.carina.co.me/index.php/informacije-za-putnike",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GU": [
+    {
+      "id": "s19-f10-482",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If you are an eligible returning U.S. resident arriving from Guam in the U.S. customs territory, check the conditional US$1,600 personal/household goods duty exemption; no more than US$800 may have been obtained outside the eligible insular possessions. Declare your acquisitions and confirm eligibility and separate product limits with CBP before travel.",
+      "scope": "Returning resident only; eligible personal/household goods acquired during journey; direct or indirect arrival from Guam; not resale/commission goods, and other eligibility conditions apply.",
+      "type": "Scoped official guidance",
+      "authority": "US Customs regulations, 19 CFR 148.33(a)(3)",
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-D/section-148.33",
+      "checked": "2026-12-26"
+    }
+  ],
+  "SS": [
+    {
+      "id": "s19-f10-486",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "When carrying US$10,000 or more (or equivalent) in physical cash into or out of South Sudan, the Bank of South Sudan's August 2025 circular directs travelers to use the written Cross-Border Currency Declaration Form and provide evidence of source and intended use. Confirm current declaration and prior written authorization requirements with the Bank before departure.",
+      "scope": "Individuals entering or exiting with physical cash; August 2025 declaration threshold only. September directive adds separate prior written authorization at Bank-set thresholds not numerically identified.",
+      "type": "Scoped official guidance",
+      "authority": "Bank of South Sudan Circular 02/2025 and September 2025 directive",
+      "url": "https://boss.gov.ss/wp-content/uploads/2025/08/Circular-No.2_0001.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GW": [
+    {
+      "id": "s19-f10-487",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "If bringing noncommercial personal-use clothing or objects into Guinea-Bissau under the traveler duty exemption, plan to take the covered nonconsumed items back out at the end of the visit; do not sell or transfer them locally without first checking Customs clearance.",
+      "scope": "Qualifying personally used noncommercial goods admitted under the traveler exemption; not goods subsequently bought locally as souvenirs.",
+      "type": "Scoped official guidance",
+      "authority": "Guinea-Bissau Customs traveler entry guide",
+      "url": "https://alfandegas.mef.gw/guia-do-viajante/guia-do-viajante-entrada/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "MG": [
+    {
+      "id": "s19-f10-498",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before carrying any protected wildlife specimen or souvenir out of Madagascar, ask the CITES management authority and Customs to identify its listing and applicable documentation. Law 2005-018 specifies export permits for Annex I–III specimens and exit authorization for Annex IV; certain dead-specimen personal or household effects under Annex II–IV have a limited statutory exception. Do not assume the exception applies to your item.",
+      "scope": "Listed wildlife specimens, parts or derivatives; local Annex IV separate; art. 23 exception limited to dead items/personal effects and chapter 3. Other bans, implementing rules and destination requirements may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Madagascar Law 2005-018 arts. 10, 23, official trade information portal",
+      "url": "https://www.pic.commerce.mg/sites/default/files/2023-02/L2005-018-VF.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CI": [
+    {
+      "id": "s19-f10-500",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting a CITES-listed specimen or souvenir from Côte d’Ivoire, check the management authority's requirements: the 2024 CITES law calls for export permits for Annex 1–2, and an export permit or certificate of origin for Annex 3. Confirm whether any specific dead-specimen personal or household effect exemption applies before purchase or departure.",
+      "scope": "Listed specimens; Law 2024-366 arts. 15 and 22; exceptions for certain dead-specimen personal/household effects depend on implementing decree.",
+      "type": "Scoped official guidance",
+      "authority": "Côte d’Ivoire Journal officiel, Law 2024-366 arts. 15, 22",
+      "url": "https://agp.africanlii.org/fr/akn/ci/act/2024/359/fra%402024-06-19/source.pdf#page=38",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f10Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f11Additions = {
+  "HM": [
+    {
+      "id": "s19-f11-503",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before carrying protected wildlife products from Heard Island and McDonald Islands to another country, confirm the CITES permit or applicable personal-effects exception with Australia's wildlife-trade authority. The EPBC Act includes exports from external territories but excludes movements to mainland Australia or another Australian external territory from this definition. Separate local collection and destination restrictions still apply.",
+      "scope": "HIMI international wildlife export from territory; domestic Australian legs excluded only under EPBC Part 13A definition, not a collection or carriage exemption. Species, personal-effects exceptions and specific port formalities unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation, EPBC Act Part 13A ss303BC, 303CC",
+      "url": "https://www.legislation.gov.au/C2004A00485/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_2/document_2.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TO": [
+    {
+      "id": "s19-f11-506",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before buying coral or giant-clam shell souvenirs in Tonga for export, check current CITES permit availability with the Ministry of Fisheries. Its coastal fisheries management plan addresses international trade in giant-clam shell souvenirs, and its FY2023–24 report describes unresolved negative non-detriment findings involving coral, giant clams and sharks. Do not assume souvenirs sold locally or a particular shell count are exportable.",
+      "scope": "Tonga listed marine specimens for international souvenir export. Management plan 2023–26 and historic ministry report; current permit issuance, specimen eligibility and personal allowances unresolved.",
+      "type": "Scoped official advisory",
+      "authority": "Tonga Ministry of Fisheries",
+      "url": "https://tongafish.gov.to/images/Fisheries/National-Coastal-Fisheries-Management-and-Development-Plan-2023---2026.pdf#page=19",
+      "checked": "2026-12-26"
+    }
+  ],
+  "VI": [
+    {
+      "id": "s19-f11-507",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "For an international trip from the U.S. Virgin Islands with wildlife souvenirs, confirm CITES requirements with U.S. Fish and Wildlife Service and the destination country. U.S. wildlife regulations include the USVI and recognize only conditional personal-effects exceptions; a purchase receipt by itself is not proof of permission. A direct domestic U.S. journey and international transit are different, and agricultural/other wildlife restrictions still apply.",
+      "scope": "USVI foreign-bound wildlife specimens; CITES personal-effects eligibility, actual designated port or inspection process, and any other domestic carriage restrictions unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Fish and Wildlife Service, 50 CFR §§10.12, 23.15",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol1/xhtml/CFR-2025-title50-vol1-chapI-subchapB.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-ASH": [
+    {
+      "id": "s19-f11-510",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before carrying protected wildlife specimens from Ashmore or Cartier Islands to a foreign country, confirm the CITES permit or applicable personal-effects exemption with Australia's wildlife-trade authority. The EPBC Act includes external-territory exports but excludes direct movements to mainland Australia or another Australian external territory from this definition. Marine park collecting restrictions and destination rules remain separate.",
+      "scope": "Ashmore/Cartier foreign-bound wildlife specimen movements, not domestic direct Australian leg or collection authorization. Species, any exceptions and actual port/landing procedures unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation, EPBC Act Part 13A ss303BC, 303CC",
+      "url": "https://www.legislation.gov.au/C2004A00485/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_2/document_2.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "EH": [
+    {
+      "id": "s19-f11-521",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If planning to take a dog or cat into Western Sahara through a Moroccan-administered crossing, contact ONSSA before booking. Its published veterinary import-post order lists the Dakhla and Laayoune airports and ports and the Guerguarate land crossing; its dog/cat page provides origin-specific health certificate forms. Verify that your exact crossing handles accompanied pets and what documents and checks apply.",
+      "scope": "Moroccan-administered routes named by ONSSA only; not other parts of Western Sahara, no endorsement of sovereignty, no uniform pet eligibility, current crossing operation or clearance guarantee.",
+      "type": "Scoped official advisory",
+      "authority": "Moroccan ONSSA, Joint Order 1726-96 and dog/cat import guidance",
+      "url": "https://www.onssa.gov.ma/wp-content/uploads/2026/01/ARR.1726-96.ENG_.c1.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TK": [
+    {
+      "id": "s19-f11-527",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a pet to Tokelau, ask the Tokelau Biosecurity Service and your destination village whether the animal can enter and be kept there. The published Biosecurity Rules provide an animal import-permit framework; obtain any required approval before booking travel. Do not assume dog or cat admission is available.",
+      "scope": "Tokelau animal import and destination village keeping rules; published 2003 rules, current operative updates/conditions and dog/cat eligibility not confirmed; separate Samoan transit.",
+      "type": "Scoped official advisory",
+      "authority": "FAOLEX reproduction of Tokelau Biosecurity Rules 2003",
+      "url": "https://faolex.fao.org/docs/pdf/tok51787.pdf#page=6",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f11Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f12Additions = {
+  "X-NCY": [
+    {
+      "id": "s19-f12-565",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before packing a model-aircraft or drone remote-control system for an already lawful itinerary in northern Cyprus, check whether prior import permission is required: the de facto import regulation lists these systems among controlled goods. Personal-baggage applicability and separate aviation permissions still need confirmation.",
+      "scope": "De facto northern Cyprus regulation; remote-control systems only, not a blanket drone ban or endorsement of an entry route.",
+      "type": "Scoped official guidance",
+      "authority": "De facto northern Cyprus import and export control regulation, list E item 26",
+      "url": "https://mevzuat.gov.ct.tr/Portals/48/Ithalat%20ve%20Ihracat%20%28Duzenleme%20ve%20Denetim%29%20Tuzugu%2025_11_26_1.pdf#page=29",
+      "checked": "2026-12-26"
+    }
+  ],
+  "X-TDC": [
+    {
+      "id": "s19-f12-566",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If your drone controller contains a radio transmitter, ask Tristan da Cunha authorities whether an import permit applies before packing it. Section 8 of the telecommunications ordinance requires a permit for importing radiocommunication transmitting apparatus unless a trade licence applies; the status of individual drone controllers needs confirmation.",
+      "scope": "Radio transmitting apparatus only; specific device classification and any exceptions unresolved; separate flight permission.",
+      "type": "Scoped official guidance",
+      "authority": "Tristan da Cunha Telecommunications Ordinance, section 8",
+      "url": "https://www.sainthelena.gov.sh/documents/telecommunications-tdc-ordinance/#page=4",
+      "checked": "2026-12-26"
+    }
+  ],
+  "MZ": [
+    {
+      "id": "s19-f12-575",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If you plan to seek Category A drone authorization as a foreign or nonresident applicant in Mozambique, ask customs before travel how to document that the drone was brought in legally. The aviation rule also requires proof of possession or the owner’s permission; it does not specify the complete border procedure.",
+      "scope": "Foreign/nonresident Category A authorization applicants only; exact customs declaration or permit unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Mozambique IACM DOS 09-2018 RPAS rules",
+      "url": "https://www.iacm.gov.mz/app/uploads/2018/12/DOS-09-2018-Normas-de-Operacoes-de-Sistema-de-Aeronave-Pilotada-Remotamente-RPAS.pdf#page=12",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TO": [
+    {
+      "id": "s19-f12-595",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before flying a drone in Tonga, confirm current requirements with Tonga Civil Aviation Division. Tonga’s 2015 published civil aviation rules adopted the then-current New Zealand Part 101 model-aircraft rules with local substitutions; verify the currently applicable rules and any additional operational approval. Do not assume New Zealand authorization is transferable.",
+      "scope": "2015 flight operating framework only; current registration and local authority procedures unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Tonga official Gazette, Civil Aviation Rules 2015, Part 101",
+      "url": "https://ago.gov.to/cms/images/LEGISLATION/GAZETTES/2015/2015-0002/KaseteFakalahiMakeheFika1oe2015x.pdf#page=32",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f12Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f13Additions = {
+  "CC": [
+    {
+      "id": "s19-f13-612",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before operating an amateur radio in Cocos (Keeling) Islands, check that your foreign licence or qualification is recognized by ACMA and follow the amateur class licence conditions. ACMA allows qualifying overseas visitors to operate for up to 365 days without an individual licence, using their overseas call sign prefixed by VK.",
+      "scope": "Cocos (Keeling) Islands, local amateur-station operation under Australian class licence only. Not permission to import equipment or use other communications devices; check eligibility, frequency, device standards and exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Communications and Media Authority; Federal Register of Legislation, Radiocommunications Act 1992 s15",
+      "url": "https://www.legislation.gov.au/C2004A04465/2025-07-01/2025-07-01/text/original/pdf#page=50",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CX": [
+    {
+      "id": "s19-f13-613",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before operating an amateur radio in Christmas Island, check that your foreign licence or qualification is recognized by ACMA and follow the amateur class licence conditions. ACMA allows qualifying overseas visitors to operate for up to 365 days without an individual licence, using their overseas call sign prefixed by VK.",
+      "scope": "Christmas Island, local amateur-station operation under Australian class licence only. Not permission to import equipment or use other communications devices; check eligibility, frequency, device standards and exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Communications and Media Authority; Federal Register of Legislation, Radiocommunications Act 1992 s15",
+      "url": "https://www.legislation.gov.au/C2004A04465/2025-07-01/2025-07-01/text/original/pdf#page=50",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s19-f13-644",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Before bringing films, publications or games into Christmas Island, ask ABF if any item falls within the objectionable-goods import prohibition and requires prior written permission. Ordinary media are not automatically prohibited.",
+      "scope": "Goods imported under Christmas Island customs ordinance; no blanket ordinary media or private digital-file ban; verify item classification and permission, and separate onward mainland route.",
+      "type": "Scoped official guidance",
+      "authority": "Federal Register of Legislation, Christmas Island Customs Ordinance ss4–5 and Customs (Prohibited Imports) Regulations reg4A; Australian Border Force",
+      "url": "https://www.legislation.gov.au/F2006B00138/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "NF": [
+    {
+      "id": "s19-f13-614",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before operating an amateur radio in Norfolk Island, check that your foreign licence or qualification is recognized by ACMA and follow the amateur class licence conditions. ACMA allows qualifying overseas visitors to operate for up to 365 days without an individual licence, using their overseas call sign prefixed by VK.",
+      "scope": "Norfolk Island, local amateur-station operation under Australian class licence only. Not permission to import equipment or use other communications devices; check eligibility, frequency, device standards and exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Communications and Media Authority; Federal Register of Legislation, Radiocommunications Act 1992 s15",
+      "url": "https://www.legislation.gov.au/C2004A04465/2025-07-01/2025-07-01/text/original/pdf#page=50",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CI": [
+    {
+      "id": "s19-f13-618",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing non-type-approved audiovisual reception or broadcasting equipment to Côte d’Ivoire for a demonstration, exhibition or other justified temporary use, check HACA temporary authorization before travel. Its application process requires Customs temporary admission and the equipment’s technical documentation in French.",
+      "scope": "Specialized audiovisual equipment; not ordinary phones, GPS devices or all transmitters. Confirm approval and current fees, applicability and Customs process before travel.",
+      "type": "Scoped official guidance",
+      "authority": "Côte d’Ivoire Ministry of Communication; Haute Autorité de la Communication Audiovisuelle",
+      "url": "https://www.communication.gouv.ci/uploads/publications/17143262982.pdf#page=205",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TK": [
+    {
+      "id": "s19-f13-622",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before packing amateur-radio transmitting equipment for Tokelau, ask TELETOK about the licence requirement. Tokelau’s published consolidated Post Office Rules provide for TELETOK licensing of possession or operation of radio transmitters, with separate ship/aircraft, official-service and distress provisions.",
+      "scope": "Radio transmitter possession or operation on Tokelau only; check that the 2016 consolidated Rules remain operative and confirm equipment category, current licence procedure and exceptions before departure. No blanket restriction on ordinary phones or imports asserted.",
+      "type": "Scoped official advisory",
+      "authority": "Tokelau Post Office Rules 1991 as consolidated 2016; Tokelau Government telecommunications assessment",
+      "url": "https://www.paclii.org/tk/legis/consol_act_2016/por1991174.pdf#page=17",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f13Additions)) {
+  (globalThis.travelRestrictions[code] ??= []).push(...notes);
+}
+
 })();

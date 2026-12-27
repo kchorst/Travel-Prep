@@ -1,8 +1,12 @@
 # TravelPrep
 
-[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.8.md)
+[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.9.md)
 
 Choose from 275 destinations. Read guidance by topic, build a trip from 196 full profiles and save it for offline use. The other 79 destinations show available guidance with a limited coverage label.
+
+## What's new in v1.3.9
+
+Adds 123 source-linked, scoped follow-up advisories across travel preparation, local rules, departure and specialist topics, including 26 also in VisaBrowser. Existing guidance is preserved; entries state the specific jurisdiction, traveler, route or activity to which evidence applies. See [release notes](docs/Release-Notes-v1.3.9.md).
 
 ## What's new in v1.3.8
 
@@ -14,7 +18,7 @@ One destination selector now brings together practical advice, restrictions and 
 
 American Samoa, Croatia and Japan also have selected priority checks. Read the full guidance for other conditions and exceptions. Open [VisaBrowser](https://kchorst.github.io/VisaBrowser/) for passport-specific checks.
 
-Returning users can reload online, check for **v1.3.8**, then choose **Update available** or **Save offline**. Wait for the saved profile count before disconnecting.
+Returning users can reload online, check for **v1.3.9**, then choose **Update available** or **Save offline**. Wait for the saved profile count before disconnecting.
 
 Travel information can change. Verify current entry, health, safety, transportation, and other time-sensitive details with official sources before travel. A profile marked complete means it meets this project's data-coverage checks; it is not a guarantee that every fact or external link is current.
 
