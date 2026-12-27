@@ -1058,7 +1058,7 @@ globalThis.travelRestrictions = {
     {
       "id": "s1-hakkari-permit-TR",
       "phase": "before_go",
-      "title": "Access to parts of Hakkari",
+      "title": "Regional and protected area authorizations",
       "text": "UK travel guidance reports that permission from the local governor is required to visit certain areas of Hakkari near the Iranian and Iraqi borders.",
       "scope": "Hakkari Province; limited border zones",
       "type": "Government travel advisory",
@@ -21611,13 +21611,13 @@ globalThis.travelRestrictions = {
     {
       "id": "followup-20261204-nr-during_visit-medicine_possession",
       "phase": "during_visit",
-      "title": "Prescribed controlled medicines in Nauru",
+      "title": "Medicines and substances while visiting",
       "text": "Nauru allows possession of the quantity of a controlled medicine lawfully prescribed or provided to treat the person possessing it or someone in their care. Check current declaration and carriage rules separately if crossing the border.",
       "scope": "Nauru, possession for lawful medical treatment under section 14(3)",
       "type": "Legal requirement",
-      "authority": "Nauru Illicit Drugs Control Act 2004",
-      "url": "https://nauru.tradeportal.org/media/Illicit%20Drugs%20Control%20Act%202004.pdf#page=8",
-      "checked": "2026-12-04"
+      "authority": "Nauru Illicit Drugs Control Act 2004, current Service 6 consolidation, section 14(3)",
+      "url": "https://ronlaw.gov.nr/assets/docs/acts/2004/Illicit%20Drugs%20Control%20Act%202004_serv6.pdf#page=13",
+      "checked": "2026-12-27"
     },
     {
       "id": "next-20261204-b5-nr-before_go-health",
