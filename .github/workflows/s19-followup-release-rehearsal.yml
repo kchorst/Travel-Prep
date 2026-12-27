@@ -1,0 +1,88 @@
+name: S19 scoped follow-up release rehearsal
+on:
+  push:
+    branches: [s19-followup-guidance-release-20261227]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: 88a0eec446ceeec62ab981214fcb65667817524b
+          path: baseline
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: f2f6a3f68b3fdf2c46a127a2bc5fe73822104014
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact review payloads
+        run: |
+          echo '8a409734bfdbc5bc7944bdee8ec9cdc5181871439d8e171222e95e80728d6238  travel-restrictions-update.js' | sha256sum -c
+          echo 'c358fe389de797de3600080f0c094b02e2cb07afada4f8c6bf7225b21ba71cc2  visa/site/travel-restrictions-update.js' | sha256sum -c
+      - name: Build and validate Travel-Prep
+        run: |
+          for dir in baseline .; do
+            (
+              cd "$dir"
+              npm ci
+              npm run build:css
+              node scripts/build-data-shards.mjs
+              node scripts/validate-data-shards.mjs
+              node scripts/prepare-pages-artifact.mjs
+            )
+          done
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          python scripts/test-first-scan-alerts.py
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+      - name: Validate VisaBrowser with unchanged production passport data
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Verify all scoped guidance cards and cross-app upgrade and rollback
+        run: |
+          python -u scripts/test-followup-cards.py
+          PRODUCTION_ROOT=baseline/dist VISA_ROOT=visa/site python -u scripts/test-followup-rehearsal.py
+          PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py
+          python -m http.server 8611 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server"' EXIT
+          PREVIEW_URL=http://127.0.0.1:8611/ python -u scripts/test-pages.py
+      - name: VisaBrowser browser acceptance
+        working-directory: visa
+        run: python -u tests/browser_acceptance.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s19-followup-release-evidence
+          path: release-evidence/
+          if-no-files-found: warn
