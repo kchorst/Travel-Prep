@@ -22,6 +22,13 @@ jobs:
         with:
           repository: kchorst/VisaBrowser
           ref: 85de676bfaa0e1257863c0041486c5cb8529a31b
+          path: baseline
+          persist-credentials: false
+      # The older follow-up regression reads its original S19 review fixtures.
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
           path: review
           persist-credentials: false
       - uses: actions/setup-node@v6
@@ -33,7 +40,7 @@ jobs:
       - name: Regenerate and prove exact reviewed changes
         run: |
           test "$(git hash-object visa/site/first-scan-alerts.js)" = 3c9b826006972c90ddc29783cf0f25e47d291ae1
-          python scripts/test-s21e-keta.py visa review
+          python scripts/test-s21e-keta.py visa baseline
           python scripts/test-reviewed-visa-alerts.py visa/site
           python scripts/test-first-scan-alerts.py
           python scripts/build-first-scan-alerts.py visa/site
