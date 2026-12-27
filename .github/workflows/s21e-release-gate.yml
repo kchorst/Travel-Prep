@@ -1,0 +1,70 @@
+name: S21E exact K-ETA supersession release gate
+on:
+  push:
+    branches: [s21e-keta-correction-20261227]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: fb50b3216f65a47f506269b0ec63ef7df21596a2
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 85de676bfaa0e1257863c0041486c5cb8529a31b
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Regenerate and prove exact reviewed changes
+        run: |
+          test "$(git hash-object visa/site/first-scan-alerts.js)" = 3c9b826006972c90ddc29783cf0f25e47d291ae1
+          python scripts/test-s21e-keta.py visa review
+          python scripts/test-reviewed-visa-alerts.py visa/site
+          python scripts/test-first-scan-alerts.py
+          python scripts/build-first-scan-alerts.py visa/site
+          git diff --exit-code -- first-scan-alerts.js
+          git -C visa diff --exit-code -- site/first-scan-alerts.js
+      - name: Travel-Prep build and guidance regressions
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          node scripts/prepare-pages-artifact.mjs
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+      - name: VisaBrowser unchanged passport and data checks
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Check every reviewed card and prior browser acceptance
+        run: |
+          python -u scripts/test-s21d-cards.py visa
+          (cd visa; python -u tests/browser_acceptance.py)
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py

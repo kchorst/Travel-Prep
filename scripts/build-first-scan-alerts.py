@@ -1,4 +1,5 @@
 import csv
+from datetime import date
 import json
 import re
 import sys
@@ -86,8 +87,32 @@ for row in findings:
         key = (did, row["finding_id"])
         if key in reviewed:
             review = reviewed[key]
-            if visa_note != review["before"] or visa_note["text"] != generic_visa_text:
+            if visa_note != review["before"]:
                 raise ValueError(f"Stale reviewed override: {key}")
+            review_type = review.get("review_type", "generic_wording")
+            if review_type == "generic_wording":
+                if visa_note["text"] != generic_visa_text:
+                    raise ValueError(f"Stale reviewed override: {key}")
+            elif review_type == "source_supersession":
+                # An already-specific historical note needs a distinct, dated
+                # source supersession, never the generic-wording exception.
+                if (visa_note["text"] == generic_visa_text
+                        or visa_note["status"] != "official_primary_scoped"
+                        or review.get("supersedes_url") != visa_note["url"]
+                        or review["after"]["url"] == visa_note["url"]
+                        or not review.get("matched_base_id")
+                        or not review.get("source_review")):
+                    raise ValueError(f"Invalid source supersession: {key}")
+                try:
+                    published = date.fromisoformat(review["source_published"])
+                    old_checked = date.fromisoformat(visa_note["checked"])
+                    checked = date.fromisoformat(review["after"]["checked"])
+                except (KeyError, TypeError, ValueError) as exc:
+                    raise ValueError(f"Invalid source supersession date: {key}") from exc
+                if not old_checked < published <= checked:
+                    raise ValueError(f"Invalid source supersession date: {key}")
+            else:
+                raise ValueError(f"Unsupported reviewed override type: {key}")
             replacement = review["after"]
             allowed_changes = {"text", "url", "authority", "checked"}
             if set(replacement) != set(visa_note) or any(

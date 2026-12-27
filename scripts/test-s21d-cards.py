@@ -38,6 +38,9 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(visa
             expect(card).to_contain_text(n['scope'])
             expect(card).to_contain_text('Checked '+n['checked'])
             count+=1
+        if code == 'KR':
+            supersession = next(c for c in manifest['candidates'] if c.get('review_type') == 'source_supersession')
+            expect(page.get_by_text(supersession['before']['text'],exact=True)).to_have_count(0)
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),code
         print(f'PASS {code} {len(notes)} reviewed cards',flush=True)
     assert count==len(manifest['candidates']) and not errors,errors
