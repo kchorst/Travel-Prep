@@ -1,14 +1,16 @@
-# TravelPrep v1.3.10 User Guide
+# TravelPrep v1.3.11 User Guide
 
 [Open TravelPrep](https://kchorst.github.io/Travel-Prep/) and choose a **Destination**. Use **Find a topic A–Z** to jump to the guidance you need.
 
 TravelPrep is a travel-planning reference, not an official source of travel authorization or live conditions. Check official government and provider sources for current requirements and conditions before departure.
 
+Aruba travelers should review the dated TRIP Aruba transition and distinguish registration from the air-arrival-only sustainability fee. Always check separate visa conditions.
+
 ## Choose a Destination
 
 The A–Z list includes 196 full profiles and 79 destinations with limited coverage. Limited destinations show their own guidance. Nearest browsing and adding a trip stop require a full profile. Switching destinations preserves your itinerary.
 
-Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.3.10 before going offline.
+Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.3.11 before going offline.
 
 Select **Find a destination** to search by name, alias, capital, region or code. Use **Browse order** to change the list.
 
