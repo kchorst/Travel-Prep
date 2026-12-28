@@ -1,0 +1,83 @@
+name: S21F Aruba exact installed-cache rehearsal
+on:
+  push:
+    branches: [s21f-aruba-cache-rehearsal-20261227]
+permissions:
+  contents: read
+jobs:
+  exact-old-new-old:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 64275be8d712b6ded8284acc689b6592d470b557
+          path: oldtp
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 917fafda1eadd838dd069845f976267606cd2929
+          path: newtp
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: dd7eec47f48db2281db1ea30dd67a50ec3317dd7
+          path: oldvb
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 97b539fd358e056cb4bcae238c3bad6fa4711f81
+          path: newvb
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify pinned identities and build both Travel-Prep artifacts
+        run: |
+          test "$(git -C oldtp rev-parse HEAD)" = 64275be8d712b6ded8284acc689b6592d470b557
+          test "$(git -C newtp rev-parse HEAD)" = 917fafda1eadd838dd069845f976267606cd2929
+          test "$(git -C oldvb rev-parse HEAD)" = dd7eec47f48db2281db1ea30dd67a50ec3317dd7
+          test "$(git -C newvb rev-parse HEAD)" = 97b539fd358e056cb4bcae238c3bad6fa4711f81
+          for repo in oldtp newtp; do
+            (
+              cd "$repo"
+              npm ci
+              npm run build:css
+              node scripts/build-data-shards.mjs
+              node scripts/validate-data-shards.mjs
+              node scripts/prepare-pages-artifact.mjs
+              git diff --exit-code -- data/index.json
+            )
+          done
+          git -C oldvb diff --exit-code -- site
+          git -C newvb diff --exit-code -- site
+      - name: Install real Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Same-origin installed client upgrade and rollback
+        run: python -u scripts/test-aruba-cache-rehearsal.py oldtp newtp oldvb newvb
+      - name: Immutable tracked sources
+        if: always()
+        run: |
+          for repo in oldtp newtp; do git -C "$repo" diff --exit-code -- data/index.json sw.js first-scan-alerts.js index.html; done
+          git -C oldvb diff --exit-code -- site
+          git -C newvb diff --exit-code -- site
+      - name: Store exact browser receipt
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: s21f-aruba-exact-cache-rehearsal
+          path: aruba-cache-rehearsal-receipt.json
+          if-no-files-found: warn
+          retention-days: 30
