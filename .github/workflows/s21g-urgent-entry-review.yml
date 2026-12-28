@@ -1,0 +1,78 @@
+name: S21G urgent entry exact paired review
+on:
+  push:
+    branches: [s21g-urgent-entry-20261228]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 8698dd0292a5b6a49aa6a9d66433851443f10fea
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: fd44ef0976e78f07e26a19459645e0df00e89fb9
+          path: vbbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 77973c5dac028a1949af223b8085c473488c45c0
+          path: tpbase
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact source, generated records, protected baseline
+        run: |
+          python scripts/test-urgent-rechecks.py visa tpbase vbbase
+          python scripts/test-reviewed-visa-alerts.py visa/site
+          python scripts/test-first-scan-alerts.py
+          python scripts/build-first-scan-alerts.py visa/site
+          git diff --exit-code -- first-scan-alerts.js
+          git -C visa diff --exit-code -- site/first-scan-alerts.js site/data
+      - name: Travel-Prep build and guidance regressions
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          node scripts/prepare-pages-artifact.mjs
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+      - name: VisaBrowser passport and data checks
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Source-visible urgent cards, Aruba, protected cards, browser acceptance
+        run: |
+          python -u scripts/test-urgent-browser.py visa
+          python -u scripts/test-aruba-browser.py visa
+          python -u scripts/test-s21d-cards.py visa
+          (cd visa; python -u tests/browser_acceptance.py)
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py
+        # No deployment or production-write steps.
