@@ -13,13 +13,13 @@ def blob(p):
 assert blob(root/'research/first-scan/findings.csv')=='418e3098108cb31b73cbe6cf7fd26ce4bc186e73'
 assert blob(root/'research/first-scan/coverage.csv')=='7df16d03bf1b57688267c4d22275362644a4b42a'
 tp_js=root/'first-scan-alerts.js'; vb_js=visa/'first-scan-alerts.js'
-assert blob(tp_js)=='e7ecd56cdc3c353c4aadd58961bf72c3b6683619'
+assert blob(tp_js)=='562dcfa29c56b13f05ceee1d98601b9d64d9c51c'
 assert blob(root/'research/first-scan/cross-app-source-supersessions.json')=='06079cf062d5eb09a1c99df8b0b2c72af5ace7b4'
 expected_vb=vb_js.read_bytes()
 with tempfile.TemporaryDirectory() as tmp:
     t=Path(tmp)
     (t/'scripts').mkdir(); (t/'research/first-scan').mkdir(parents=True); (t/'visa').mkdir()
-    for f in ('findings.csv','coverage.csv','visa-reviewed-overrides.json','cross-app-source-supersessions.json'):
+    for f in ('findings.csv','coverage.csv','visa-reviewed-overrides.json','cross-app-source-supersessions.json','urgent-entry-source-rechecks.json'):
         shutil.copy2(root/'research/first-scan'/f,t/'research/first-scan'/f)
     shutil.copy2(root/'scripts/build-first-scan-alerts.py',t/'scripts')
     script=t/'scripts/build-first-scan-alerts.py'; dest=t/'visa'; o=t/'research/first-scan/visa-reviewed-overrides.json'
@@ -32,7 +32,7 @@ with tempfile.TemporaryDirectory() as tmp:
     prefix='export const firstScanEntryAlerts = '
     after=load(dest/'first-scan-alerts.js',prefix)
     saved=o.read_bytes(); o.unlink()
-    run(); assert blob(dest/'first-scan-alerts.js')=='a5d9f5a5fc2b66e211bc19cb1460379d6b2dab4b'
+    run(); assert blob(dest/'first-scan-alerts.js')=='1feb1511ac4127b4344b4a9204c5704ee30b1d59'
     before=load(dest/'first-scan-alerts.js',prefix)
     assert before['destinations']==after['destinations'] and len(before['destinations'])==275
     b={(k,n['id']):n for k,ns in before['notes'].items() for n in ns}

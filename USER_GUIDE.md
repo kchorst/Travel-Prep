@@ -1,4 +1,4 @@
-# TravelPrep v1.3.11 User Guide
+# TravelPrep v1.3.12 User Guide
 
 [Open TravelPrep](https://kchorst.github.io/Travel-Prep/) and choose a **Destination**. Use **Find a topic A–Z** to jump to the guidance you need.
 
@@ -6,11 +6,13 @@ TravelPrep is a travel-planning reference, not an official source of travel auth
 
 Aruba travelers should review the dated TRIP Aruba transition and distinguish registration from the air-arrival-only sustainability fee. Always check separate visa conditions.
 
+Mongolia’s temporary 30-day tourist visa exemptions for 34 nationalities have a verified December 31, 2026 end date. Confirm any extension or other valid route for 2027 travel. South Korea’s separate 90-day exemption is reported extended through 2027, but direct official confirmation remains pending. Lesotho’s Ministry of Home Affairs reports the electronic visa application portal suspended and provides an application email; confirm the process if a visa is needed.
+
 ## Choose a Destination
 
 The A–Z list includes 196 full profiles and 79 destinations with limited coverage. Limited destinations show their own guidance. Nearest browsing and adding a trip stop require a full profile. Switching destinations preserves your itinerary.
 
-Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.3.11 before going offline.
+Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.3.12 before going offline.
 
 Select **Find a destination** to search by name, alias, capital, region or code. Use **Browse order** to change the list.
 

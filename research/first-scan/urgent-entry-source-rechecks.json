@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "rechecks": [
+    {
+      "code": "MN",
+      "id": "mn-tourist-exemption-MN",
+      "before": {
+        "VB": {
+          "id": "mn-tourist-exemption-MN",
+          "phase": "before_go",
+          "category": "Passport, visa, ETA and transit rules",
+          "text": "Mongolia's Immigration Agency publishes a nationality list for temporary tourist visa exemptions in 2026, with stays up to 30 days for eligible travelers.",
+          "scope": "Mongolia 2026 temporary tourist waiver",
+          "status": "official_primary_scoped",
+          "format": "scoped_finding_or_lead",
+          "authority": "Mongolia Immigration Agency",
+          "url": "https://immigration.gov.mn/en/articles/537/",
+          "checked": "2026-11-22"
+        },
+        "TP": null
+      },
+      "after": {
+        "id": "mn-tourist-exemption-MN",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Mongolia’s Immigration Agency confirms the temporary tourist visa exemption for 34 listed nationalities, for stays up to 30 days, through December 31, 2026. Confirm the current rule for travel from January 1, 2027; a later extension or other independently valid route may apply.",
+        "scope": "Mongolia 2026 temporary tourist waiver",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Mongolia Immigration Agency",
+        "url": "https://immigration.gov.mn/en/articles/537/",
+        "checked": "2026-12-28"
+      },
+      "routing": [
+        "TP",
+        "VB"
+      ],
+      "historical_row": {
+        "destination_id": "MN",
+        "phase": "before_go",
+        "category_code": "ENTRY_DOCUMENTS",
+        "finding": "Mongolia's Immigration Agency publishes a nationality list for temporary tourist visa exemptions in 2026, with stays up to 30 days for eligible travelers.",
+        "jurisdiction_scope": "Mongolia 2026 temporary tourist waiver",
+        "evidence_status": "official_primary_scoped",
+        "official_or_government_url": "https://immigration.gov.mn/en/articles/537/",
+        "authority": "Mongolia Immigration Agency",
+        "visa_browser_relevant": "candidate_only",
+        "open_questions": "Verify exact passport and travel purpose, extension procedure, and any 2027 continuation.",
+        "finding_id": "mn-tourist-exemption-MN",
+        "source_date_checked": "2026-11-22",
+        "destination": "Mongolia",
+        "category": "Passport, visa, ETA and transit rules",
+        "matrix_research_status": "PARTIAL_EVIDENCE_RECORDED",
+        "research_format": "scoped_finding_or_lead",
+        "matrix_scope_note": "Scoped evidence only; see linked findings for claims, limits and gaps. Candidate lead linked; scope and rule not verified.",
+        "matrix_source_url": "https://immigration.gov.mn/en/articles/537/",
+        "matrix_source_date_checked": "2026-11-22",
+        "proposed_app": "VisaBrowser",
+        "routing_review": "Provisional passport/visa routing; confirm content and applicability.",
+        "publication_review": "NOT REVIEWED; confirm scope, applicability, current source and wording before publication",
+        "source_linked_in_matrix": "yes"
+      },
+      "source_review": "Same official source reviewed December 28, 2026. Preserve original scope/status; no new visa classification; no publication date invented. Route the application process or time-limited travel action into Travel-Prep.",
+      "sources": [
+        {
+          "url": "https://immigration.gov.mn/en/articles/537/",
+          "access": "direct",
+          "authority": "Mongolia Immigration Agency",
+          "supports": [
+            "Temporary 2026 tourist route only"
+          ]
+        },
+        {
+          "url": "https://immigration.gov.mn/mn/articles/536/",
+          "access": "direct",
+          "authority": "Mongolia Immigration Agency",
+          "supports": [
+            "Decision of December 31, 2025, extension through end of 2026, list of 34 nationalities"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LS",
+      "id": "ls-visa-portal-LS",
+      "before": {
+        "VB": {
+          "id": "ls-visa-portal-LS",
+          "phase": "before_go",
+          "category": "Passport, visa, ETA and transit rules",
+          "text": "Lesotho Home Affairs directs applicants to an eVisa process and provides a separate page for checking whether a visa is needed.",
+          "scope": "Lesotho electronic visa applicants",
+          "status": "official_primary_scoped",
+          "format": "scoped_finding_or_lead",
+          "authority": "Lesotho Ministry of Home Affairs",
+          "url": "https://www.homeaffairs.gov.ls/e-visa/",
+          "checked": "2026-11-22"
+        },
+        "TP": null
+      },
+      "after": {
+        "id": "ls-visa-portal-LS",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Lesotho’s Ministry of Home Affairs reports that the eVISA applications system is suspended and directs online visa applicants to VISA-Applications.Immigration@gov.ls. If you need a visa, confirm the current application process with the ministry before travel; this notice does not change visa eligibility or promise approval.",
+        "scope": "Lesotho electronic visa applicants",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Lesotho Ministry of Home Affairs",
+        "url": "https://www.homeaffairs.gov.ls/e-visa/",
+        "checked": "2026-12-28"
+      },
+      "routing": [
+        "TP",
+        "VB"
+      ],
+      "historical_row": {
+        "destination_id": "LS",
+        "phase": "before_go",
+        "category_code": "ENTRY_DOCUMENTS",
+        "finding": "Lesotho Home Affairs directs applicants to an eVisa process and provides a separate page for checking whether a visa is needed.",
+        "jurisdiction_scope": "Lesotho electronic visa applicants",
+        "evidence_status": "official_primary_scoped",
+        "official_or_government_url": "https://www.homeaffairs.gov.ls/e-visa/",
+        "authority": "Lesotho Ministry of Home Affairs",
+        "visa_browser_relevant": "candidate_only",
+        "open_questions": "Confirm passport exemptions, land crossing process and current portal operation.",
+        "finding_id": "ls-visa-portal-LS",
+        "source_date_checked": "2026-11-22",
+        "destination": "Lesotho",
+        "category": "Passport, visa, ETA and transit rules",
+        "matrix_research_status": "PARTIAL_EVIDENCE_RECORDED",
+        "research_format": "scoped_finding_or_lead",
+        "matrix_scope_note": "Scoped evidence only; see linked findings for claims, limits and gaps. Candidate lead linked; scope and rule not verified.",
+        "matrix_source_url": "https://www.homeaffairs.gov.ls/e-visa/",
+        "matrix_source_date_checked": "2026-11-22",
+        "proposed_app": "VisaBrowser",
+        "routing_review": "Provisional passport/visa routing; confirm content and applicability.",
+        "publication_review": "NOT REVIEWED; confirm scope, applicability, current source and wording before publication",
+        "source_linked_in_matrix": "yes"
+      },
+      "source_review": "Same official source reviewed December 28, 2026. Preserve original scope/status; no new visa classification; no publication date invented. Route the application process or time-limited travel action into Travel-Prep.",
+      "sources": [
+        {
+          "url": "https://www.homeaffairs.gov.ls/e-visa/",
+          "access": "direct",
+          "authority": "Lesotho Ministry of Home Affairs",
+          "supports": [
+            "Electronic application system suspended; ministry email given for online applications"
+          ]
+        },
+        {
+          "url": "https://www.homeaffairs.gov.ls/eservices/",
+          "access": "direct",
+          "authority": "Lesotho Ministry of Home Affairs",
+          "supports": [
+            "Separate eServices listing repeats system suspension and official application email"
+          ]
+        }
+      ]
+    }
+  ]
+}

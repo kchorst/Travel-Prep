@@ -21,6 +21,9 @@ class FirstScanAlertsTest(unittest.TestCase):
         manifest = root / "research" / "first-scan" / "cross-app-source-supersessions.json"
         reviews = json.loads(manifest.read_text(encoding="utf-8"))["supersessions"] if manifest.exists() else []
         cls.supersessions = {(r["code"], r["id"]): r for r in reviews}
+        manifest = root / "research" / "first-scan" / "urgent-entry-source-rechecks.json"
+        rechecks = json.loads(manifest.read_text())["rechecks"]
+        cls.rechecks = {(r["code"], r["id"]): r for r in rechecks}
         if len(cls.supersessions) != len(reviews):
             raise ValueError("Duplicate cross-app supersession")
 
@@ -40,6 +43,13 @@ class FirstScanAlertsTest(unittest.TestCase):
                 finding = self.findings[note["id"]]
                 self.assertEqual(finding["destination_id"], destination)
                 key = (destination, note["id"])
+                if key in self.rechecks:
+                    review = self.rechecks[key]
+                    self.assertEqual(review["historical_row"], finding)
+                    self.assertIsNone(review["before"]["TP"])
+                    self.assertEqual(review["routing"], ["TP", "VB"])
+                    self.assertEqual(note, review["after"])
+                    continue
                 if key in self.supersessions:
                     review = self.supersessions[key]
                     self.assertEqual(review["historical_row"], finding)
@@ -60,7 +70,7 @@ class FirstScanAlertsTest(unittest.TestCase):
                 else:
                     self.assertEqual(note["text"], finding["finding"])
 
-        for destination, fid in self.supersessions:
+        for destination, fid in set(self.supersessions) | set(self.rechecks):
             self.assertIn(fid, seen)
             self.assertEqual(self.findings[fid]["destination_id"], destination)
 

@@ -1,4 +1,5 @@
 import csv
+import hashlib
 from datetime import date
 import json
 import re
@@ -200,6 +201,36 @@ if supersession_file.exists():
         visa["notes"].setdefault(did, []).append(after.copy())
     if seen != set(authorized_scopes):
         raise ValueError("Missing expected reviewed cross-app supersession")
+
+# Same-source rechecks: reviewed entry notes can be routed to both apps without
+# changing the historical evidence row, scope, status, or any visa eligibility.
+recheck_path = root / "research/first-scan/urgent-entry-source-rechecks.json"
+raw = recheck_path.read_bytes()
+if hashlib.sha256(raw).hexdigest() != "1bb1fece69ed5d5cd168dd3f1c4616a5fe468fbb4a14ff0ccb4f5edd5a067732":
+    raise ValueError("Unrecognized urgent entry source recheck manifest")
+rechecks = json.loads(raw)
+expected = {("MN", "mn-tourist-exemption-MN"), ("LS", "ls-visa-portal-LS")}
+if rechecks["schema_version"] != 1 or {(r["code"], r["id"]) for r in rechecks["rechecks"]} != expected or len(rechecks["rechecks"]) != len(expected):
+    raise ValueError("Unexpected urgent entry source recheck keys")
+rows = {(r["destination_id"], r["finding_id"]): r for r in findings}
+for review in rechecks["rechecks"]:
+    did, fid = key = review["code"], review["id"]
+    old, after = review["before"]["VB"], review["after"]
+    vb_notes = visa["notes"].get(did, [])
+    matches = [i for i, n in enumerate(vb_notes) if n["id"] == fid]
+    if (rows[key] != review["historical_row"] or rows[key]["category_code"] != "ENTRY_DOCUMENTS"
+            or key in reviewed or key in seen or review["routing"] != ["TP", "VB"]
+            or review["before"]["TP"] is not None or len(matches) != 1 or vb_notes[matches[0]] != old
+            or any(n["id"] == fid for notes in travel["notes"].values() for n in notes)):
+        raise ValueError(f"Stale urgent entry source recheck: {key}")
+    if (set(old) != set(after) or {k for k in old if old[k] != after[k]} != {"text", "checked"}
+            or not date.fromisoformat(old["checked"]) < date.fromisoformat(after["checked"]) <= date.today()
+            or not source_url_ok(after["url"]) or not after["text"].strip()
+            or not all(source_record_ok(s) and s.get("access") == "direct" for s in review["sources"])
+            or not any(s["url"] == after["url"] for s in review["sources"])):
+        raise ValueError(f"Invalid urgent entry source recheck: {key}")
+    vb_notes[matches[0]] = after.copy()
+    travel["notes"].setdefault(did, []).append(after.copy())
 
 if classified != set(ids):
     raise ValueError(f"Unrouted findings: {set(ids) - classified}")

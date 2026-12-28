@@ -25,7 +25,7 @@ def expand(loc):
  loc.evaluate("(el)=>{while(el){if(el.tagName==='DETAILS')el.open=true;el=el.parentElement}}")
 def check_tp(page):
  expect(page.locator('#destination-view h2').first).to_have_text('Aruba',timeout=20000)
- expect(page.locator('#app-version')).to_have_text('v1.3.11')
+ expect(page.locator('#app-version')).to_have_text('v1.3.12')
  loc=page.locator('[data-evidence="'+note['id']+'"]')
  expect(loc).to_have_count(1);expand(loc)
  art=loc.locator('xpath=ancestor::article[1]')
@@ -65,11 +65,11 @@ with serve(root/'dist') as tp,serve(visa/'site') as vb,sync_playwright() as p:
     if app=='TP':
      page.click('#download-all-profiles')
      expect(page.locator('#offline-download-status')).to_contain_text('Saved all 196 profiles',timeout=90000)
-     page.wait_for_function("async () => (await caches.keys()).includes('travel-engine-shell-v91')")
+     page.wait_for_function("async () => (await caches.keys()).includes('travel-engine-shell-v92')")
     else:
      page.get_by_role('button',name='Save offline').click()
      expect(page.locator('#offline-status')).to_contain_text('Saved offline',timeout=90000)
-     page.wait_for_function("async () => (await caches.keys()).some(k=>k.includes(':0.4.47:'))")
+     page.wait_for_function("async () => (await caches.keys()).some(k=>k.includes(':0.4.48:'))")
     page.context.set_offline(True);page.reload();check(page);page.context.set_offline(False)
    assert not errors,errors;page.context.close()
    print('PASS Aruba',app,width,flush=True)

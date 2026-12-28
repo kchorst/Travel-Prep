@@ -1,0 +1,108 @@
+name: S21G urgent entry exact versioned release gate
+on:
+  push:
+    branches: [s21g-urgent-release-20261228]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 2f85e4cebe0e87cfb01edf2e3d22ab81f5547515
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: fd44ef0976e78f07e26a19459645e0df00e89fb9
+          path: vbbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 77973c5dac028a1949af223b8085c473488c45c0
+          path: tpbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact identities, data and protected source records
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git -C visa rev-parse HEAD)" = 2f85e4cebe0e87cfb01edf2e3d22ab81f5547515
+          test "$(git -C vbbase rev-parse HEAD)" = fd44ef0976e78f07e26a19459645e0df00e89fb9
+          test "$(git -C tpbase rev-parse HEAD)" = 77973c5dac028a1949af223b8085c473488c45c0
+          test "$(git -C review rev-parse HEAD)" = 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          python scripts/test-urgent-version.py visa tpbase vbbase
+          python scripts/test-urgent-rechecks.py visa tpbase vbbase
+          python scripts/test-reviewed-visa-alerts.py visa/site
+          python scripts/test-first-scan-alerts.py
+          python scripts/build-first-scan-alerts.py visa/site
+          git diff --exit-code -- first-scan-alerts.js
+          git -C visa diff --exit-code -- site/first-scan-alerts.js site/data
+      - name: Travel-Prep build and guidance regressions
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          node scripts/prepare-pages-artifact.mjs
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+          (cd tpbase; npm ci; npm run build:css; node scripts/build-data-shards.mjs; node scripts/validate-data-shards.mjs; node scripts/prepare-pages-artifact.mjs; git diff --exit-code -- data/index.json)
+      - name: VisaBrowser passport and data checks
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Source-visible urgent cards, Aruba, protected cards, browser acceptance
+        run: |
+          python -u scripts/test-urgent-browser.py visa
+          python -u scripts/test-aruba-browser.py visa
+          python -u scripts/test-s21d-cards.py visa
+          (cd visa; python -u tests/browser_acceptance.py)
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py
+      - name: Exact installed-client urgent upgrade and rollback
+        run: |
+          python -u scripts/test-urgent-cache-rehearsal.py tpbase . vbbase visa
+      - name: Immutable tracked sources
+        if: always()
+        run: |
+          git diff --exit-code -- data/index.json sw.js first-scan-alerts.js index.html
+          git -C tpbase diff --exit-code -- data/index.json sw.js first-scan-alerts.js index.html
+          git -C vbbase diff --exit-code -- site
+          git -C visa diff --exit-code -- site
+      - name: Store exact urgent browser cache receipt
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: s21g-urgent-exact-cache-rehearsal
+          path: urgent-cache-rehearsal-receipt.json
+          if-no-files-found: warn
+          retention-days: 30
