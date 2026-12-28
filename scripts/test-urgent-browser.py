@@ -1,4 +1,4 @@
-"""Exercise Aruba shared advisory and BR traveler-specific action on real app builds."""
+"""Exercise Mongolia and Lesotho urgent alerts on real app builds."""
 from pathlib import Path
 from functools import partial
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
@@ -34,7 +34,9 @@ with serve(root/'dist') as tp,serve(visa/'site') as vb,sync_playwright() as p:
      page.clock.set_fixed_time(datetime(2027,1,1,tzinfo=timezone.utc))
      page.goto(base)
      add_traveler(page,'Austria visitor','AT')
-     if code=='MN': add_traveler(page,'Korea visitor','KR')
+     if code=='MN':
+      page.get_by_role('button',name='Edit travelers').click()
+      add_traveler(page,'Korea visitor','KR')
     page.goto(base+'#country='+code)
     if app=='TP':
      expect(page.locator('#destination-view h2').first).to_have_text('Mongolia' if code=='MN' else 'Lesotho')
