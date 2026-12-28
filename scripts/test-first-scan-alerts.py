@@ -24,6 +24,16 @@ class FirstScanAlertsTest(unittest.TestCase):
         manifest = root / "research" / "first-scan" / "urgent-entry-source-rechecks.json"
         rechecks = json.loads(manifest.read_text())["rechecks"]
         cls.rechecks = {(r["code"], r["id"]): r for r in rechecks}
+        regional = root / "research" / "first-scan" / "ecowas-reviewed-regional-overlay.json"
+        from apply_ecowas_overlay import EXPECTED_SHA256
+        import hashlib
+        raw = regional.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != EXPECTED_SHA256:
+            raise ValueError("Regional review manifest hash mismatch")
+        entries = json.loads(raw)["entries"]
+        cls.regional = {(e["code"], e["after"]["id"]): e for e in entries}
+        if len(cls.regional) != 48:
+            raise ValueError("Unexpected regional review count")
         if len(cls.supersessions) != len(reviews):
             raise ValueError("Duplicate cross-app supersession")
 
@@ -40,6 +50,23 @@ class FirstScanAlertsTest(unittest.TestCase):
             for note in notes:
                 self.assertNotIn(note["id"], seen)
                 seen.add(note["id"])
+                key = (destination, note["id"])
+                if key in self.regional:
+                    review = self.regional[key]
+                    self.assertEqual(note, review["after"])
+                    # Every affected historical row must remain exactly represented
+                    # by the preserved registry, including VB-only transition rows.
+                    for previous in review["before"]["TP"] + review["before"]["VB"]:
+                        old = self.findings[previous["id"]]
+                        self.assertEqual(old["destination_id"], destination)
+                        self.assertEqual(old["category"], previous["category"])
+                        self.assertEqual(old["phase"], previous["phase"])
+                        self.assertEqual(old["finding"], previous["text"])
+                        self.assertEqual(old["jurisdiction_scope"], previous["scope"])
+                        self.assertEqual(old["official_or_government_url"], previous["url"])
+                        self.assertEqual(old["source_date_checked"], previous["checked"])
+                        self.assertEqual(old["research_format"], previous["format"])
+                    continue
                 finding = self.findings[note["id"]]
                 self.assertEqual(finding["destination_id"], destination)
                 key = (destination, note["id"])
@@ -70,6 +97,8 @@ class FirstScanAlertsTest(unittest.TestCase):
                 else:
                     self.assertEqual(note["text"], finding["finding"])
 
+        for destination, fid in self.regional:
+            self.assertIn(fid, seen)
         for destination, fid in set(self.supersessions) | set(self.rechecks):
             self.assertIn(fid, seen)
             self.assertEqual(self.findings[fid]["destination_id"], destination)
