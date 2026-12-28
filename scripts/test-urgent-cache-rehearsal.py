@@ -103,8 +103,12 @@ def vb_check(page,new,code):
             expect(loc).to_have_count(1 if new else 0)
             if new: show(loc);expect(loc).to_be_visible()
         if new:
-            pending=page.get_by_text('2 pending verification',exact=True)
-            expect(pending).to_have_count(1);show(pending);expect(pending).to_be_visible()
+            group=page.locator('details').filter(has=page.locator('summary').filter(has_text='Group Summary · Needs Review'))
+            expect(group).to_have_count(1);show(group.locator('summary'))
+            chip=group.locator('.chips .chip').filter(has_text='2 pending verification')
+            detail=group.locator('p.muted').filter(has_text='2 pending verification')
+            for pending in (chip,detail):
+                expect(pending).to_have_count(1);expect(pending).to_have_text('2 pending verification');expect(pending).to_be_visible()
     expect(page.locator('#offline-status')).to_contain_text('Offline dataset',timeout=30000)
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     pack=page.evaluate("""async () => {
