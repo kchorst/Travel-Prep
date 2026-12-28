@@ -1,8 +1,12 @@
 # TravelPrep
 
-[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.10.md)
+[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.11.md)
 
 Choose from 275 destinations. Read guidance by topic, build a trip from 196 full profiles and save it for offline use. The other 79 destinations show available guidance with a limited coverage label.
+
+## What's new in v1.3.11
+
+Corrects the superseded Aruba arrival-authorization notice for the December 2026–January 2027 TRIP Aruba transition. Registration exemptions and the air-arrival-only sustainability fee are distinct. Existing valid ED Cards remain accepted through January 7, 2027; confirm the current procedure and visa rules separately. Replaces exactly one preliminary advisory while retaining its historical source row. See [release notes](docs/Release-Notes-v1.3.11.md).
 
 ## What's new in v1.3.10
 
@@ -22,7 +26,7 @@ One destination selector now brings together practical advice, restrictions and 
 
 American Samoa, Croatia and Japan also have selected priority checks. Read the full guidance for other conditions and exceptions. Open [VisaBrowser](https://kchorst.github.io/VisaBrowser/) for passport-specific checks.
 
-Returning users can reload online, check for **v1.3.10**, then choose **Update available** or **Save offline**. Wait for the saved profile count before disconnecting.
+Returning users can reload online, check for **v1.3.11**, then choose **Update available** or **Save offline**. Wait for the saved profile count before disconnecting.
 
 Travel information can change. Verify current entry, health, safety, transportation, and other time-sensitive details with official sources before travel. A profile marked complete means it meets this project's data-coverage checks; it is not a guarantee that every fact or external link is current.
 
@@ -215,6 +219,6 @@ See [PUBLISHING.md](PUBLISHING.md) for deployment setup, artifact preparation, c
 
 ### Reviewed VisaBrowser first-scan guidance (maintainer workflow)
 
-The source-linked, app-specific reviews in `research/first-scan/visa-reviewed-overrides.json` refine existing VisaBrowser preliminary checks without rewriting Travel-Prep's published guidance or changing research status. The generator `scripts/build-first-scan-alerts.py` applies an override only to its exact original scoped note; stale, duplicate, unrouted or scope-changing overrides fail rather than being silently reused. Regenerate both alert files in an isolated checkout and run `scripts/test-reviewed-visa-alerts.py <VisaBrowser site directory>` against the matching staged VisaBrowser revision. Review any evidence holds independently. The Travel-Prep runtime stays at v1.3.10 for this source-only change.
+The source-linked, app-specific reviews in `research/first-scan/visa-reviewed-overrides.json` refine existing VisaBrowser preliminary checks without rewriting Travel-Prep's published guidance or changing research status. The generator `scripts/build-first-scan-alerts.py` applies an override only to its exact original scoped note; stale, duplicate, unrouted or scope-changing overrides fail rather than being silently reused. Regenerate both alert files in an isolated checkout and run `scripts/test-reviewed-visa-alerts.py <VisaBrowser site directory>` against the matching staged VisaBrowser revision. Review any evidence holds independently. The earlier K-ETA source-only correction kept the runtime at v1.3.10. The cross-app Aruba supersession in `research/first-scan/cross-app-source-supersessions.json` changes the published guidance and increments the runtime; it is independently gated against its exact historical row and approved scope and route.
 
 S21E: dated source supersessions of already-specific VisaBrowser notices require an exact historical note, its original URL, a newer dated replacement source, the corroborating base finding ID, and explicit review notes. The Korean K-ETA historical row remains unchanged for traceability; the generated VisaBrowser notice carries the 2027 correction. Travel-Prep runtime guidance is unchanged.

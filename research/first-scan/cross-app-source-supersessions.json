@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "supersessions": [
+    {
+      "code": "AW",
+      "id": "aruba-air-ed-card-fee-AW",
+      "before": {
+        "TP": {
+          "id": "aruba-air-ed-card-fee-AW",
+          "phase": "before_go",
+          "category": "Entry declarations, onward travel, proof of funds",
+          "text": "The Aruba Tourism Authority directs visitors to the online Embarkation and Disembarkation Card and describes a USD 20 sustainability fee integrated into that workflow for covered air arrivals.",
+          "scope": "Aruba visitor air arrivals under the online ED Card system",
+          "status": "official_primary_scoped",
+          "format": "scoped_finding_or_lead",
+          "authority": "Aruba Tourism Authority",
+          "url": "https://www.aruba.com/us/sustainability-fee",
+          "checked": "2026-11-22"
+        },
+        "VB": null
+      },
+      "after": {
+        "id": "aruba-air-ed-card-fee-AW",
+        "phase": "before_go",
+        "category": "Entry declarations, onward travel, proof of funds",
+        "text": "TRIP Aruba launched on December 15, 2026. Non-residents arriving by any mode generally need valid pre-travel authorization at trip.aw unless exempt; Aruba residents do not register. The former ED Card site remains available through December 31 and redirects on January 1, 2027. Existing ED Cards valid on arrival are accepted through January 7. A US$20 sustainability fee applies only to covered non-resident air arrivals; a fee exemption does not necessarily exempt registration. Visa rules continue to apply separately.",
+        "scope": "Aruba; pre-travel authorization for non-residents arriving by any mode, subject to registration exemptions; sustainability fee for covered non-resident air arrivals only",
+        "status": "official_primary_scoped",
+        "format": "scoped_finding_or_lead",
+        "authority": "Aruba Tourism Authority",
+        "url": "https://www.aruba.com/us/news/aruba-introduces-trip-aruba-new-travel-authorization-system-replaces-ed-card",
+        "checked": "2026-12-27"
+      },
+      "routing": [
+        "TP",
+        "VB"
+      ],
+      "historical_row": {
+        "destination_id": "AW",
+        "phase": "before_go",
+        "category_code": "ARRIVAL_FORMS",
+        "finding": "The Aruba Tourism Authority directs visitors to the online Embarkation and Disembarkation Card and describes a USD 20 sustainability fee integrated into that workflow for covered air arrivals.",
+        "jurisdiction_scope": "Aruba visitor air arrivals under the online ED Card system",
+        "evidence_status": "official_primary_scoped",
+        "official_or_government_url": "https://www.aruba.com/us/sustainability-fee",
+        "authority": "Aruba Tourism Authority",
+        "visa_browser_relevant": "candidate_only",
+        "open_questions": "Check fee exceptions and submission timing, official immigration rules and procedures for arrivals by sea.",
+        "finding_id": "aruba-air-ed-card-fee-AW",
+        "source_date_checked": "2026-11-22",
+        "destination": "Aruba",
+        "category": "Entry declarations, onward travel, proof of funds",
+        "matrix_research_status": "PARTIAL_EVIDENCE_RECORDED",
+        "research_format": "scoped_finding_or_lead",
+        "matrix_scope_note": "Scoped evidence only; see linked findings for claims, limits and gaps.",
+        "matrix_source_url": "https://www.aruba.com/us/sustainability-fee",
+        "matrix_source_date_checked": "2026-11-22",
+        "proposed_app": "Travel-Prep",
+        "routing_review": "Provisional non-passport/visa routing; confirm content and applicability.",
+        "publication_review": "NOT REVIEWED; confirm scope, applicability, current source and wording before publication",
+        "source_linked_in_matrix": "yes"
+      },
+      "source_published": "2026-12-17",
+      "scope_review": "Procedural registration is broader than original air fee; covers non-residents regardless of transport method, subject to exceptions. Fee stays restricted to covered non-resident air arrivals. This is a deliberate evidence-based scope/routing revision, not generic wording nor visa eligibility.",
+      "sources": [
+        {
+          "url": "https://www.gobierno.aw/en/with-the-introduction-of-trip-aruba-border-control-begins-before-passengers-arrive",
+          "authority": "Government of Aruba",
+          "published": "2026-12-17",
+          "access": "direct",
+          "lines": "49\u201370",
+          "supports": [
+            "launch and replacement on December 15",
+            "new ETA",
+            "Aruba residents exempt from both systems"
+          ]
+        },
+        {
+          "url": "https://www.aruba.com/us/news/aruba-introduces-trip-aruba-new-travel-authorization-system-replaces-ed-card",
+          "authority": "Aruba Tourism Authority",
+          "access": "direct",
+          "lines": "168\u2013236",
+          "supports": [
+            "predeparture registration",
+            "one year payment/validity rules",
+            "US$20 air arrival fee and named fee exemptions",
+            "January 1 redirect",
+            "January 7 transition last day",
+            "ED Card site available through December 31; official replacement January 1",
+            "registration exemptions and visa rules remain separate"
+          ]
+        },
+        {
+          "url": "https://www.aruba.com/us/plan-your-visit/getting-to-aruba/online-ed-card",
+          "authority": "Aruba Tourism Authority",
+          "access": "direct",
+          "lines": "149\u2013184",
+          "supports": [
+            "mandatory nonresident registration regardless of travel mode, with exceptions",
+            "official portal",
+            "fee applies to air arrivals"
+          ]
+        },
+        {
+          "url": "https://trip.aw/welcome",
+          "authority": "Aruba Immigration",
+          "access": "official portal linked by government/ATA; direct SPA body not readable",
+          "supports": [
+            "application portal link only"
+          ]
+        }
+      ]
+    }
+  ]
+}

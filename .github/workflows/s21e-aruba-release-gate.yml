@@ -1,0 +1,90 @@
+name: S21E Aruba exact paired release gate
+on:
+  push:
+    branches: [s21e-aruba-20261227]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 97b539fd358e056cb4bcae238c3bad6fa4711f81
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: dd7eec47f48db2281db1ea30dd67a50ec3317dd7
+          path: vbbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 64275be8d712b6ded8284acc689b6592d470b557
+          path: tpbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 85de676bfaa0e1257863c0041486c5cb8529a31b
+          path: vbpre
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact source and prior K-ETA supersession
+        run: |
+          python scripts/test-aruba-release.py visa tpbase vbbase
+          python tpbase/scripts/test-s21e-keta.py vbbase vbpre
+          python scripts/test-reviewed-visa-alerts.py visa/site
+          python scripts/test-first-scan-alerts.py
+          python scripts/build-first-scan-alerts.py visa/site
+          git diff --exit-code -- first-scan-alerts.js
+          git -C visa diff --exit-code -- site/first-scan-alerts.js site/data
+      - name: Travel-Prep build and guidance regressions
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          node scripts/prepare-pages-artifact.mjs
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+      - name: VisaBrowser unchanged passport and data checks
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Aruba, reviewed cards and prior browser acceptance
+        run: |
+          python -u scripts/test-aruba-browser.py visa
+          python -u scripts/test-s21d-cards.py visa
+          (cd visa; python -u tests/browser_acceptance.py)
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py
+        # Intentionally no deployment or production-write steps.

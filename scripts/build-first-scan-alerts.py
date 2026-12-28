@@ -132,6 +132,75 @@ for row in findings:
 if used_overrides != set(reviewed):
     raise ValueError(f"Unrouted reviewed overrides: {set(reviewed) - used_overrides}")
 
+# Explicit, separately reviewed source supersessions with cross-app routing.
+# Preserve the historical input row and all existing visa reviewed overrides.
+supersession_file = root / "research" / "first-scan" / "cross-app-source-supersessions.json"
+if not supersession_file.is_file():
+    raise ValueError("Missing required cross-app source supersession manifest")
+if supersession_file.exists():
+    payload = json.loads(supersession_file.read_text(encoding="utf-8"))
+    if payload.get("schema_version") != 1 or not isinstance(payload.get("supersessions"), list) or not payload["supersessions"]:
+        raise ValueError("Unsupported cross-app source supersession schema")
+    rows = {(r["destination_id"], r["finding_id"]): r for r in findings}
+    seen = set()
+    authorized_scopes = {
+        ("AW", "aruba-air-ed-card-fee-AW"): "Aruba; pre-travel authorization for non-residents arriving by any mode, subject to registration exemptions; sustainability fee for covered non-resident air arrivals only",
+    }
+    def source_url_ok(value):
+        if not isinstance(value, str) or any(c.isspace() for c in value):
+            return False
+        u = urlparse(value)
+        return (u.scheme == "https" and u.username is None and u.password is None
+                and bool(u.hostname) and bool(re.fullmatch(r"[a-zA-Z0-9.-]+[.][a-zA-Z]{2,}", u.hostname)))
+    def source_record_ok(item):
+        return (isinstance(item, dict) and source_url_ok(item.get("url"))
+                and isinstance(item.get("authority"), str) and bool(item["authority"].strip())
+                and isinstance(item.get("supports"), list) and bool(item["supports"])
+                and all(isinstance(claim, str) and claim.strip() for claim in item["supports"]))
+    for review in payload["supersessions"]:
+        key = (review["code"], review["id"])
+        if key in seen or key not in rows or key not in authorized_scopes:
+            raise ValueError(f"Duplicate or unknown source supersession: {key}")
+        seen.add(key)
+        did, fid = key
+        # Only explicitly reviewed TP-only arrival-form supersessions are supported.
+        row = rows[key]
+        if (row != review["historical_row"] or row["category_code"] != "ARRIVAL_FORMS"
+                or review["routing"] != ["TP", "VB"]):
+            raise ValueError(f"Stale historical row or unsupported routing: {key}")
+        old = review["before"]["TP"]
+        prior_visa = review["before"]["VB"]
+        tp_notes = travel["notes"].get(did, [])
+        matches = [i for i, n in enumerate(tp_notes) if n["id"] == fid]
+        vb_matches = [n for notes in visa["notes"].values() for n in notes if n["id"] == fid]
+        if (len(matches) != 1 or tp_notes[matches[0]] != old or prior_visa is not None
+                or vb_matches or any(n["category"] == old["category"] and n["phase"] == old["phase"]
+                                     for n in visa["notes"].get(did, []))):
+            raise ValueError(f"Stale before record or existing visa route: {key}")
+        after = review["after"]
+        allowed = {"text", "scope", "url", "authority", "checked"}
+        if (set(after) != set(old) or any(after[k] != old[k] for k in old if k not in allowed)
+                or old["status"] != "official_primary_scoped"
+                or after["url"] == old["url"] or after["scope"] != authorized_scopes[key]
+                or any(not isinstance(after[k], str) or not after[k].strip() for k in allowed)
+                or not review["scope_review"].strip()
+                or not source_url_ok(after["url"])):
+            raise ValueError(f"Invalid source supersession replacement: {key}")
+        sources = review["sources"]
+        published = date.fromisoformat(review["source_published"])
+        checked = date.fromisoformat(after["checked"])
+        if (not date.fromisoformat(old["checked"]) < published <= checked <= date.today()
+                or not isinstance(sources, list) or not all(source_record_ok(s) for s in sources)
+                or not any(s.get("url") == after["url"] and s.get("access") == "direct" for s in sources)
+                or not any(s.get("published") == review["source_published"] and s.get("access") == "direct"
+                           and s.get("url") != after["url"] and urlparse(s["url"]).scheme == "https"
+                           and urlparse(s["url"]).netloc and s.get("supports") for s in sources)):
+            raise ValueError(f"Invalid dated corroboration: {key}")
+        tp_notes[matches[0]] = after.copy()
+        visa["notes"].setdefault(did, []).append(after.copy())
+    if seen != set(authorized_scopes):
+        raise ValueError("Missing expected reviewed cross-app supersession")
+
 if classified != set(ids):
     raise ValueError(f"Unrouted findings: {set(ids) - classified}")
 

@@ -18,6 +18,11 @@ class FirstScanAlertsTest(unittest.TestCase):
         cls.data = json.loads(text.removeprefix("globalThis.firstScanTravelAlerts = ").removesuffix(";\n"))
         cls.findings = {row["finding_id"]: row for row in read_csv("findings.csv")}
         cls.coverage = {row["destination_id"]: row for row in read_csv("coverage.csv")}
+        manifest = root / "research" / "first-scan" / "cross-app-source-supersessions.json"
+        reviews = json.loads(manifest.read_text(encoding="utf-8"))["supersessions"] if manifest.exists() else []
+        cls.supersessions = {(r["code"], r["id"]): r for r in reviews}
+        if len(cls.supersessions) != len(reviews):
+            raise ValueError("Duplicate cross-app supersession")
 
     def test_destinations_and_partial_statuses_preserved(self):
         self.assertEqual(set(self.data["destinations"]), set(self.coverage))
@@ -34,6 +39,18 @@ class FirstScanAlertsTest(unittest.TestCase):
                 seen.add(note["id"])
                 finding = self.findings[note["id"]]
                 self.assertEqual(finding["destination_id"], destination)
+                key = (destination, note["id"])
+                if key in self.supersessions:
+                    review = self.supersessions[key]
+                    self.assertEqual(review["historical_row"], finding)
+                    self.assertEqual(review["routing"], ["TP", "VB"])
+                    self.assertEqual(review["before"]["TP"]["scope"], finding["jurisdiction_scope"])
+                    self.assertEqual(review["before"]["TP"]["url"], finding["official_or_government_url"])
+                    self.assertEqual(review["before"]["TP"]["checked"], finding["source_date_checked"])
+                    self.assertEqual(review["before"]["TP"]["text"], finding["finding"])
+                    self.assertEqual(note, review["after"])
+                    self.assertEqual(note["format"], finding["research_format"])
+                    continue
                 self.assertEqual(note["scope"], finding["jurisdiction_scope"])
                 self.assertEqual(note["url"], finding["official_or_government_url"])
                 self.assertEqual(note["checked"], finding["source_date_checked"])
@@ -42,6 +59,10 @@ class FirstScanAlertsTest(unittest.TestCase):
                     self.assertIn("Sources conflict", note["text"])
                 else:
                     self.assertEqual(note["text"], finding["finding"])
+
+        for destination, fid in self.supersessions:
+            self.assertIn(fid, seen)
+            self.assertEqual(self.findings[fid]["destination_id"], destination)
 
     def test_special_places_and_global_aviation_remain_separate(self):
         galapagos = self.data["notes"]["X-GAL"]
