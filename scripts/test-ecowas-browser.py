@@ -13,6 +13,10 @@ sys.path.insert(0,str(visa/'tests'))
 from browser_acceptance import add_traveler
 m=json.loads((root/'research/first-scan/ecowas-reviewed-regional-overlay.json').read_text())
 groups={c:[e for e in m['entries'] if e['code']==c] for c in m['current_members']}
+# The country deep link uses ISO2, but TP preserves its original profile ID.
+profiles={r['iso']:r for r in json.loads((root/'data/index.json').read_text())['destinations']}
+assert all(code in profiles for code in [*groups,'BF','ML','NE'])
+places=json.loads((visa/'site/data/places.json').read_text())
 class Quiet(SimpleHTTPRequestHandler):
  def log_message(self,*_):pass
 @contextmanager
@@ -23,10 +27,12 @@ def serve(path):
   finally:server.shutdown();t.join()
 def open_details(loc):
  loc.evaluate("(el)=>{while(el){if(el.tagName==='DETAILS')el.open=true;el=el.parentElement}}")
-def tp_cards(page,base,code):
+def tp_view(page,base,code):
  page.goto(base+'?ecowas-review='+code+'#country='+code)
- expect(page.locator('#destination-select option:checked')).not_to_have_text('',timeout=20000)
- expect(page.locator('#destination-select')).to_have_value(code,timeout=20000)
+ expect(page.locator('#destination-select')).to_have_value(profiles[code]['id'],timeout=20000)
+ expect(page.locator('#destination-view h2').first).to_have_text(profiles[code]['country'],timeout=20000)
+def tp_cards(page,base,code):
+ tp_view(page,base,code)
  for e in groups[code]:
   n=e['after']; source=page.locator('[data-evidence="'+n['id']+'"]')
   expect(source).to_have_count(1,timeout=20000);open_details(source)
@@ -39,6 +45,7 @@ def tp_cards(page,base,code):
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
 def vb_view(page,base,code):
  page.goto(base+'?ecowas-review='+code+'#country='+code)
+ expect(page.get_by_role('heading',level=1,name=places[code],exact=True)).to_be_visible(timeout=20000)
  expect(page.locator('main')).to_have_attribute('aria-busy','false',timeout=20000)
  expect(page.get_by_role('link',name='Open Travel-Prep')).to_have_attribute('href','https://kchorst.github.io/Travel-Prep/#country='+code,timeout=20000)
 def vb_cards(page,base,code):
@@ -75,7 +82,7 @@ with serve(root/'dist') as tp,serve(visa/'site') as vb,serve(vbbase/'site') as o
  for code in groups:
   tp_cards(t,tp,code);vb_cards(v,vb,code);print('PASS',code,4,'cards in both apps',flush=True)
  for code in ['BF','ML','NE']:
-  t.goto(tp+'?ecowas-review='+code+'#country='+code);expect(t.locator('#destination-select')).to_have_value(code)
+  tp_view(t,tp,code)
   expect(t.locator('[data-evidence^="ecowas-enbic-2027-"]')).to_have_count(0)
   vb_view(v,vb,code);expect(v.get_by_text('ECOWAS leaders reaffirmed a regional directive',exact=False)).to_have_count(0)
  assert not errors,errors;c.close()
