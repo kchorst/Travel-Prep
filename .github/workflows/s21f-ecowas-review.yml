@@ -1,0 +1,84 @@
+name: S21F ECOWAS scoped review only
+on:
+  push:
+    branches: [s21f-ecowas-review-20261228]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 8eab61b9b3262b339121b3e53d1f7d816a220aa7
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 97b539fd358e056cb4bcae238c3bad6fa4711f81
+          path: vbbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 917fafda1eadd838dd069845f976267606cd2929
+          path: tpbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prove exact 12-member scoped regional data and protected records
+        run: |
+          python scripts/test-ecowas-release.py visa tpbase vbbase
+          python scripts/test-reviewed-visa-alerts.py visa/site
+          python scripts/test-first-scan-alerts.py
+          python scripts/build-first-scan-alerts.py visa/site
+          git diff --exit-code -- first-scan-alerts.js
+          git -C visa diff --exit-code -- site/first-scan-alerts.js site/data
+      - name: Travel-Prep build and guidance regressions
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          node scripts/prepare-pages-artifact.mjs
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+      - name: VisaBrowser unchanged passport data checks
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: All regional cards, source links, negative routes, date and personalized status parity
+        run: python -u scripts/test-ecowas-browser.py visa vbbase
+      - name: Prior Aruba and K-ETA protections and browser regression
+        run: |
+          python -u scripts/test-aruba-browser.py visa
+          python -u scripts/test-s21d-cards.py visa
+          (cd visa; python -u tests/browser_acceptance.py)
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py

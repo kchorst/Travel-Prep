@@ -204,6 +204,9 @@ if supersession_file.exists():
 if classified != set(ids):
     raise ValueError(f"Unrouted findings: {set(ids) - classified}")
 
+from apply_ecowas_overlay import apply_ecowas_overlay
+travel, visa = apply_ecowas_overlay(travel, visa, root / "research" / "first-scan" / "ecowas-reviewed-regional-overlay.json")
+
 (root / "first-scan-alerts.js").write_text(
     "globalThis.firstScanTravelAlerts = " + json.dumps(travel, ensure_ascii=False, separators=(",", ":")) + ";\n",
     encoding="utf-8",
