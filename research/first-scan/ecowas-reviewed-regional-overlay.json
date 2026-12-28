@@ -1,0 +1,1989 @@
+{
+  "schema_version": 1,
+  "review_as_of": "2026-12-27",
+  "current_members": [
+    "BJ",
+    "CI",
+    "CV",
+    "GH",
+    "GM",
+    "GN",
+    "GW",
+    "LR",
+    "NG",
+    "SL",
+    "SN",
+    "TG"
+  ],
+  "entries": [
+    {
+      "code": "BJ",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-BJ",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-BJ",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "BJ",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-BJ",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-BJ",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-BJ",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "BJ",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-BJ",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "BJ",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-BJ",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-BJ",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "CI",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-CI",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-CI",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "CI",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-CI",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-CI",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-CI",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "CI",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-CI",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "CI",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-CI",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-CI",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "CV",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-CV",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-CV",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "CV",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-CV",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-CV",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-CV",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "CV",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-CV",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "CV",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-CV",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-CV",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GH",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-GH",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-GH",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GH",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-GH",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-GH",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-GH",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GH",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-GH",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GH",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-GH",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-GH",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GM",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-GM",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-GM",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GM",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-GM",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-GM",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-GM",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GM",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-GM",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GM",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-GM",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-GM",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GN",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-GN",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-GN",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GN",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-GN",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-GN",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-GN",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GN",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-GN",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GN",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-GN",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-GN",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GW",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-GW",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-GW",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GW",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-GW",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-GW",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-GW",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GW",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-GW",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "GW",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-GW",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-GW",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "LR",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-LR",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-LR",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "LR",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-LR",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-LR",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-LR",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "LR",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-LR",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "LR",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-LR",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-LR",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "NG",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-NG",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-NG",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "NG",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-NG",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-NG",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-NG",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "NG",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-NG",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "NG",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-NG",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-NG",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "SL",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-SL",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-SL",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "SL",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-SL",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-SL",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-SL",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "SL",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-SL",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "SL",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-SL",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-SL",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "SN",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-SN",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-SN",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "SN",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-SN",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-SN",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-SN",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "SN",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-SN",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "SN",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-SN",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-SN",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    },
+    {
+      "code": "TG",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "west-africa-movement-TG",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS free-movement protocol provides visa-free entry for covered community citizens for visits of up to 90 days through official entry points with valid travel documents, subject to the protocol's conditions.",
+            "scope": "Regional treaty framework for the 12 current ECOWAS destinations",
+            "status": "official_primary_scoped",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "west-africa-movement-TG",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "Under the ECOWAS free-movement protocol, citizens of a current ECOWAS member travelling to another member may visit for up to 90 days without a visa through official entry points, with valid travel documentation and the international health certificate described by Article 3. Admission remains subject to the destination’s admissibility rules. Confirm documents and route before departure.",
+        "scope": "Current ECOWAS citizenship, travel to a different current ECOWAS member, short visits through official entry points; no general visa waiver for other citizens",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79, Articles 3–4",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "replace_exact_VB_and_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "TG",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": [
+          {
+            "id": "ecowas-former-member-transition-TG",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "The ECOWAS Commission's withdrawal communication asked remaining member authorities to keep recognizing certain travel documents and visa-free movement for Burkina Faso, Mali and Niger citizens until further notice.",
+            "scope": "Remaining ECOWAS member destinations; 2025 transition communication with no definitive end in the cited notice",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          },
+          {
+            "id": "west-africa-transition-TG",
+            "phase": "before_go",
+            "category": "Passport, visa, ETA and transit rules",
+            "text": "After Burkina Faso, Mali and Niger withdrew, ECOWAS requested continued visa-free movement for their citizens until further notice.",
+            "scope": "ECOWAS transitional request following 29 January 2025 withdrawals",
+            "status": "official_regional_transition",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission",
+            "url": "https://www.ecowas.int/press-statement-2/",
+            "checked": "2026-11-22"
+          }
+        ]
+      },
+      "after": {
+        "id": "ecowas-former-member-transition-TG",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "After the withdrawal of Burkina Faso, Mali and Niger on 29 January 2025, ECOWAS requested continued recognition of their citizens’ national passports and identity cards bearing the ECOWAS logo, and visa-free movement under the protocols until further notice. These are transitional arrangements; confirm current acceptance with the specific destination and border or carrier before relying on them. Talks on future arrangements remain ongoing, with the chief negotiator’s mandate extended through 30 June 2027.",
+        "scope": "Citizens of Burkina Faso, Mali or Niger travelling to the remaining current ECOWAS destinations; qualifying documents under the transition; not current ECOWAS membership or guaranteed bilateral reciprocity",
+        "status": "official_regional_transition",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Commission 29 January 2025 withdrawal statement; 70th Ordinary Summit communiqué §§36–39",
+        "url": "https://www.ecowas.int/press-statement-2/",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/creation-history/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_VB_canonical_deduplicate_overlapping_VB_id_then_add_TP_if_no_semantic_duplicate"
+    },
+    {
+      "code": "TG",
+      "category_code": "ENTRY_DOCUMENTS",
+      "before": {
+        "TP": [],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-enbic-2027-TG",
+        "phase": "before_go",
+        "category": "Passport, visa, ETA and transit rules",
+        "text": "ECOWAS leaders reaffirmed a regional directive to recognize the ECOWAS National Biometric ID Card (ENBIC) as a valid travel document at air, land and sea borders from 1 January 2027. If you are an eligible current ECOWAS citizen travelling within the region, check acceptance by your exact border or airline before relying on the card; the announced commencement date alone does not establish acceptance on your route, guarantee admission or waive other requirements.",
+        "scope": "Eligible citizens of a current ECOWAS member travelling to another current member, with an ECOWAS National Biometric ID Card; all three border modes; announced commencement date, local implementation unverified",
+        "status": "official_regional_future_notice",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS 70th Ordinary Session final communiqué §§20–21",
+        "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+      ],
+      "effective_date": "2027-01-01",
+      "activation": "future_notice_only; do not change visa/passport eligibility, valid document engine, border acceptance or displayed current permission; schedule post-date implementation review; never automatically mark accepted on date alone",
+      "source_review_action": "new_future_notice_if_no_semantic_duplicate"
+    },
+    {
+      "code": "TG",
+      "category_code": "HEALTH",
+      "before": {
+        "TP": [
+          {
+            "id": "ecowas-article-three-health-document-TG",
+            "phase": "before_go",
+            "category": "Vaccinations, disease certificates, insurance",
+            "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate along with a valid travel document for citizens entering another member state.",
+            "scope": "ECOWAS treaty framework; covered community citizens on inter-member routes",
+            "status": "official_regional_framework",
+            "format": "scoped_finding_or_lead",
+            "authority": "ECOWAS Commission, Protocol A/P.1/5/79",
+            "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+            "checked": "2026-11-22"
+          }
+        ],
+        "VB": []
+      },
+      "after": {
+        "id": "ecowas-article-three-health-document-TG",
+        "phase": "before_go",
+        "category": "Vaccinations, disease certificates, insurance",
+        "text": "Article 3 of the ECOWAS free-movement protocol calls for an international health certificate as well as a valid travel document for covered Community citizens entering another member state. Confirm which certificate, if any, officials require on your particular route. The December 2026 ECOWAS summit requested exploration of a harmonized easing of yellow-fever certificate requirements; it did not implement a relaxation. Follow current national or border-health requirements.",
+        "scope": "Treaty framework for current ECOWAS citizens entering another current ECOWAS member; route-specific verification; no automatic inclusion of former members, no general vaccine requirement or waiver",
+        "status": "official_regional_framework",
+        "format": "scoped_finding_or_lead",
+        "authority": "ECOWAS Protocol A/P.1/5/79 Article 3; 70th Ordinary Summit final communiqué §22",
+        "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+        "checked": "2026-12-27"
+      },
+      "additional_sources": [
+        "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+        "https://www.ecowas.int/member_states/",
+        "https://www.ecowas.int/press-statement-2/"
+      ],
+      "effective_date": null,
+      "activation": null,
+      "source_review_action": "rewrite_exact_TP_and_add_VB_if_no_semantic_duplicate"
+    }
+  ],
+  "source_evidence": [
+    {
+      "url": "https://www.ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+      "locator": "Articles 3–4; browser PDF lines 92–104",
+      "ref": "turn299631564view1"
+    },
+    {
+      "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26%4000H50-1.pdf",
+      "locator": "§§20–22 and 36–39; browser PDF lines 137–151, 236–249",
+      "ref": "turn299631564view0 / turn291479832view2"
+    },
+    {
+      "url": "https://www.ecowas.int/member_states/",
+      "locator": "Current members 12 (exact country names)",
+      "ref": "turn291479832search0"
+    },
+    {
+      "url": "https://www.ecowas.int/creation-history/",
+      "locator": "Withdrawal Jan 29, 2025 and current 12 members",
+      "ref": "turn291479832search2"
+    },
+    {
+      "url": "https://www.ecowas.int/press-statement-2/",
+      "locator": "January 29, 2025 statement; browser lines 84–95",
+      "ref": "turn299631564view2"
+    }
+  ],
+  "scope_guards": [
+    "Use citizenship and document type, not origin alone or residence. A member-state passport holder travelling to another current member is the treaty group; never match documents by country of departure alone.",
+    "Only ENBIC cards, not all national identity cards. For BF/ML/NE only specific transition document language; neither general ENBIC coverage nor reverse route inference.",
+    "The 2027-01-01 commencement is upcoming as of 2026-12-27; before date display future information only. After date require source check for local/route/carrier acceptance; do not automatically activate eligibility or remove need for valid passport elsewhere.",
+    "30 June 2027 is a negotiator mandate, NOT a transition sunset; no expiration inferred.",
+    "Keep Article 3 wording distinct from a specific vaccine certificate and current national disease requirements. §22 is a study, not repeal.",
+    "If citizenship/route/document selectors unavailable, render advisory with these conditions written out; no match-as-required, no blanket eligibility.",
+    "Preserve unrelated country-specific entry and health records, including GH gh-yellow-fever-GH; no repeated national health record. Check semantic duplicates by app+country+category+normalized source/scope before insert.",
+    "Do not imply national implementation. Verify in-season date and test negative cases: current ECOWAS citizenship+ENBIC before date; third-country citizen; former-member citizen; domestic route; non-ENBIC card; post-date route lacking official implementation."
+  ]
+}

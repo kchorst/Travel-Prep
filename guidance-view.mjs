@@ -21,8 +21,11 @@ function evidence({note, source}) {
   const authority = escape(note.authority || "Source");
   const link = /^https?:\/\//i.test(note.url) ?
     `<a href="${escape(note.url)}" target="_blank" rel="noopener noreferrer">${authority}</a>` : authority;
+  const related = source === 'alerts' ? (globalThis.firstScanTravelAlerts?.supportingSources?.[note.id] ?? []) : [];
+  const supporting = related.filter(s => /^https:\/\//i.test(s.url)).map(s =>
+    ` <a href="${escape(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.label)}</a>`).join(' · ');
   return `<li data-source="${source}" data-evidence="${escape(note.id)}">
-    ${link} · ${date}<br>${escape(note.title || note.category)} ·
+    ${link} · ${date}${supporting ? `<br>Supporting sources:${supporting}` : ""}<br>${escape(note.title || note.category)} ·
     ${escape(note.type || note.status?.replaceAll("_", " "))} ·
     ${note.phase === "before_go" ? "Before travel" : "During the visit"}</li>`;
 }
