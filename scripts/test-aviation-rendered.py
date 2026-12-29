@@ -146,7 +146,7 @@ def local_marker(page,rid,card):
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
 def chips(page):
     status=page.locator('section.panel div.chips')
-    assert status.count()>=3,status.all_text_contents()
+    assert status.count()>=2,status.all_text_contents()  # One group summary plus the one seeded traveler.
     return status.all_text_contents()
 
 with serve(oldtp/'dist') as to,serve(newtp/'dist') as tn,serve(oldvb/'site') as vo,serve(newvb/'site') as vn,sync_playwright() as pw:
