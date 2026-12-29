@@ -151,12 +151,13 @@ def chips(page):
 
 with serve(oldtp/'dist') as to,serve(newtp/'dist') as tn,serve(oldvb/'site') as vo,serve(newvb/'site') as vn,sync_playwright() as pw:
     browser=pw.chromium.launch()
-    context=browser.new_context(viewport={'width':375,'height':844},service_workers='block')
-    # Intercept the browser's copy/share surface rather than infer from source.
-    context.add_init_script("""() => {
-      Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async t=>{window.__copied=t}}});
+    context=browser.new_context(viewport={'width':375,'height':844},service_workers='block',
+                                permissions=['clipboard-read','clipboard-write'])
+    # Exercise real browser clipboard. Emulate only the OS native share target
+    # unavailable under headless Chromium; init scripts are raw JS, so invoke it.
+    context.add_init_script("""(() => {
       Object.defineProperty(navigator,'share',{configurable:true,value:async x=>{window.__shared=x.text}});
-    }""")
+    })();""")
     pages={k:context.new_page() for k in ['to','tn','vo','vn']};errors=[]
     for k,page in pages.items():page.on('pageerror',lambda e,k=k:errors.append((k,str(e))))
     for k,url in [('vo',vo),('vn',vn)]:
@@ -194,12 +195,18 @@ with serve(oldtp/'dist') as to,serve(newtp/'dist') as tn,serve(oldvb/'site') as 
     for k,url,app in [('tn',tn,'TP'),('vn',vn,'VB')]:
         p=pages[k];p.set_viewport_size({'width':1280,'height':900});go(p,url,app,'JP');check_global(p,True)
     p=pages['vn']
+    p.evaluate("navigator.clipboard.writeText('')")
     p.get_by_role('button',name='Copy',exact=True).click()
-    p.wait_for_function('!!window.__copied')
-    global_text(p.evaluate('window.__copied'))
+    p.wait_for_function("async () => !!(await navigator.clipboard.readText())")
+    copied=p.evaluate('navigator.clipboard.readText()')
+    global_text(copied)
+    assert 'VisaBrowser · Japan' in copied and 'US visitor' in copied,copied
+    assert re.search(r'https://[^\s]+iata\.org/[^\s]+dgr-68',copied),copied
     p.get_by_role('button',name='Share',exact=True).click()
     p.wait_for_function('!!window.__shared')
-    global_text(p.evaluate('window.__shared'))
+    shared=p.evaluate('window.__shared')
+    global_text(shared)
+    assert shared==copied,(shared,copied)
     assert not errors,errors
     print('PASS copy/share global warning and no page errors',flush=True)
     context.close();browser.close()
