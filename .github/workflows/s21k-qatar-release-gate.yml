@@ -1,0 +1,112 @@
+name: S21K exact paired Qatar medicine release gate
+on:
+  push:
+    branches: [s21k-qatar-medicine-20261228]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 8e9bc932c04b93d8f7ef574ab6a598e22c3a7423
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 0dc41116f764920b10e35cf70c18ccd1fabe3723
+          path: vbbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 4f0b9ef4bc41e798768eb759ecded76a5fc0a1bf
+          path: tpbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact paired data and source coverage
+        run: |
+          test "$(git rev-parse HEAD)" = "${{ github.sha }}"
+          test "$(git -C visa rev-parse HEAD)" = 8e9bc932c04b93d8f7ef574ab6a598e22c3a7423
+          test "$(git -C vbbase rev-parse HEAD)" = 0dc41116f764920b10e35cf70c18ccd1fabe3723
+          test "$(git -C tpbase rev-parse HEAD)" = 4f0b9ef4bc41e798768eb759ecded76a5fc0a1bf
+          test "$(git -C review rev-parse HEAD)" = 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          node scripts/test-qatar-static.mjs tpbase . vbbase visa
+          python scripts/test-reviewed-visa-alerts.py visa/site
+          python scripts/test-first-scan-alerts.py
+          python scripts/build-first-scan-alerts.py visa/site
+          git diff --exit-code -- first-scan-alerts.js
+          git -C visa diff --exit-code -- site
+      - name: Reproducible Travel-Prep builds and previous data tests
+        run: |
+          for repo in . tpbase; do
+            (
+              cd "$repo"
+              npm ci
+              npm run build:css
+              node scripts/build-data-shards.mjs
+              node scripts/validate-data-shards.mjs
+              node scripts/test-destination-index.mjs
+              node scripts/test-travel-topics.mjs
+              node scripts/test-priority.mjs
+              node scripts/test-coverage.mjs
+              node scripts/prepare-pages-artifact.mjs
+              git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+            )
+          done
+      - name: VisaBrowser complete passport dataset and eligibility validations
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Exact Qatar medicine, original sources, personal eligibility and report integration
+        run: python -u scripts/test-qatar-rendered.py tpbase . vbbase visa
+      - name: Previous urgent and Aruba regressions, full browser smoke
+        run: |
+          python -u scripts/test-urgent-browser.py visa
+          python -u scripts/test-aruba-browser.py visa
+          python -u scripts/test-s21d-cards.py visa
+          (cd visa; python -u tests/browser_acceptance.py)
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py
+      - name: Installed-client upgrade and rollback with prior regional and urgent controls
+        run: python -u scripts/test-qatar-cache-rehearsal.py tpbase . vbbase visa
+      - name: Immutable checked sources
+        if: always()
+        run: |
+          git diff --exit-code -- data/index.json sw.js first-scan-alerts.js index.html
+          git -C tpbase diff --exit-code -- data/index.json sw.js first-scan-alerts.js index.html
+          git -C visa diff --exit-code -- site
+          git -C vbbase diff --exit-code -- site
+      - name: Store exact cache receipt
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: s21k-qatar-cache-rehearsal
+          path: qatar-cache-rehearsal-receipt.json
+          if-no-files-found: warn
+          retention-days: 30

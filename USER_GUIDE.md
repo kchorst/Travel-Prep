@@ -1,4 +1,4 @@
-# TravelPrep v1.3.14 User Guide
+# TravelPrep v1.3.15 User Guide
 
 [Open TravelPrep](https://kchorst.github.io/Travel-Prep/) and choose a **Destination**. Use **Find a topic A–Z** to jump to the guidance you need.
 
@@ -12,7 +12,7 @@ Mongolia’s temporary 30-day tourist visa exemptions for 34 nationalities have 
 
 The A–Z list includes 196 full profiles and 79 destinations with limited coverage. Limited destinations show their own guidance. Nearest browsing and adding a trip stop require a full profile. Switching destinations preserves your itinerary.
 
-Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.3.14 before going offline.
+Use Back or Forward to revisit a selection. To share a destination, copy the address after selecting it. To update a saved copy, open the app online and reload after the update installs. Check for v1.3.15 before going offline.
 
 Select **Find a destination** to search by name, alias, capital, region or code. Use **Browse order** to change the list.
 
