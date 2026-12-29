@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: kchorst/VisaBrowser
-          ref: 7422bf883db34f90517b678094539677db90592e
+          ref: c2cc3f5ad1fc551c2726580da9487ec068f746e5
           path: visa
           persist-credentials: false
       - uses: actions/checkout@v6
@@ -39,7 +39,7 @@ jobs:
       - name: Exact paired data and source coverage
         run: |
           test "$(git rev-parse HEAD)" = "${{ github.sha }}"
-          test "$(git -C visa rev-parse HEAD)" = 7422bf883db34f90517b678094539677db90592e
+          test "$(git -C visa rev-parse HEAD)" = c2cc3f5ad1fc551c2726580da9487ec068f746e5
           test "$(git -C vbbase rev-parse HEAD)" = 14602105a9f76544f2d962cbd48a0adc4e1f72a7
           test "$(git -C tpbase rev-parse HEAD)" = b56bd8dc7b7c9c0bb2690bd28f7be8b31ec0745a
           node scripts/test-aviation-static.mjs tpbase . vbbase visa
