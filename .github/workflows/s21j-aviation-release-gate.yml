@@ -30,6 +30,12 @@ jobs:
           ref: b56bd8dc7b7c9c0bb2690bd28f7be8b31ec0745a
           path: tpbase
           persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -42,6 +48,7 @@ jobs:
           test "$(git -C visa rev-parse HEAD)" = 240dce8bfa2275c1607c29c6d26ffa0e8760128e
           test "$(git -C vbbase rev-parse HEAD)" = 14602105a9f76544f2d962cbd48a0adc4e1f72a7
           test "$(git -C tpbase rev-parse HEAD)" = b56bd8dc7b7c9c0bb2690bd28f7be8b31ec0745a
+          test "$(git -C review rev-parse HEAD)" = 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
           node scripts/test-aviation-static.mjs tpbase . vbbase visa
           python scripts/test-reviewed-visa-alerts.py visa/site
           python scripts/test-first-scan-alerts.py
