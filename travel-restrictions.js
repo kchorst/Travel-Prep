@@ -6305,12 +6305,12 @@ globalThis.travelRestrictions = {
       "id": "s2-20261127-c58-lk-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "A tourist-visa extension cancels the initial double-entry facility. Check re-entry eligibility before departing on a side trip.",
-      "scope": "Tourist visa extension and re-entry conditions",
+      "text": "If your tourist visa includes double entry, it is available only in the first 30 days after your initial arrival. Requesting or obtaining an extension during those 30 days cancels that facility. If you leave during a paid tourist-visa extension, the extension ends and you need a new tourist visa to return.",
+      "scope": "Sri Lanka tourist visa double-entry facility and departure during a paid tourist visa extension.",
       "type": "Official guidance",
       "authority": "Sri Lanka Department of Immigration and Emigration",
       "url": "https://www.immigration.gov.lk/pages_e.php?id=15&locale=en_US",
-      "checked": "2026-11-27"
+      "checked": "2026-12-29"
     },
     {
       "id": "s2-20261128-c59-lk-before_go-clothing",
@@ -26110,12 +26110,12 @@ globalThis.travelRestrictions = {
       "id": "stage-20261202-round4-uz-before_go-power_bank_air",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "Uzbekistan Airways instructs passengers to carry power banks and spare lithium batteries in hand baggage under the seat and apply its published carriage limits.",
+      "text": "On Uzbekistan Airways-operated flights, keep power banks accessible in hand baggage under the seat and follow the carrier’s published carriage limits. Keep them out of overhead lockers. During the flight, do not recharge a power bank or use it to charge another device.",
       "scope": "Uzbekistan Airways-operated flights.",
       "type": "Sourced travel guidance",
       "authority": "Uzbekistan Airways",
       "url": "https://www.uzairways.com/en/restrictions-baggage",
-      "checked": "2026-12-02"
+      "checked": "2026-12-29"
     },
     {
       "id": "stage-20261202-round4-uz-during_visit-departure",
