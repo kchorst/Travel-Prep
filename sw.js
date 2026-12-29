@@ -1,4 +1,4 @@
-const SHELL_CACHE = "travel-engine-shell-v93";
+const SHELL_CACHE = "travel-engine-shell-v94";
 const DATA_CACHE = "travel-engine-data-v1";
 const SHELL_ASSETS = [
   "./",
@@ -96,7 +96,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((key) =>
-        (key.startsWith("travel-engine-shell-") && key !== SHELL_CACHE && key !== "travel-engine-shell-v92")
+        (key.startsWith("travel-engine-shell-") && key !== SHELL_CACHE && key !== "travel-engine-shell-v93")
       ).map((key) => caches.delete(key)))
     )
   );
