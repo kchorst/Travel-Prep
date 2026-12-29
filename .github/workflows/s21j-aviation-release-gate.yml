@@ -1,0 +1,112 @@
+name: S21J exact paired aviation release gate
+on:
+  push:
+    branches: [s21j-aviation-2027-20261228]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 240dce8bfa2275c1607c29c6d26ffa0e8760128e
+          path: visa
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 14602105a9f76544f2d962cbd48a0adc4e1f72a7
+          path: vbbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: b56bd8dc7b7c9c0bb2690bd28f7be8b31ec0745a
+          path: tpbase
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact paired data and source coverage
+        run: |
+          test "$(git rev-parse HEAD)" = "${{ github.sha }}"
+          test "$(git -C visa rev-parse HEAD)" = 240dce8bfa2275c1607c29c6d26ffa0e8760128e
+          test "$(git -C vbbase rev-parse HEAD)" = 14602105a9f76544f2d962cbd48a0adc4e1f72a7
+          test "$(git -C tpbase rev-parse HEAD)" = b56bd8dc7b7c9c0bb2690bd28f7be8b31ec0745a
+          test "$(git -C review rev-parse HEAD)" = 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          node scripts/test-aviation-static.mjs tpbase . vbbase visa
+          python scripts/test-reviewed-visa-alerts.py visa/site
+          python scripts/test-first-scan-alerts.py
+          python scripts/build-first-scan-alerts.py visa/site
+          git diff --exit-code -- first-scan-alerts.js
+          git -C visa diff --exit-code -- site
+      - name: Reproducible Travel-Prep builds and previous data tests
+        run: |
+          for repo in . tpbase; do
+            (
+              cd "$repo"
+              npm ci
+              npm run build:css
+              node scripts/build-data-shards.mjs
+              node scripts/validate-data-shards.mjs
+              node scripts/test-destination-index.mjs
+              node scripts/test-travel-topics.mjs
+              node scripts/test-priority.mjs
+              node scripts/test-coverage.mjs
+              node scripts/prepare-pages-artifact.mjs
+              git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+            )
+          done
+      - name: VisaBrowser complete passport dataset and eligibility validations
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Exact aviation, original sources, personal eligibility and report integration
+        run: python -u scripts/test-aviation-rendered.py tpbase . vbbase visa
+      - name: Previous urgent and Aruba regressions, full browser smoke
+        run: |
+          python -u scripts/test-urgent-browser.py visa
+          python -u scripts/test-aruba-browser.py visa
+          python -u scripts/test-s21d-cards.py visa
+          (cd visa; python -u tests/browser_acceptance.py)
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py
+      - name: Installed-client upgrade and rollback with prior regional and urgent controls
+        run: python -u scripts/test-aviation-cache-rehearsal.py tpbase . vbbase visa
+      - name: Immutable checked sources
+        if: always()
+        run: |
+          git diff --exit-code -- data/index.json sw.js first-scan-alerts.js index.html
+          git -C tpbase diff --exit-code -- data/index.json sw.js first-scan-alerts.js index.html
+          git -C visa diff --exit-code -- site
+          git -C vbbase diff --exit-code -- site
+      - name: Store exact cache receipt
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: s21j-aviation-cache-rehearsal
+          path: aviation-cache-rehearsal-receipt.json
+          if-no-files-found: warn
+          retention-days: 30

@@ -4,6 +4,24 @@ const sections = [...new Set(topics.map(t => t.section))];
 const escape = value => String(value ?? "").replace(/[&<>"']/g, c =>
   ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"})[c]);
 
+const aviation2027Text = "From 1 January 2027, flights applying IATA's 68th-edition dangerous goods rules prohibit lithium-ion power banks above 100 Wh and limit each passenger to no more than two power banks. Carry them in cabin baggage, protect against short circuits, and follow the operating carrier's storage and use restrictions; airlines can be stricter. Other spare batteries follow separate rules. Check all operating carriers for the actual travel dates. This is not a blanket change to national law.";
+const aviation2027Url = "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf";
+const aviationQualifierText = "From 1 January 2027, flights applying the 2027 IATA rules prohibit power banks above 100 Wh, even if earlier guidance describes an approval route. Check each operating carrier and travel date; national rules and other spare batteries may differ.";
+const aviationQualifierIds = new Set(["au-casa-power-AU", "br-mpor-powerbank-2026-BR", "de-lufthansa-power-banks", "et-ethiopian-air-power-banks-ET", "gb-caa-powerbank-passenger-rating-GB", "it-ita-power-bank", "jp-mlit-april-2026-implementation-JP", "my-malaysia-airlines-powerbank-MY", "next-20261205-uz-before_go-power_bank_air", "nz-aviation-spare-battery-protection-NZ", "prior-8aaf62578d6fc445", "prior-a8e43e620c7474a7", "prior-f3f920e519c0425e", "review-20261211-r7-er-before_go-power_bank_air", "review-20261212-ra-kh-before_go-power_bank_air", "s19-prioritized-0357", "s19-prioritized-0421", "s19-prioritized-0552", "s19-prioritized-0664", "s19-prioritized-0687", "s19-prioritized-0707", "s1a-faa-icao-distinction-US", "s1as-mlit-2026-lithium-rule-JP", "s2-20261128-c59-bt-before_go-power_bank_air", "sg-sia-power-SG", "stage-20261202-gp-before_go-power_bank_air", "stage-20261202-sg-before_go-power_bank_air", "stage-20261202-th-before_go-power_bank_air", "th-caareg-122-crosscheck-TH", "th-caat-power-TH"]);
+const aviationSpecific = {"jp-mlit-april-2026-implementation-JP": {"text": "Japan Airlines prohibits power banks above 100 Wh on departures from 1 January 2027 (JST); ANA applies its 100 Wh limit to boarding from 1 January 2027. MLIT advises checking the actual airline.", "links": [["Japan Airlines", "https://www.jal.co.jp/jp/en/info/2026/other/260330/?inbound=ar&m=important_notice"], ["ANA", "https://www.ana.co.jp/en/ca/special-notice/001380.html?p1=top&p2=en&p3=global"], ["MLIT", "https://www.mlit.go.jp/koku/koku_fr2_000007.html"]]}, "s1as-mlit-2026-lithium-rule-JP": {"text": "Japan Airlines prohibits power banks above 100 Wh on departures from 1 January 2027 (JST); ANA applies its 100 Wh limit to boarding from 1 January 2027. MLIT advises checking the actual airline.", "links": [["Japan Airlines", "https://www.jal.co.jp/jp/en/info/2026/other/260330/?inbound=ar&m=important_notice"], ["ANA", "https://www.ana.co.jp/en/ca/special-notice/001380.html?p1=top&p2=en&p3=global"], ["MLIT", "https://www.mlit.go.jp/koku/koku_fr2_000007.html"]]}, "stage-20261202-sg-before_go-power_bank_air": {"text": "Singapore Airlines and Scoot prohibit power banks over 100 Wh from 1 January 2027; no more than two in cabin baggage. This is a carrier rule, not a blanket Singapore national-law change.", "links": [["Singapore Airlines / Scoot", "https://www.singaporeair.com/en_UK/ch/corporate/newsroom/newsalert-listing/advisory-on-the-carriage-of-power-banks-on-board-sia-flights-/"]]}, "sg-sia-power-SG": {"text": "Singapore Airlines and Scoot prohibit power banks over 100 Wh from 1 January 2027; no more than two in cabin baggage. This is a carrier rule, not a blanket Singapore national-law change.", "links": [["Singapore Airlines / Scoot", "https://www.singaporeair.com/en_UK/ch/corporate/newsroom/newsalert-listing/advisory-on-the-carriage-of-power-banks-on-board-sia-flights-/"]]}, "au-casa-power-AU": {"text": "For Qantas flights from 1 January 2027, power banks over 100 Wh are forbidden; up to two in cabin baggage. Confirm your actual carrier, including connecting flights.", "links": [["Qantas", "https://www.qantas.com/en-au/baggage/dangerous-goods/spare-batteries-and-powerbanks"]]}, "s19-prioritized-0421": {"text": "For Qantas flights from 1 January 2027, power banks over 100 Wh are forbidden; up to two in cabin baggage. Confirm your actual carrier, including connecting flights.", "links": [["Qantas", "https://www.qantas.com/en-au/baggage/dangerous-goods/spare-batteries-and-powerbanks"]]}, "et-ethiopian-air-power-banks-ET": {"text": "Ethiopian Airlines currently prohibits power banks above 100 Wh and states an aggregate 100 Wh capacity limit. Follow this stricter published carrier requirement, not the older approval wording.", "links": [["Ethiopian Airlines", "https://www.ethiopianairlines.com/information/baggage-information/restricted-items"]]}, "review-20261211-r7-er-before_go-power_bank_air": {"text": "Ethiopian Airlines currently prohibits power banks above 100 Wh and states an aggregate 100 Wh capacity limit. Follow this stricter published carrier requirement, not the older approval wording.", "links": [["Ethiopian Airlines", "https://www.ethiopianairlines.com/information/baggage-information/restricted-items"]]}};
+
+function aviationSource(label, url) {
+  return `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
+}
+function aviationGlobal() {
+  return `<article class="finding" data-aviation-2027="global"><strong>Power banks — 2027 aviation update</strong><p>${escape(aviation2027Text)}</p><p>${aviationSource("IATA 68th-edition changes", aviation2027Url)}</p></article>`;
+}
+function aviationQualifier(id) {
+  if (!aviationQualifierIds.has(id)) return "";
+  const specific = aviationSpecific[id];
+  return `<div data-aviation-qualifier="${escape(id)}"><strong>Earlier source guidance — check current carrier limits</strong><p>${escape(aviationQualifierText)}</p><p>${aviationSource("IATA 68th-edition changes", aviation2027Url)}</p>${specific ? `<p>${escape(specific.text)}</p><p>${specific.links.map(([label,url]) => aviationSource(label,url)).join(" · ")}</p>` : ""}</div>`;
+}
+
 function label({note, flags}) {
   if (flags.includes("conflict")) return "Conflicting guidance · verify before relying on this";
   if (flags.includes("research prompt")) return "Check with the authority · rule unconfirmed";
@@ -35,6 +53,7 @@ function statement(item) {
   const labels = [...new Set(item.evidence.map(label))].map(escape).join(" · ");
   return `<article class="finding">
     <strong>${labels}</strong>
+    ${[...new Set(item.evidence.map(e => e.note.id))].map(aviationQualifier).join("")}
     <p>${escape(note.text)}</p>
     <p class="scope">${escape(note.scope)}</p>
     <details><summary>Sources and dates (${item.evidence.length})</summary>
@@ -124,7 +143,7 @@ const verificationQuestions = {
 // Keep cross-references even when a topic has no standalone statement.
 export function renderGuidance(row, stages = {}, global = false) {
   const buckets = organizeGuidance(row);
-  if (global) return buckets.flatMap(b => b.items).map(statement).join("");
+  if (global) return aviationGlobal() + buckets.flatMap(b => b.items).map(statement).join("");
   const byCode = new Map(buckets.map(b => [b.topic.code, b.items]));
   const references = new Map();
   for (const {topic, items} of buckets) {

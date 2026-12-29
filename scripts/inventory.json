@@ -1,0 +1,215 @@
+{
+  "by_app": {
+    "TP": {
+      "ids": [
+        "au-casa-power-AU",
+        "br-mpor-powerbank-2026-BR",
+        "de-lufthansa-power-banks",
+        "et-ethiopian-air-power-banks-ET",
+        "gb-caa-powerbank-passenger-rating-GB",
+        "it-ita-power-bank",
+        "jp-mlit-april-2026-implementation-JP",
+        "my-malaysia-airlines-powerbank-MY",
+        "next-20261205-uz-before_go-power_bank_air",
+        "nz-aviation-spare-battery-protection-NZ",
+        "prior-8aaf62578d6fc445",
+        "prior-a8e43e620c7474a7",
+        "prior-f3f920e519c0425e",
+        "review-20261211-r7-er-before_go-power_bank_air",
+        "review-20261212-ra-kh-before_go-power_bank_air",
+        "s19-prioritized-0357",
+        "s19-prioritized-0421",
+        "s19-prioritized-0552",
+        "s19-prioritized-0664",
+        "s19-prioritized-0687",
+        "s19-prioritized-0707",
+        "s1a-faa-icao-distinction-US",
+        "s1as-mlit-2026-lithium-rule-JP",
+        "s2-20261128-c59-bt-before_go-power_bank_air",
+        "sg-sia-power-SG",
+        "stage-20261202-gp-before_go-power_bank_air",
+        "stage-20261202-sg-before_go-power_bank_air",
+        "stage-20261202-th-before_go-power_bank_air",
+        "th-caareg-122-crosscheck-TH",
+        "th-caat-power-TH"
+      ],
+      "occurrences": 34,
+      "destinations": [
+        "AU",
+        "BF",
+        "BR",
+        "BT",
+        "CC",
+        "DE",
+        "ER",
+        "ET",
+        "GB",
+        "GP",
+        "GU",
+        "IT",
+        "JP",
+        "KH",
+        "MY",
+        "NZ",
+        "SG",
+        "SL",
+        "TH",
+        "TN",
+        "US",
+        "UZ",
+        "VI"
+      ],
+      "explicit_ids": [
+        "au-casa-power-AU",
+        "br-mpor-powerbank-2026-BR",
+        "et-ethiopian-air-power-banks-ET",
+        "gb-caa-powerbank-passenger-rating-GB",
+        "jp-mlit-april-2026-implementation-JP",
+        "my-malaysia-airlines-powerbank-MY",
+        "next-20261205-uz-before_go-power_bank_air",
+        "prior-8aaf62578d6fc445",
+        "prior-a8e43e620c7474a7",
+        "review-20261212-ra-kh-before_go-power_bank_air",
+        "s19-prioritized-0357",
+        "s19-prioritized-0421",
+        "s19-prioritized-0552",
+        "s19-prioritized-0664",
+        "s19-prioritized-0687",
+        "s19-prioritized-0707",
+        "s1a-faa-icao-distinction-US",
+        "s1as-mlit-2026-lithium-rule-JP",
+        "s2-20261128-c59-bt-before_go-power_bank_air",
+        "sg-sia-power-SG",
+        "stage-20261202-sg-before_go-power_bank_air",
+        "stage-20261202-th-before_go-power_bank_air",
+        "th-caareg-122-crosscheck-TH",
+        "th-caat-power-TH"
+      ],
+      "ambiguity_ids": [
+        "de-lufthansa-power-banks",
+        "gb-caa-powerbank-passenger-rating-GB",
+        "it-ita-power-bank",
+        "nz-aviation-spare-battery-protection-NZ",
+        "prior-f3f920e519c0425e",
+        "stage-20261202-gp-before_go-power_bank_air"
+      ],
+      "localized_update_ids": [
+        "review-20261211-r7-er-before_go-power_bank_air"
+      ]
+    },
+    "VB": {
+      "ids": [
+        "de-lufthansa-power-banks",
+        "gb-caa-powerbank-passenger-rating-GB",
+        "it-ita-power-bank",
+        "jp-mlit-april-2026-implementation-JP",
+        "next-20261205-uz-before_go-power_bank_air",
+        "review-20261211-r7-er-before_go-power_bank_air",
+        "review-20261212-ra-kh-before_go-power_bank_air",
+        "s2-20261128-c59-bt-before_go-power_bank_air",
+        "stage-20261202-gp-before_go-power_bank_air",
+        "stage-20261202-sg-before_go-power_bank_air",
+        "stage-20261202-th-before_go-power_bank_air"
+      ],
+      "occurrences": 11,
+      "destinations": [
+        "BT",
+        "DE",
+        "ER",
+        "GB",
+        "GP",
+        "IT",
+        "JP",
+        "KH",
+        "SG",
+        "TH",
+        "UZ"
+      ],
+      "explicit_ids": [
+        "jp-mlit-april-2026-implementation-JP",
+        "next-20261205-uz-before_go-power_bank_air",
+        "review-20261212-ra-kh-before_go-power_bank_air",
+        "s2-20261128-c59-bt-before_go-power_bank_air",
+        "stage-20261202-sg-before_go-power_bank_air",
+        "stage-20261202-th-before_go-power_bank_air"
+      ],
+      "ambiguity_ids": [
+        "de-lufthansa-power-banks",
+        "gb-caa-powerbank-passenger-rating-GB",
+        "it-ita-power-bank",
+        "stage-20261202-gp-before_go-power_bank_air"
+      ],
+      "localized_update_ids": [
+        "review-20261211-r7-er-before_go-power_bank_air"
+      ]
+    }
+  },
+  "protected": [
+    {
+      "app": "TP",
+      "record": {
+        "id": "stage-20261202-il-before_go-power_bank_air"
+      }
+    },
+    {
+      "app": "TP",
+      "record": {
+        "id": "stage-20261202-pg-before_go-power_bank_air"
+      }
+    },
+    {
+      "app": "TP",
+      "record": {
+        "id": "next-20261205-pg-before_go-power_bank_air"
+      }
+    },
+    {
+      "app": "TP",
+      "record": {
+        "id": "review-20261207-r3-km-before-go-power-bank-air"
+      }
+    },
+    {
+      "app": "TP",
+      "record": {
+        "id": "s19-prioritized-0172"
+      }
+    },
+    {
+      "app": "TP",
+      "record": {
+        "id": "s19-prioritized-0778"
+      }
+    },
+    {
+      "app": "TP",
+      "record": {
+        "id": "s19-prioritized-0536"
+      }
+    },
+    {
+      "app": "VB",
+      "record": {
+        "id": "stage-20261202-il-before_go-power_bank_air"
+      }
+    },
+    {
+      "app": "VB",
+      "record": {
+        "id": "stage-20261202-pg-before_go-power_bank_air"
+      }
+    },
+    {
+      "app": "VB",
+      "record": {
+        "id": "next-20261205-pg-before_go-power_bank_air"
+      }
+    },
+    {
+      "app": "VB",
+      "record": {
+        "id": "s19-prioritized-0172"
+      }
+    }
+  ]
+}
