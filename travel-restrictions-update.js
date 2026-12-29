@@ -26791,12 +26791,12 @@
       "id": "review-20261213-r5-pg-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Papua New Guinea Customs provides departure directions for taking high-value equipment abroad temporarily. Check its procedure and retain evidence for items intended to return.",
+      "text": "If you are leaving Papua New Guinea temporarily with valuable items on which duty was already paid, you can voluntarily declare them to Customs before departure. Customs can inspect the items and issue an Export Certificate. Keep the certificate to show Customs when you bring the items back.",
       "scope": "Temporary export of valuable personal goods from Papua New Guinea",
       "type": "Sourced travel guidance",
       "authority": "Papua New Guinea Customs Service",
       "url": "https://customs.gov.pg/border/departures",
-      "checked": "2026-12-13"
+      "checked": "2026-12-29"
     },
     {
       "id": "review-20261213-rg-pg-during_visit-drone_operation",
@@ -27716,12 +27716,12 @@
       "id": "review-20261212-rc-to-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Tonga's Reserve Bank requires prior approval to take cash worth T$10,000 or more, or its foreign currency equivalent, out of the country. Confirm the separate declaration form with Customs before departure.",
+      "text": "If leaving Tonga with cash worth TOP 10,000 or more, or the equivalent in foreign currency, obtain prior approval from the National Reserve Bank of Tonga and complete the separate Border Cash Report for Customs. The 2026 regulations publish the form.",
       "scope": "Cash carried by travelers leaving Tonga",
       "type": "Sourced travel guidance",
       "authority": "National Reserve Bank of Tonga",
-      "url": "https://www.reservebank.to/data/docs/legislations/EC_Directive_effectiveJune2023.pdf#page=9",
-      "checked": "2026-12-12"
+      "url": "https://www.reservebank.to/data/docs/fintelligence/MoneyLaunderingandProceedsofCrimeRegulations2026.pdf#page=28",
+      "checked": "2026-12-29"
     },
     {
       "id": "review-20261213-r1-to-before_go-area_permits",
@@ -29610,12 +29610,12 @@
       "id": "s15s16-990",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Ask DIAN how to declare cameras and other valuables when traveling to the archipelago.",
+      "text": "If you take cameras, filming equipment, similar gear or other valuables to San Andrés, Providencia or Santa Catalina, list them on the DIAN traveler baggage declaration. Keep the declaration so the items can return with you without counting against your mainland return allowance.",
       "scope": "Travelers carrying specified valuables to the archipelago",
       "type": "Limited scope · official customs decree",
-      "authority": "normograma.dian.gov.co",
-      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1165_2019.htm",
-      "checked": "2026-12-16"
+      "authority": "Colombia DIAN, Decree 1165 Article 529",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1165_2019.htm#529",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-992",
@@ -29720,12 +29720,12 @@
       "id": "s15s16-s16-x-0318",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Check your eligibility and declare qualifying archipelago purchases before taking them to mainland Colombia.",
-      "scope": "Departure · Archipelago to mainland Colombia only",
+      "text": "Check eligibility and declare qualifying archipelago purchases before taking them to mainland Colombia. On flights from the Leticia special customs zone to the rest of Colombia, Article 572 allows up to USD 2,500 per trip in qualifying noncommercial goods in accompanied baggage, with half the allowance for minors and separate quantity limits. Present the traveler declaration, seller’s invoice, ID and ticket to DIAN at Leticia airport.",
+      "scope": "Two separate routes: archipelago to mainland Colombia, and Leticia special customs zone to the rest of Colombia by air.",
       "type": "Limited scope · official customs",
-      "authority": "dian.gov.co",
-      "url": "https://www.dian.gov.co/aduanas/Documents/ABC-Puerto-Libre-San-Andres-Providencia-y-Santa-Catalina.pdf",
-      "checked": "2026-12-16"
+      "authority": "Colombia DIAN, Decree 1165",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1165_2019.htm#572",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-s16-x-0319",

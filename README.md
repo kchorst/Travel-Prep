@@ -1,8 +1,12 @@
 # TravelPrep
 
-[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.15.md)
+[Open TravelPrep](https://kchorst.github.io/Travel-Prep/) · [User guide](USER_GUIDE.md) · [Release notes](docs/Release-Notes-v1.3.16.md)
 
 Choose from 275 destinations. Read guidance by topic, build a trip from 196 full profiles and save it for offline use. The other 79 destinations show available guidance with a limited coverage label.
+
+## What's new in v1.3.16
+
+Updates seven traveler advisories covering cash, visa extensions, customs, and power banks. See [release notes](docs/Release-Notes-v1.3.16.md).
 
 ## What's new in v1.3.15
 
