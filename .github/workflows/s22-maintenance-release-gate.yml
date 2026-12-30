@@ -66,6 +66,12 @@ jobs:
         run: |
           pip install playwright==1.62.0
           python -m playwright install --with-deps chromium
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 7a5dcfc12a1e21ebd262f7fa46d30370a3d04343
+          path: review
+          persist-credentials: false
       - name: Full staged cards, offline packs, and VisaBrowser user journeys
         run: |
           python -u scripts/test-maintenance-tp-browser.py dist /tmp/maintenance-ledger.json

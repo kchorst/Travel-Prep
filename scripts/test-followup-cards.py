@@ -14,6 +14,16 @@ def serve(directory):
 places=json.loads((root/'visa/site/data/places.json').read_text())
 places.update({'CD':'Congo (Democratic Republic of the Congo)','CG':'Congo (Republic of the Congo)'})
 results=[]
+# In the maintenance release only, check the exact reviewed successor for records
+# deliberately corrected by S22. Other historical assertions stay unchanged.
+maintenance={}
+for name in ('maintenance-reviewed-overlay.json','maintenance-reviewed-direct.json'):
+ path=root/'research/first-scan'/name
+ if path.exists():
+  for entry in json.loads(path.read_text())['entries']:
+   key=(entry['product'],entry['code'],entry['id'])
+   assert key not in maintenance,key
+   maintenance[key]=entry
 with serve(root/'dist') as tp,serve(root/'visa/site') as vb,sync_playwright() as p:
  browser=p.chromium.launch()
  for app,base in [('TP',tp),('VB',vb)]:
@@ -23,6 +33,11 @@ with serve(root/'dist') as tp,serve(root/'visa/site') as vb,sync_playwright() as
   for item in rows:
    if app=='VB' and item['apps']!='TP+VB':continue
    code=item['code'];r=item['record']
+   correction=maintenance.get((app,code,r['id']))
+   if correction:
+    assert correction['before']['text']==r['text'], (app,code,r['id'],'unexpected historical text')
+    r=correction['after']
+    print('Reviewed successor',app,code,r['id'],flush=True)
    changed=page.url!=base+'#country='+code
    if changed:page.goto(base+'#country='+code)
    if app=='TP':
