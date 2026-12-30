@@ -73,6 +73,27 @@ jobs:
           (cd visa && python -u tests/browser_acceptance.py)
           python -u scripts/test-followup-cards.py
           python -u scripts/test-s21c-cards.py
+      - uses: actions/checkout@v6
+        with:
+          ref: a492fb3103d0e8bf0e1d0be0094facf324e9934b
+          path: baseline-tp
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: fefe1ba604767323360d2a7c94a6ac385e47279b
+          path: baseline-vb
+          persist-credentials: false
+      - name: Build exact previous Travel-Prep artifact
+        working-directory: baseline-tp
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/prepare-pages-artifact.mjs
+      - name: Same-origin old to new to old offline cache and saved-state rehearsal
+        run: python -u scripts/test-maintenance-upgrade.py baseline-tp/dist dist baseline-vb/site visa/site
       - name: Immutable candidate
         if: always()
         run: |

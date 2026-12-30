@@ -9,6 +9,7 @@ root=Path(sys.argv[1]).resolve()
 sys.path.insert(0,str(root/'tests'))
 from browser_acceptance import add_traveler,production
 rows=json.loads(Path(sys.argv[2]).read_text())['entries']
+places=json.loads((root/'site/data/places.json').read_text())
 groups=collections.defaultdict(list)
 for r in rows:
     if r['product']=='VB': groups[r['code']].append(r)
@@ -31,7 +32,10 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,direct
             if checked:
                 expect(guard).to_be_visible(timeout=15000)
                 guard.get_by_role('button', name='Discard').click()
-            expect(page.locator('nav[aria-label="Breadcrumb"] [aria-current="page"]')).to_be_visible()
+            # Identical regional wording may still be in the previous destination DOM.
+            expect(page.get_by_role('heading', name=places[code], exact=True)).to_be_visible(timeout=15000)
+            expect(page.locator('#main')).to_have_attribute('aria-busy','false')
+            print('CHECK',code,len(records),flush=True)
             for rec in records:
                 hit=page.get_by_text(rec['after']['text'],exact=True).first
                 hit.wait_for(state='attached',timeout=10000)
