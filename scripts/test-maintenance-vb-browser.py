@@ -26,6 +26,12 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,direct
         checked=0
         for code,records in groups.items():
             page.goto(base+'#country='+code)
+            # Changing country with an unsaved result opens a real navigation guard.
+            guard = page.get_by_role('dialog', name='Save these requirements before leaving?')
+            if checked:
+                expect(guard).to_be_visible(timeout=15000)
+                guard.get_by_role('button', name='Discard').click()
+            expect(page.locator('nav[aria-label="Breadcrumb"] [aria-current="page"]')).to_be_visible()
             for rec in records:
                 hit=page.get_by_text(rec['after']['text'],exact=True).first
                 hit.wait_for(state='attached',timeout=10000)
