@@ -11,8 +11,8 @@ sys.path.insert(0, str(vb_new.parent / 'tests'))
 from browser_acceptance import add_traveler
 
 class Handler(SimpleHTTPRequestHandler):
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, directory=self.server.release_root, **kwargs)
+    def __init__(self, request, client_address, server):
+        super().__init__(request, client_address, server, directory=server.release_root)
     def log_message(self, *_):
         pass
     def end_headers(self):
@@ -70,6 +70,7 @@ def tp(browser):
             expect(page.locator('#app-version')).to_have_text(version)
             expect(page.locator('#trip-stops li')).to_have_count(1)
             expect(page.locator('#trip-stops li')).to_contain_text('Croatia')
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
             # Verify the saved region pack still serves different regions without downloading again.
             selector=page.locator('#destination-select')
             index={x['iso']:x for x in json.loads((root/'data/index.json').read_text())['destinations']}
