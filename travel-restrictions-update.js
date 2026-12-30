@@ -886,12 +886,12 @@
       "id": "review-20261212-r8-ba-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Take cash or securities over €10,000 to Customs for declaration on departure. Some official guidance uses an inclusive threshold.",
+      "text": "On departure, declare cash or covered securities and other portable payment instruments over EUR 10,000 to Customs. The Indirect Taxation Authority also says cash over EUR 10,000 requires approval from the relevant Ministry of Finance (Federation of BiH or Republika Srpska). Check the applicable declaration threshold with Customs, particularly at exactly EUR 10,000; reporting is not the same as approval.",
       "scope": "Outbound cash and securities, Bosnia and Herzegovina",
       "type": "Sourced travel guidance",
       "authority": "Indirect Taxation Authority, Bosnia and Herzegovina",
       "url": "https://www.uino.gov.ba/portal/en/information-for-citizens-and-travelers-2/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-30"
     },
     {
       "id": "review-20261212-r9-ba-during_visit-public_behavior",
@@ -1630,12 +1630,12 @@
       "id": "review-20261207-r2-gd-before-go-power-bank-air",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "On JetBlue-operated flights to or from Grenada, carry at most two power banks. Keep them out of checked baggage and overhead bins. JetBlue prohibits recharging a power bank from seat power in flight and advises against using it to power another device during flight.",
+      "text": "On JetBlue-operated flights to or from Grenada, the carrier’s prohibited-items page permits at most two power banks, each no more than 100 Wh. Carry them in the cabin, protect each from short circuits and store them under the seat, not overhead. Do not recharge them or use them to recharge other electronics onboard. Follow the stricter prohibited-items page even if the separate batteries page uses advisory language.",
       "scope": "JetBlue-operated flights, including the Grenada–New York route. Carrier baggage and cabin-use requirements.",
       "type": "Sourced travel guidance",
       "authority": "JetBlue",
-      "url": "https://www.jetblue.com/help/batteries",
-      "checked": "2026-12-07"
+      "url": "https://www.jetblue.com/help/prohibited-items",
+      "checked": "2026-12-30"
     },
     {
       "id": "review-20261207-r2-gd-before-go-area-permits",
@@ -2744,34 +2744,34 @@
       "id": "s15s16-350",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Confirm the exact ingredient and documentation with BPOM and customs before travel.",
+      "text": "Before bringing medicines into Indonesia in your personal baggage, check the exact ingredient and quantity with BPOM and Customs. Carry your doctor’s prescription so you can show it as proof the medicines are for your own use if requested.",
       "scope": "Passenger medicines for personal use",
       "type": "Limited scope · Official BPOM guidance",
-      "authority": "pekanbaru.pom.go.id",
-      "url": "https://pekanbaru.pom.go.id/storage/medialain/Balai-Besar-POM-di-Pekanbaru-Cara%20Mengirim%20atau%20Membawa%20Obat%20Penggunaan%20Pribadi%20dari%20Luar%20Negeri.pdf",
-      "checked": "2026-12-16"
+      "authority": "Indonesia Food and Drug Authority (BPOM)",
+      "url": "https://sertifikasicdob.pom.go.id/wasdisobat/sas/",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-351",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "Check your amounts and use the correct declaration channel for your route.",
-      "scope": "Cross-border cash and specified instruments",
+      "text": "When arriving in Indonesia, declare cash and covered payment instruments worth at least IDR 100 million in total or equivalent. If carrying foreign banknotes worth at least IDR 1 billion equivalent, check the separate restrictions and authorization requirements with Customs before travel.",
+      "scope": "Indonesia international arrival, cash and covered payment instruments. Confirm foreign-banknote restrictions separately.",
       "type": "Limited scope · Official customs guidance",
-      "authority": "beacukai.go.id",
+      "authority": "Indonesia Directorate General of Customs and Excise",
       "url": "https://www.beacukai.go.id/selamat-datang",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-352",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Declare covered goods and ask quarantine about the exact product and origin.",
+      "text": "On arrival in Indonesia, report covered animals, fish, plants and their products to quarantine officers. Ask the quarantine service whether your product and country of origin are eligible before packing; declaration alone does not establish admissibility.",
       "scope": "Inbound animal fish and plant commodities and products",
       "type": "Limited scope · Official quarantine guidance",
-      "authority": "karantinaindonesia.go.id",
+      "authority": "Indonesian Quarantine Authority",
       "url": "https://karantinaindonesia.go.id/inspektorat/berita/jangan-asal-bawa-masuk-komoditas-dari-luar-negeri-wajib-lapor-karantina",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     }
   ],
   "IS": [
@@ -2825,23 +2825,23 @@
       "id": "s15s16-382",
       "phase": "before_go",
       "title": "Vaccinations, disease certificates, insurance",
-      "text": "Check reciprocal coverage and carry insurance for healthcare and repatriation.",
+      "text": "Since 13 April 2026, Jersey charges visitors from countries without a reciprocal healthcare agreement for emergency and non-emergency healthcare. Necessary emergency treatment is still given, with payment afterward; other care may require payment in advance. Check your individual reciprocal eligibility and obtain insurance for healthcare and repatriation.",
       "scope": "Visitors from countries without reciprocal agreements",
       "type": "Limited scope · official healthcare guidance",
       "authority": "gov.je",
       "url": "https://www.gov.je/Health/Travelling/Pages/OtherCountries.aspx",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-383",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Check your controlled medicine and documentation with Jersey authorities before travel.",
+      "text": "Jersey’s Open General Licence effective 1 August 2020 covers eligible lawfully held controlled medicines under personal supervision for prescribed treatment, generally up to three months at the prescribed dose. Methadone liquid is limited to one month; the licence excludes imports of buprenorphine-containing tablets. Carry the prescriber’s letter with patient details, travel dates, destination, medicine and dosage/total quantity. Confirm that the licence is applicable and current and check any individual permission with Jersey authorities.",
       "scope": "Eligible prescribed controlled medicines",
       "type": "Limited scope · official open general licence",
       "authority": "gov.je",
       "url": "https://www.gov.je/government/planningperformance/pages/ministerialdecisions.aspx?docid=028E2551-49EC-4C81-B98D-24DF2ACC114E&showreport=yes",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-384",
@@ -4209,12 +4209,12 @@
       "id": "review-20261213-r1-na-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "The Bank of Namibia advises visitors to retain foreign exchange receipts as proof for the export of unused currency.",
+      "text": "The Bank of Namibia advises temporary visitors from outside the Common Monetary Area to retain foreign-exchange receipts if they need to buy back unused foreign currency before departure. Its guidance also says visitors must declare money in their possession at entry and exit.",
       "scope": "Visitors taking foreign currency out of Namibia",
       "type": "Sourced travel guidance",
       "authority": "Bank of Namibia",
       "url": "https://www.bon.com.na/Informations/FAQ/Exchange-Control.aspx",
-      "checked": "2026-12-13"
+      "checked": "2026-12-29"
     },
     {
       "id": "review-20261213-rk-na-during_visit-public_behavior",
@@ -4442,12 +4442,12 @@
       "id": "s19-prioritized-0130",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "On Ethiopian Airlines-operated flights, carry no more than two power banks in cabin baggage, stored under the seat rather than overhead. Do not use or charge them on board. Confirm current maximum capacity with the airline, as its published pages differ.",
+      "text": "On Ethiopian Airlines-operated flights, carry no more than two power banks in cabin baggage, stored under the seat rather than overhead. Do not use or charge them on board. Confirm current maximum capacity with the airline, as its published pages differ. The airline’s main baggage page currently states a combined 100 Wh limit; confirm the applicable limit with the operating carrier before packing.",
       "scope": "Ethiopian Airlines flights only; capacity unresolved, no Niger import or other carrier rule.",
       "type": "Scoped official advisory",
       "authority": "Ethiopian Airlines",
-      "url": "https://www.ethiopianairlines.com/ne/information/baggage-information/restricted-items",
-      "checked": "2026-12-18"
+      "url": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-0624",
@@ -4569,12 +4569,12 @@
       "id": "s15s16-557",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Confirm your medicine, supplier and documents with Niue Health or Customs before packing.",
+      "text": "Niue’s Misuse of Drugs Act section 6(1)(f) describes a possession exception at entry or exit for controlled medication for oneself or someone in one’s care, limited to one month of treatment and requiring supply by a person authorized by the Director. Import and export controls are separate under section 4. Confirm your specific medicine, authorized supplier, documentation and import permission with Niue Health or Customs before packing.",
       "scope": "Controlled drugs at entry or exit",
       "type": "Limited scope · legislation",
       "authority": "niue.tradeportal.org",
       "url": "https://niue.tradeportal.org/media/Act%20288%20Misuse%20of%20Drugs%20Act%202007.pdf",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-560",
@@ -5059,12 +5059,12 @@
       "id": "s15s16-571",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Declare plant and animal products and confirm current origin-specific rules with SENASA before packing.",
+      "text": "Declare plant and animal products when entering Peru and check the exact item with SENASA before packing. SENASA distinguishes certain processed plant products admitted under baggage conditions from fresh or naturally dried fruits and flowers and other higher-risk items requiring separate checks.",
       "scope": "Accompanied passenger baggage",
       "type": "Limited scope · agricultural authority guidance",
       "authority": "gob.pe",
       "url": "https://www.gob.pe/institucion/senasa/campa%C3%B1as/6969-amigo-viajero",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s19-prioritized-1914",
@@ -5487,12 +5487,12 @@
       "id": "s18-specialist-394",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "Do not bring a pet to Svalbard without checking eligibility. Most live mammals and birds cannot be imported; narrow species-and-origin exceptions apply. Dogs require Food Safety Authority permission; submit the application at least four weeks before departure for a timely response.",
+      "text": "Do not bring a pet to Svalbard without checking eligibility. Most live mammals and birds cannot be imported; narrow species-and-origin exceptions apply. Dogs require Food Safety Authority permission; submit the application at least four weeks before departure for a timely response. Separately, Jan Mayen’s station guidance says pets are not allowed on visits.",
       "scope": "Svalbard; exemptions depend on species and origin, and cats do not appear in the listed eligible categories. Jan Mayen separate.",
       "type": "Scoped official guidance",
       "authority": "Governor of Svalbard",
       "url": "https://www.sysselmesteren.no/en/dogs-and-pets/",
-      "checked": "2026-12-17"
+      "checked": "2026-12-29"
     },
     {
       "id": "s18-specialist-395",
@@ -8012,12 +8012,12 @@
       "id": "s15s16-s16-x-0297",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "If using Hainan's regional visa-free scheme, check with immigration before traveling onward to another mainland province or using a mainland departure airport.",
-      "scope": "Departure · Hainan 30-day visa-free scheme for eligible ordinary-passport holders",
+      "text": "If you entered China under Hainan’s regional 30-day visa waiver, your authorized stay is limited to Hainan Province. Confirm separate entry or stay authorization with immigration before travelling to another mainland province or planning to leave through a mainland airport.",
+      "scope": "Hainan’s regional 30-day visa waiver for eligible ordinary-passport holders.",
       "type": "Limited scope · official immigration guidance",
-      "authority": "en.nia.gov.cn",
+      "authority": "China National Immigration Administration",
       "url": "https://en.nia.gov.cn/n147418/n147463/c180637/content.html",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-s16-x-0298",
@@ -8190,12 +8190,12 @@
       "id": "s15s16-982",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Ask Sarawak veterinary and plant authorities about permits before carrying animals or biological products.",
+      "text": "Check with Sarawak’s agriculture department before bringing in plants or other agricultural material from Sabah, Peninsular Malaysia or abroad. Sarawak applies plant import controls to all of these origins. Check applicable permits separately with the veterinary authority if carrying animals.",
       "scope": "Air cargo animals and animal products",
       "type": "Limited scope · official aeronautical publication",
-      "authority": "aip.caam.gov.my",
-      "url": "https://aip.caam.gov.my/aip/eAIP/2025-09-04-AIRAC/html/eAIP/WM-GEN-1.4-en-MS.html",
-      "checked": "2026-12-16"
+      "authority": "Sarawak Department of Agriculture",
+      "url": "https://doa.sarawak.gov.my/web/subpage/webpage_view/739",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-983",
@@ -8289,12 +8289,12 @@
       "id": "s18-specialist-576",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "Apply to the authority of the receiving state before bringing a cat or dog into Sabah or Sarawak; these states handle applications separately. Confirm the applicable health certificate and permit for your specific route, including travel between the states.",
+      "text": "Apply to the receiving state before bringing a cat or dog into Sabah or Sarawak. If travelling from Sarawak to Sabah, obtain a Sabah veterinary import licence and check the additional rabies vaccination, testing and health certificate conditions. Check the separate Sarawak rules for travel in the other direction.",
       "scope": "Import into Sabah or Sarawak, dogs and cats; specific interstate requirements not enumerated.",
       "type": "Scoped official guidance",
-      "authority": "High Commission of Malaysia, Ministry of Foreign Affairs",
-      "url": "https://www.kln.gov.my/web/aus_canberra/post/import-of-animal-cats-and-dogs-to-malaysia",
-      "checked": "2026-12-18"
+      "authority": "Sabah Department of Veterinary Services",
+      "url": "https://vet.sabah.gov.my/sites/default/files/uploads/attachments/2024-12/2024_ADDITIONAL%20CONDITION%20TO%20IMPORT%20DOG%20OR%20CAT%20FROM%20SARAWAK%20%20MALAYSIA%20INTO%20SABAH.pdf#page=1",
+      "checked": "2026-12-29"
     },
     {
       "id": "s18-specialist-574",
@@ -8322,12 +8322,12 @@
       "id": "s19-prioritized-0263",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "For international arrival in Malaysia on a Sabah or Sarawak itinerary, Malaysia’s health ministry advises that personal-use medicines should not exceed a reasonable one-month supply; keep the dosage label and check controlled ingredients and declaration requirements before departure.",
+      "text": "For international arrival in Malaysia on a Sabah or Sarawak itinerary, Malaysia’s health ministry describes eligible personal-use medicine quantities sufficient for one month, based on the dosage label. Keep original packaging and dispensing labels. For covered prescription medicines carry the prescription or doctor’s letter in English or with a translation, identifying the drug, dose and quantity; covered dangerous drugs require declaration at arrival. Confirm substance eligibility and restrictions in advance.",
       "scope": "Malaysia international personal baggage; own use or accompanying immediate family; special rules for dangerous drugs and controlled substances. No independent state permission claim.",
       "type": "Scoped official guidance",
       "authority": "Malaysia Ministry of Health, Pharmacy Enforcement Division",
       "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/travellers-guide-bringing-medication-malaysia-personal-use-edited-16012019.pdf#page=1",
-      "checked": "2026-12-18"
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-0261",
@@ -8500,12 +8500,12 @@
       "id": "s15s16-1002",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Declare goods outside your applicable allowance and ask customs if uncertain.",
+      "text": "When entering St Helena, complete the passenger customs declaration in the Second Schedule and give it to the customs officer at the examination hall or other designated place unless the Collector waives it. Declare goods beyond your applicable allowance; ordinary cabin and hold baggage is exempt from the separate customs entry procedure, not automatically from the passenger declaration.",
       "scope": "Arriving travelers",
       "type": "Limited scope · customs ordinance and form",
-      "authority": "sainthelena.gov.sh",
-      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf",
-      "checked": "2026-12-16"
+      "authority": "St Helena Customs and Excise (Arriving and Departing Ships and Aircraft) Regulations 2016, regulations 9–10",
+      "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf#page=47",
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-1003",
@@ -8810,12 +8810,12 @@
       "id": "s15s16-1031",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Arrange vessel clearance and check permits and biosecurity rules before taking goods ashore.",
+      "text": "Arrange vessel clearance and check permits and biosecurity rules before taking goods ashore. Contact the Visits Liaison Officer to arrange onboard immigration and customs clearance before passengers or crew go ashore. If no arrangements were made in advance, obtain clearance from the Harbourmaster, Medical Officer and Immigration Officer before anchoring or disembarking.",
       "scope": "visiting vessels and passengers",
       "type": "Limited scope · local government vessel guidance",
       "authority": "tristandc.com",
       "url": "https://www.tristandc.com/shipping/visiting-vessel-information-2026-04.php",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-s16-d-1208",
@@ -8898,12 +8898,12 @@
       "id": "s15s16-s16-x-0329",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "If operating a vessel advise Tristan Radio before departure.",
+      "text": "If you operate a visiting vessel, notify Tristan Radio of your estimated time of departure and proposed destination before leaving.",
       "scope": "Departure · Visiting vessels",
       "type": "Limited scope · harbour authority guidance",
       "authority": "tristandc.com",
       "url": "https://tristandc.com/shipping/visiting-vessel-information-2026-04.php",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-s16-x-0330",
@@ -9421,12 +9421,12 @@
       "id": "s15s16-1079",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "Check current cash and monetary-instrument reporting rules with ZRA before crossing.",
+      "text": "Zambia Revenue Authority directs travelers to declare cash and covered monetary instruments exceeding USD 5,000 or equivalent when entering or leaving. Ask Customs about the declaration procedure at your crossing.",
       "scope": "Currency declaration on entry or exit",
       "type": "Limited scope · customs authority guidance",
-      "authority": "zra.org.zm",
+      "authority": "Zambia Revenue Authority",
       "url": "https://www.zra.org.zm/wp-content/uploads/2024/02/User-Guide-for-the-Integrated-Border-Declaration-Form-Process-on-the-Customs-Portal-and-TaxOnApp.pdf#page=13",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-1081",
@@ -9698,12 +9698,12 @@
       "id": "review-20261213-r1-np-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "The Nepal Tourism Board says export of antiques requires a special certificate from the Department of Archaeology.",
-      "scope": "Nepal departure with antiques",
+      "text": "Before exporting antiques from Nepal, obtain the special certificate required from the Department of Archaeology. Nepal Tourism Board says culturally or religiously significant objects more than 100 years old, such as sacred images, paintings and manuscripts, cannot be exported.",
+      "scope": "Nepal departure with antiques and protected cultural or religious objects.",
       "type": "Sourced travel guidance",
       "authority": "Nepal Tourism Board",
       "url": "https://trade.ntb.gov.np/travel-essentials/custom-formalities/",
-      "checked": "2026-12-13"
+      "checked": "2026-12-29"
     },
     {
       "id": "review-20261213-ra-np-during_visit-public_behavior",
@@ -10188,12 +10188,12 @@
       "id": "s19-prioritized-0427",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "On Ethiopian Airlines-operated flights, carry no more than two power banks in cabin baggage only, keep them accessible under the seat rather than in overhead bins, and do not use or recharge them onboard. Check the airline’s stated 100 Wh limit before flying.",
+      "text": "On Ethiopian Airlines-operated flights, carry at most two protected power banks in the cabin and keep them accessible, not in overhead bins. The carrier’s current power-bank table describes an aggregate lithium-ion limit of 100 Wh and expressly excludes any bank over 100 Wh. Confirm combined capacity before packing two units. Do not recharge or use them to recharge devices onboard.",
       "scope": "Ethiopian Airlines-operated flight segments to/from Central African Republic, not a national aviation rule.",
       "type": "Scoped official guidance",
       "authority": "Ethiopian Airlines",
       "url": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
-      "checked": "2026-12-21"
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-0925",
@@ -10935,12 +10935,12 @@
       "id": "s18-specialist-227",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "Before taking a pet to Jamaica, obtain the Veterinary Import Permit. The published Veterinary Services guidance states restrictions and eligibility vary by species and country of origin; apply before making travel arrangements.",
-      "scope": "Jamaica, live animals including domestic pets; approval depends on species and origin.",
+      "text": "Obtain a Veterinary Import Permit before bringing a pet to Jamaica. Requirements and eligibility vary by species and origin. For a dog or cat, arrange a readable ISO-standard microchip first and verify that its number matches the animal’s documents.",
+      "scope": "Jamaica pet imports. Microchip guidance applies to dogs and cats.",
       "type": "Scoped official guidance",
-      "authority": "Jamaica Ministry of Agriculture and Fisheries, Veterinary Services Division",
-      "url": "https://www.moa.gov.jm/sites/default/files/DECEMBER%202%202025%20update%20DOMESTIC%20IMPORT%20OF%20ANIMAL%20and%20animal%20products%20document%20for%20NMIA%20and%20MBJ.pdf#page=4",
-      "checked": "2026-12-17"
+      "authority": "Jamaica Ministry of Agriculture, Veterinary Services Division",
+      "url": "https://moa.gov.jm/sites/default/files/Test_Vaccination_and_Treatment_Entry_Requirements.pdf#page=1",
+      "checked": "2026-12-29"
     },
     {
       "id": "s18-specialist-228",
@@ -11280,12 +11280,12 @@
       "id": "review-20261211-r1-re-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "For Réunion departures to continental EU destinations, including mainland France, the agriculture department says certification rules apply to plants and produce in baggage. Fresh mangoes, citrus, peppers and certain other listed produce cannot be certified for this route.",
+      "text": "Before taking plants or fresh produce from Réunion to continental EU destinations, check the agriculture authority’s product rules. Ordinary fresh mangoes, citrus, peppers and chillies are restricted. The mango exception is limited to treated produce from authorized operators and depends on packaging and route; use the authority’s current instructions.",
       "scope": "Réunion to continental EU, plants and fresh produce",
       "type": "Sourced travel guidance",
       "authority": "DAAF Réunion",
-      "url": "https://daaf.reunion.agriculture.gouv.fr/envoi-et-transport-de-vegetaux-depuis-la-reunion-campagne-2024-2025-a2027.html",
-      "checked": "2026-12-11"
+      "url": "https://daaf.reunion.agriculture.gouv.fr/envoi-et-transport-de-vegetaux-depuis-la-reunion-campagne-2025-2026-a2027.html",
+      "checked": "2026-12-29"
     },
     {
       "id": "review-20261213-r8-re-during_visit-heritage",
@@ -11913,12 +11913,12 @@
       "id": "s15s16-772",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Confirm opening and stock before relying on the parapharmacy; check prescribed and controlled medicines with the relevant authorities.",
+      "text": "The Vatican operates a parapharmacy in St Peter’s Square focused on over-the-counter products. For prescription medicine, make separate arrangements before visiting and check any rules for carrying it into Italy.",
       "scope": "St Peter's Square visitors",
       "type": "Limited scope · official agency announcement",
-      "authority": "vaticanstate.va",
-      "url": "https://vaticanstate.va/en/component/content/article/opening-of-a-parapharmacy-in-st-peters-square.html",
-      "checked": "2026-12-16"
+      "authority": "Vatican City State",
+      "url": "https://www.vaticanstate.va/en/news/1232-vatican-pharmacy-opens-a-parapharmacy-in-st-peter-s-square.html",
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-774",
@@ -13376,12 +13376,12 @@
       "id": "s15s16-623",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Confirm each medicine and any documentation or controlled-drug approval with Rwandan authorities before departure.",
+      "text": "Before traveling to Rwanda, check with Rwanda FDA whether your medication is permitted. Carry it in its original packaging with a copy of the prescription. Confirm any authorization requirements for the specific product.",
       "scope": "Personal prescription medicines",
       "type": "Advisory · foreign government health advice",
-      "authority": "wwwnc.cdc.gov",
-      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/rwanda",
-      "checked": "2026-12-16"
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html",
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-626",
@@ -14802,12 +14802,12 @@
       "id": "s15s16-956",
       "phase": "before_go",
       "title": "Vaccinations, disease certificates, insurance",
-      "text": "Arrange suitable private health insurance and check emergency and evacuation coverage for your destinations.",
+      "text": "The European Commission states that the European Health Insurance Card (EHIC) is not valid in northern Cyprus. Arrange suitable private health insurance before traveling and confirm coverage for local treatment and medical evacuation along your route.",
       "scope": "European Health Insurance Card holders",
       "type": "Limited scope · European Commission guidance",
       "authority": "employment-social-affairs.ec.europa.eu",
       "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card/how-use-card/cyprus-european-health-insurance-card_en",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-958",
@@ -14890,12 +14890,12 @@
       "id": "s15s16-s16-x-0309",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Check your passport-specific stay allowance and exit status with the relevant authorities.",
-      "scope": "Departure · British citizen passport visitors",
+      "text": "If you travel on a British citizen passport, count days spent in northern Cyprus toward the Republic of Cyprus’s 90-day visa-free allowance in any 180-day period. The Republic may refuse entry or exit if you originally entered via a northern port or airport. Check your itinerary and stay status before departure.",
+      "scope": "British citizen passport visitors; Republic of Cyprus treatment of stays in and initial entry through the north.",
       "type": "Advisory · consular advice",
-      "authority": "gov.uk",
+      "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s18-specialist-563",
@@ -15224,12 +15224,12 @@
       "id": "s15s16-904",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "Confirm the declaration procedure and aggregation for your international itinerary.",
-      "scope": "Covered cash and specified valuables",
+      "text": "When entering or leaving Ecuador, declare cash, bearer negotiable instruments, precious metals and precious stones to Ecuador Customs using the Customs Registration Form (FRA) if their combined or individual value is US$10,000 or more, or equivalent. This threshold applies at Ecuador’s international border.",
+      "scope": "Ecuador international arrivals and departures on a Galápagos itinerary.",
       "type": "Limited scope · Ecuador customs announcement",
-      "authority": "aduana.gob.ec",
-      "url": "https://www.aduana.gob.ec/comunicado-a-la-ciudadania/",
-      "checked": "2026-12-16"
+      "authority": "Ecuador Customs (SENAE), implementing regulation, Article 80",
+      "url": "https://www.aduana.gob.ec/gacnorm/data/REGLAMENTO-GENERAL-A-LA-LEY-ORGANICA-DE-PREVENCION-DETECCION-Y-COMBATE-DEL-DELITO-DE-LAVADO-DE-ACTIVOS-Y-DE-LA-FINANCIACION-DE-OTROS-DELITOS.pdf#page=41",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-905",
@@ -15978,12 +15978,12 @@
       "id": "s18-specialist-420",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "Before traveling with a dog, cat or rabbit, arrange the applicable animal import authorization and vaccination records and the official zoosanitary certificate from the origin country. The ministry’s process checks origin-specific sanitary eligibility; the authorization is for a single entry.",
+      "text": "Arrange the single-entry pet import authorization, required vaccination records and official zoosanitary certificate from the origin country before bringing a dog, cat or rabbit into El Salvador. Rabbit eligibility is subject to review of the origin country’s sanitary status.",
       "scope": "El Salvador entry with covered pets (dog/cat/rabbit); origin-specific review.",
       "type": "Scoped official guidance",
       "authority": "El Salvador Ministry of Agriculture and Livestock",
       "url": "https://www.mag.gob.sv/autorizaciones-de-importacion-de-mascotas/",
-      "checked": "2026-12-17"
+      "checked": "2026-12-29"
     },
     {
       "id": "s18-specialist-418",
@@ -16455,17 +16455,7 @@
       "url": "https://inbac.gov.ao/Site/convecoes/cites",
       "checked": "2026-12-11"
     },
-    {
-      "id": "review-20261212-rc-ao-during_visit-departure",
-      "phase": "during_visit",
-      "title": "Export, departure and customs rules",
-      "text": "UK guidance says travelers can take out up to 50,000 kwanzas in addition to allowed foreign currency. It advises obtaining evidence of declared foreign currency on entry.",
-      "scope": "Cash carried out of Angola",
-      "type": "Government travel advisory",
-      "authority": "UK Foreign, Commonwealth and Development Office",
-      "url": "https://www.gov.uk/foreign-travel-advice/angola/entry-requirements",
-      "checked": "2026-12-12"
-    },
+    {"id":"review-20261212-rc-ao-during_visit-departure","phase":"during_visit","title":"Export, departure and customs rules","text":"Cash export limits depend on exchange-control residence status and documented entry. UK consular guidance quotes limits of USD 5,000 for nonresidents, USD 10,000 for residents and Kz 50,000 in cash; a reproduced 2022 Banco Nacional de Angola notice instead describes a combined resident allowance and a nonresident rule tied to imported foreign funds, with documentary proof at USD 10,000 or more. Do not rely on either figure alone as permission to export funds. Confirm your applicable limit directly with Angola Customs or BNA and keep the entry declaration.","scope":"Cash carried out of Angola","type":"Government travel advisory","authority":"UK FCDO and reproduced BNA Notice 6/22, articles 2–4 (source conflict)","url":"https://www.gov.uk/foreign-travel-advice/angola/entry-requirements","checked":"2026-12-30"},
     {
       "id": "review-20261212-rd-ao-during_visit-public_behavior",
       "phase": "during_visit",
@@ -16549,12 +16539,12 @@
       "id": "review-20261212-rc-pm-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Saint-Pierre-et-Miquelon Customs tells boat operators to notify Customs and file a departure manifest. The advance notification procedure depends on the sailing point.",
-      "scope": "Outbound maritime crossings from Saint-Pierre-et-Miquelon",
+      "text": "Saint-Pierre-et-Miquelon Customs tells residents leaving for another country by pleasure craft, and locally outfitted fishing or commercial vessels, to notify Customs before departure and file an outbound manifest with the departure port’s office. Nonresident pleasure-craft operators should follow the separate visitor instructions and confirm their outbound manifest process.",
+      "scope": "Outbound maritime travel from Saint-Pierre and Miquelon. Procedures vary by vessel type and residence.",
       "type": "Sourced travel guidance",
       "authority": "Saint-Pierre-et-Miquelon Customs",
       "url": "https://www.douane975.fr/navigation-maritime/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-29"
     },
     {
       "id": "review-20261213-r8-pm-before_go-exit_export",
@@ -16839,12 +16829,12 @@
       "id": "s15s16-945",
       "phase": "before_go",
       "title": "Vaccinations, disease certificates, insurance",
-      "text": "If extending a regional visa check the current testing procedure with the residency directorate.",
+      "text": "If you are obtaining or renewing residency in the Kurdistan Region for work or stay, check the regional health-testing procedure with the residency directorate. The Kurdistan Government lists communicable-disease testing for these residency cases and asks applicants to bring their passport and residency paperwork.",
       "scope": "First extension of an official regional visa",
       "type": "Limited scope · regional government service",
-      "authority": "services.gov.krd",
-      "url": "https://services.gov.krd/en/service/moi-56-en",
-      "checked": "2026-12-16"
+      "authority": "Kurdistan Regional Government",
+      "url": "https://services.gov.krd/en/service/moh-51-en",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-949",
@@ -16927,12 +16917,12 @@
       "id": "s19-prioritized-0249",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "When entering Iraq on a Kurdistan Region itinerary, the U.S. State Department warns that narcotics, psychotropics and stimulants may be prohibited and that other medications can require authorization. Carry ordinary lawful prescriptions in their original containers with your prescription and verify each active ingredient with the relevant regional and border authorities before packing.",
+      "text": "On a Kurdistan Region itinerary entering Iraq, the U.S. State Department advises against bringing narcotic, psychotropic or stimulant medicines and says some other medicines may require authorization or be prohibited. It also says Iraq prohibits cannabis and its derivatives. Check the exact ingredient with Iraqi and regional authorities before packing, and keep lawful prescriptions in their original containers.",
       "scope": "Iraq border leg of Kurdistan Region itinerary; attributed consular guidance, no claim of region-specific exemption or authorization.",
       "type": "Scoped official advisory",
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html",
-      "checked": "2026-12-18"
+      "checked": "2026-12-29"
     },
     {
       "id": "s19-prioritized-0737",
@@ -17160,12 +17150,12 @@
       "id": "s19-prioritized-0687",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "On Lufthansa-operated flights serving Tunis, carry at most two power banks in cabin baggage, normally no more than 100 Wh each; over 100 Wh up to 160 Wh needs prior airline approval. Do not use or recharge them onboard except for approved medical devices, and keep them outside overhead lockers.",
+      "text": "On Lufthansa-operated flights serving Tunis, carry at most two power banks in cabin baggage, normally no more than 100 Wh each; over 100 Wh up to 160 Wh needs prior airline approval. Do not use or recharge them onboard except for approved medical devices, and keep them outside overhead lockers. Lufthansa Group flights also prohibit the MOBIKINS MK-PB-04 power bank.",
       "scope": "Lufthansa-operated air sectors serving Tunis only; not Tunisair, other operators or Tunisian import law.",
       "type": "Scoped official guidance",
       "authority": "Lufthansa",
       "url": "https://www.lufthansa.com/tn/en/prepare-for-your-trip/baggage/electronic-devices-and-batteries",
-      "checked": "2026-12-21"
+      "checked": "2026-12-30"
     }
   ],
   "ET": [
@@ -19543,12 +19533,12 @@
       "id": "s15s16-621",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "Check Aeroflot's current power-bank capacity and stowage rules before each flight.",
+      "text": "For Aeroflot flights, carry at most two power banks in cabin baggage, protected from short circuits. Keep them in hand luggage under the seat or in the seat pocket, not in overhead compartments. Do not recharge them or use them to power or recharge other portable devices at any stage of flight. Confirm the applicable capacity limit with Aeroflot before departure.",
       "scope": "Passengers carrying power banks",
       "type": "Limited scope · carrier policy",
       "authority": "aeroflot.ru",
       "url": "https://www.aeroflot.ru/info/security/",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-622",
@@ -19607,17 +19597,7 @@
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/algeria.html",
       "checked": "2026-12-11"
     },
-    {
-      "id": "review-20261213-r1-dz-during_visit-departure",
-      "phase": "during_visit",
-      "title": "Export, departure and customs rules",
-      "text": "Algeria Customs says nonresident travelers re-exporting unused foreign cash or negotiable instruments brought in may need the endorsed import declaration.",
-      "scope": "Algeria nonresident departure with unused foreign currency",
-      "type": "Sourced travel guidance",
-      "authority": "Algeria Customs",
-      "url": "https://www.douane.gov.dz/IMG/pdf/depliant_declaration_de_monnaie_2024_ang.pdf#page=2",
-      "checked": "2026-12-13"
-    },
+    {"id":"review-20261213-r1-dz-during_visit-departure","phase":"during_visit","title":"Export, departure and customs rules","text":"Algerian Customs rules require nonresidents re-exporting unused imported foreign currency or negotiable instruments to present their endorsed import declaration, with evidence from an authorized bank or exchange office of exchanges made during their stay. Other export conditions may apply; retain declarations and exchange receipts and confirm requirements with Customs before departure.","scope":"Algeria nonresident departure with unused foreign currency","type":"Sourced travel guidance","authority":"Algeria Customs, order of 20 July 2024, article 7","url":"https://www.douane.gov.dz/IMG/pdf/arrete_du_20_juillet2024_declaration_de_la_monnaie.pdf#page=2","checked":"2026-12-30"},
     {
       "id": "review-20261213-re-dz-during_visit-curfews",
       "phase": "during_visit",
@@ -20220,17 +20200,7 @@
       "url": "https://wwws.airfrance.cm/information/bagages/produits-interdits-et-reglementes",
       "checked": "2026-12-11"
     },
-    {
-      "id": "review-20261213-r1-cm-during_visit-departure",
-      "phase": "during_visit",
-      "title": "Export, departure and customs rules",
-      "text": "U.S. consular guidance reports a declaration requirement at exit when a traveler carries XAF 5,000,000 or more.",
-      "scope": "Departing travelers carrying cash from Cameroon",
-      "type": "Government travel advisory",
-      "authority": "U.S. Department of State",
-      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cmr.html",
-      "checked": "2026-12-13"
-    },
+    {"id":"review-20261213-r1-cm-during_visit-departure","phase":"during_visit","title":"Export, departure and customs rules","text":"For travel across the external CEMAC border, the regional foreign-exchange regulation requires declaration above CFA 5 million in combined local and foreign cash. U.S. consular guidance describes the Cameroon exit threshold as CFA 5 million or more; declare at equality to avoid a threshold dispute. Nonresidents should keep their arrival declaration and proof of legitimate origin for excess funds. Declaration does not itself authorize export; confirm applicable restrictions with Customs.","scope":"Departing travelers carrying cash from Cameroon","type":"Government travel advisory","authority":"BEAC / CEMAC foreign-exchange regulation, arts. 78–79; U.S. consular travel guidance","url":"https://www.beac.int/wp-content/uploads/2020/06/REGLEMENT-02-18-CEMAC-UMAC-CM_001.pdf#page=22","checked":"2026-12-30"},
     {
       "id": "review-20261213-r2-cm-during_visit-public_behavior",
       "phase": "during_visit",
@@ -21654,12 +21624,12 @@
       "id": "s15s16-538",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "For an Australian international border crossing declare cash of AUD 10,000 or more or equivalent; ask ABF about your island leg.",
+      "text": "When crossing Australia’s international border on a Norfolk Island itinerary, report cash and covered bearer negotiable instruments totaling AUD 10,000 or more (or foreign-currency equivalent) combined. Ask Australian Border Force or AUSTRAC about the exact island leg and clearance arrangements; do not assume a domestic Australian leg itself triggers this international reporting rule.",
       "scope": "Australian international border legs",
       "type": "Limited scope · border force guidance",
-      "authority": "abf.gov.au",
-      "url": "https://www.abf.gov.au/form-listing/forms/b465.pdf",
-      "checked": "2026-12-16"
+      "authority": "Australian AML/CTF Act 2006 sections 25 and 53; AUSTRAC",
+      "url": "https://www.legislation.gov.au/C2006A00169/2026-12-24/2026-12-24/text/original/pdf#page=193",
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-539",
@@ -22531,12 +22501,12 @@
       "id": "review-20261213-r1-bb-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Barbados’s anti-money-laundering law sets declarations for qualifying cross-border currency movements, including outbound movement.",
+      "text": "Qualifying cross-border currency movements remain subject to reporting under Barbados’s anti-money-laundering law. Separately, the Central Bank says permission is required to carry Barbados currency notes abroad and that visitors can re-export foreign currency notes originally brought with them. Check the applicable exchange-control and reporting requirements before departure.",
       "scope": "Cross-border currency reporting on departure from Barbados",
       "type": "Sourced travel guidance",
-      "authority": "Central Bank of Barbados, publication of the MLFT Act",
-      "url": "https://cdn.centralbank.org.bb/documents/2022-03-14-06-30-42-MLFT-Act---2011-23.pdf#page=22",
-      "checked": "2026-12-13"
+      "authority": "Central Bank of Barbados, Exchange Control FAQs and MLFT Act",
+      "url": "https://www.centralbank.org.bb/faqs/exchange-control-faqs",
+      "checked": "2026-12-30"
     },
     {
       "id": "review-20261213-r2-bb-during_visit-public_behavior",
@@ -25616,17 +25586,7 @@
       "url": "https://www.embassyofpanamaincanada.gob.pa/tramite-licencia.html",
       "checked": "2026-12-12"
     },
-    {
-      "id": "review-20261213-r1-pa-during_visit-departure",
-      "phase": "during_visit",
-      "title": "Export, departure and customs rules",
-      "text": "The Customs sworn traveller form states that amounts over USD 10,000 or equivalent in cash and covered negotiable instruments or convertible valuables must be declared on exit.",
-      "scope": "Travellers leaving Panama with reportable cash or negotiable instruments",
-      "type": "Sourced travel guidance",
-      "authority": "Panama National Customs Authority",
-      "url": "https://www.ana.gob.pa/w_ana/images/ANA_pdf/pag_princ_pdf/declaracion_jurada_viajero.pdf#page=2",
-      "checked": "2026-12-13"
-    },
+    {"id":"review-20261213-r1-pa-during_visit-departure","phase":"during_visit","title":"Export, departure and customs rules","text":"Panama Customs’ paper declaration and published processing guidance describe reporting above USD 10,000 or equivalent in covered cash, negotiable instruments and valuables. Its online traveler declaration asks about USD 10,000 or more. Declare at the threshold itself to avoid a discrepancy, and keep supporting documentation about the origin and destination of funds. Confirm the appropriate declaration procedure with Customs.","scope":"Travellers leaving Panama with reportable cash or negotiable instruments","type":"Sourced travel guidance","authority":"Panama National Customs Authority (paper/process and indexed digital form)","url":"https://tramites.ana.gob.pa/w_proceso/GestiondeDespacho.html","checked":"2026-12-30"},
     {
       "id": "review-20261213-r3-pa-during_visit-drone_operation",
       "phase": "during_visit",
@@ -28050,12 +28010,12 @@
       "id": "s15s16-658",
       "phase": "before_go",
       "title": "Vaccinations, disease certificates, insurance",
-      "text": "Arrange comprehensive travel and medical insurance",
+      "text": "UK travel guidance says the European Health Insurance Card (EHIC) and UK Global Health Insurance Card (GHIC) are not accepted in San Marino. Arrange comprehensive travel and medical insurance that covers treatment and any necessary medical evacuation.",
       "scope": "Visitors relying on UK health cards",
       "type": "Advisory · UK consular advice",
       "authority": "gov.uk",
       "url": "https://www.gov.uk/foreign-travel-advice/san-marino/health",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-659",
@@ -28920,12 +28880,12 @@
       "id": "s19-prioritized-0720",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "For personal treatment medicines containing controlled narcotic or psychotropic substances, check their Belarus classification and permitted amount before packing for Brest or Grodno. Belarus Customs describes limited medical-use carriage, with declaration and physician-certified documentation; a document in another language needs certified translation into Russian or Belarusian. Check your exact substance, quantity and documentation directly with Customs.",
+      "text": "For international border travel to Brest or Grodno, Belarus Customs describes a maximum of seven days of covered narcotic drugs or 90 individual doses of covered psychotropic substances. Declare those eligible medicines and carry physician-certified prescription or medical documentation showing dosage and daily quantity; documents not in Russian or Belarusian require a certified translation into one of those languages. Check exact drug classification, exclusions and admissibility before packing.",
       "scope": "Belarus external border; medicines containing covered narcotic or psychotropic substances for the traveler’s own medical use, not a general permission for every controlled substance.",
       "type": "Scoped official advisory",
       "authority": "Belarus State Customs Committee official channel",
       "url": "https://t.me/s/customs_bel?after=8218",
-      "checked": "2026-12-19"
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-1295",
@@ -29298,12 +29258,12 @@
       "id": "s19-prioritized-0707",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "For FAA-regulated air sectors involving the U.S. Virgin Islands, keep power banks in carry-on baggage and protect battery terminals against short circuits. FAA’s ordinary rechargeable lithium battery limit is 100 Wh per battery; larger batteries up to 160 Wh require airline approval and are limited to two spares. Confirm every operator’s power-bank count, cabin-use and capacity rules, particularly for international connections.",
+      "text": "For FAA-regulated air sectors involving the U.S. Virgin Islands, keep power banks in carry-on baggage and protect battery terminals against short circuits. FAA’s ordinary rechargeable lithium battery limit is 100 Wh per battery; larger batteries up to 160 Wh require airline approval and are limited to two spares. Confirm every operator’s power-bank count, cabin-use and capacity rules, particularly for international connections. If a carry-on is checked at the gate or planeside, remove the power banks and keep them with you in the cabin.",
       "scope": "FAA-regulated air carriage involving the U.S. Virgin Islands; not a universal international or airline-specific acceptance rule.",
       "type": "Scoped official guidance",
       "authority": "U.S. Federal Aviation Administration, PackSafe Lithium Batteries",
       "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
-      "checked": "2026-12-21"
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-1256",
@@ -29443,12 +29403,12 @@
       "id": "s15s16-s16-x-0079",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Check currency limits and declare qualifying cash and instruments before departure; obtain prior approval where required.",
+      "text": "Check Fiji Revenue and Customs Service’s departure currency rules for your ticket type before travel. FRCS lists separate rules for return tickets, one-way tickets, and one-way travel for overseas work or study. When reporting is required, declare the amount on your departure card and complete the Border Currency Reporting Form. Check whether prior approval applies to your route and amounts.",
       "scope": "Departure · Departing travelers carrying currency or bearer instruments",
       "type": "Limited scope · customs currency guidance",
       "authority": "frcs.org.fj",
-      "url": "https://frcs.org.fj/our-services/customs/travellers/departing-the-country/currency-declaration-3-2/",
-      "checked": "2026-12-16"
+      "url": "https://frcs.org.fj/our-services/customs/travellers/visiting-fiji/currency-declaration-3/",
+      "checked": "2026-12-29"
     },
     {
       "id": "s18-specialist-152",
@@ -29588,12 +29548,12 @@
       "id": "s15s16-988",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Check your exact medication and documentation with INVIMA and customs before travel.",
-      "scope": "International arrivals",
+      "text": "When entering Colombia from abroad on a San Andrés or Leticia itinerary, carry a prescription copy for medicines containing narcotics or psychotropics listed in Article 83 of Resolution 1478/2006. The personal-use maximum for those medicines is a standard 30-day treatment supply. Check the exact medicine and route with INVIMA.",
+      "scope": "International arrival in Colombia on a San Andrés or Leticia itinerary. Listed medicines only.",
       "type": "Limited scope · official customs guidance",
-      "authority": "dian.gov.co",
-      "url": "https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/english.aspx",
-      "checked": "2026-12-16"
+      "authority": "INVIMA legal compilation, Resolution 1478/2006, Article 83",
+      "url": "https://normograma.invima.gov.co/compilacion/docs/resolucion_minproteccion_1478_2006.htm",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-989",
@@ -29786,12 +29746,12 @@
       "id": "s18-specialist-581",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "For domestic travel within Colombia with a dog or cat, ICA says its Sanitary Inspection Certificate (CIS) is not required. Confirm your carrier and local rules; international arrival into Colombia is a separate process.",
-      "scope": "Domestic Colombian routes only, including applicable domestic onward travel, not foreign entry or international transit.",
+      "text": "For domestic travel within Colombia with a dog or cat, ICA does not require its Sanitary Inspection Certificate (CIS). Check your carrier’s rules. For international travel with a dog or cat through Leticia, contact ICA’s Leticia border office about the CIS and inspection. For departures from Colombia, ICA checks the animal and the documents required by the destination country.",
+      "scope": "Domestic Colombian dog and cat travel. Separate international dog and cat procedures through Leticia.",
       "type": "Scoped official guidance",
       "authority": "Instituto Colombiano Agropecuario (ICA)",
-      "url": "https://www.ica.gov.co/areas/proteccion-fronteriza/cuarentena/importacion-y-exportacion/requisitos-para-importar-mascotas/movilizacion-a-nivel-nacional-de-perros-y-gatos",
-      "checked": "2026-12-18"
+      "url": "https://www.ica.gov.co/noticias/ica-amazonas-salida-entrada-perros-gatos",
+      "checked": "2026-12-29"
     },
     {
       "id": "s19-prioritized-0265",
@@ -29819,12 +29779,12 @@
       "id": "s19-prioritized-0745",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Before carrying food, plants or other agricultural products into San Andrés, check the exact product, origin and intended route with Colombia’s ICA. The agency conducts animal- and plant-health inspection at San Andrés port and airport; confirm item-specific requirements before packing.",
-      "scope": "San Andrés island ports and airport; advisory only, not a prohibition or domestic-travel permit list, and no Leticia-specific rule inferred.",
+      "text": "Before carrying food, plants or other agricultural products into San Andrés, ask Colombia’s ICA about the specific item, origin and route. ICA inspects agricultural imports at the island’s port and airport. If entering Colombia from Brazil at Leticia, ask the local ICA border office about your items before travel. ICA inspects agricultural products at that crossing.",
+      "scope": "San Andrés island port and airport, plus Colombia’s international land crossing from Brazil at Leticia. Confirm personal-baggage rules with ICA.",
       "type": "Scoped official advisory",
       "authority": "Instituto Colombiano Agropecuario (ICA)",
-      "url": "https://www.ica.gov.co/noticias/ica-blinda-produccion-agropecuaria-sanandresislas",
-      "checked": "2026-12-19"
+      "url": "https://www.ica.gov.co/noticias/amazonas-control-sanitario-fitosanitario-frontera",
+      "checked": "2026-12-29"
     },
     {
       "id": "s19-prioritized-1372",
@@ -30333,12 +30293,12 @@
       "id": "review-20261212-rc-lb-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "General Security allows eligible residents who violated residence rules to regularize at border offices for departure, generally requiring the original residence permit and applicable fees.",
-      "scope": "Foreign and Arab residents departing after residence violations",
+      "text": "If you violated Lebanese residence rules, check whether General Security can regularize your status at the border before departure. Bring the original residence permit and pay applicable fees. General Security says holders of qualifying expired fee-free permits, such as courtesy permits, may depart free of charge if they surrender the original permit.",
+      "scope": "Eligible Arab and foreign residents departing Lebanon after residence violations. Check additional work-permit or clearance requirements where applicable.",
       "type": "Sourced travel guidance",
       "authority": "Lebanese General Security",
       "url": "https://www.general-security.gov.lb/en/posts/444",
-      "checked": "2026-12-12"
+      "checked": "2026-12-29"
     },
     {
       "id": "review-20261212-rd-lb-during_visit-public_behavior",
@@ -31045,12 +31005,12 @@
       "id": "s15s16-s16-x-0098",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Declare qualifying currency and payment instruments and confirm other exit requirements with Customs.",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE (effective 1 August 2025), nonresidents must declare covered foreign-currency means of payment in writing on entry and exit when above CFA 500,000 equivalent. To export foreign banknotes above that amount from Guinea-Bissau, show the entry declaration or qualifying authorized-intermediary purchase document; the amount must not exceed notes declared or acquired. Separate anti-money-laundering reporting rules also apply.",
       "scope": "Departure · Departing nonresidents carrying foreign currency",
       "type": "Limited scope · customs authority guidance",
-      "authority": "alfandegas.mef.gw",
-      "url": "https://alfandegas.mef.gw/sobre/",
-      "checked": "2026-12-16"
+      "authority": "BCEAO Instruction 06/07/2025/RFE, Articles 7–8",
+      "url": "https://ns2.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-30"
     },
     {
       "id": "s18-specialist-194",
@@ -31168,12 +31128,12 @@
       "id": "review-20261213-r1-bj-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Benin’s Finance Ministry publishes documentation requirements for nonresidents carrying foreign currency away from Benin. Check what evidence is needed for the amount and source of the funds.",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE (effective 1 August 2025), nonresidents must declare covered foreign-currency means of payment in writing on entry and exit when above CFA 500,000 equivalent. To export foreign banknotes above that amount from Benin, show the entry declaration or qualifying authorized-intermediary purchase document; the amount must not exceed notes declared or acquired. Separate anti-money-laundering reporting rules also apply.",
       "scope": "Nonresident travelers departing Benin",
       "type": "Sourced travel guidance",
-      "authority": "Benin Ministry of Economy and Finance",
-      "url": "https://finances.bj/services/conditions-for-transporting-foreign-currency-per-traveler-non-resident-case/?lang=en",
-      "checked": "2026-12-13"
+      "authority": "BCEAO Instruction 06/07/2025/RFE, Articles 7–8",
+      "url": "https://ns2.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-30"
     },
     {
       "id": "review-20261213-rb-bj-during_visit-drone_operation",
@@ -31247,12 +31207,12 @@
       "id": "review-20261213-r1-bt-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Bhutan’s monetary authority publishes a US$10,000 reporting level for cash or bearer negotiable instruments carried in or out. Check the declaration requirement before traveling with amounts near that level.",
+      "text": "When entering or leaving Bhutan, declare cash and bearer negotiable instruments to Customs if their combined value is USD 10,000 or more, or equivalent. Check separate outbound foreign exchange restrictions before travel.",
       "scope": "Bhutan border reporting including Paro airport",
       "type": "Sourced travel guidance",
       "authority": "Royal Monetary Authority of Bhutan",
-      "url": "https://www.rma.org.bt/view_news/59/",
-      "checked": "2026-12-13"
+      "url": "https://www.rma.org.bt/fid/resources/doc/legislation/AML-CFT%20Regulations%202025.pdf%3Bjsessionid%3D7F1017B2479370CF48D15D528C46EB91#page=35",
+      "checked": "2026-12-29"
     },
     {
       "id": "review-20261213-r3-bt-before_go-drone_import",
@@ -32350,12 +32310,12 @@
       "id": "s15s16-786",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "On Copa flights follow its two-bank 100 Wh limit and cabin stowage rules; check each other operator separately.",
-      "scope": "Personal power banks",
+      "text": "On Copa-operated flights, carry up to two power banks of 100 Wh or less each in the cabin. Keep the Wh marking legible and the power banks accessible under the seat or in the seatback pocket. Keep them out of overhead lockers and do not recharge them on board. Check any other operating carrier separately.",
+      "scope": "Copa-operated flights only; personal power banks.",
       "type": "Limited scope · airline rule",
-      "authority": "help.copaair.com",
-      "url": "https://help.copaair.com/hc/fr/articles/36313181600791-Batteries-externes-portables-Power-Banks",
-      "checked": "2026-12-16"
+      "authority": "Copa Airlines",
+      "url": "https://help.copaair.com/hc/en-us/articles/36313181600791-Portable-External-Batteries-Power-Banks",
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-s16-d-0905",
@@ -33249,12 +33209,12 @@
       "id": "s19-prioritized-0176",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "On Ethiopian Airlines-operated flights, carry no more than two power banks, in cabin baggage only, stored under the seat or with you. Do not charge them or use them during flight. Confirm the applicable capacity limit with the airline: its published pages differ.",
+      "text": "On Ethiopian Airlines-operated flights, carry no more than two power banks, in cabin baggage only, stored under the seat or with you. Do not charge them or use them during flight. Confirm the applicable capacity limit with the airline: its published pages differ. The airline’s main baggage page currently states a combined 100 Wh limit; confirm the applicable limit with the operating carrier before packing.",
       "scope": "Ethiopian Airlines-operated flights only; exact power bank Wh limit unresolved.",
       "type": "Scoped official guidance",
       "authority": "Ethiopian Airlines",
-      "url": "https://www.ethiopianairlines.com/td/fr/information/baggage-information/restricted-items",
-      "checked": "2026-12-18"
+      "url": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-0674",
@@ -34372,12 +34332,12 @@
       "id": "s15s16-s16-x-0155",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Declare acquisitions on your onward US entry and check your eligibility and product limits with CBP.",
-      "scope": "Departure · Eligible returning residents entering US customs territory",
+      "text": "Declare acquisitions on onward entry to U.S. customs territory. Eligible returning U.S. residents arriving from the Northern Mariana Islands may qualify for a US$1,600 personal or household goods exemption, with no more than US$800 acquired outside the eligible insular possessions. Check the eligibility conditions and separate product limits with CBP.",
+      "scope": "Northern Mariana Islands to U.S. customs territory. Conditional returning-resident exemption under 19 CFR 148.33.",
       "type": "Limited scope · US federal regulation",
-      "authority": "govinfo.gov",
-      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title19-vol2/pdf/CFR-2025-title19-vol2-sec148-33.pdf",
-      "checked": "2026-12-16"
+      "authority": "19 CFR 148.33",
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-D/section-148.33",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-s16-x-0156",
@@ -34594,12 +34554,12 @@
       "id": "s15s16-592",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Declare agricultural and wildlife products and check whether your exact items are admissible.",
+      "text": "When traveling from Puerto Rico to the U.S. mainland, check USDA APHIS’s route-specific restrictions on fruits, vegetables, plants and other agricultural products. Present agricultural items for inspection before departure when required. Check separate import rules when entering Puerto Rico from abroad.",
       "scope": "International arrivals",
       "type": "Limited scope · USDA guidance",
       "authority": "aphis.usda.gov",
-      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/another-country",
-      "checked": "2026-12-16"
+      "url": "https://www.aphis.usda.gov/web/traveling-with-ag-products/puerto-rico-usvi",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-593",
@@ -34882,12 +34842,12 @@
       "id": "s15s16-651",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Confirm your medicines with Sierra Leone authorities and carry prescriptions and original packaging.",
+      "text": "Check with Sierra Leone’s Pharmacy Board before bringing medicines. Carry prescription medicines in their original packaging with a copy of the prescription. Ask the Board whether its personal-use authorization procedures apply to your specific product.",
       "scope": "Personal prescription medicines",
       "type": "Advisory · foreign government travel advice",
-      "authority": "travel.gc.ca",
+      "authority": "Government of Canada",
       "url": "https://travel.gc.ca/destinations/sierra-leone",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-652",
@@ -35058,12 +35018,12 @@
       "id": "s19-prioritized-0664",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "On Brussels Airlines-operated flights serving Freetown, take at most two power banks in your cabin baggage, normally up to 100 Wh each; over 100 Wh up to 160 Wh needs airline approval. Keep them out of overhead lockers, protect against short circuits, and do not use or recharge them onboard except for approved medical devices.",
+      "text": "On Brussels Airlines-operated flights serving Freetown, take at most two power banks in your cabin baggage, normally up to 100 Wh each; over 100 Wh up to 160 Wh needs airline approval. Keep them out of overhead lockers, protect against short circuits, and do not use or recharge them onboard except for approved medical devices. Lufthansa Group flights also prohibit the MOBIKINS MK-PB-04 power bank.",
       "scope": "Brussels Airlines-operated air sectors serving Freetown; not Sierra Leone import law or other airlines.",
       "type": "Scoped official guidance",
       "authority": "Brussels Airlines",
       "url": "https://www.brusselsairlines.com/ci/en/extra-services/baggage/electronic-devices-and-batteries",
-      "checked": "2026-12-21"
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-1182",
@@ -35192,12 +35152,12 @@
       "id": "s15s16-s16-x-0233",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Assigned personnel should confirm return-baggage inventory and inspection procedures with their district head.",
+      "text": "Before returning from a wintering assignment, give the district chief a baggage inventory with the actual weight. The 2026 wintering guide sets a 110 kg limit and says baggage may be inspected on departure.",
       "scope": "Departure · TAAF wintering personnel",
       "type": "Advisory · official mission guidance",
       "authority": "taaf.fr",
-      "url": "https://taaf.fr/content/uploads/2025/05/Guide-hivernant-2025.pdf",
-      "checked": "2026-12-16"
+      "url": "https://taaf.fr/content/uploads/2026/12/Guide-hivernant-2026.pdf#page=19",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-s16-x-0234",
@@ -35625,12 +35585,12 @@
       "id": "s15s16-744",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "Declare qualifying currency and bearer instruments when entering or leaving Zanzibar.",
+      "text": "Declare currency and covered bearer negotiable instruments when entering or leaving Zanzibar if the value is USD 10,000 or more, or its equivalent. Follow the conversion and declaration instructions in the Zanzibar regulations.",
       "scope": "Persons entering or leaving Zanzibar with currency or bearer instruments",
       "type": "Limited scope · regulation",
-      "authority": "bot.go.tz",
-      "url": "https://www.bot.go.tz/Publications/Acts%2C%20Regulations%2C%20Circulars%2C%20Guidelines/Regulations/en/2025041318002774.pdf",
-      "checked": "2026-12-16"
+      "authority": "Bank of Tanzania",
+      "url": "https://www.bot.go.tz/Publications/Acts%2C%20Regulations%2C%20Circulars%2C%20Guidelines/Regulations/en/2025041318002774.pdf#page=28",
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-746",
@@ -36590,34 +36550,34 @@
       "id": "s15s16-872",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "Confirm cash declaration requirements with Customs before your crossing.",
-      "scope": "North to south with cash brought through northern port or airport",
+      "text": "If you brought €10,000 or more in cash, or its equivalent in another currency, into Cyprus through a closed port or airport in the north and then cross into Republic of Cyprus government-controlled areas, declare it in writing to Customs at the crossing point.",
+      "scope": "North-to-south Green Line crossing with cash brought into Cyprus through a closed northern port or airport.",
       "type": "Limited scope · Cyprus customs guidance",
-      "authority": "mof.gov.cy",
-      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/all/735E8D607051B4FFC2258ABA003C91D4/%24file/LIST%20OF%20GOODS%20THAT%20ARE%20ALLOWED%20OR%20PROHIBITED.pdf?openelement=",
-      "checked": "2026-12-16"
+      "authority": "Republic of Cyprus Customs and Excise Department",
+      "url": "https://www.mof.gov.cy/mof/Customs/customs.nsf/all/735E8D607051B4FFC2258ABA003C91D4/%24file/LIST%20OF%20GOODS%20THAT%20ARE%20ALLOWED%20OR%20PROHIBITED.pdf?openelement=#page=1",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-873",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Check your goods and crossing with Customs; the value concession does not authorize prohibited goods.",
-      "scope": "Eligible noncommercial personal baggage",
+      "text": "When crossing from northern Cyprus into Republic of Cyprus government-controlled areas, qualifying noncommercial goods in personal baggage can be relieved from duties and taxes if their total value is €260 or less per person. Check separate limits for cigarettes and spirits and restrictions for individual goods.",
+      "scope": "Green Line north-to-south personal baggage under Article 6; eligible noncommercial goods only.",
       "type": "Limited scope · Cyprus customs guidance",
-      "authority": "mof.gov.cy",
+      "authority": "Republic of Cyprus Customs and Excise Department",
       "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-874",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Check each food or plant item with Customs before crossing; do not take pets or animal products without confirming the rule.",
-      "scope": "North to government-controlled areas",
+      "text": "Before crossing the Green Line from northern Cyprus into Republic of Cyprus government-controlled areas, leave live animals and animal products such as meat and milk behind. The fresh-fish exception applies to approved commercial shipments. Check the Customs goods list for plant restrictions, including decorative plants, cut flowers and fruit trees.",
+      "scope": "Green Line north-to-south passenger baggage; subject to item-specific Customs rules.",
       "type": "Limited scope · Cyprus customs guidance",
-      "authority": "mof.gov.cy",
-      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/05AEEF243C9BFC8BC22572BF002D0A28",
-      "checked": "2026-12-16"
+      "authority": "Republic of Cyprus Customs and Excise Department",
+      "url": "https://www.mof.gov.cy/mof/Customs/customs.nsf/all/735E8D607051B4FFC2258ABA003C91D4/%24file/LIST%20OF%20GOODS%20THAT%20ARE%20ALLOWED%20OR%20PROHIBITED.pdf?openelement=#page=1",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-875",
@@ -36856,34 +36816,34 @@
       "id": "s15s16-893",
       "phase": "before_go",
       "title": "Vaccinations, disease certificates, insurance",
-      "text": "Check current designated areas and the required health declaration for your route.",
+      "text": "For international entry into South Korea before a DMZ visit, check KDCA’s current quarantine area designations. Submit the required health declaration if you visited or transited a strict inspection area, or if you have symptoms after visiting or transiting a regular inspection area.",
       "scope": "International arrivals from designated quarantine areas",
       "type": "Limited scope · KDCA government guidance",
-      "authority": "korea.kr",
-      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148967719&pWise=main&pWiseMain=R5",
-      "checked": "2026-12-16"
+      "authority": "Korea Disease Control and Prevention Agency",
+      "url": "https://travelhealth.kdca.go.kr/travel/bbs/BD_selectBbsList.do?q_bbsSn=1057&q_clsfNo=1",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-894",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Check your active ingredient with MFDS and obtain any required permit before entering Korea.",
-      "scope": "International entry with controlled medicines for self-treatment",
+      "text": "If you are entering South Korea with a medicine containing a controlled narcotic or psychoactive substance for your own treatment, get a permit from the Ministry of Food and Drug Safety before travel. The requirement applies regardless of nationality, and you can apply online.",
+      "scope": "International entry into South Korea with controlled medicines for self-treatment.",
       "type": "Limited scope · Republic of Korea medicines regulator",
-      "authority": "mfds.go.kr",
+      "authority": "South Korea Ministry of Food and Drug Safety",
       "url": "https://www.mfds.go.kr/eng/brd/m_60/view.do?seq=75669",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-896",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Check the precise goods and declare any items that require declaration on international arrival.",
-      "scope": "International arrival with declarable goods",
+      "text": "On international arrival in South Korea, complete a customs declaration if you carry declarable goods. You can submit electronically and scan the resulting QR code at the Goods to Declare gate.",
+      "scope": "International entry into South Korea. Check domestic DMZ tour restrictions separately.",
       "type": "Limited scope · Korea Tourism Organization guidance",
-      "authority": "english.visitkorea.or.kr",
+      "authority": "Korea Tourism Organization",
       "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?menuSn=177&vcontsId=140627",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-897",
@@ -37100,12 +37060,12 @@
       "id": "s15s16-927",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Ask Norwegian Customs how your goods and onward mainland entry are treated.",
+      "text": "Norwegian Customs lists Jan Mayen outside Norway’s ordinary customs territory. Check how the goods are treated on your exact itinerary, including any onward mainland entry, with Norwegian Customs before travel.",
       "scope": "Goods crossings",
       "type": "Limited scope · customs statutory guidance",
       "authority": "toll.no",
       "url": "https://www.toll.no/no/verktoy/regelverk/handboker/vareforselshandboken/1-2?requestedLang=en",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-928",
@@ -37366,34 +37326,34 @@
       "id": "s15s16-934",
       "phase": "before_go",
       "title": "Vaccinations, disease certificates, insurance",
-      "text": "Check the current KDCA list and whether your itinerary requires Q-CODE or a health form.",
+      "text": "For international entry into South Korea on a Jeju itinerary, check KDCA’s current quarantine area designations. Submit Q-CODE if you visited or transited a strict inspection area, or if you have symptoms after visiting or transiting a regular inspection area.",
       "scope": "Travellers with specified stay or transit histories",
       "type": "Limited scope · public health authority guidance",
-      "authority": "travelhealth.kdca.go.kr",
-      "url": "https://travelhealth.kdca.go.kr/travel/component/file/ND_fileDownload.do?q_fileSn=5014944&q_fileId=4814cc06-da10-4015-aa60-60582fc262c3",
-      "checked": "2026-12-16"
+      "authority": "Korea Disease Control and Prevention Agency",
+      "url": "https://travelhealth.kdca.go.kr/travel/bbs/BD_selectBbsList.do?q_bbsSn=1057&q_clsfNo=1",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-935",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Check each active ingredient and obtain MFDS permission in advance if required.",
-      "scope": "Self-treatment medicines containing controlled narcotics or psychotropics",
+      "text": "If your Jeju itinerary begins with international entry into South Korea, obtain a Ministry of Food and Drug Safety permit before bringing a medicine containing a controlled narcotic or psychoactive substance for your own treatment. The requirement applies regardless of nationality, and you can apply online.",
+      "scope": "International entry into South Korea with covered self-treatment medicines.",
       "type": "Limited scope · medicines regulator",
-      "authority": "mfds.go.kr",
-      "url": "https://www.mfds.go.kr/eng/brd/m_60/view.do?itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=75669",
-      "checked": "2026-12-16"
+      "authority": "South Korea Ministry of Food and Drug Safety",
+      "url": "https://www.mfds.go.kr/eng/brd/m_60/view.do?seq=75669",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-936",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "Declare covered amounts above USD 10000 equivalent at entry and keep the certificate.",
+      "text": "When entering South Korea internationally, report foreign currency, Korean won notes and covered checks if their combined value exceeds USD 10,000 equivalent. Submit the traveler declaration at Customs and keep the Foreign Currency Declaration Certificate. Customs says it cannot issue the certificate after you have cleared arrival.",
       "scope": "Foreign currency won and covered checks",
       "type": "Limited scope · customs authority guidance",
-      "authority": "customs.go.kr",
+      "authority": "Korea Customs Service",
       "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=5500&mi=10800",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-937",
@@ -37698,23 +37658,23 @@
       "id": "s15s16-968",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Check your exact medicine with the Narcotics Commissioner and seek any necessary permission before departure.",
-      "scope": "International travelers carrying narcotic or psychotropic medicines",
+      "text": "Before travelling internationally to India with a narcotic or psychotropic medicine for your own treatment, apply to the Narcotics Commissioner for permission well before departure. Include the prescription and other relevant documents, and wait for approval before carrying the medicine.",
+      "scope": "International import into India for medical use of covered narcotic or psychotropic drugs.",
       "type": "Limited scope · official government guidance",
-      "authority": "dor.gov.in",
+      "authority": "India Department of Revenue",
       "url": "https://dor.gov.in/international-travellers-requiring-ndps-medical-use",
-      "checked": "2026-12-16"
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-970",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Check the applicable baggage allowance and declare restricted or dutiable goods at international entry.",
-      "scope": "International passenger baggage",
+      "text": "On international arrival in India, check your baggage allowance. If you carry dutiable or prohibited goods, submit the electronic accompanied-baggage declaration (CBD-I) and follow Customs instructions for the Red Channel or other designated clearance area. Customs may allow another declaration method on arrival.",
+      "scope": "International accompanied passenger baggage entering India. Protected-area access is handled separately.",
       "type": "Limited scope · official baggage rules",
-      "authority": "indiabudget.gov.in",
-      "url": "https://www.indiabudget.gov.in/doc/cen/cus1426.pdf",
-      "checked": "2026-12-16"
+      "authority": "India Central Board of Indirect Taxes and Customs",
+      "url": "https://indiabudget.gov.in/doc/cen/cus1526.pdf#page=2",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-971",
@@ -37786,12 +37746,12 @@
       "id": "s15s16-s16-x-0312",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Keep the temporary import certificate and present the items as customs directs when leaving India.",
-      "scope": "Departure · Tourists temporarily importing valuables",
+      "text": "If Customs admitted eligible personal effects temporarily duty-free, re-export them on your first departure from India or within six months, whichever comes first. Present the items and your temporary baggage import certificate (CBD-IV), if issued, to Customs when leaving.",
+      "scope": "Departure from India. Tourist personal effects admitted temporarily duty-free under Regulation 4(4)–(5).",
       "type": "Limited scope · official customs guidance",
-      "authority": "taxinformation.cbic.gov.in",
-      "url": "https://taxinformation.cbic.gov.in/view-pdf/1003304/ENG/Circulars",
-      "checked": "2026-12-16"
+      "authority": "India Central Board of Indirect Taxes and Customs",
+      "url": "https://indiabudget.gov.in/doc/cen/cus1526.pdf#page=3",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-s16-x-0313",
@@ -37830,12 +37790,12 @@
       "id": "s18-specialist-571",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "For temporary importation of a pet into India, obtain DGFT import authorization rather than assuming ordinary tourist baggage admission. DGFT recommends starting at least two months before travel. Check its application and animal-health requirements.",
-      "scope": "Temporary import into India, including applicable itineraries to X-PAP, not transfer-of-residence baggage provisions or destination-specific permission.",
+      "text": "For temporary pet import into India, obtain Directorate General of Foreign Trade (DGFT) authorization. DGFT recommends starting at least two months before travel. Declare the relevant authorization details to Customs in advance and confirm animal-health and onward-route requirements.",
+      "scope": "Temporary pet import into India. Check transfer-of-residence baggage rules and protected-area admission separately.",
       "type": "Scoped official guidance",
-      "authority": "Directorate General of Foreign Trade, India",
-      "url": "https://content.dgft.gov.in/Website/FAQ_IMPORT_PET.pdf#page=2",
-      "checked": "2026-12-18"
+      "authority": "India Directorate General of Foreign Trade and Central Board of Indirect Taxes and Customs",
+      "url": "https://indiabudget.gov.in/doc/cen/cus1526.pdf#page=2",
+      "checked": "2026-12-29"
     },
     {
       "id": "s18-specialist-569",
@@ -38351,12 +38311,12 @@
       "id": "s15s16-s16-x-0326",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Ask Georgian authorities about the legality of your proposed route before travel.",
+      "text": "Ask Georgian authorities about the legality of your proposed route before travel. Georgia’s occupied-territories law restricts entry routes for foreign nationals and stateless persons and allows special permission only in specified circumstances. Check with Georgian authorities whether the law affects your itinerary.",
       "scope": "Departure · International transport involving South Ossetia",
       "type": "Limited scope · georgian legislation",
       "authority": "matsne.gov.ge",
-      "url": "https://matsne.gov.ge/en/document/view/19132?impose=translateEn",
-      "checked": "2026-12-16"
+      "url": "https://www.matsne.gov.ge/en/document/view/19132?publication=6",
+      "checked": "2026-12-29"
     },
     {
       "id": "s15s16-s16-x-0327",
@@ -38452,12 +38412,12 @@
       "id": "s15s16-1047",
       "phase": "before_go",
       "title": "Vaccinations, disease certificates, insurance",
-      "text": "Check whether your policy covers the itinerary, treatment and evacuation.",
+      "text": "The UK Foreign, Commonwealth & Development Office advises against all travel to Transnistria and warns that travelling against its advice may invalidate travel insurance. Check your insurer’s terms and whether treatment and medical evacuation are covered; do not assume ordinary travel insurance remains valid.",
       "scope": "travelers considering insurance",
       "type": "Advisory · UK consular guidance",
       "authority": "gov.uk",
       "url": "https://www.gov.uk/foreign-travel-advice/moldova/warnings-and-insurance",
-      "checked": "2026-12-16"
+      "checked": "2026-12-30"
     },
     {
       "id": "s15s16-1050",
@@ -38628,12 +38588,12 @@
       "id": "s19-prioritized-0759",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "If your Transnistria-related itinerary includes crossing a recognized Moldovan international customs frontier, bring prescriptions or medical documentation for prescribed medicines and pack only permitted treatment quantities. Moldova Customs identifies a personal-use exception of up to three weeks of acute treatment or up to 12 months of prescribed chronic treatment, with distinct rules for controlled substances. Confirm controlled ingredients and local checkpoint rules before departure.",
+      "text": "If your Transnistria-related itinerary crosses a recognized Moldovan international customs frontier, carry the applicable prescription or medical documents. Moldova Customs identifies a personal-use exception of up to three weeks of acute treatment or up to 12 months of prescribed chronic treatment, subject to the prescription. It separately prohibits traveler carriage of narcotic or psychotropic substances except medically necessary personal quantities documented by special prescriptions. Confirm the exact controlled substance and checkpoint arrangements; these rules do not establish de facto Transnistrian clearance.",
       "scope": "Recognized Moldovan international customs frontier; personal carriage only under Law 153/2025, no confirmation of de facto Transnistrian controls or universal quantity entitlement.",
       "type": "Scoped official guidance",
       "authority": "Customs Service of the Republic of Moldova",
       "url": "https://customs.gov.md/en/articles/medicamente-1915-ro",
-      "checked": "2026-12-21"
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-1402",
@@ -38962,12 +38922,12 @@
       "id": "s19-prioritized-0357",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "If travelling with Brussels Airlines, carry no more than two power banks in hand baggage, each up to 100 Wh unless the airline has approved a larger battery up to 160 Wh. Do not use or charge power banks onboard or store them in the overhead locker.",
+      "text": "For Brussels Airlines flights, carry at most two power banks, normally no more than 100 Wh each, in cabin baggage; keep them accessible, not overhead. Do not recharge them onboard or use them except with a carrier-approved medical device. The carrier bans the MOBIKINS MK-PB-04 on all Lufthansa Group flights. Its older published approval provision for units above 100 Wh through 160 Wh must be read alongside the January 1, 2027 international aviation limit for covered operations; confirm the current rule before flying.",
       "scope": "Brussels Airlines policy only; not a Burkina Faso government or all-airlines rule.",
       "type": "Scoped official guidance",
       "authority": "Brussels Airlines",
       "url": "https://www.brusselsairlines.com/bf/en/extra-services/baggage/electronic-devices-and-batteries",
-      "checked": "2026-12-21"
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-0889",
@@ -39140,12 +39100,12 @@
       "id": "s18-specialist-048",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "Before traveling to Burundi with an animal covered by the national animal health law, confirm import authorization and official veterinary certification from the place of origin, plus arrival health inspection. Ask veterinary authorities whether your pet qualifies for any noncommercial exception.",
+      "text": "Article 91 of Burundi’s published animal health law calls for an international rabies vaccination certificate for dogs and cats in addition to the official veterinary health certificate. Before booking, confirm current certificate timing, import authorization and arrival inspection with Burundi’s veterinary authority.",
       "scope": "Burundi animal imports covered by law; pet-specific exemptions not established.",
       "type": "Scoped official guidance",
       "authority": "Burundi Law No. 1/28 of 24 December 2009, national biodiversity clearing-house",
-      "url": "https://bi.chm-cbd.net/sites/bi/files/2019-10/loi-poli-sanit-anim.pdf",
-      "checked": "2026-12-17"
+      "url": "https://glac-juris.africa/wp-content/uploads/2026/10/Codes-et-lois-du-Burundi-suppl-T3C3.pdf#page=35",
+      "checked": "2026-12-29"
     },
     {
       "id": "s18-specialist-047",
@@ -39217,12 +39177,12 @@
       "id": "s19-prioritized-0364",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "If flying Ethiopian Airlines, carry your power bank in cabin baggage, store it under the seat, protect the terminals, and remove it before any gate-checking of your bag. Do not use a power bank onboard; confirm carrier capacity and quantity limits before flying.",
+      "text": "For Ethiopian Airlines flights, carry power banks in the cabin, protect their terminals, remove them before gate-checking a bag and keep them accessible under the seat. The carrier’s current restricted-items table permits at most two, describes an aggregate 100 Wh lithium-ion limit and prohibits any unit above 100 Wh. Do not recharge them or use them to charge devices onboard. Confirm combined capacity with the carrier.",
       "scope": "Ethiopian Airlines only; not national Burundi battery rule.",
       "type": "Scoped official guidance",
       "authority": "Ethiopian Airlines",
-      "url": "https://www.ethiopianairlines.com/BI/travel-update",
-      "checked": "2026-12-21"
+      "url": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-0895",
@@ -39527,12 +39487,12 @@
       "id": "s19-prioritized-0411",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "For flights covered by Belize’s civil aviation circular A003/26, carry a maximum of two power banks; do not recharge power banks onboard, and follow the advisory against using power banks to recharge devices in flight.",
+      "text": "For flights covered by Belize’s civil aviation circular A003/26, carry a maximum of two power banks; do not recharge power banks onboard, and follow the advisory against using power banks to recharge devices in flight. Carry them in cabin baggage only.",
       "scope": "Belize civil aviation circular A003/26; distinguish the prohibition on recharging power banks from advice on recharging devices.",
       "type": "Scoped official guidance",
       "authority": "Belize Department of Civil Aviation",
-      "url": "https://civilaviation.gov.bz/index.php/technical-library/aeronautical-information-circulars-aics-and-advisory-circulars-acs/series-a-aics?download=551%3Aa003-2026#page=1",
-      "checked": "2026-12-21"
+      "url": "https://civilaviation.gov.bz/index.php/technical-library/aeronautical-information-circulars-aics-and-advisory-circulars-acs/series-a-aics?download=551%3Aa003-2026#page=2",
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-0910",
@@ -39738,12 +39698,12 @@
       "id": "s19-prioritized-0417",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "When arriving in or departing the Cocos (Keeling) Islands internationally by yacht, declare cash of A$10,000 or more (or equivalent); check current Australian reporting requirements for monetary instruments as well.",
+      "text": "For international yacht arrivals or departures involving the Cocos (Keeling) Islands, report cash and covered bearer negotiable instruments totaling AUD 10,000 or more (or foreign-currency equivalent) combined. Check the local port clearance procedure with the port and Australian Border Force; an internal Australian leg is not automatically an international border crossing.",
       "scope": "International yacht arrival/departure, not domestic travel.",
       "type": "Scoped official guidance",
-      "authority": "Port of Cocos (Keeling) Islands",
-      "url": "https://cocoskeelingislands.com.au/app/uploads/2025/05/Vessel-Code-of-Conduct-and-Information-Guide-Cocos-May-2025.pdf#page=6",
-      "checked": "2026-12-21"
+      "authority": "Australian AML/CTF Act 2006 sections 25 and 53; AUSTRAC and Cocos port guidance",
+      "url": "https://www.legislation.gov.au/C2006A00169/2026-12-24/2026-12-24/text/original/pdf#page=193",
+      "checked": "2026-12-30"
     },
     {
       "id": "s19-prioritized-0421",
@@ -41199,17 +41159,7 @@ const f01Additions = {
     }
   ],
   "TD": [
-    {
-      "id": "s19-f01-049",
-      "phase": "before_go",
-      "title": "Cash, valuables and currency controls",
-      "text": "Canadian government travel guidance advises declaring currency on arrival in Chad, keeping the entry declaration and checking with a local commercial bank about proof of funds. Before departure, confirm currency export limits and declaration procedures directly with Customs.",
-      "scope": "Chad; Canadian consular advisory, not a universal statutory threshold.",
-      "type": "Scoped official advisory",
-      "authority": "Government of Canada travel advice",
-      "url": "https://travel.gc.ca/destinations/chad#laws",
-      "checked": "2026-12-26"
-    }
+    {"id":"s19-f01-049","phase":"before_go","title":"Cash, valuables and currency controls","text":"When crossing the external CEMAC border, travelers are subject to regional cash reporting above CFA 5 million in combined local and foreign currency. Nonresidents should retain their arrival declaration and evidence of legitimate origin for amounts exceeding the applicable export allowance. Check with Chad Customs and a local authorized bank before departure; declaration is not itself permission to export funds.","scope":"Chad; Canadian consular advisory, not a universal statutory threshold.","type":"Scoped official advisory","authority":"BEAC / CEMAC foreign-exchange regulation, arts. 78–79","url":"https://www.beac.int/wp-content/uploads/2020/06/REGLEMENT-02-18-CEMAC-UMAC-CM_001.pdf#page=22","checked":"2026-12-30"}
   ],
   "TG": [
     {
@@ -41289,8 +41239,8 @@ const f02Additions = {
       "scope": "Australian international border movements, including external territory where relevant; not a conclusion about mainland-to-HIMI movement, environmental permits or any specific port clearance.",
       "type": "Scoped official guidance",
       "authority": "Australian Federal Register of Legislation, AML/CTF Act 2006; AUSTRAC",
-      "url": "https://www.legislation.gov.au/C2006A00169/2026-12-24/2026-12-24/text/original/pdf#page=108",
-      "checked": "2026-12-26"
+      "url": "https://www.legislation.gov.au/C2006A00169/2026-12-24/2026-12-24/text/original/pdf#page=193",
+      "checked": "2026-12-30"
     }
   ],
   "X-ABK": [
@@ -41642,12 +41592,12 @@ const f03Additions = {
       "id": "s19-f03-148",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "Before flying from French Guiana, check the permitted power-bank capacity and packing with every operating airline, including connecting flights. French civil aviation guidance specifically warns that airlines may impose different carriage restrictions; removable lithium power banks must meet cabin-carriage conditions.",
-      "scope": "French civil aviation guidance; airline-specific restrictions, quantities and approvals may differ. Not a blanket airline policy.",
+      "text": "On Air Caraïbes-operated flights, carry power banks in the cabin, protect them individually against short circuits and make sure the Wh rating is legible. Air Caraïbes prohibits power banks above 100 Wh. Check every other operating carrier separately.",
+      "scope": "Air Caraïbes-operated flights; confirm other carriers separately.",
       "type": "Scoped official advisory",
-      "authority": "French Directorate-General for Civil Aviation (DGAC)",
-      "url": "https://www.ecologie.gouv.fr/politiques-publiques/articles-reglementes-interdits-avion-helicoptere",
-      "checked": "2026-12-26"
+      "authority": "Air Caraïbes",
+      "url": "https://www.aircaraibes.com/avant-voyage/bagages/appareils-batteries-au-lithium",
+      "checked": "2026-12-30"
     }
   ]
 };

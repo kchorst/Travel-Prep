@@ -238,6 +238,9 @@ if classified != set(ids):
 from apply_ecowas_overlay import apply_ecowas_overlay
 travel, visa = apply_ecowas_overlay(travel, visa, root / "research" / "first-scan" / "ecowas-reviewed-regional-overlay.json")
 
+from apply_maintenance_overlay import apply_maintenance_overlay
+travel, visa = apply_maintenance_overlay(travel, visa, root / "research/first-scan/maintenance-reviewed-overlay.json")
+
 (root / "first-scan-alerts.js").write_text(
     "globalThis.firstScanTravelAlerts = " + json.dumps(travel, ensure_ascii=False, separators=(",", ":")) + ";\n",
     encoding="utf-8",

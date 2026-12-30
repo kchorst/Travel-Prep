@@ -16,6 +16,15 @@ class FirstScanAlertsTest(unittest.TestCase):
     def setUpClass(cls):
         text = (root / "first-scan-alerts.js").read_text(encoding="utf-8")
         cls.data = json.loads(text.removeprefix("globalThis.firstScanTravelAlerts = ").removesuffix(";\n"))
+        from apply_maintenance_overlay import load_entries
+        for entry in load_entries(root / "research/first-scan/maintenance-reviewed-overlay.json"):
+            if entry["product"] != "TP":
+                continue
+            notes = cls.data["notes"][entry["code"]]
+            matches = [i for i, n in enumerate(notes) if n["id"] == entry["id"]]
+            if len(matches) != 1 or notes[matches[0]] != entry["after"]:
+                raise ValueError(f"Missing exact maintenance entry {entry['id']}")
+            notes[matches[0]] = entry["before"]
         cls.findings = {row["finding_id"]: row for row in read_csv("findings.csv")}
         cls.coverage = {row["destination_id"]: row for row in read_csv("coverage.csv")}
         manifest = root / "research" / "first-scan" / "cross-app-source-supersessions.json"

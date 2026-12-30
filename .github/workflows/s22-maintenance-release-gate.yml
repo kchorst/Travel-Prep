@@ -1,0 +1,80 @@
+# Before proposing the paired branch, replace 355ec42c45b90acd780d86e9f7a36ab0f7eb68e6 with its exact 40-character commit.
+name: S22 exact paired maintenance review
+on:
+  push:
+    branches: [s22-maintenance-20261230]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/VisaBrowser
+          ref: 355ec42c45b90acd780d86e9f7a36ab0f7eb68e6
+          path: visa
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact paired SHA, sources and generator
+        run: |
+          test "$(git rev-parse HEAD)" = "${{ github.sha }}"
+          test "$(git -C visa rev-parse HEAD)" = 355ec42c45b90acd780d86e9f7a36ab0f7eb68e6
+          python scripts/test-maintenance-release.py visa/site
+          python scripts/test-first-scan-alerts.py
+          python scripts/build-first-scan-alerts.py visa/site
+          git diff --exit-code -- research/first-scan/findings.csv first-scan-alerts.js
+          git -C visa diff --exit-code -- site
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path("research/first-scan")
+          entries=[]
+          for name in ("maintenance-reviewed-overlay.json","maintenance-reviewed-direct.json"):
+              entries.extend(json.loads((root/name).read_text())["entries"])
+          Path("/tmp/maintenance-ledger.json").write_text(json.dumps({"entries":entries}))
+          PY
+      - name: Travel-Prep complete build, source and coverage
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          node scripts/prepare-pages-artifact.mjs
+          git diff --exit-code -- data/index.json
+      - name: VisaBrowser complete dataset and previous eligibility validation
+        working-directory: visa
+        run: |
+          pip install -r scripts/requirements.txt
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          python scripts/validate.py
+      - name: Install Chromium
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+      - name: Full staged cards, offline packs, and VisaBrowser user journeys
+        run: |
+          python -u scripts/test-maintenance-tp-browser.py dist /tmp/maintenance-ledger.json
+          python -u scripts/test-maintenance-vb-browser.py visa /tmp/maintenance-ledger.json
+          (cd visa && python -u tests/browser_acceptance.py)
+          python -u scripts/test-followup-cards.py
+          python -u scripts/test-s21c-cards.py
+      - name: Immutable candidate
+        if: always()
+        run: |
+          git diff --exit-code -- research/first-scan first-scan-alerts.js data/index.json sw.js index.html
+          git -C visa diff --exit-code -- site

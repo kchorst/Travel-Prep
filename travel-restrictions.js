@@ -1415,12 +1415,12 @@ globalThis.travelRestrictions = {
       "id": "gb-caa-powerbank-passenger-rating-GB",
       "phase": "before_go",
       "title": "UK power-bank guidance",
-      "text": "Keep up to two power banks in carry-on baggage, with individual protection against short circuits. Do not recharge them on board. Ask the operating carrier about approval and capacity limits.",
+      "text": "Keep up to two power banks in carry-on baggage, with individual protection against short circuits. Do not recharge them on board. Ask the operating carrier about approval and capacity limits. The CAA also advises against using a power bank to charge another device during flight.",
       "scope": "UK CAA passenger baggage guidance",
       "type": "Aviation authority guidance",
       "authority": "UK Civil Aviation Authority",
       "url": "https://www.caa.co.uk/commercial-industry/airlines/dangerous-goods/changes-to-rules-on-the-carriage-of-lithium-cellsbatteries-and-power-banks/",
-      "checked": "2026-11-23"
+      "checked": "2026-12-30"
     },
     {
       "id": "gb-caa-ids-GB",
@@ -7147,12 +7147,12 @@ globalThis.travelRestrictions = {
       "id": "s2-20261127-c58-co-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Minors subject to Colombia’s departure authorization rules need written permission from the parent or parents who are not traveling with them. The agency explains notarization and requirements when the signer is overseas.",
+      "text": "Colombian minors, foreign minors holding a Colombian resident visa (type R), and Venezuelan minors holding a Temporary Protection Permit (PPT) fall within Migración Colombia’s departure-permission guidance. Obtain permission from the parent or parents who are not traveling and have it authenticated by a notary or Colombian consular authority as applicable. Include departure and return dates, purpose of travel and the person accompanying the minor.",
       "scope": "Departures of minors subject to the official authorization procedure.",
       "type": "Official guidance",
       "authority": "Migración Colombia",
       "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/instructivos/salida-del-pais-para-menores-de-edad",
-      "checked": "2026-11-27"
+      "checked": "2026-12-29"
     },
     {
       "id": "s2-20261127-c58-co-during_visit-commerce",
@@ -7270,12 +7270,12 @@ globalThis.travelRestrictions = {
       "id": "s2-20261127-c52-cr-before_go-pets",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "Costa Rica requires an official veterinary health certificate for an imported dog or cat and a veterinary examination in the country of origin within two weeks before travel. Check age-dependent vaccinations, including rabies for pets over three months old.",
+      "text": "Costa Rica requires an official veterinary health certificate for imported dogs and cats and an examination in the origin country within two weeks before travel. Check age-dependent vaccinations, including rabies for pets over three months old. Treat against internal and external parasites within 15 days before arrival and record the product brand, lot and expiry date.",
       "scope": "Costa Rica, entry with dogs and cats.",
       "type": "Official guidance",
       "authority": "Servicio Nacional de Salud Animal, entry requirements for dogs and cats",
       "url": "https://www.senasa.go.cr/informacion/noticias/617-conozca-los-requisitos-sanitarios-establecidos-por-senasa-para-la-importacion-de-perros-y-gatos",
-      "checked": "2026-11-27"
+      "checked": "2026-12-29"
     },
     {
       "id": "s2-20261127-c56-cr-during_visit-collecting",
@@ -12167,12 +12167,12 @@ globalThis.travelRestrictions = {
       "id": "s2-20261127-c52-mg-before_go-customs",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Use the yellow declaration channel for goods to declare, including goods exceeding allowances, commercial items and professional equipment. Check the detailed customs guide before packing.",
+      "text": "Use Madagascar Customs’ yellow lane if you have goods to declare or more than three large suitcases. Ask Customs about professional or sports equipment. The green lane is for travelers with no goods to declare or only eligible unrestricted duty-free items.",
       "scope": "Malagasy Customs incoming baggage procedure at airports with the yellow and green channels.",
       "type": "Official guidance",
-      "authority": "Madagascar Customs, Marchandises à déclarer and À l’arrivée",
+      "authority": "Madagascar Customs",
       "url": "https://www.douanes.gov.mg/srcs/uploads/2024/07/Guide-de-passage-en-douane.pdf",
-      "checked": "2026-11-27"
+      "checked": "2026-12-30"
     },
     {
       "id": "stage-20261202d-mg-during_visit-departure",
@@ -13976,12 +13976,12 @@ globalThis.travelRestrictions = {
       "id": "stage-20261202d-kg-before_go-currency",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "For departures from Kyrgyzstan, Cabinet Resolution 7 sets a temporary cash export restriction above US$5,000 for foreign citizens and nonresidents. The regulation specifies a US$10,000 threshold and a 10% payment on the excess for Kyrgyz citizens and residents. The EAEU separately requires a written declaration above the equivalent of US$10,000 in aggregate at its external border. Check which status and currency rules Customs applies to your itinerary.",
+      "text": "Kyrgyz Cabinet Resolution 7 sets a temporary restriction on exporting foreign cash, with a USD 5,000 threshold for foreign citizens and nonresidents and a USD 10,000 threshold and 10% payment on excess for covered Kyrgyz citizens and residents. Verify that the temporary measure still applies, and check your status with Customs. The EAEU’s separate declaration rule applies above USD 10,000 equivalent in aggregate at its external border.",
       "scope": "Kyrgyzstan outgoing cash, with EAEU external-border declaration requirements as applicable. The national resolution describes US dollars and separates residents and citizens from nonresidents and foreign citizens.",
       "type": "Sourced travel guidance",
-      "authority": "Kyrgyz Ministry of Justice and Kyrgyz State Customs Infrastructure",
-      "url": "https://cbd.minjust.gov.kg/159837/edition/18490/ru",
-      "checked": "2026-12-03"
+      "authority": "Cabinet of Ministers of the Kyrgyz Republic",
+      "url": "https://www.gov.kg/ru/npa/s/4325",
+      "checked": "2026-12-29"
     },
     {
       "id": "stage-20261202-followup-kg-before_go-exit_export",
@@ -23704,12 +23704,12 @@ globalThis.travelRestrictions = {
       "id": "followup-20261204-sz-during_visit-departure",
       "phase": "during_visit",
       "title": "Departing through an Eswatini border post",
-      "text": "Use an authorized border crossing during its operating hours and present your passport for border processing. Check the Eswatini Revenue Service’s hours for the specific crossing before departure.",
+      "text": "Use an authorized Eswatini land crossing during its operating hours and present your passport for border processing. Check the Revenue Service’s current border post directory for the hours at your crossing.",
       "scope": "Eswatini, ordinary land-border departure",
       "type": "Official guidance",
       "authority": "Eswatini Revenue Service and Ministry of Home Affairs",
-      "url": "https://www.ers.org.sz/CustomExcise/OfficeandOperating",
-      "checked": "2026-12-04"
+      "url": "https://www.ers.org.sz/Contact",
+      "checked": "2026-12-29"
     },
     {
       "id": "next-20261205-sz-before_go-medicine",
@@ -27741,12 +27741,12 @@ globalThis.travelRestrictions = {
       "id": "stage-20261202-round2-gn-before_go-power_bank_air",
       "phase": "before_go",
       "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
-      "text": "On Air France-operated flights, keep external power banks in cabin baggage and check the carrier's current capacity and quantity restrictions before travel.",
+      "text": "On Air France-operated flights, keep external power banks in cabin baggage and check the carrier's current capacity and quantity restrictions before travel. Keep power banks under your supervision and within easy reach, outside overhead bins. Do not use or charge them on board.",
       "scope": "Air France-operated flights serving Guinea, carrier baggage guidance.",
       "type": "Sourced travel guidance",
-      "authority": "Air France, Guinea point of sale",
-      "url": "https://guinea.airfrance.com/information/bagages/produits-interdits-et-reglementes",
-      "checked": "2026-12-02"
+      "authority": "Air France carrier baggage policy",
+      "url": "https://armenia.airfrance.com/information/bagages/produits-interdits-et-reglementes",
+      "checked": "2026-12-30"
     },
     {
       "id": "stage-20261202-round2-gn-during_visit-collecting",
@@ -30022,12 +30022,12 @@ globalThis.travelRestrictions = {
       "id": "s2-20261128-c63-ws-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "UK guidance reports a 40-tala departure tax on flights from Samoa to American Samoa.",
-      "scope": "Named air route only.",
+      "text": "For Talofa Airways departures from Apia (APW) to Pago Pago (PPG), the carrier publishes an adult passenger facility charge of WST 80 through 2026 and WST 90 in 2027. Its notice also lists a separate WST 100 aerodrome facility charge for every passenger. Check the current fare breakdown with your carrier.",
+      "scope": "Talofa Airways APW–PPG departures. Charges effective from 1 March 2026 under the carrier notice.",
       "type": "Official guidance",
-      "authority": "UK Foreign, Commonwealth & Development Office",
-      "url": "https://www.gov.uk/foreign-travel-advice/samoa/entry-requirements",
-      "checked": "2026-11-28"
+      "authority": "Talofa Airways, Samoa Airport Authority fee notice",
+      "url": "https://www.talofaairways.com/",
+      "checked": "2026-12-29"
     },
     {
       "id": "s2-20261128-c65-ws-before_go-customs",
@@ -36338,12 +36338,12 @@ globalThis.travelRestrictions = {
       "id": "stage-20261203-r2-gi-during_visit-departure",
       "phase": "during_visit",
       "title": "Export, departure and customs rules",
-      "text": "Declare covered cash or means of payment valued at EUR 10,000 or more to customs authorities at Gibraltar Airport when leaving or arriving.",
-      "scope": "Gibraltar Airport only, Annex 23 of the UK–EU agreement on Gibraltar. Do not apply this airport rule automatically to the land frontier.",
+      "text": "For covered means of payment of €10,000 or more or equivalent on routes between Gibraltar and a third country, declare to Gibraltar airport Customs, including the arrangements for port passengers. On the Spain route, declare to Spanish Customs.",
+      "scope": "Gibraltar departure, route-specific means-of-payment reporting under Annex 23.",
       "type": "Sourced travel guidance",
-      "authority": "Spanish Tax Agency, Customs and Excise",
+      "authority": "Spanish Tax Agency",
       "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/aduanas/acuerdo-gibraltar/detalles-acuerdo/viajeros-medios-pago-franquicias-mascotas.html",
-      "checked": "2026-12-03"
+      "checked": "2026-12-30"
     },
     {
       "id": "next-20261204-b4-gi-before_go-health",
